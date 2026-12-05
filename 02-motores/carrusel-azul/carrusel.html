@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;font-family:'Inter',sans-serif;background:#111418;color:#F5F5F0}
+.s{position:absolute;inset:0;padding:0 96px;background:radial-gradient(circle at 85% 10%,#12243a 0%,#0e1520 38%,#111418 70%)}
+.s:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.c{position:absolute;left:96px;right:96px;top:150px;bottom:150px;display:flex;flex-direction:column;justify-content:center}
+.brand{position:absolute;top:64px;left:96px;display:flex;align-items:center;gap:16px;font-weight:800;letter-spacing:4px;font-size:26px}
+.brand img{width:62px}.brand span{color:#2EA8FF}
+.num{position:absolute;top:72px;right:96px;font-weight:700;font-size:26px;color:#C9D3DD}
+.k{font-size:32px;font-weight:800;letter-spacing:6px;color:#2EA8FF;text-transform:uppercase;margin:40px 0 28px}
+h1{font-size:104px;line-height:1.02;font-weight:900;letter-spacing:-3px;margin:0}
+h2{font-size:80px;line-height:1.05;font-weight:900;letter-spacing:-2px;margin:0 0 44px}
+.g{color:#2EA8FF}.o{color:#C9D3DD}
+p{font-size:44px;line-height:1.38;color:#d6dbe2;margin:0 0 30px;font-weight:500}
+p b{color:#fff;font-weight:800}
+.list{display:flex;flex-direction:column;gap:26px}
+.it{display:flex;gap:30px;align-items:center;background:#ffffff08;border:2px solid #2EA8FF26;border-radius:28px;padding:30px 34px;font-size:42px;font-weight:700;line-height:1.2}
+.it i{font-style:normal;flex:0 0 76px;height:76px;border-radius:20px;background:#2EA8FF;color:#111418;display:grid;place-items:center;font-weight:900;font-size:40px}
+.foot{position:absolute;left:96px;right:96px;bottom:64px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700;color:#9aa49f}
+.dots{display:flex;gap:12px}.dots b{width:14px;height:14px;border-radius:9px;background:#ffffff30}.dots b.on{width:46px;background:#2EA8FF}
+.sw{color:#2EA8FF}
+.big-wolf{position:absolute;right:-120px;bottom:120px;width:640px;opacity:.13}
+.pill{display:inline-block;background:#2EA8FF;color:#111418;font-weight:900;font-size:52px;padding:26px 50px;border-radius:999px;margin-top:20px}
+.box{border:3px dashed #2EA8FF88;border-radius:32px;padding:44px;margin-top:10px}
+.chip{display:inline-block;font-size:30px;font-weight:800;color:#111418;background:#C9D3DD;border-radius:999px;padding:10px 26px;margin-bottom:26px}
+</style></head><body><div id="root"></div>
+<script>
+const N=7;
+const S=[
+`<img class="big-wolf" src="lobo-real.png" style="opacity:.6;width:820px;right:-200px;bottom:110px;filter:drop-shadow(0 0 40px rgba(46,168,255,.5))"><div><div class="k">Empieza aquí 🐺</div><h1>Bienvenido a la <span class="g">manada.</span></h1><p style="margin-top:50px;font-size:48px">Aquí aprendes a <b>vender por internet con tu celular y la IA.</b> Sin oficina. Sin sufrir.</p></div>`,
+`<div class="k">¿Quién soy?</div><h2>Soy Anderson, <span class="g">colombiano en Valencia</span> 🇨🇴🇪🇸</h2><p>En <b>diciembre de 2020</b> hice mi primera venta por internet.</p><p>En 2022 crucé el charco y la vida me llevó a otros trabajos. Me alejé de lo digital.</p><p><b>Hoy vuelvo</b> para enseñarte lo que me funcionó, con las herramientas que ya tienes en el bolsillo.</p>`,
+`<div class="k">Qué vas a aprender</div><h2>4 cosas que vas a <span class="g">dominar aquí</span></h2><div class="list"><div class="it"><i>1</i>Vender por internet desde tu celular</div><div class="it"><i>2</i>Usar IA gratis para crear contenido</div><div class="it"><i>3</i>Automatizar tu Instagram y WhatsApp</div><div class="it"><i>4</i>Crear tu primer producto digital</div></div>`,
+`<img class="big-wolf" src="lobo-real.png" style="opacity:.09"><div class="k">¿Por qué lobos?</div><h2>El lobo solo <span class="o">sobrevive.</span><br>La manada <span class="g">gana.</span></h2><p>Los lobos cazan juntos, se cuidan y avanzan como familia.</p><p>Aquí es igual: <b>nadie emprende solo.</b> Preguntamos, compartimos lo que funciona y crecemos juntos.</p>`,
+`<div class="k">Cada semana</div><h2>Lo que vas a <span class="g">encontrar</span></h2><div class="list"><div class="it"><i>▶</i>Reels diarios con trucos de 30 segundos</div><div class="it"><i>▤</i>Carruseles para guardar y aplicar</div><div class="it"><i>?</i>Historias con tus preguntas respondidas</div><div class="it"><i>★</i>Retos para tu primera venta</div></div>`,
+`<div class="k">Tu primer paso</div><h2>Te regalo mi <span class="g">guía gratis</span></h2><div class="box"><div class="chip">GRATIS</div><p style="margin:0 0 30px">Cómo vender por internet con tu celular y 3 IAs gratis, paso a paso.</p><p style="margin:0">Comenta la palabra:</p><div class="pill">IA</div><p style="margin:30px 0 0;font-size:36px">y te la mando por mensaje directo 📩</p></div>`,
+`<div style="text-align:center"><img src="lobo-real.png" style="width:300px;margin-bottom:40px;filter:drop-shadow(0 0 40px #2EA8FF55)"><h2 style="margin-bottom:30px">¿Te unes a la <span class="g">manada?</span></h2><p>✅ Sigue a <b>@lobosvisionariosia</b><br>🔖 Guarda este post<br>🔔 Activa las notificaciones</p><p style="font-size:36px;margin-top:40px">Mi historia completa en <span class="o" style="font-weight:800">@andersonjaramillol</span></p></div>`
+];
+const n=+(location.hash.slice(1)||1);
+document.getElementById('root').innerHTML=`<div class="s"><div class="brand"><img src="lobo-real.png">LOBOS VISIONARIOS <span>IA</span></div><div class="num">${n}/${N}</div><div class="c">${S[n-1].replace(/<img class="big-wolf"[^>]*>/,"")}</div>${(S[n-1].match(/<img class="big-wolf"[^>]*>/)||[""])[0]}<div class="foot"><span>@lobosvisionariosia</span><div class="dots">${Array.from({length:N},(_,i)=>`<b class="${i==n-1?'on':''}"></b>`).join('')}</div><span class="sw">${n<N?'Desliza →':'🐺'}</span></div></div>`;
+</script></body></html>

@@ -1,0 +1,24 @@
+# Renueva el token de Instagram (+60 días) el día 1 de cada mes y lo guarda
+# solo en los secretos del repo. Necesita el secreto GH_PAT (paso 6 de la guía).
+name: Renovar token de Instagram
+
+on:
+  schedule:
+    - cron: "0 8 1 * *"
+  workflow_dispatch:
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renovar y guardar
+        if: ${{ vars.IG_USER_ID == '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          NUEVO=$(python3 05-publicador/publicar.py renovar-token)
+          echo "::add-mask::$NUEVO"
+          gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NUEVO"
+          echo "Token renovado."

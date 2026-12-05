@@ -1,0 +1,10 @@
+# Fuera del repo público (se quedan en la carpeta del proyecto)
+99-archivo/
+03-contenido/borradores/
+01-marca/lobo-real/original-nano-banana.png
+# Secretos y basura local
+.env
+*.log
+.DS_Store
+node_modules/
+*_frames/

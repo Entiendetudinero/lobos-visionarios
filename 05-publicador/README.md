@@ -1,0 +1,16 @@
+# Publicador propio
+
+`publicar.py` publica en Instagram lo que esté `aprobado` en `04-calendario/calendario.json` cuando llega su hora. Usa la API oficial (Instagram API con inicio de sesión de Instagram) y solo la librería estándar de Python.
+
+```bash
+python3 05-publicador/publicar.py revisar        # qué toca y qué falta (no publica)
+python3 05-publicador/publicar.py token          # comprueba el token
+python3 05-publicador/publicar.py publicar       # publica lo que ya toca
+python3 05-publicador/publicar.py publicar --id LV-001
+python3 05-publicador/publicar.py limite         # cupo de publicaciones de hoy
+python3 05-publicador/publicar.py csv            # regenera el CSV
+```
+
+Variables: `IG_TOKEN` (secreto) y `MEDIA_BASE_URL` (GitHub Pages del repo).
+Se ejecuta solo con `.github/workflows/publicar.yml`, o en el Mac con `publicar-mac.sh` + el `.plist`.
+Guía completa: `00-docs/guia-publicacion-gratis.md`.

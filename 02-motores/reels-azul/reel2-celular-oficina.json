@@ -1,0 +1,7 @@
+[{"type":"logo","dur":3.0,"mid":"Tu celular es tu *oficina."},
+{"dur":3.0,"kicker":"3 IAs gratis","big":"Para vender *desde tu celular"},
+{"type":"phone","dur":3.4,"step":"1/3","kicker":"Textos que venden","mid":"*ChatGPT escribe por ti","hl":0,"apps":[["G","ChatGPT","Textos y respuestas"],["C","Canva IA","Diseños y videos"],["N","NotebookLM","Tu saber, en producto"]]},
+{"type":"phone","still":true,"dur":3.0,"step":"2/3","kicker":"Diseño sin saber diseñar","mid":"*Canva diseña por ti","hl":1,"apps":[["G","ChatGPT","Textos y respuestas"],["C","Canva IA","Diseños y videos"],["N","NotebookLM","Tu saber, en producto"]]},
+{"type":"phone","still":true,"dur":3.0,"step":"3/3","kicker":"Tu primer producto","mid":"*NotebookLM lo arma","hl":2,"apps":[["G","ChatGPT","Textos y respuestas"],["C","Canva IA","Diseños y videos"],["N","NotebookLM","Tu saber, en producto"]]},
+{"dur":3.0,"mid":"No necesitas portátil. *Necesitas empezar."},
+{"dur":4.2,"kicker":"¡Hola familia! 🐺","mid":"Comenta *IA y te mando mi guía","pill":"Comenta IA"}]

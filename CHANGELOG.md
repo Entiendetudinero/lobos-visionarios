@@ -1,0 +1,42 @@
+# Changelog · Lobos Visionarios IA
+
+Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
+
+## [1.1.0] · 2026-12-05 noche · Voz y música propias
+### Añadido
+- `02-motores/voz-musica/`: locución gratis con Kokoro (`voz.py`, licencia Apache 2.0), música compuesta por código (`musica.py`) y mezcla con ducking a -14 LUFS (`mezclar.sh`).
+- Música propia `01-marca/musica/manada-30s.mp3`.
+- Reel "Tu celular es tu oficina" con voz en 3 versiones en `03-contenido/borradores/`.
+- `00-docs/reglas-alcance-y-seguridad.md` (5 hashtags, etiqueta IA, contenido original, música).
+- El publicador etiqueta lo hecho con IA (`is_ai_generated`) por defecto.
+
+## [1.0.0] · 2026-12-05 · Orden profesional y publicación propia
+### Añadido
+- Estructura `00-docs` … `05-publicador` + `99-archivo`, con README, convenciones y este changelog.
+- Calendario editorial de 30 días (7 dic 2026 → 5 ene 2027) en `04-calendario/` (JSON + CSV).
+- Publicador propio `05-publicador/publicar.py` (API oficial de Instagram, sin dependencias).
+- GitHub Actions: `publicar.yml` (cada 30 min) y `renovar-token.yml` (día 1 de cada mes).
+- Alternativa en Mac: `publicar-mac.sh` + `com.lobosvisionarios.publicar.plist`.
+- Carrusel "Empieza aquí" exportado también en JPEG (la API solo acepta JPEG).
+### Cambiado
+- Piezas renombradas con la convención `AAAA-MM-DD_formato_slug`.
+- `01-marca/kit-marca/build.py` lee `lobo-ia.svg` de su propia carpeta.
+### Movido a archivo
+- Verde v1, vectorial v2 y azul vectorial v3 → `99-archivo/`.
+
+## [0.4.0] · 2026-12-04 noche · Lobo realista
+- Lobo de Nano Banana (mitad pelo, mitad circuito) como símbolo oficial.
+- Kit de marca real, foto de perfil, carrusel azul "Empieza aquí" y Reels 1 y 2 con revelado por escaneo.
+- Prompts realistas (tarjeta VIP, rótulo LED, caja de bienvenida, guía A5, isotipo, portada de Reel).
+
+## [0.3.0] · 2026-12-04 · Identidad azul
+- Paleta azul elegida por Anderson + Montserrat. Kit de marca azul (vectorial).
+- Reels de prueba de estilo: pixel art ("El prompt que vende") y cómic ("Qué vender en Navidad").
+
+## [0.2.0] · 2026-12-03 noche · Premium
+- Logo v2 "mitad lobo, mitad IA", motor v2 (lobo que se arma, rejilla 3D, móvil animado) y Reels v2.
+- Guía de locución con Texto a voz de Instagram/CapCut.
+
+## [0.1.0] · 2026-12-03 · Nace la cuenta
+- Cuenta @lobosvisionariosia creada por Anderson.
+- Logo verde v1, Reels "Quién está detrás" y "Tu celular es tu oficina", carrusel "Empieza aquí", textos de lanzamiento.
