@@ -21,6 +21,10 @@ Cuenta de Instagram de negocios digitales de Anderson Jaramillo: vender por inte
 - Símbolo: lobo realista mitad pelo / mitad circuito azul (`01-marca/lobo-real/lobo-real.png`)
 - Foto de perfil: `01-marca/lobo-real/foto-perfil-lobo-real.png`
 
+## Enlaces
+- Repositorio: https://github.com/Entiendetudinero/lobos-visionarios
+- Archivos públicos (GitHub Pages): https://entiendetudinero.github.io/lobos-visionarios
+
 ## Flujo de trabajo
 1. Se produce la pieza con un motor de `02-motores/` y se guarda en `03-contenido/borradores/`.
 2. Anderson la aprueba → se mueve a `03-contenido/aprobado/` y su fila del calendario pasa a `"estado": "aprobado"`.
