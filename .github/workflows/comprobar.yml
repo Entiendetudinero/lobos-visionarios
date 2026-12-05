@@ -1,0 +1,41 @@
+# Prueba de conexión: comprueba token, cuenta, cupo y que los archivos se ven en GitHub Pages.
+# No publica nada. Se ejecuta al cambiar el publicador o a mano desde Actions.
+name: Comprobar conexión
+
+on:
+  push:
+    paths:
+      - "05-publicador/**"
+      - ".github/workflows/comprobar.yml"
+  workflow_dispatch:
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Variables presentes
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+        run: |
+          ok=1
+          [ -n "$IG_TOKEN" ] && echo "IG_TOKEN: ok" || { echo "::error::Falta el secreto IG_TOKEN"; ok=0; }
+          [ -n "$IG_USER_ID" ] && echo "IG_USER_ID: $IG_USER_ID" || { echo "::error::Falta la variable IG_USER_ID"; ok=0; }
+          [ -n "$MEDIA_BASE_URL" ] && echo "MEDIA_BASE_URL: $MEDIA_BASE_URL" || { echo "::error::Falta la variable MEDIA_BASE_URL"; ok=0; }
+          [ $ok = 1 ]
+      - name: Cuenta de Instagram y cupo
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+        run: |
+          python3 05-publicador/publicar.py token
+          python3 05-publicador/publicar.py limite
+      - name: Archivos visibles en GitHub Pages
+        env:
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+        run: |
+          curl -fsI "$MEDIA_BASE_URL/03-contenido/aprobado/2026-12-09_carrusel_empieza-aqui/01.jpg" | head -3
+      - name: Calendario
+        run: python3 05-publicador/publicar.py revisar
