@@ -17,8 +17,8 @@ jobs:
       - name: Variables presentes
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://entiendetudinero.github.io/lobos-visionarios' }}
         run: |
           ok=1
           [ -n "$IG_TOKEN" ] && echo "IG_TOKEN: ok" || { echo "::error::Falta el secreto IG_TOKEN"; ok=0; }
@@ -28,13 +28,13 @@ jobs:
       - name: Cuenta de Instagram y cupo
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
         run: |
           python3 05-publicador/publicar.py token
           python3 05-publicador/publicar.py limite
       - name: Archivos visibles en GitHub Pages
         env:
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://entiendetudinero.github.io/lobos-visionarios' }}
         run: |
           curl -fsI "$MEDIA_BASE_URL/03-contenido/aprobado/2026-12-09_carrusel_empieza-aqui/01.jpg" | head -3
       - name: Calendario

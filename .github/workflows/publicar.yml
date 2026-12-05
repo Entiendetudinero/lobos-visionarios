@@ -30,8 +30,8 @@ jobs:
       - name: Publicar
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://entiendetudinero.github.io/lobos-visionarios' }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
         run: |
           if [ -n "${{ github.event.inputs.id }}" ]; then
             python3 05-publicador/publicar.py publicar --id "${{ github.event.inputs.id }}"

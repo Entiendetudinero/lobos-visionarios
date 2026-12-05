@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Renovar y guardar
-        if: ${{ vars.IG_USER_ID == '' }}
+        if: false  # con inicio de sesión unificado el token no caduca
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
