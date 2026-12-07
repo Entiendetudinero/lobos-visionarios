@@ -110,6 +110,18 @@ def url_publica(ruta):
     return base + "/" + urllib.parse.quote(ruta)
 
 
+def crear_con_reintento(*a, **k):
+    """Instagram a veces no logra descargar un archivo de Pages a la primera: reintenta 3 veces."""
+    for intento in range(3):
+        try:
+            return llamar(*a, **k)["id"]
+        except RuntimeError as e:
+            if "2207052" not in str(e) or intento == 2:
+                raise
+            log("  Instagram no pudo descargar el archivo; reintento en 20 s")
+            time.sleep(20)
+
+
 def esperar(contenedor):
     # Meta pide consultar como mucho una vez por minuto; los vídeos tardan 1-3 min.
     for intento in range(10):
@@ -119,7 +131,7 @@ def esperar(contenedor):
             return
         if st in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Instagram rechazó el archivo ({st}). Revisa formato y tamaño.")
-        time.sleep(30 if intento < 2 else 60)
+        time.sleep(8 if intento == 0 else (30 if intento < 3 else 60))
     raise RuntimeError("El vídeo no terminó de procesarse a tiempo; se reintentará en la próxima ejecución.")
 
 
@@ -134,12 +146,12 @@ def crear(ig_id, it):
     archivos = it["archivos"]
     fmt = it["formato"]
     if fmt == "reel":
-        c = llamar("POST", f"{ig_id}/media", media_type="REELS", video_url=url_publica(archivos[0]),
-                   caption=pie, share_to_feed="true", **extra)["id"]
+        c = crear_con_reintento("POST", f"{ig_id}/media", media_type="REELS", video_url=url_publica(archivos[0]),
+                                caption=pie, share_to_feed="true", **extra)
         esperar(c)
         return c
     if fmt == "imagen":
-        c = llamar("POST", f"{ig_id}/media", image_url=url_publica(archivos[0]), caption=pie, **extra)["id"]
+        c = crear_con_reintento("POST", f"{ig_id}/media", image_url=url_publica(archivos[0]), caption=pie, **extra)
         esperar(c)
         return c
     if fmt == "historia":
@@ -153,9 +165,9 @@ def crear(ig_id, it):
         hijos = []
         for a in archivos:
             if a.endswith(".mp4"):
-                h = llamar("POST", f"{ig_id}/media", media_type="VIDEO", is_carousel_item="true", video_url=url_publica(a))["id"]
+                h = crear_con_reintento("POST", f"{ig_id}/media", media_type="VIDEO", is_carousel_item="true", video_url=url_publica(a))
             else:
-                h = llamar("POST", f"{ig_id}/media", is_carousel_item="true", image_url=url_publica(a))["id"]
+                h = crear_con_reintento("POST", f"{ig_id}/media", is_carousel_item="true", image_url=url_publica(a))
             esperar(h)
             hijos.append(h)
         c = llamar("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(hijos), caption=pie, **extra)["id"]
