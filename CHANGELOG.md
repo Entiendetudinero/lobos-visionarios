@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.3.0] · 2026-12-07 · ManyChat y regalos
+### Añadido
+- `regalos/guia/`: Guía del Lobo (3 IAs gratis, 10 prompts con botón de copiar, plan de 7 días), regalo de "Comenta IA".
+- `regalos/prompt/`: versión completa de "El prompt que vende", regalo de "Comenta PROMPT".
+- `06-manychat/`: flujos en `flujos.json` y `manychat.py` para revisar que cada "Comenta X" del calendario tenga flujo y regalo.
+- `comprobar.yml` revisa también los flujos de ManyChat (solo avisa).
+
 ## [1.1.0] · 2026-12-05 noche · Voz y música propias
 ### Añadido
 - `02-motores/voz-musica/`: locución gratis con Kokoro (`voz.py`, licencia Apache 2.0), música compuesta por código (`musica.py`) y mezcla con ducking a -14 LUFS (`mezclar.sh`).
