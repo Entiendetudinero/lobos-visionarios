@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "cuenta": "lobosvisionariosia",
+  "base_regalos": "https://entiendetudinero.github.io/lobos-visionarios/regalos",
+  "nota": "Fuente de verdad de los flujos de ManyChat. ManyChat no deja crear flujos por API: se montan a mano con la guía y aquí se marca 'estado': 'activo' cuando están en marcha. 06-manychat/manychat.py revisa que cada 'Comenta X' del calendario tenga su flujo.",
+  "flujos": [
+    {
+      "id": "F1",
+      "nombre": "F1 IA · Guía del Lobo",
+      "palabras": ["IA", "GUIA", "GUÍA"],
+      "disparador": "comentario en cualquier post o Reel",
+      "estado": "por-montar",
+      "etiqueta": "lead-ia",
+      "regalo": "regalos/guia/",
+      "respuestas_publicas": [
+        "Te lo acabo de mandar por DM, lobo 🐺",
+        "¡Listo! Revisa tus mensajes, ahí está tu guía 📩",
+        "Bienvenido a la manada. Te escribí por privado 💙"
+      ],
+      "dm_apertura": "¡Hola, {first name}! Soy Anderson, de Lobos Visionarios 🐺\nVi tu comentario y te tengo guardada la Guía del Lobo: las 3 IAs gratis que uso y 10 prompts para vender con tu celular.\nToca el botón y te la paso.",
+      "boton_apertura": "Quiero mi guía",
+      "dm_entrega": "Aquí la tienes 👇\nEmpieza por el prompt 1: en 5 minutos sabes qué puedes vender.\nSi te sirve, cuéntamelo por aquí, que leo todo.",
+      "boton_entrega": "Abrir la guía",
+      "dm_email": "Una cosa más, {first name}: cada semana mando a la manada las IA nuevas que de verdad sirven para vender.\n¿A qué correo te las envío?",
+      "dm_23h": "¿Qué tal con la guía, {first name}?\nSi quieres ir en serio, en Dominando la IA PRO te enseño paso a paso a montar tu negocio con el celular, como lo hice yo desde Valencia.",
+      "enlace_producto": "[ENLACE_PRODUCTO]"
+    },
+    {
+      "id": "F2-PROMPT",
+      "nombre": "F2 PROMPT",
+      "palabras": ["PROMPT"],
+      "disparador": "comentario en el Reel 'El prompt que vende' (LV-031)",
+      "estado": "por-montar",
+      "etiqueta": "lead-prompt",
+      "regalo": "regalos/prompt/",
+      "respuestas_publicas": [
+        "Te mandé la versión completa por DM 🔖",
+        "¡Hecho! Mira tus mensajes 📩",
+        "Ya lo tienes en privado, lobo 🐺"
+      ],
+      "dm_apertura": "¡Hola, {first name}! Aquí va la versión completa del prompt que vende, la que uso yo, con todo lo que ChatGPT necesita saber para escribir como vendes tú.",
+      "boton_apertura": "Pásamelo",
+      "dm_entrega": "Cópialo tal cual en ChatGPT o Gemini y rellena los 5 datos entre corchetes 👇",
+      "boton_entrega": "Abrir el prompt",
+      "dm_23h": "¿Lo probaste, {first name}? Mándame una captura de lo que te salió y te digo cómo afinarlo."
+    },
+    {
+      "id": "F2-CAMPANA",
+      "nombre": "F2 Campaña (NAVIDAD → FLASH → REYES)",
+      "palabras": ["NAVIDAD"],
+      "rotacion": {"2026-12-11": ["NAVIDAD"], "2026-12-23": ["FLASH"], "2027-01-05": ["REYES"]},
+      "disparador": "comentario en el post de la campaña",
+      "estado": "por-montar",
+      "etiqueta": "lead-campana",
+      "regalo": "regalos/navidad/",
+      "nota": "La página regalos/navidad/ se crea cuando se apruebe el Reel LV-005."
+    }
+  ],
+  "pro": {
+    "nota": "Palabras que piden plan Pro (más de 3 a la vez). En plan gratis el CTA se cambia a 'Comenta IA'.",
+    "palabras": ["PRODUCTO", "AUTO", "ERRORES", "HOTMART"]
+  }
+}

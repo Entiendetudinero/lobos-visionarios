@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - "05-publicador/**"
+      - "06-manychat/**"
+      - "regalos/**"
       - ".github/workflows/comprobar.yml"
   workflow_dispatch:
 
@@ -39,3 +41,5 @@ jobs:
           curl -fsI "$MEDIA_BASE_URL/03-contenido/aprobado/2026-12-09_carrusel_empieza-aqui/01.jpg" | head -3
       - name: Calendario
         run: python3 05-publicador/publicar.py revisar
+      - name: Flujos de ManyChat (solo avisa)
+        run: python3 06-manychat/manychat.py revisar --web || true
