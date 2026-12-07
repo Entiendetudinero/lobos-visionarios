@@ -8,7 +8,8 @@
     "aprobado",
     "manual",
     "publicado",
-    "error"
+    "error",
+    "archivado"
   ],
   "items": [
     {
@@ -92,6 +93,30 @@
       "ia": true
     },
     {
+      "id": "LV-031",
+      "fecha": "2026-12-09",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "El prompt que vende (cine)",
+      "gancho": "¿Tus posts no venden?",
+      "cta": "Comenta PROMPT",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-09_reel_el-prompt-que-vende.mp4"
+      ],
+      "pie": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\nComenta PROMPT y te mando la versión completa 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Motor reels-cine, voz Alex + música propia. Aprobado por Anderson el 7 dic (\"perfecto\").",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true
+    },
+    {
       "id": "LV-004",
       "fecha": "2026-12-10",
       "hora": "19:40",
@@ -109,8 +134,8 @@
       "pie": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\nComenta PROMPT y te mando la versión completa 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "Prueba de estilo pixel: rehacer con el lobo real si gusta el formato.",
+      "estado": "archivado",
+      "notas": "Prueba de estilo pixel: rehacer con el lobo real si gusta el formato. Sustituida por LV-031 (versión cine, mié 9).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true
