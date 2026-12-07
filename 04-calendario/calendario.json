@@ -38,32 +38,8 @@
       "ia": true
     },
     {
-      "id": "LV-002",
-      "fecha": "2026-12-08",
-      "hora": "19:40",
-      "zona": "Europe/Madrid",
-      "red": "instagram",
-      "cuenta": "lobosvisionariosia",
-      "formato": "reel",
-      "pilar": "valor",
-      "titulo": "Tu celular es tu oficina",
-      "gancho": "3 IAs gratis para vender desde el celular",
-      "cta": "Comenta IA",
-      "archivos": [
-        "03-contenido/aprobado/2026-12-08_reel_celular-oficina.mp4"
-      ],
-      "pie": "¡Hola familia! 📲\nSi tienes un celular, ya tienes una oficina. 3 IAs gratis que uso para vender por internet:\n1. ChatGPT: textos de venta y respuestas a clientes\n2. Canva con IA: diseños y videos sin saber diseñar\n3. NotebookLM: convierte lo que sabes en un producto\nComenta \"IA\" y te mando mi guía 👇",
-      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
-      "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Voz Alex + música propia (aprobada por Anderson 5 dic).",
-      "publicado_id": "",
-      "publicado_en": "",
-      "ia": true
-    },
-    {
       "id": "LV-003",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-07",
       "hora": "19:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
@@ -86,7 +62,31 @@
       "hashtags": "#manada #emprendimientodigital #comunidad #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "Fijar en el perfil junto a los Reels del 7 y 8.",
+      "notas": "Fijar en el perfil junto a los Reels del 7 y 8. Adelantado al lun 7 (aprobado por Anderson el 7 dic).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true
+    },
+    {
+      "id": "LV-002",
+      "fecha": "2026-12-08",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Tu celular es tu oficina",
+      "gancho": "3 IAs gratis para vender desde el celular",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-08_reel_celular-oficina.mp4"
+      ],
+      "pie": "¡Hola familia! 📲\nSi tienes un celular, ya tienes una oficina. 3 IAs gratis que uso para vender por internet:\n1. ChatGPT: textos de venta y respuestas a clientes\n2. Canva con IA: diseños y videos sin saber diseñar\n3. NotebookLM: convierte lo que sabes en un producto\nComenta \"IA\" y te mando mi guía 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Voz Alex + música propia (aprobada por Anderson 5 dic).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true
