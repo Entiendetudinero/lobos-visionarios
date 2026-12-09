@@ -7,9 +7,13 @@
     {
       "id": "F1",
       "nombre": "F1 IA · Guía del Lobo",
-      "palabras": ["IA", "GUIA", "GUÍA"],
+      "palabras": [
+        "IA",
+        "GUIA",
+        "GUÍA"
+      ],
       "disparador": "comentario en cualquier post o Reel",
-      "estado": "por-montar",
+      "estado": "activo",
       "etiqueta": "lead-ia",
       "regalo": "regalos/guia/",
       "respuestas_publicas": [
@@ -22,15 +26,18 @@
       "dm_entrega": "Aquí la tienes 👇\nEmpieza por el prompt 1: en 5 minutos sabes qué puedes vender.\nSi te sirve, cuéntamelo por aquí, que leo todo.",
       "boton_entrega": "Abrir la guía",
       "dm_email": "Una cosa más, {first name}: cada semana mando a la manada las IA nuevas que de verdad sirven para vender.\n¿A qué correo te las envío?",
-      "dm_23h": "¿Qué tal con la guía, {first name}?\nSi quieres ir en serio, en Dominando la IA PRO te enseño paso a paso a montar tu negocio con el celular, como lo hice yo desde Valencia.",
-      "enlace_producto": "[ENLACE_PRODUCTO]"
+      "dm_23h": "¿Qué tal con la guía, {first name}?\nSi quieres ir en serio, en Lobos Visionarios te enseño paso a paso a montar tu negocio con el celular, como lo hice yo desde Valencia. Empieza gratis aquí 👇",
+      "enlace_producto": "https://lobosvisionarios.es/",
+      "boton_23h": "Empezar gratis"
     },
     {
       "id": "F2-PROMPT",
       "nombre": "F2 PROMPT",
-      "palabras": ["PROMPT"],
+      "palabras": [
+        "PROMPT"
+      ],
       "disparador": "comentario en el Reel 'El prompt que vende' (LV-031)",
-      "estado": "por-montar",
+      "estado": "activo",
       "etiqueta": "lead-prompt",
       "regalo": "regalos/prompt/",
       "respuestas_publicas": [
@@ -47,17 +54,42 @@
     {
       "id": "F2-CAMPANA",
       "nombre": "F2 Campaña (NAVIDAD → FLASH → REYES)",
-      "palabras": ["NAVIDAD"],
-      "rotacion": {"2026-12-11": ["NAVIDAD"], "2026-12-23": ["FLASH"], "2027-01-05": ["REYES"]},
+      "palabras": [
+        "NAVIDAD"
+      ],
+      "rotacion": {
+        "2026-12-11": [
+          "NAVIDAD"
+        ],
+        "2026-12-23": [
+          "FLASH"
+        ],
+        "2027-01-05": [
+          "REYES"
+        ]
+      },
       "disparador": "comentario en el post de la campaña",
       "estado": "por-montar",
       "etiqueta": "lead-campana",
       "regalo": "regalos/navidad/",
-      "nota": "La página regalos/navidad/ se crea cuando se apruebe el Reel LV-005."
+      "respuestas_publicas": [
+        "Te mandé la lista por DM 🎄",
+        "¡Hecho! Revisa tus mensajes 📩",
+        "Ya la tienes en privado, lobo 🐺"
+      ],
+      "dm_apertura": "¡Hola! Te tengo la lista: 15 productos digitales que puedes vender esta Navidad sin tener nada en casa 🎄 Toca el botón y te la paso.",
+      "boton_apertura": "La quiero",
+      "dm_entrega": "Aquí está 👇 Elige una sola idea y créala este fin de semana con la IA. Al final tienes el prompt para arrancar.",
+      "boton_entrega": "Abrir la lista"
     }
   ],
   "pro": {
     "nota": "Palabras que piden plan Pro (más de 3 a la vez). En plan gratis el CTA se cambia a 'Comenta IA'.",
-    "palabras": ["PRODUCTO", "AUTO", "ERRORES", "HOTMART"]
+    "palabras": [
+      "PRODUCTO",
+      "AUTO",
+      "ERRORES",
+      "HOTMART"
+    ]
   }
 }
