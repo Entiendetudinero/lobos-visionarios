@@ -72,7 +72,15 @@
       "estado": "por-montar",
       "etiqueta": "lead-campana",
       "regalo": "regalos/navidad/",
-      "nota": "La página regalos/navidad/ se crea cuando se apruebe el Reel LV-005."
+      "respuestas_publicas": [
+        "Te mandé la lista por DM 🎄",
+        "¡Hecho! Revisa tus mensajes 📩",
+        "Ya la tienes en privado, lobo 🐺"
+      ],
+      "dm_apertura": "¡Hola! Te tengo la lista: 15 productos digitales que puedes vender esta Navidad sin tener nada en casa 🎄 Toca el botón y te la paso.",
+      "boton_apertura": "La quiero",
+      "dm_entrega": "Aquí está 👇 Elige una sola idea y créala este fin de semana con la IA. Al final tienes el prompt para arrancar.",
+      "boton_entrega": "Abrir la lista"
     }
   ],
   "pro": {
