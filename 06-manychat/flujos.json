@@ -13,7 +13,7 @@
         "GUÍA"
       ],
       "disparador": "comentario en cualquier post o Reel",
-      "estado": "por-montar",
+      "estado": "activo",
       "etiqueta": "lead-ia",
       "regalo": "regalos/guia/",
       "respuestas_publicas": [
@@ -37,7 +37,7 @@
         "PROMPT"
       ],
       "disparador": "comentario en el Reel 'El prompt que vende' (LV-031)",
-      "estado": "por-montar",
+      "estado": "activo",
       "etiqueta": "lead-prompt",
       "regalo": "regalos/prompt/",
       "respuestas_publicas": [
