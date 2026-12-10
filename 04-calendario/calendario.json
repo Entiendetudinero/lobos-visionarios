@@ -118,7 +118,7 @@
     },
     {
       "id": "LV-004",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-12",
       "hora": "19:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
@@ -129,13 +129,13 @@
       "gancho": "¿Tus posts no venden?",
       "cta": "Comenta PROMPT",
       "archivos": [
-        "03-contenido/borradores/2026-12-10_reel_el-prompt-que-vende_pixel_voz-musica.mp4"
+        "03-contenido/aprobado/2026-12-12_reel_el-prompt-que-vende_pixel.mp4"
       ],
       "pie": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\nComenta PROMPT y te mando la versión completa 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "10 dic: rehecho con voz em_alex + música chiptune propia (musica-8bit.py arcade). Fecha por reprogramar si Anderson lo aprueba. Versión muda en 99-archivo/v4-sin-voz.",
+      "estado": "aprobado",
+      "notas": "10 dic: voz em_alex + música chiptune propia (musica-8bit.py arcade). Aprobado por Anderson el 10 dic y movido al sáb 12. Versión muda en 99-archivo/v4-sin-voz.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true
@@ -153,13 +153,13 @@
       "gancho": "¿Quieres vender esta Navidad sin producto?",
       "cta": "Comenta NAVIDAD",
       "archivos": [
-        "03-contenido/borradores/2026-12-11_reel_que-vender-en-navidad_comic_voz-musica.mp4"
+        "03-contenido/aprobado/2026-12-11_reel_que-vender-en-navidad_comic.mp4"
       ],
       "pie": "¡Hola familia! 🎄🐺\n¿Quieres vender esta Navidad pero no tienes producto? 3 ideas:\n1. Una guía en PDF con lo que ya sabes (ChatGPT + Canva)\n2. Diseños por encargo con IA para negocios de tu barrio\n3. Afiliados: vendes productos de otros y ganas comisión, sin stock\nGuarda este post y comenta NAVIDAD: te digo cómo empezar 👇",
       "hashtags": "#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "10 dic: con voz em_alex + música chiptune navideña propia (musica-8bit.py navidad). Versión muda en 99-archivo/v4-sin-voz.",
+      "estado": "aprobado",
+      "notas": "10 dic: con voz em_alex + música chiptune navideña propia (musica-8bit.py navidad). Versión muda en 99-archivo/v4-sin-voz. Aprobado por Anderson el 10 dic.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true
