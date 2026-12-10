@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.4.0] · 2026-12-10 · Voz y música de videojuego
+### Añadido
+- `02-motores/voz-musica/musica-8bit.py`: pistas propias estilo chiptune (variantes `arcade` y `navidad`), generadas por código.
+### Cambiado
+- Reels pixel "El prompt que vende" (LV-004) y cómic "Qué vender en Navidad" (LV-005) con voz em_alex + música 8-bit. Aprobados por Anderson: cómic jue 11 y pixel sáb 12 a las 19:40. Versiones mudas en `99-archivo/v4-sin-voz/`.
+
 ## [1.3.0] · 2026-12-07 · ManyChat y regalos
 ### Añadido
 - `regalos/guia/`: Guía del Lobo (3 IAs gratis, 10 prompts con botón de copiar, plan de 7 días), regalo de "Comenta IA".
