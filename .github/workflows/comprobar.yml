@@ -8,6 +8,7 @@ on:
       - "05-publicador/**"
       - "06-manychat/**"
       - "regalos/**"
+      - "movil/**"
       - ".github/workflows/comprobar.yml"
   workflow_dispatch:
 
@@ -41,5 +42,14 @@ jobs:
           curl -fsI "$MEDIA_BASE_URL/03-contenido/aprobado/2026-12-09_carrusel_empieza-aqui/01.jpg" | head -3
       - name: Calendario
         run: python3 05-publicador/publicar.py revisar
+      - name: Facebook y TikTok (solo avisa)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python3 05-publicador/publicar.py redes || true
       - name: Flujos de ManyChat (solo avisa)
         run: python3 06-manychat/manychat.py revisar --web || true

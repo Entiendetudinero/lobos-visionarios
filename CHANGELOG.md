@@ -2,6 +2,18 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.6.0] · 2026-12-14 · 2 al día en Instagram, Facebook y TikTok
+### Añadido
+- Calendario a **2 publicaciones al día** desde el 15 dic: franja nueva de mediodía (13:40 Madrid / 07:40 Colombia) con 22 piezas LV-032 … LV-053 (por producir); la de las 19:40 sigue igual.
+- Campos `redes` y `estado_redes` en cada pieza. El publicador sube a la **página de Facebook** (Reels, fotos y carruseles) y a la **bandeja de TikTok** justo después de Instagram, si están configurados.
+- Texto adaptado por red: "Comenta X" lleva a Instagram, donde responde ManyChat (`pie_facebook` / `pie_tiktok` para textos propios).
+- Página del móvil `movil/` (vídeo al menú de compartir del iPhone, copiar texto, marcar como subido) y `movil/piezas.json`, que el robot regenera.
+- `tiktok/` (recibe el código de autorización), `legal/` (términos y privacidad para la app de TikTok) y comandos `redes`, `tiktok-enlace`, `tiktok-conectar`.
+- Guía `00-docs/guia-facebook-tiktok.md`.
+### Cambiado
+- `publicar.yml`: variables de Facebook/TikTok, reintento por red y guardado del refresh token de TikTok. `comprobar.yml` revisa Facebook y TikTok (solo avisa).
+- `calendario.csv` tolera piezas con columnas distintas.
+
 ## [1.5.0] · 2026-12-14 · Reels nivel PRO
 ### Añadido
 - `02-motores/reels-pro/`: motor nuevo con el lobo realista como logo (sello en esquina, revelado final con barrido de energía), escenas variadas (gancho, titular, demo antes/después, lista en tarjetas de cristal, móvil 3D con chat, mapa Colombia–España, cifra animada), transiciones con barrido y destello. `hacer.sh` hace todo: voz → vídeo → música → efectos → mezcla.
@@ -9,6 +21,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - `02-motores/reels-cine/` incorporado al repo.
 ### Cambiado
 - Borradores PRO para aprobar: LV-008 "Nano Banana 3" (14 dic), LV-011 "Guía gratis" (17 dic) y LV-014 "¿Desde dónde nos lees?" (20 dic).
+
 
 ## [1.4.0] · 2026-12-10 · Voz y música de videojuego
 ### Añadido

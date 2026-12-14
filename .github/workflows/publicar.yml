@@ -1,5 +1,6 @@
 # Publica en Instagram lo que esté "aprobado" en 04-calendario/calendario.json
-# cuando llega su hora. Gratis en repos públicos de GitHub.
+# cuando llega su hora, y después lo sube a Facebook y a TikTok (si están configurados).
+# Gratis en repos públicos de GitHub.
 name: Publicar en Instagram
 
 on:
@@ -9,6 +10,9 @@ on:
     inputs:
       id:
         description: "Forzar una pieza aprobada (ej. LV-001). Vacío = lo que toque por hora."
+        required: false
+      red:
+        description: "Solo reintentar una red en una pieza ya publicada (facebook o tiktok). Necesita id."
         required: false
 
 permissions:
@@ -32,18 +36,36 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://entiendetudinero.github.io/lobos-visionarios' }}
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_REFRESH_FILE: ${{ runner.temp }}/tiktok_refresh
         run: |
-          if [ -n "${{ github.event.inputs.id }}" ]; then
+          if [ -n "${{ github.event.inputs.red }}" ]; then
+            python3 05-publicador/publicar.py redes --id "${{ github.event.inputs.id }}" --red "${{ github.event.inputs.red }}"
+          elif [ -n "${{ github.event.inputs.id }}" ]; then
             python3 05-publicador/publicar.py publicar --id "${{ github.event.inputs.id }}"
           else
             python3 05-publicador/publicar.py publicar
           fi
+      - name: Guardar el token nuevo de TikTok (si TikTok lo cambió)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          f="${{ runner.temp }}/tiktok_refresh"
+          [ -s "$f" ] || exit 0
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::TikTok dio un refresh token nuevo y falta GH_PAT para guardarlo"; exit 0; fi
+          gh secret set TIKTOK_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$f" || echo "::warning::No pude guardar el token de TikTok (GH_PAT necesita permiso de Secrets)"
+          rm -f "$f"
       - name: Guardar el calendario actualizado
         if: always()
         run: |
           git config user.name "lobos-publicador"
           git config user.email "lobos-publicador@users.noreply.github.com"
-          git add -A 04-calendario 03-contenido
+          git add -A 04-calendario 03-contenido movil
           git diff --cached --quiet && exit 0
           git commit -m "publicador: calendario actualizado"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done

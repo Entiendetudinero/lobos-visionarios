@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Lobos · conectar TikTok</title>
+<link rel="stylesheet" href="../regalos/assets/estilo.css"></head>
+<body><header><img src="../regalos/assets/lobo.jpg" alt=""><span class="k">Lobos Visionarios IA</span><h1>Conectar <b>TikTok</b></h1></header>
+<div class="w"><div id="r"></div><p class="tip">Esta página solo recibe el código que da TikTok al autorizar el publicador. No guarda nada.</p></div>
+<script>
+var q=new URLSearchParams(location.search),c=q.get('code'),r=document.getElementById('r');
+if(c){r.innerHTML='<p>✅ TikTok autorizó el publicador. Copia este comando y pégalo en la Terminal del Mac <b>en los próximos minutos</b> (el código caduca):</p><div class="pr"><pre></pre></div>';
+ r.querySelector('pre').textContent='python3 05-publicador/publicar.py tiktok-conectar "'+c+'"';}
+else if(q.get('error')){r.innerHTML='<p>❌ TikTok devolvió un error: <b></b></p>';r.querySelector('b').textContent=q.get('error')+' '+(q.get('error_description')||'');}
+else{r.innerHTML='<p>Aquí aparecerá el código cuando autorices el publicador en TikTok.</p>';}
+</script><script src="../regalos/assets/copiar.js"></script></body></html>
