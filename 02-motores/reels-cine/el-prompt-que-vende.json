@@ -1,0 +1,9 @@
+[
+{"dur":3.0,"cam":[[0,120,1.9],[0,160,2.25]],"kicker":"¡Hola familia!","text":"¿Tus posts no venden?","voz":"¡Hola familia! ¿Tus publicaciones no venden?"},
+{"dur":3.0,"cam":[[-180,60,1.35],[-120,40,1.5]],"text":"No es tu producto. Es cómo lo cuentas.","voz":"No es tu producto. Es cómo lo cuentas."},
+{"dur":3.0,"cam":[[0,-40,1.0],[0,-20,1.08]],"kicker":"Cópialo","text":"Pega este prompt en ChatGPT","voz":"Copia este prompt, y pégalo en ChatGPT."},
+{"dur":4.0,"cam":[[0,-200,1.1],[0,-220,1.16]],"card":"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente].","text":"Cambia lo que va entre corchetes","voz":"Actúa como experto en ventas. Escribe un post sobre tu producto, para tu cliente."},
+{"dur":4.0,"cam":[[0,-220,1.16],[0,-240,1.22]],"card":"Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.","cardh":"Y LE PIDES","text":"Gancho. Problema. Solución.","voz":"Empieza con un gancho, cuenta un problema real, y da la solución."},
+{"dur":3.0,"cam":[[160,80,1.6],[120,60,1.85]],"text":"Y cierra con: comenta QUIERO","voz":"Y cierra con: comenta quiero."},
+{"dur":4.2,"cam":[[0,0,1.12],[0,0,1.0]],"kicker":"Guárdalo 🔖","text":"Te mando la versión completa","pill":"Comenta PROMPT","voz":"Guárdalo, y comenta prompt: te mando la versión completa."}
+]

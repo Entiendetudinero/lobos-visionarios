@@ -1,0 +1,7 @@
+[
+{"tipo":"hook","dur":3,"kicker":"¡Hola familia!","text":"Te regalo lo que a mí me costó años","voz":"¡Hola familia! Te regalo lo que a mí me costó años aprender."},
+{"tipo":"stat","dur":3,"n":2020,"from":2026,"size":300,"sub":"Mi primera venta por *internet*","text":"Desde entonces vendo con el celular","voz":"En 2020 hice mi primera venta por internet. Y lo que aprendí, está en esta guía."},
+{"tipo":"lista","dur":4.5,"h":"LA GUÍA DEL LOBO","icons":["🤖","💬","📅"],"items":["3 IAs gratis|Las que uso cada día","10 prompts para vender|Copiar, pegar y vender","Plan de 7 días|Una tarea al día"],"text":"Todo en tu celular","voz":"Dentro tienes las tres IAs gratis que uso, diez prompts para vender, y un plan de siete días."},
+{"tipo":"phone","dur":5,"titulo":"lobosvisionariosia","subt":"Mensaje directo","label":"Así de fácil 👇","msgs":[{"de":"yo","t":0.6,"txt":"GUÍA 🐺"},{"de":"bot","t":1.9,"txt":"¡Hola! Aquí tienes tu guía, lobo","att":["Guía del Lobo","3 IAs · 10 prompts · 7 días","📘"]},{"de":"bot","t":3.4,"txt":"Empieza por el prompt 1 👇","btn":"Abrir la guía"}],"text":"Comentas y te llega por mensaje","voz":"Solo comentas guía, y te llega al momento por mensaje."},
+{"tipo":"outro","dur":4,"pill":"Comenta GUÍA","kicker":"🎁 Gratis","text":"Es tuya. Gratis.","voz":"Comenta guía, y es tuya. Gratis."}
+]

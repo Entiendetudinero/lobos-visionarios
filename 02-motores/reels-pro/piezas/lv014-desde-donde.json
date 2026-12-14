@@ -1,0 +1,7 @@
+[
+{"tipo":"hook","dur":3,"kicker":"¡Hola familia!","text":"La manada está creciendo","voz":"¡Hola familia! La manada está creciendo."},
+{"tipo":"ciudades","dur":5,"cstep":0.4,"cities":[["Medellín",60,700],["Bogotá",330,820],["Cali",110,920],["Valencia",640,560],["Madrid",720,660],["Barcelona",600,760]],"text":"De Colombia a España","voz":"De Colombia a España, cada día se suman lobos nuevos."},
+{"tipo":"titulo","dur":3.5,"tag":"QUIÉN ESTÁ DETRÁS","big":"Valencia","size":170,"sub":"Colombiano, aquí desde *2022*","text":"Así empecé de nuevo","voz":"Yo soy colombiano, y vivo en Valencia desde 2022."},
+{"tipo":"phone","dur":4.5,"titulo":"Comentarios","subt":"Reel · Lobos Visionarios","ph":"Añade un comentario…","input":"Valencia · vendo con IA 🐺","i0":0.6,"idur":1.6,"msgs":[{"de":"bot","t":0.3,"txt":"¿Desde qué ciudad nos lees? 👇"}],"label":"Tu turno 👇","text":"Ciudad y a qué te dedicas","voz":"Cuéntame en comentarios desde qué ciudad nos lees, y a qué te dedicas."},
+{"tipo":"outro","dur":3.5,"pill":"Comenta tu ciudad","text":"Te respondo a todos","voz":"Te respondo a todos."}
+]
