@@ -267,22 +267,32 @@
       "gancho": "Esto salió esta semana y te ahorra horas",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-14_reel_nano-banana-3_pro.mp4"
+        "03-contenido/publicado/2026-12-14_reel_nano-banana-3_pro.mp4"
       ],
       "pie": "¡Hola familia! ⚡🐺\nGoogle lanzó Nano Banana 3 dentro de Gemini (8 dic): fondos transparentes, editar un solo objeto sin tocar el resto y tu propio estilo de marca. Fotos de producto de tienda, gratis desde el celular.\nGuárdalo 🔖 y comenta IA: te mando mi guía con las IAs gratis que uso para vender 👇",
       "hashtags": "#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "14 dic: reel PRO (motor reels-pro, lobo realista, voz em_alex, música y efectos propios). Noticia verificada en blog.google (Nano Banana 3, 8 dic 2026). CTA IA → flujo F1 (Guía del Lobo). Aprobado por Anderson el 14 dic 12:00.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "14 dic: reel PRO (motor reels-pro, lobo realista, voz em_alex, música y efectos propios). Noticia verificada en blog.google (Nano Banana 3, 8 dic 2026). CTA IA → flujo F1 (Guía del Lobo). Aprobado por Anderson el 14 dic 12:00. https://www.instagram.com/reel/Dg8HydyPD4A/",
+      "publicado_id": "18612903853064791",
+      "publicado_en": "2026-12-14T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {
+        "facebook": {
+          "estado": "sin-configurar",
+          "en": "2026-12-14T19:43+01:00"
+        },
+        "tiktok": {
+          "estado": "manual",
+          "en": "2026-12-14T19:43+01:00",
+          "texto": "Súbelo desde el móvil: /movil/"
+        }
+      }
     },
     {
       "id": "LV-032",

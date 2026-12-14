@@ -144,17 +144,27 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "La IA de la semana para vender",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-14_reel_nano-banana-3_pro.mp4"
+    "03-contenido/publicado/2026-12-14_reel_nano-banana-3_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "sin-configurar",
+     "en": "2026-12-14T19:43+01:00"
+    },
+    "tiktok": {
+     "estado": "manual",
+     "en": "2026-12-14T19:43+01:00",
+     "texto": "Súbelo desde el móvil: /movil/"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dg8HydyPD4A/",
    "textos": {
     "tiktok": "¡Hola familia! ⚡🐺\nGoogle lanzó Nano Banana 3 dentro de Gemini (8 dic): fondos transparentes, editar un solo objeto sin tocar el resto y tu propio estilo de marca. Fotos de producto de tienda, gratis desde el celular.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Hola familia! ⚡🐺\nGoogle lanzó Nano Banana 3 dentro de Gemini (8 dic): fondos transparentes, editar un solo objeto sin tocar el resto y tu propio estilo de marca. Fotos de producto de tienda, gratis desde el celular.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios"
