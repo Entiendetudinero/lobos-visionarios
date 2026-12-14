@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.8.0] · 2026-12-14 · Auditoría de lobosvisionarios.es
+### Añadido
+- `00-docs/web-auditoria-y-plan.md`: auditoría de la web de venta (píxel con ID de ejemplo, sin páginas legales ni banner de cookies, escasez simulada, 10 MB por visita, og-image/robots/sitemap inexistentes, precio y nombre distintos a Hotmart, salto de tono entre regalos y web) y plan en 3 fases con textos y código listos. Nada aplicado en la web todavía.
+
 ## [1.7.0] · 2026-12-14 · Perfiles de Facebook y TikTok
 ### Añadido
 - Página del móvil `perfiles/`: portada de Facebook (1640 × 924, zona segura para móvil y ordenador), foto de perfil, y todos los textos con botón de copiar (nombre, usuario, bio, categorías, botón de acción, historia) para la página de Facebook y el perfil de TikTok, más los pasos desde el iPhone y cómo vincular Instagram con Facebook.
