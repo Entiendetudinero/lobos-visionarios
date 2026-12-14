@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.5.0] · 2026-12-14 · Reels nivel PRO
+### Añadido
+- `02-motores/reels-pro/`: motor nuevo con el lobo realista como logo (sello en esquina, revelado final con barrido de energía), escenas variadas (gancho, titular, demo antes/después, lista en tarjetas de cristal, móvil 3D con chat, mapa Colombia–España, cifra animada), transiciones con barrido y destello. `hacer.sh` hace todo: voz → vídeo → música → efectos → mezcla.
+- `02-motores/voz-musica/musica-pro.py` (trap cinematográfico propio) y `sfx.py` (whoosh, impactos, pops y escáner sincronizados con cada escena), mezcla en `mezclar-pro.sh`.
+- `02-motores/reels-cine/` incorporado al repo.
+### Cambiado
+- Borradores PRO para aprobar: LV-008 "Nano Banana 3" (14 dic), LV-011 "Guía gratis" (17 dic) y LV-014 "¿Desde dónde nos lees?" (20 dic).
+
 ## [1.4.0] · 2026-12-10 · Voz y música de videojuego
 ### Añadido
 - `02-motores/voz-musica/musica-8bit.py`: pistas propias estilo chiptune (variantes `arcade` y `navidad`), generadas por código.

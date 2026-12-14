@@ -46,6 +46,7 @@ def main():
             a = np.zeros(1)
         entrada = 0.25  # la voz entra un poco después del corte, como un editor humano
         c["dur"] = round(max(c["dur"], entrada + len(a) / SR + 0.45), 2)
+        c["v0"], c["vd"] = entrada, round(max(0.5, len(a) / SR), 2)  # para subtítulos sincronizados
         pista = np.zeros(int(c["dur"] * SR)); i = int(entrada * SR)
         pista[i:i + len(a)] = a[: len(pista) - i]
         trozos.append(pista)
