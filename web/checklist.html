@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Quickstart Checklist | Lobos Visionarios — Gratis para ti</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg: #05070a;
+            --blue: #3b82f6;
+            --purple: #8b5cf6;
+            --cyan: #06b6d4;
+            --green: #22c55e;
+            --white: #ffffff;
+            --gray: #94a3b8;
+            --card: rgba(15, 23, 42, 0.6);
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            background: var(--bg);
+            background-image: radial-gradient(circle at 20% 20%, rgba(59,130,246,0.07) 0%, transparent 40%),
+                              radial-gradient(circle at 80% 80%, rgba(139,92,246,0.07) 0%, transparent 40%);
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .logo { font-family: 'Outfit'; font-weight: 800; font-size: 1.2rem; display: flex; align-items: center; gap: 8px; }
+        .logo span { background: linear-gradient(135deg, var(--blue), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .print-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.15);
+            color: var(--gray);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .print-btn:hover { border-color: var(--cyan); color: var(--cyan); }
+
+        /* HERO */
+        .hero {
+            max-width: 720px;
+            margin: 60px auto 40px;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .bonus-badge {
+            display: inline-block;
+            background: rgba(34,197,94,0.15);
+            border: 1px solid rgba(34,197,94,0.4);
+            color: var(--green);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-family: 'Outfit';
+            font-weight: 700;
+            font-size: 0.78rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .hero h1 { font-family: 'Outfit'; font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; line-height: 1.1; margin-bottom: 15px; }
+        .grad { background: linear-gradient(135deg, var(--blue), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { color: var(--gray); font-size: 1.05rem; line-height: 1.7; }
+
+        /* PROGRESS */
+        .progress-wrap {
+            max-width: 720px;
+            margin: 0 auto 40px;
+            padding: 0 20px;
+        }
+        .progress-bar-bg {
+            background: rgba(255,255,255,0.05);
+            border-radius: 50px;
+            height: 8px;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--blue), var(--cyan));
+            border-radius: 50px;
+            transition: width 0.5s ease;
+            width: 0%;
+        }
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.82rem;
+            color: var(--gray);
+            margin-top: 8px;
+        }
+        .progress-label span:last-child { color: var(--cyan); font-weight: 600; }
+
+        /* CHECKLIST */
+        .checklist-container {
+            max-width: 720px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .section-title {
+            font-family: 'Outfit';
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--cyan);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 20px 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(6,182,212,0.2);
+        }
+
+        .check-item {
+            background: var(--card);
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 16px;
+            padding: 20px 24px;
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        .check-item:hover { border-color: rgba(59,130,246,0.3); transform: translateX(4px); }
+        .check-item.done { border-color: rgba(34,197,94,0.3); background: rgba(34,197,94,0.05); }
+        .check-item.done::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--green); }
+
+        .check-box {
+            width: 26px;
+            height: 26px;
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: 0.3s;
+            margin-top: 2px;
+        }
+        .check-item.done .check-box {
+            background: var(--green);
+            border-color: var(--green);
+        }
+        .check-box i { font-size: 0.8rem; opacity: 0; transition: 0.3s; }
+        .check-item.done .check-box i { opacity: 1; }
+
+        .check-number {
+            font-family: 'Outfit';
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: var(--blue);
+            background: rgba(59,130,246,0.1);
+            padding: 2px 8px;
+            border-radius: 6px;
+            flex-shrink: 0;
+        }
+
+        .check-content { flex: 1; }
+        .check-content h3 {
+            font-family: 'Outfit';
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            transition: 0.3s;
+        }
+        .check-item.done .check-content h3 { text-decoration: line-through; opacity: 0.6; }
+        .check-content p { font-size: 0.88rem; color: var(--gray); line-height: 1.6; }
+        .check-content .tool-tag {
+            display: inline-block;
+            background: rgba(139,92,246,0.15);
+            border: 1px solid rgba(139,92,246,0.3);
+            color: var(--purple);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+        .check-content .time-tag {
+            display: inline-block;
+            background: rgba(6,182,212,0.1);
+            color: var(--cyan);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            margin-top: 8px;
+            margin-left: 6px;
+        }
+
+        /* COMPLETION CELEBRATION */
+        .celebration {
+            display: none;
+            text-align: center;
+            padding: 50px 20px;
+            background: var(--card);
+            border: 1px solid rgba(34,197,94,0.3);
+            border-radius: 24px;
+            margin-top: 20px;
+        }
+        .celebration.show { display: block; }
+        .celebration h2 { font-family: 'Outfit'; font-size: 2rem; font-weight: 900; margin: 15px 0; }
+        .celebration p { color: var(--gray); margin-bottom: 25px; }
+        .btn-main {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-family: 'Outfit';
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn-main:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(59,130,246,0.3); }
+
+        @media print {
+            header { display: none; }
+            .check-item { break-inside: avoid; }
+            .progress-wrap { display: none; }
+        }
+        @media(max-width: 480px) {
+            header { padding: 15px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">🐺 LOBOS <span>VISIONARIOS</span></div>
+        <button class="print-btn" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> Imprimir / PDF
+        </button>
+    </header>
+
+    <div class="hero">
+        <div class="bonus-badge">🎁 Tu Bonus Gratuito</div>
+        <h1>IA Quickstart <span class="grad">Checklist</span></h1>
+        <p>10 pasos accionables para activar tu sistema de IA en los próximos 30 minutos. Sin teoría. Solo ejecución.</p>
+    </div>
+
+    <div class="progress-wrap">
+        <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+        <div class="progress-label">
+            <span>Tu progreso</span>
+            <span id="progressText">0 / 10 completados</span>
+        </div>
+    </div>
+
+    <div class="checklist-container">
+
+        <div class="section-title"><i class="fa-solid fa-brain"></i> Fundamentos</div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">01</span>
+            <div class="check-content">
+                <h3>Define tu objetivo en 1 frase</h3>
+                <p>Escribe: "Quiero usar IA para [acción específica] y lograr [resultado concreto] en [tiempo]." Sin esta frase, la IA te dará respuestas genéricas.</p>
+                <span class="tool-tag">📝 Papel o Notion</span>
+                <span class="time-tag">⏱ 5 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">02</span>
+            <div class="check-content">
+                <h3>Crea tu cuenta en Claude (gratis)</h3>
+                <p>Ve a claude.ai y crea tu cuenta. Claude es tu estratega de pensamiento profundo. Es el modelo más honesto para análisis de negocio.</p>
+                <span class="tool-tag">🤖 Claude.ai</span>
+                <span class="time-tag">⏱ 3 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">03</span>
+            <div class="check-content">
+                <h3>Crea tu Contexto Maestro</h3>
+                <p>Escribe en 3-4 líneas: quién eres, a quién le hablas, qué problema resuelves y en qué red o canal publicas. Esto es el bloque C del Framework CRAFT.</p>
+                <span class="tool-tag">📋 CRAFT Framework</span>
+                <span class="time-tag">⏱ 5 min</span>
+            </div>
+        </div>
+
+        <div class="section-title"><i class="fa-solid fa-tools"></i> Arsenal Básico</div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">04</span>
+            <div class="check-content">
+                <h3>Activa ChatGPT (plan gratuito)</h3>
+                <p>Ve a chatgpt.com. El plan gratuito con GPT-4o Mini cubre el 80% de las tareas de un negocio en inicio. Guarda el link en favoritos.</p>
+                <span class="tool-tag">⚡ ChatGPT</span>
+                <span class="time-tag">⏱ 2 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">05</span>
+            <div class="check-content">
+                <h3>Crea cuenta en Leonardo AI</h3>
+                <p>Ve a leonardo.ai y activa tu cuenta gratuita. Tienes 150 créditos diarios para crear imágenes profesionales de producto sin ser diseñador.</p>
+                <span class="tool-tag">🎨 Leonardo AI</span>
+                <span class="time-tag">⏱ 3 min</span>
+            </div>
+        </div>
+
+        <div class="section-title"><i class="fa-solid fa-rocket"></i> Primer Output Real</div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">06</span>
+            <div class="check-content">
+                <h3>Escribe tu primer Prompt CRAFT completo</h3>
+                <p>Usando tu Contexto Maestro del paso 03, añade el Rol, la Acción, el Formato y el Tono. Envíalo a Claude y compara el resultado con un prompt genérico.</p>
+                <span class="tool-tag">🐺 CRAFT Framework</span>
+                <span class="time-tag">⏱ 10 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">07</span>
+            <div class="check-content">
+                <h3>Genera tu primer mockup de producto</h3>
+                <p>En Leonardo AI usa el modelo Flux Dev. Prompt: "Professional 3D ebook mockup, dark background, neon blue lighting, premium design." Descarga la imagen.</p>
+                <span class="tool-tag">🎨 Leonardo AI</span>
+                <span class="time-tag">⏱ 5 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">08</span>
+            <div class="check-content">
+                <h3>Publica tu primer contenido con IA hoy</h3>
+                <p>Usa el prompt del paso 06 para crear un post, un reel o una historia. Publícalo sin editarlo más de 10 minutos. La data real vale más que la perfección.</p>
+                <span class="tool-tag">📱 Instagram / TikTok</span>
+                <span class="time-tag">⏱ 20 min</span>
+            </div>
+        </div>
+
+        <div class="section-title"><i class="fa-solid fa-chart-line"></i> Sistema de Ingresos</div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">09</span>
+            <div class="check-content">
+                <h3>Configura WhatsApp Business</h3>
+                <p>Descarga WhatsApp Business (gratis). Activa el mensaje de bienvenida automático. Añade descripción de negocio, foto y URL. Es tu primer sistema de captación.</p>
+                <span class="tool-tag">💬 WhatsApp Business</span>
+                <span class="time-tag">⏱ 15 min</span>
+            </div>
+        </div>
+
+        <div class="check-item" onclick="toggleCheck(this)">
+            <div class="check-box"><i class="fa-solid fa-check"></i></div>
+            <span class="check-number">10</span>
+            <div class="check-content">
+                <h3>Define tu MVP y súbelo a Hotmart</h3>
+                <p>Tu producto mínimo viable: digital, que resuelva un problema específico, creatable en menos de 2 semanas con IA, precio entre $9-27. Sube un borrador hoy.</p>
+                <span class="tool-tag">💰 Hotmart</span>
+                <span class="time-tag">⏱ 30 min</span>
+            </div>
+        </div>
+
+        <div class="celebration" id="celebration">
+            <div style="font-size: 3rem;">🐺🔥</div>
+            <h2>¡Bienvenido a la Manada!</h2>
+            <p>Completaste los 10 pasos. Ahora tienes el sistema base activo. El siguiente nivel está en la guía completa.</p>
+            <a href="https://pay.hotmart.com/P105666440I" class="btn-main" target="_blank">
+                Acceder a Dominando la IA PRO →
+            </a>
+        </div>
+
+    </div>
+
+    <script>
+        const TOTAL = 10;
+        let completed = 0;
+
+        function toggleCheck(el) {
+            el.classList.toggle('done');
+            completed = document.querySelectorAll('.check-item.done').length;
+            const pct = Math.round((completed / TOTAL) * 100);
+            document.getElementById('progressBar').style.width = pct + '%';
+            document.getElementById('progressText').textContent = `${completed} / ${TOTAL} completados`;
+
+            if (completed === TOTAL) {
+                document.getElementById('celebration').classList.add('show');
+                document.getElementById('celebration').scrollIntoView({ behavior: 'smooth' });
+            } else {
+                document.getElementById('celebration').classList.remove('show');
+            }
+        }
+    </script>
+</body>
+</html>
