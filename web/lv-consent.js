@@ -51,15 +51,24 @@ function lvConfigurarCookies() {
   if (document.body) mostrar(); else document.addEventListener('DOMContentLoaded', mostrar);
 })();
 
-/* 3) Pasa el origen (?src=ig_bio, ?src=mc_guia…) a los enlaces de pago de Hotmart,
-      para ver en Hotmart → Ventas qué canal vendió.                                   */
-document.addEventListener('DOMContentLoaded', function () {
-  var src = new URLSearchParams(location.search).get('src');
+/* 3) Origen de la visita (enlaces cortos /ig, /fb, /guia… → ?src=…).
+      Se guarda para los botones de Hotmart y se quita de la barra de direcciones,
+      así la persona solo ve lobosvisionarios.es.                                     */
+(function () {
+  var params = new URLSearchParams(location.search);
+  var src = params.get('src');
   try {
     if (src) sessionStorage.setItem('lv_src', src); else src = sessionStorage.getItem('lv_src');
   } catch (e) {}
+  if (params.has('src') && window.history && history.replaceState) {
+    params.delete('src');
+    var q = params.toString();
+    history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+  }
   if (!src) return;
-  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function (a) {
-    var u = new URL(a.href); u.searchParams.set('src', src); a.href = u.toString();
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function (a) {
+      var u = new URL(a.href); u.searchParams.set('src', src); a.href = u.toString();
+    });
   });
-});
+})();

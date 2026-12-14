@@ -3,6 +3,32 @@
 
 # Sin redirección general: cada página existe de verdad y lo que no existe muestra 404.html
 
+# Enlaces cortos por canal: la persona ve lobosvisionarios.es y Hotmart recibe el origen
+[[redirects]]
+  from = "/ig"
+  to = "/?src=ig_bio"
+  status = 302
+[[redirects]]
+  from = "/fb"
+  to = "/?src=fb_boton"
+  status = 302
+[[redirects]]
+  from = "/tt"
+  to = "/?src=tt_bio"
+  status = 302
+[[redirects]]
+  from = "/guia"
+  to = "/?src=mc_guia"
+  status = 302
+[[redirects]]
+  from = "/prompt"
+  to = "/?src=mc_prompt"
+  status = 302
+[[redirects]]
+  from = "/navidad"
+  to = "/?src=mc_navidad"
+  status = 302
+
 [[headers]]
   for = "/*"
   [headers.values]
