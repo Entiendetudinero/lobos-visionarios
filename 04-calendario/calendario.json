@@ -36,7 +36,13 @@
       "notas": "Voz Alex + música propia (aprobada por Anderson 5 dic). Colaboración con @andersonjaramillol: acepta la invitación desde la cuenta personal. Historia en la cuenta principal con mención. https://www.instagram.com/reel/DglfeCRyWFZ/",
       "publicado_id": "18114847028213540",
       "publicado_en": "2026-12-06T00:46+01:00",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-003",
@@ -66,7 +72,12 @@
       "notas": "Fijar en el perfil junto a los Reels del 7 y 8. Adelantado al lun 7 (aprobado por Anderson el 7 dic). https://www.instagram.com/p/DgqGuVgF4QK/",
       "publicado_id": "17996261988026036",
       "publicado_en": "2026-12-07T19:46+01:00",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-002",
@@ -90,7 +101,13 @@
       "notas": "Voz Alex + música propia (aprobada por Anderson 5 dic). https://www.instagram.com/reel/Dgsq7lgCCh1/",
       "publicado_id": "18144760918714077",
       "publicado_en": "2026-12-08T19:42+01:00",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-031",
@@ -114,31 +131,13 @@
       "notas": "Motor reels-cine, voz Alex + música propia. Aprobado por Anderson el 7 dic (\"perfecto\"). https://www.instagram.com/reel/DgvPtlRPtg8/",
       "publicado_id": "17902753821610677",
       "publicado_en": "2026-12-09T19:41+01:00",
-      "ia": true
-    },
-    {
-      "id": "LV-004",
-      "fecha": "2026-12-12",
-      "hora": "19:40",
-      "zona": "Europe/Madrid",
-      "red": "instagram",
-      "cuenta": "lobosvisionariosia",
-      "formato": "reel",
-      "pilar": "valor",
-      "titulo": "El prompt que vende (pixel art)",
-      "gancho": "¿Tus posts no venden?",
-      "cta": "Comenta PROMPT",
-      "archivos": [
-        "03-contenido/publicado/2026-12-12_reel_el-prompt-que-vende_pixel.mp4"
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
       ],
-      "pie": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\nComenta PROMPT y te mando la versión completa 👇",
-      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
-      "colaboradores": [],
-      "estado": "publicado",
-      "notas": "10 dic: voz em_alex + música chiptune propia (musica-8bit.py arcade). Aprobado por Anderson el 10 dic y movido al sáb 12. Versión muda en 99-archivo/v4-sin-voz. https://www.instagram.com/reel/Dg2-G3_tZr9/",
-      "publicado_id": "18362294836219265",
-      "publicado_en": "2026-12-12T19:41+01:00",
-      "ia": true
+      "estado_redes": {}
     },
     {
       "id": "LV-005",
@@ -162,7 +161,43 @@
       "notas": "10 dic: con voz em_alex + música chiptune navideña propia (musica-8bit.py navidad). Versión muda en 99-archivo/v4-sin-voz. Aprobado por Anderson el 10 dic. https://www.instagram.com/reel/Dg0ZYJRCxOw/",
       "publicado_id": "18036386153682031",
       "publicado_en": "2026-12-11T19:42+01:00",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-004",
+      "fecha": "2026-12-12",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "El prompt que vende (pixel art)",
+      "gancho": "¿Tus posts no venden?",
+      "cta": "Comenta PROMPT",
+      "archivos": [
+        "03-contenido/publicado/2026-12-12_reel_el-prompt-que-vende_pixel.mp4"
+      ],
+      "pie": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\nComenta PROMPT y te mando la versión completa 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "publicado",
+      "notas": "10 dic: voz em_alex + música chiptune propia (musica-8bit.py arcade). Aprobado por Anderson el 10 dic y movido al sáb 12. Versión muda en 99-archivo/v4-sin-voz. https://www.instagram.com/reel/Dg2-G3_tZr9/",
+      "publicado_id": "18362294836219265",
+      "publicado_en": "2026-12-12T19:41+01:00",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-006",
@@ -184,7 +219,12 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-007",
@@ -206,7 +246,13 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-008",
@@ -228,7 +274,41 @@
       "notas": "Elegir la noticia el viernes anterior.",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-032",
+      "fecha": "2026-12-15",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Tip del lobo: la foto de producto con IA",
+      "gancho": "Tu producto se ve mal en fotos y por eso no vende",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 📸\nTu producto se ve mal en fotos y por eso no vende. Con el celular y una IA gratis lo pones sobre un fondo profesional en 1 minuto.\nGuárdalo y pruébalo hoy 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-009",
@@ -250,7 +330,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-033",
+      "fecha": "2026-12-16",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "3 palabras que hacen que te compren",
+      "gancho": "Cambia estas 3 palabras y vende más",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 🗣️\nNo es lo que vendes, es cómo lo dices. 3 palabras que uso en cada mensaje de venta y por qué funcionan.\nGuárdalo para tu próximo post 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-010",
@@ -272,7 +385,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-034",
+      "fecha": "2026-12-17",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Mi primera venta online (2020)",
+      "gancho": "En 2020 vendí mi primer curso sin saber nada",
+      "cta": "Sígueme",
+      "archivos": [],
+      "pie": "¡Hola familia! 🐺\nEn diciembre de 2020 hice mi primera venta por internet. No sabía casi nada, pero tenía un celular y ganas.\nTe cuento qué hice bien y qué no repetiría. Sígueme para la parte 2 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-011",
@@ -294,7 +441,41 @@
       "notas": "Depende del regalo gratis (pendiente).",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-035",
+      "fecha": "2026-12-18",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "La IA gratis que nadie te contó esta semana",
+      "gancho": "Esta IA es gratis y casi nadie la usa",
+      "cta": "Comenta IA",
+      "archivos": [],
+      "pie": "¡Hola familia! ⚡\nUna IA gratis de esta semana que te sirve para vender desde el celular.\nComenta IA y te mando mi guía 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-012",
@@ -316,7 +497,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-036",
+      "fecha": "2026-12-19",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "venta",
+      "titulo": "Vender sin mostrar la cara",
+      "gancho": "¿Te da vergüenza salir en cámara? Yo tampoco salgo",
+      "cta": "Sígueme",
+      "archivos": [],
+      "pie": "¡Hola familia! 🙈\nPuedes vender por internet sin mostrar la cara. Esta cuenta es la prueba: todo está hecho con el celular y la IA.\nSígueme y te enseño cómo 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-013",
@@ -338,7 +552,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-037",
+      "fecha": "2026-12-20",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "comunidad",
+      "titulo": "¿Colombia o España? La manada responde",
+      "gancho": "¿Desde dónde me ves?",
+      "cta": "Comenta tu país",
+      "archivos": [],
+      "pie": "¡Hola familia! 🇨🇴🇪🇸\nLa manada crece a los dos lados del charco. ¿Desde dónde me ves? Te leo en comentarios 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-014",
@@ -360,7 +608,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-038",
+      "fecha": "2026-12-21",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Responde a un cliente en 10 segundos",
+      "gancho": "El cliente que espera, se va",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 💬\nEl cliente que espera, se va. Así respondo en 10 segundos con una plantilla y la IA.\nGuárdalo 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-015",
@@ -382,7 +664,41 @@
       "notas": "Confirmar con Anderson qué detalles personales contar.",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-039",
+      "fecha": "2026-12-22",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "El error que mata tus ventas en Navidad",
+      "gancho": "Si haces esto en diciembre, pierdes ventas",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 🎄\nEl error más común al vender en Navidad y cómo arreglarlo hoy mismo con el celular.\nGuárdalo y compártelo con quien venda algo 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-016",
@@ -404,7 +720,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-040",
+      "fecha": "2026-12-23",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "venta",
+      "titulo": "Último día para tu venta flash",
+      "gancho": "Mañana es tarde",
+      "cta": "Comenta NAVIDAD",
+      "archivos": [],
+      "pie": "¡Hola familia! ⏰\nSi quieres hacer una venta flash antes de Nochebuena, hoy es el día. Te digo cómo montarla en una hora.\nComenta NAVIDAD 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-017",
@@ -426,7 +775,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-041",
+      "fecha": "2026-12-24",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "comunidad",
+      "titulo": "Nochebuena lejos de casa",
+      "gancho": "Mi primera Nochebuena lejos de Colombia",
+      "cta": "Comenta",
+      "archivos": [],
+      "pie": "¡Hola familia! 🎄🐺\nPasar Nochebuena lejos de casa cuesta. Esta manada es otra familia.\n¿Dónde la pasas tú? 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-018",
@@ -448,7 +831,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-042",
+      "fecha": "2026-12-25",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Lo que me regaló 2026",
+      "gancho": "2026 me enseñó esto",
+      "cta": "Sígueme",
+      "archivos": [],
+      "pie": "¡Hola familia! 🎁\nLo que me enseñó 2026 en una frase, y por qué volví a lo digital.\nFeliz Navidad, manada 🐺",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-019",
@@ -470,7 +886,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-043",
+      "fecha": "2026-12-26",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Crea tu logo gratis con IA",
+      "gancho": "Tu negocio necesita logo y no tienes presupuesto",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 🎨\nTu logo en 5 minutos con IA gratis, desde el celular.\nGuárdalo 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-020",
@@ -492,7 +942,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-044",
+      "fecha": "2026-12-27",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "Resumen IA de diciembre en 30 segundos",
+      "gancho": "Lo que pasó con la IA este mes",
+      "cta": "Comenta IA",
+      "archivos": [],
+      "pie": "¡Hola familia! ⚡\nTodo lo importante de la IA en diciembre, en 30 segundos y pensando en vender.\nComenta IA 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-021",
@@ -514,7 +997,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-045",
+      "fecha": "2026-12-28",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Tu bio de Instagram que vende",
+      "gancho": "Tu bio está espantando clientes",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! ✍️\nTu bio tiene 3 segundos para convencer. Esta es la fórmula que uso.\nGuárdala 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-022",
@@ -536,7 +1053,41 @@
       "notas": "Mostrar este mismo sistema (calendario + script) como contenido.",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-046",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "venta",
+      "titulo": "Tu primer producto digital en 2027",
+      "gancho": "Empieza el año con algo que vender",
+      "cta": "Comenta PRODUCTO",
+      "archivos": [],
+      "pie": "¡Hola familia! 🚀\nEmpieza 2027 con tu primer producto digital: lo haces en una tarde con lo que ya sabes.\nComenta PRODUCTO 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-023",
@@ -558,7 +1109,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-047",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "comunidad",
+      "titulo": "¿Qué quieres lograr en 2027?",
+      "gancho": "Escríbelo aquí y te lo recuerdo",
+      "cta": "Comenta tu meta",
+      "archivos": [],
+      "pie": "¡Hola familia! 🎯\nEscribe tu meta de 2027 aquí abajo. En diciembre te la recuerdo 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-024",
@@ -580,7 +1164,41 @@
       "notas": "Llevar al producto principal (definir enlace).",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-048",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Último día de 2026",
+      "gancho": "Gracias, manada",
+      "cta": "Sígueme",
+      "archivos": [],
+      "pie": "¡Hola familia! 🥂\nGracias por estar aquí desde el principio. 2027 es de la manada 🐺",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-025",
@@ -602,7 +1220,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-049",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "El primer paso de 2027 (5 minutos)",
+      "gancho": "Haz esto hoy y empiezas el año vendiendo",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 🌅\nUn paso de 5 minutos para empezar el año: abre ChatGPT y copia esto.\nGuárdalo 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-026",
@@ -624,7 +1275,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-050",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "3 IAs para organizar tu semana",
+      "gancho": "Organiza tu semana en 5 minutos",
+      "cta": "Guarda",
+      "archivos": [],
+      "pie": "¡Hola familia! 🗓️\n3 IAs gratis para organizar tu semana de contenido y ventas desde el celular.\nGuárdalo 🔖",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-027",
@@ -646,7 +1331,40 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-051",
+      "fecha": "2027-01-03",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "La IA de la semana para vender",
+      "gancho": "Esto salió esta semana",
+      "cta": "Comenta IA",
+      "archivos": [],
+      "pie": "¡Hola familia! ⚡\nLa novedad de IA de la semana que más te sirve para vender.\nComenta IA 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-028",
@@ -668,7 +1386,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-052",
+      "fecha": "2027-01-04",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "venta",
+      "titulo": "Afiliados en Hotmart en 60 segundos",
+      "gancho": "Vende productos de otros y cobra comisión",
+      "cta": "Comenta HOTMART",
+      "archivos": [],
+      "pie": "¡Hola familia! 💸\nAfiliados en Hotmart, explicado en 60 segundos.\nComenta HOTMART y te paso los pasos 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-029",
@@ -690,7 +1442,41 @@
       "notas": "",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-053",
+      "fecha": "2027-01-05",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "comunidad",
+      "titulo": "Reyes para la manada",
+      "gancho": "Mañana llegan los Reyes y tú tienes regalo",
+      "cta": "Comenta REYES",
+      "archivos": [],
+      "pie": "¡Hola familia! 👑\nMañana llegan los Reyes y la manada tiene regalo.\nComenta REYES 👇",
+      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "por-producir",
+      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {}
     },
     {
       "id": "LV-030",
@@ -712,7 +1498,22 @@
       "notas": "Definir regalo/oferta.",
       "publicado_id": "",
       "publicado_en": "",
-      "ia": true
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
     }
+  ],
+  "franjas": {
+    "mediodia": "13:40",
+    "noche": "19:40",
+    "nota": "Desde el 15 dic 2026: 2 publicaciones al día. 13:40 Madrid = 07:40 Colombia; 19:40 Madrid = 13:40 Colombia."
+  },
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
   ]
 }

@@ -27,7 +27,8 @@ Ejemplos: `2026-12-07_reel_quien-esta-detras.mp4` · `2026-12-09_carrusel_empiez
 ## Especificaciones técnicas (API de Instagram, dic 2026)
 - Imágenes: **solo JPEG**. Carrusel 4:5 (1080×1350) o 1:1; máximo 20 láminas; todas se recortan a la proporción de la primera.
 - Reels: MP4 H.264 + AAC, 9:16 (1080×1920). El audio va dentro del MP4: la API no añade sonidos en tendencia.
-- Hora por defecto: 19:40 en España (13:40 en Colombia).
+- Franjas (desde el 15 dic 2026): 13:40 y 19:40 en España (07:40 y 13:40 en Colombia).
+- `redes`: dónde sale cada pieza (`instagram`, `facebook`, `tiktok` solo vídeo). `estado_redes` lo rellena el publicador. Ver `00-docs/guia-facebook-tiktok.md`.
 
 ## Versiones y archivo
 - Nunca se borra: lo que se sustituye va a `99-archivo/<versión>/`.

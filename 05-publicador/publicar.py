@@ -2,10 +2,18 @@
 """
 Publicador propio de Lobos Visionarios IA (sin pagar a nadie).
 
-Lee 04-calendario/calendario.json y publica en Instagram, con la API oficial
-(Instagram API con inicio de sesión de Instagram, graph.instagram.com), las
-piezas que estén en estado "aprobado" y cuya fecha/hora ya haya llegado.
+Lee 04-calendario/calendario.json y publica en Instagram, con la API oficial,
+las piezas que estén en estado "aprobado" y cuya fecha/hora ya haya llegado.
 Después marca la pieza como "publicado" (o "error") en el calendario.
+
+Si la pieza lleva "facebook" o "tiktok" en "redes", justo después la sube también:
+  - Facebook: a la página, con la API de páginas de Meta (Reels, fotos y carruseles).
+  - TikTok: a la bandeja de borradores de TikTok (Content Posting API, "upload").
+    Te llega una notificación en la app y la publicas con un toque (y puedes
+    ponerle un sonido en tendencia). Sin TikTok configurado queda como "manual"
+    y aparece en la página del móvil: <MEDIA_BASE_URL>/movil/
+El resultado de cada red se guarda en "estado_redes". Un fallo en Facebook o
+TikTok nunca cambia el estado de Instagram.
 
 Solo usa la librería estándar de Python 3.9+: no hay nada que instalar.
 
@@ -15,6 +23,10 @@ Variables de entorno:
                  https://TU-USUARIO.github.io/lobos-visionarios  (GitHub Pages)
   IG_USER_ID     ID de la cuenta de Instagram (solo con inicio de sesión unificado)
   IG_API_VERSION opcional, por defecto v27.0
+  FB_PAGE_ID     ID de la página de Facebook (opcional: sin él no se sube a Facebook)
+  FB_PAGE_TOKEN  token de la página con pages_manage_posts (si falta, prueba con IG_TOKEN)
+  TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN
+                 app de TikTok con el permiso video.upload (opcional)
 
 Comandos:
   python3 05-publicador/publicar.py revisar        # qué toca publicar (no publica)
@@ -24,8 +36,12 @@ Comandos:
   python3 05-publicador/publicar.py renovar-token  # renueva el token (+60 días) y lo imprime
   python3 05-publicador/publicar.py limite         # cuántas publicaciones por API te quedan hoy
   python3 05-publicador/publicar.py csv            # regenera calendario.csv desde el JSON
+  python3 05-publicador/publicar.py redes          # comprueba Facebook y TikTok (no publica)
+  python3 05-publicador/publicar.py redes --id LV-008 --red facebook   # reintenta una red
+  python3 05-publicador/publicar.py tiktok-enlace            # enlace para autorizar TikTok (una vez)
+  python3 05-publicador/publicar.py tiktok-conectar CODIGO   # cambia el código por el refresh token
 """
-import csv, json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import csv, json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -75,15 +91,45 @@ def cargar():
 def guardar(cal):
     CAL.write_text(json.dumps(cal, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     exportar_csv(cal)
+    exportar_movil(cal)
+
+
+MOVIL = RAIZ / "movil" / "piezas.json"
+
+
+def exportar_movil(cal):
+    """Datos de la página del móvil (movil/index.html): vídeos y textos listos para TikTok y Facebook."""
+    hoy = datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
+    piezas = []
+    for it in cal["items"]:
+        if it["estado"] not in ("aprobado", "publicado", "manual") or not it.get("archivos"):
+            continue
+        piezas.append({
+            "id": it["id"], "fecha": it["fecha"], "hora": it["hora"], "formato": it["formato"],
+            "titulo": it["titulo"], "estado": it["estado"], "archivos": it["archivos"],
+            "redes": it.get("redes", []), "estado_redes": it.get("estado_redes", {}),
+            "instagram": (re.findall(r"https://www\.instagram\.com/\S+", it.get("notas", "")) or [""])[-1],
+            "textos": {r: pie_para(it, r) for r in ("tiktok", "facebook")},
+        })
+    piezas.sort(key=lambda x: (x["fecha"], x["hora"]))  # en orden: así TikTok cuenta la historia desde el principio
+    MOVIL.parent.mkdir(exist_ok=True)
+    MOVIL.write_text(json.dumps({"generado": hoy, "piezas": piezas}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def exportar_csv(cal):
     items = cal["items"]
+    cols = list(dict.fromkeys(k for it in items for k in it))
+    def celda(v):
+        if isinstance(v, list):
+            return "|".join(v)
+        if isinstance(v, dict):
+            return " ".join(f"{k}={(x or {}).get('estado', x) if isinstance(x, dict) else x}" for k, x in v.items())
+        return "" if v is None else v
     with CSV.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(list(items[0]))
+        w.writerow(cols)
         for it in items:
-            w.writerow(["|".join(v) if isinstance(v, list) else v for v in it.values()])
+            w.writerow([celda(it.get(k, "")) for k in cols])
 
 
 def momento(it):
@@ -212,6 +258,8 @@ def cmd_publicar(forzar_id=None):
                       notas=(it.get("notas", "") + f" {link}").strip())
             log("  ✅ publicado:", link)
             archivar(it)
+            guardar(cal)
+            otras_redes(it)
         except RuntimeError as e:
             if it.get("colaboradores") and "collaborator" in str(e).lower():
                 log("  colaboradores no aceptados por la API; reintento sin ellos")
@@ -229,6 +277,253 @@ def cmd_publicar(forzar_id=None):
             log("  ❌", e)
         guardar(cal)
     return 1 if fallos else 0
+
+
+# ---------------------------------------------------------------- otras redes
+ENLACE_IG = "@lobosvisionariosia"
+
+
+def pie_para(it, red):
+    """Texto para Facebook/TikTok. ManyChat solo responde en Instagram, así que
+    "Comenta X" se cambia por una invitación a Instagram (salvo pie_<red> propio)."""
+    if it.get(f"pie_{red}"):
+        texto = it[f"pie_{red}"]
+    else:
+        lineas = []
+        for l in it["pie"].split("\n"):
+            # las líneas entre comillas son ejemplos (p. ej. el prompt), no llamadas a la acción
+            m = None if l.lstrip().startswith(('"', '“')) else re.search(r'[Cc]omenta\s+"?([A-ZÁÉÍÓÚÑ]{2,})"?', l)
+            lineas.append(f"👉 Comenta {m.group(1)} en mi Instagram {ENLACE_IG} y te lo mando 📩" if m else l)
+        texto = "\n".join(lineas)
+    tags = it.get("hashtags", "")
+    if red == "tiktok":
+        texto = texto.replace("@andersonjaramillol", "Anderson")
+        tags = tags + (" #aprendeentiktok" if tags else "")
+    return (texto + ("\n\n" + tags if tags else "")).strip()
+
+
+def marcar(it, red, estado, **extra):
+    it.setdefault("estado_redes", {})[red] = {"estado": estado, "en": datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"), **extra}
+
+
+# Facebook (página) ------------------------------------------------------------
+FB_VER = os.environ.get("FB_API_VERSION", VER)
+FB = f"https://graph.facebook.com/{FB_VER}"
+
+
+def fb_listo():
+    return bool(os.environ.get("FB_PAGE_ID") and (os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")))
+
+
+def fb(metodo, ruta, cabeceras=None, **params):
+    token = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")
+    url = ruta if ruta.startswith("http") else f"{FB}/{ruta}"
+    if cabeceras is None:
+        params["access_token"] = token
+    datos = urllib.parse.urlencode({k: v for k, v in params.items() if v not in (None, "")})
+    if metodo == "GET":
+        req = urllib.request.Request(url + "?" + datos)
+    else:
+        req = urllib.request.Request(url, data=datos.encode(), method="POST")
+    for k, v in (cabeceras or {}).items():
+        req.add_header(k, v.replace("{token}", token))
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Facebook HTTP {e.code} en {ruta.split('?')[0]}: {e.read().decode(errors='replace')}") from None
+
+
+def publicar_facebook(it):
+    page = os.environ["FB_PAGE_ID"]
+    texto = pie_para(it, "facebook")
+    arch = it["archivos"]
+    if it["formato"] == "reel":
+        vid = fb("POST", f"{page}/video_reels", upload_phase="start")["video_id"]
+        fb("POST", f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}",
+           cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(arch[0])})
+        for i in range(12):  # esperar a que Facebook descargue el vídeo
+            st = fb("GET", vid, fields="status").get("status", {})
+            fase = st.get("uploading_phase", {}).get("status")
+            log("  facebook subida:", fase)
+            if fase == "complete":
+                break
+            if fase == "error":
+                raise RuntimeError(f"Facebook no pudo descargar el vídeo: {st}")
+            time.sleep(10)
+        fb("POST", f"{page}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED", description=texto)
+        enlace = ""
+        for i in range(6):
+            time.sleep(20)
+            d = fb("GET", vid, fields="status,permalink_url")
+            enlace = d.get("permalink_url", "")
+            if d.get("status", {}).get("publishing_phase", {}).get("status") == "complete":
+                break
+        return vid, ("https://www.facebook.com" + enlace) if enlace.startswith("/") else enlace
+    if it["formato"] == "imagen":
+        r = fb("POST", f"{page}/photos", url=url_publica(arch[0]), message=texto)
+        return r.get("post_id", r.get("id")), ""
+    if it["formato"] == "carrusel":
+        fotos = [fb("POST", f"{page}/photos", url=url_publica(a), published="false")["id"] for a in arch if not a.endswith(".mp4")]
+        extra = {f"attached_media[{i}]": json.dumps({"media_fbid": f}) for i, f in enumerate(fotos)}
+        r = fb("POST", f"{page}/feed", message=texto, **extra)
+        return r["id"], f"https://www.facebook.com/{r['id']}"
+    raise RuntimeError(f"Formato {it['formato']} no se sube a Facebook")
+
+
+# TikTok (bandeja de borradores) ---------------------------------------------
+TT = "https://open.tiktokapis.com/v2"
+
+
+def tt_listo():
+    return all(os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"))
+
+
+def tt_json(url, cuerpo, token=None, form=False):
+    if form:
+        datos, tipo = urllib.parse.urlencode(cuerpo).encode(), "application/x-www-form-urlencoded"
+    else:
+        datos, tipo = json.dumps(cuerpo).encode(), "application/json; charset=UTF-8"
+    req = urllib.request.Request(url, data=datos, method="POST", headers={"Content-Type": tipo})
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"TikTok HTTP {e.code}: {e.read().decode(errors='replace')}") from None
+
+
+_tt_token = None
+
+
+def tt_token():
+    """El token de TikTok dura 24 h: se pide uno nuevo con el refresh token (365 días)."""
+    global _tt_token
+    if _tt_token:
+        return _tt_token
+    r = tt_json(f"{TT}/oauth/token/", {
+        "client_key": os.environ["TIKTOK_CLIENT_KEY"], "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
+        "grant_type": "refresh_token", "refresh_token": os.environ["TIKTOK_REFRESH_TOKEN"]}, form=True)
+    if "access_token" not in r:
+        raise RuntimeError(f"TikTok no renovó el token: {r}")
+    nuevo = r.get("refresh_token")
+    if nuevo and nuevo != os.environ["TIKTOK_REFRESH_TOKEN"] and os.environ.get("TIKTOK_REFRESH_FILE"):
+        # El workflow lo guarda como secreto nuevo (nunca se imprime ni se sube al repo).
+        Path(os.environ["TIKTOK_REFRESH_FILE"]).write_text(nuevo)
+    _tt_token = r["access_token"]
+    return _tt_token
+
+
+def publicar_tiktok(it):
+    if it["formato"] != "reel":
+        raise RuntimeError("A TikTok solo se suben vídeos")
+    ruta = RAIZ / it["archivos"][0]
+    tam = ruta.stat().st_size
+    MB = 1024 * 1024
+    trozo = tam if tam <= 64 * MB else 10 * MB
+    n = max(1, tam // trozo)
+    token = tt_token()
+    r = tt_json(f"{TT}/post/publish/inbox/video/init/", {"source_info": {
+        "source": "FILE_UPLOAD", "video_size": tam, "chunk_size": trozo, "total_chunk_count": n}}, token)
+    if r.get("error", {}).get("code") not in (None, "ok"):
+        raise RuntimeError(f"TikTok: {r['error']}")
+    pid, subida = r["data"]["publish_id"], r["data"]["upload_url"]
+    with ruta.open("rb") as fh:
+        for i in range(n):
+            ini = i * trozo
+            fin = tam - 1 if i == n - 1 else ini + trozo - 1
+            fh.seek(ini)
+            parte = fh.read(fin - ini + 1)
+            req = urllib.request.Request(subida, data=parte, method="PUT", headers={
+                "Content-Type": "video/mp4", "Content-Length": str(len(parte)),
+                "Content-Range": f"bytes {ini}-{fin}/{tam}"})
+            try:
+                urllib.request.urlopen(req, timeout=300).read()
+            except urllib.error.HTTPError as e:
+                raise RuntimeError(f"TikTok subida HTTP {e.code}: {e.read().decode(errors='replace')}") from None
+    estado = ""
+    for i in range(10):
+        time.sleep(10)
+        estado = tt_json(f"{TT}/post/publish/status/fetch/", {"publish_id": pid}, token).get("data", {}).get("status", "")
+        log("  tiktok:", estado)
+        if estado in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
+            break
+        if estado == "FAILED":
+            raise RuntimeError("TikTok rechazó el vídeo (FAILED)")
+    return pid, estado
+
+
+TT_REDIRECT = os.environ.get("TIKTOK_REDIRECT_URI", "https://entiendetudinero.github.io/lobos-visionarios/tiktok/")
+
+
+def cmd_tiktok_enlace():
+    q = urllib.parse.urlencode({"client_key": os.environ["TIKTOK_CLIENT_KEY"], "scope": "user.info.basic,video.upload",
+                                "response_type": "code", "redirect_uri": TT_REDIRECT, "state": "lobos"})
+    print(f"https://www.tiktok.com/v2/auth/authorize/?{q}")
+
+
+def cmd_tiktok_conectar(codigo):
+    r = tt_json(f"{TT}/oauth/token/", {
+        "client_key": os.environ["TIKTOK_CLIENT_KEY"], "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
+        "code": urllib.parse.unquote(codigo), "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT}, form=True)
+    if "refresh_token" not in r:
+        sys.exit(f"TikTok no dio el token: {r}")
+    print("Permisos:", r.get("scope"), "· caduca en", r.get("refresh_expires_in", 0) // 86400, "días", file=sys.stderr)
+    print("Copia esto en GitHub como secreto TIKTOK_REFRESH_TOKEN:", file=sys.stderr)
+    print(r["refresh_token"])
+
+
+def otras_redes(it, solo=None):
+    """Sube la pieza ya publicada en Instagram a Facebook y TikTok. Nunca lanza errores."""
+    for red in it.get("redes", []):
+        if red == "instagram" or (solo and red != solo):
+            continue
+        hecho = (it.get("estado_redes", {}).get(red) or {}).get("estado")
+        if hecho in ("publicado", "en-bandeja") and not solo:
+            continue
+        if red == "facebook" and not fb_listo():
+            marcar(it, red, "sin-configurar")
+            continue
+        if red == "tiktok" and not tt_listo():
+            marcar(it, red, "manual", texto="Súbelo desde el móvil: /movil/")
+            continue
+        try:
+            log(f"  → {red}")
+            if red == "facebook":
+                pid, enlace = publicar_facebook(it)
+                marcar(it, red, "publicado", id=pid, enlace=enlace)
+                log("  ✅ facebook:", enlace or pid)
+            elif red == "tiktok":
+                pid, st = publicar_tiktok(it)
+                marcar(it, red, "en-bandeja", id=pid, tiktok=st)
+                log("  ✅ tiktok: en tu bandeja de TikTok, ábrela y publica")
+            else:
+                marcar(it, red, "sin-soporte")
+        except Exception as e:  # noqa: BLE001
+            marcar(it, red, "error", error=str(e)[:400])
+            log(f"  ❌ {red}:", e)
+
+
+def cmd_redes(forzar_id=None, red=None):
+    if not forzar_id:
+        print("Facebook:", "configurado" if fb_listo() else "sin configurar (faltan FB_PAGE_ID y FB_PAGE_TOKEN)")
+        if fb_listo():
+            print(" ", fb("GET", os.environ["FB_PAGE_ID"], fields="id,name,link"))
+        print("TikTok:", "configurado" if tt_listo() else "sin configurar (modo manual desde /movil/)")
+        if tt_listo():
+            tt_token()
+            print("  token renovado: ok")
+        return 0
+    cal = cargar()
+    it = next((x for x in cal["items"] if x["id"] == forzar_id), None)
+    if not it or it["estado"] != "publicado":
+        sys.exit(f"{forzar_id} no existe o aún no está publicado en Instagram")
+    if red and red not in it.get("redes", []):
+        it.setdefault("redes", ["instagram"]).append(red)
+    otras_redes(it, solo=red)
+    guardar(cal)
+    return 1 if any((v or {}).get("estado") == "error" for v in it.get("estado_redes", {}).values()) else 0
 
 
 def cmd_revisar():
@@ -271,9 +566,19 @@ def main():
     elif c == "limite":
         ig_id = mi_id()
         print(llamar("GET", f"{ig_id}/content_publishing_limit", fields="config,quota_usage"))
+    elif c == "redes":
+        fid = args[args.index("--id") + 1] if "--id" in args else None
+        red = args[args.index("--red") + 1] if "--red" in args else None
+        sys.exit(cmd_redes(fid, red))
+    elif c == "tiktok-enlace":
+        cmd_tiktok_enlace()
+    elif c == "tiktok-conectar":
+        cmd_tiktok_conectar(args[1])
     elif c == "csv":
-        exportar_csv(cargar())
-        print("calendario.csv regenerado")
+        cal = cargar()
+        exportar_csv(cal)
+        exportar_movil(cal)
+        print("calendario.csv y movil/piezas.json regenerados")
     else:
         print(__doc__)
 
