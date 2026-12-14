@@ -155,8 +155,9 @@
    ],
    "estado_redes": {
     "facebook": {
-     "estado": "sin-configurar",
-     "en": "2026-12-14T19:43+01:00"
+     "estado": "error",
+     "en": "2026-12-14T20:40+01:00",
+     "error": "Facebook HTTP 403 en 1527975407061901/video_reels: {\"error\":{\"message\":\"(#200) Subject does not have permission to post videos on this target\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AoLZdCcW7zbrpNxX_3M3WPi\"}}"
     },
     "tiktok": {
      "estado": "manual",
