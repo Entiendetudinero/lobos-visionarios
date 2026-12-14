@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.8.0] · 2026-12-14 · Historias con personajes animados
+### Añadido
+- `02-motores/reels-pro/personas.js` y `historia.js`: personajes animados (caminar, sentarse, teclear, mirar el móvil) y escenas de historia: oficina con reloj en time-lapse, calle con paralaje y peatones, móvil con ventas del día, gráfica de ingresos con hitos.
+### Cambiado
+- `voz.py`: locución más humana. Lee frase a frase con pausas reales según la puntuación (`|` = pausa dramática).
+- Borrador storytelling LV-010 "La historia de Dani" (mar 16, 53 s), CTA Comenta IA.
+
 ## [1.7.0] · 2026-12-14 · Perfiles de Facebook y TikTok
 ### Añadido
 - Página del móvil `perfiles/`: portada de Facebook (1640 × 924, zona segura para móvil y ordenador), foto de perfil, y todos los textos con botón de copiar (nombre, usuario, bio, categorías, botón de acción, historia) para la página de Facebook y el perfil de TikTok, más los pasos desde el iPhone y cómo vincular Instagram con Facebook.

@@ -168,4 +168,5 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  cap.innerHTML=words.map((w,j)=>{const p=ease((lt-v0-j*vd/words.length+0.05)/0.18);return `<span class="${j===Math.min(cur,words.length-1)&&lt>v0?'on':''}" style="opacity:${j<=cur?p:0};transform:translateY(${(1-p)*30}px) scale(${.92+.08*p})">${w}</span>`}).join('');
  const kk=document.getElementById('kick');kk.textContent=c.kicker||'';kk.style.opacity=ease(lt/.4);kk.style.top=((c.capTop||1455)-60)+'px';
  document.querySelector('#bar i').style.width=(t/TOT*100)+'%';};
-</script></body></html>
+</script>
+<script src="personas.js"></script><script src="historia.js"></script></body></html>

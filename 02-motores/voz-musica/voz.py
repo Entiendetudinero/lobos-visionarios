@@ -32,16 +32,40 @@ def fonetica(t):
     for a, b in FONETICA.items(): t = t.replace(a, b)
     return t.strip()
 
+# Pausas como las haría un locutor humano (segundos tras cada signo)
+PAUSAS = {",": 0.16, ";": 0.28, ":": 0.30, ".": 0.42, "?": 0.48, "!": 0.42, "…": 0.65, "|": 0.55}
+
+def trozos_frase(t):
+    """Corta el texto en frases por la puntuación fuerte, conservando el signo, para leer cada frase con su entonación
+    y meter pausas reales. '|' fuerza una pausa dramática sin signo visible. Las comas se quedan dentro de la frase
+    (Kokoro las respira) y además alargan un poco la pausa."""
+    import re
+    partes = re.findall(r"[^.?!…;:|]+[.?!…;:|]*", t)
+    return [p.strip() for p in partes if p.strip(" |")]
+
+def decir(k, texto, voz, vel, SR=24000):
+    sal = []
+    for fr in trozos_frase(texto):
+        signo = fr[-1] if fr[-1] in PAUSAS else ","
+        limpio = fr.rstrip("|").strip()
+        if not limpio: continue
+        v = vel * (1.04 if limpio.endswith("?") else 1.0)  # las preguntas, un pelín más vivas
+        a, SR = k.create(fonetica(limpio), voice=voz, speed=v, lang="es")
+        on = np.abs(a) > 0.008
+        if on.any(): a = a[np.argmax(on): len(a) - np.argmax(on[::-1])]  # recorta silencios
+        f = min(len(a), int(0.012 * SR)); a[-f:] *= np.linspace(1, 0, f)  # sin clics
+        sal += [a, np.zeros(int(PAUSAS[signo] * SR))]
+    return (np.concatenate(sal[:-1]) if sal else np.zeros(1)), SR
+
 def main():
     esc, salida = sys.argv[1], sys.argv[2]
     voz = sys.argv[3] if len(sys.argv) > 3 else "em_alex"
-    vel = float(sys.argv[4]) if len(sys.argv) > 4 else 1.05
+    vel = float(sys.argv[4]) if len(sys.argv) > 4 else 1.0
     k = modelo(); escenas = json.load(open(esc)); SR = 24000
     trozos = []
     for c in escenas:
         if c.get("voz"):
-            a, SR = k.create(fonetica(c["voz"]), voice=voz, speed=vel, lang="es")
-            a = a[np.argmax(np.abs(a) > 0.01):]  # quita silencio inicial
+            a, SR = decir(k, c["voz"], voz, float(c.get("velvoz", vel)))
         else:
             a = np.zeros(1)
         entrada = 0.25  # la voz entra un poco después del corte, como un editor humano
