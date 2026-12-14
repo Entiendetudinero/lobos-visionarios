@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /downsell
+Disallow: /checklist
+Disallow: /order-bump
+
+Sitemap: https://lobosvisionarios.es/sitemap.xml

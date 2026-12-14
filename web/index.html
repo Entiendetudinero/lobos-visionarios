@@ -3,38 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐺</text></svg>">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
     <!-- SEO -->
-    <title>Dominando la IA PRO | Lobos Visionarios — Sistema de IA para Emprendedores</title>
-    <meta name="description" content="El sistema honesto para que la IA trabaje para ti. 5 módulos, 56 slides, Framework CRAFT y Método SIAA. De 0 a tus primeros $500 con IA en 30 días.">
+    <title>Dominando la IA PRO · Vende con tu celular + IA | Lobos Visionarios</title>
+    <meta name="description" content="Guía paso a paso para vender por internet con tu celular y la inteligencia artificial, aunque empieces de cero. Para Colombia y España. Pago único, 7 días de garantía.">
     <link rel="canonical" href="https://lobosvisionarios.es/">
 
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lobosvisionarios.es/">
     <meta property="og:title" content="Dominando la IA PRO | Lobos Visionarios">
-    <meta property="og:description" content="El sistema honesto para que la IA trabaje para ti. De 0 a tus primeros $500 en 30 días.">
+    <meta property="og:description" content="Guía paso a paso para vender por internet con tu celular y la inteligencia artificial, aunque empieces de cero. Para Colombia y España. Pago único, 7 días de garantía.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="es_ES">
     <meta property="og:image" content="https://lobosvisionarios.es/assets/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
 
-    <!-- ===== FACEBOOK PIXEL ===== -->
-    <!-- REEMPLAZA: TU_PIXEL_ID_AQUI con tu ID real de Meta Business -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'TU_PIXEL_ID_AQUI');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=TU_PIXEL_ID_AQUI&ev=PageView&noscript=1"/></noscript>
-    <!-- FIN FACEBOOK PIXEL -->
+    <!-- Píxel de Meta: se configura en lv-consent.js y solo carga si la persona acepta cookies -->
+    <script src="lv-consent.js?v=20261214"></script>
 
     <!-- ===== HOTMART PIXEL ===== -->
     <!-- Se activa automáticamente desde el checkout de Hotmart -->
@@ -43,29 +32,25 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261214">
 </head>
 <body>
 
-    <!-- Social Proof Toast Container -->
-    <div id="toast-container" class="toast-container"></div>
 
     <!-- Floating Urgency Bar -->
     <div id="urgency-bar" class="urgency-bar">
         <div class="ub-content">
-            <span class="ub-fire">🔥</span>
-            <span class="ub-text">Precio de lanzamiento termina en: <strong id="countdown-timer">00:00:00</strong></span>
+            <span class="ub-fire">🐺</span>
+            <span class="ub-text">Precio de lanzamiento</span>
             <span class="ub-divider">|</span>
-            <span class="ub-price"><s>$143</s> → <strong>$24.99</strong> HOY</span>
-            <span class="ub-divider">|</span>
-            <span class="ub-spots">⚡ Solo quedan <strong id="spots-count">7</strong> accesos a este precio</span>
+            <span class="ub-price"><strong>24,99 USD</strong> · pago único</span>
             <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="ub-cta" onclick="trackPurchaseClick()">Quiero mi acceso →</a>
         </div>
     </div>
     <header class="navbar">
         <div class="container">
             <div class="logo">
-                <span class="wolf-icon">🐺</span>
+                <img src="/assets/favicon.png" alt="" width="34" height="34" style="border-radius:50%;vertical-align:middle;margin-right:6px">
                 <span class="brand-name">LOBOS <span>VISIONARIOS</span></span>
             </div>
             <nav id="main-nav">
@@ -89,14 +74,14 @@
                     <h1>¿Harto de que la IA avance y <span class="text-gradient">tu cuenta siga igual</span>?</h1>
                     <p class="lead">Deja de ser un espectador. Accede al sistema exacto que utilicé para generar mis primeros +$20,000 en el mundo digital, ahora potenciado con la ingeniería de la IA.</p>
                     <div class="hero-actions">
-                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary" onclick="trackPurchaseClick()">Quiero la Guía Estratégica — <s style="opacity:0.6">$143</s> $24.99</a>
-                        <p class="small-info">⚡ Precio sube a $47 hasta agotar los cupos</p>
-                        <p class="urgency-micro">🔥 <span id="hero-spots">7</span> personas viendo esta página ahora mismo</p>
+                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary" onclick="trackPurchaseClick()">Quiero la Guía Estratégica — 24,99 USD</a>
+                        <p class="small-info">Pago único · Acceso de por vida · 7 días de garantía de Hotmart</p>
+                        <p class="urgency-micro">En España: 26 € IVA incluido · Hotmart te muestra el precio en tu moneda</p>
                     </div>
                 </div>
                 <div class="hero-image">
                     <div class="image-wrapper">
-                        <img src="assets/guia_cover.png" alt="Guía Dominando la IA PRO" class="main-img">
+                        <img src="assets/guia_cover.webp" alt="Guía Dominando la IA PRO" class="main-img">
                         <div class="glass-card floating-1">
                             <span class="card-icon">🧠</span>
                             <div>
@@ -152,7 +137,7 @@
                 </div>
                 <div class="story-visual">
                     <div class="avatar-wrapper">
-                        <img src="assets/avatar.png" alt="Lobo Visionario Avatar" class="avatar-img">
+                        <img loading="lazy" decoding="async" src="assets/avatar.webp" alt="Lobo Visionario Avatar" class="avatar-img">
                         <div class="avatar-badge">Anderson Jaramillo</div>
                     </div>
                 </div>
@@ -164,7 +149,7 @@
             <div class="container grid">
                 <div class="method-visual">
                     <div class="visual-stack">
-                        <img src="assets/icon_brain.png" alt="Neuro IA" class="method-img">
+                        <img loading="lazy" decoding="async" src="assets/icon_brain.webp" alt="Neuro IA" class="method-img">
                         <div class="blob"></div>
                     </div>
                 </div>
@@ -191,7 +176,7 @@
                 <div class="product-showcase">
                     <!-- Mockup multi-dispositivo -->
                     <div class="device-mockup-wrap">
-                        <img src="assets/mockup_dominando_ia.png" alt="Dominando la IA PRO en móvil, tablet y ordenador" class="device-mockup-img">
+                        <img loading="lazy" decoding="async" src="assets/mockup_dominando_ia.webp" alt="Dominando la IA PRO en móvil, tablet y ordenador" class="device-mockup-img">
                     </div>
                     <div class="product-main-card">
                         <div class="product-details">
@@ -205,7 +190,7 @@
                                 <li>✅ Acceso inmediato — móvil, tablet y PC</li>
                                 <li>✅ Garantía de 7 días sin preguntas</li>
                             </ul>
-                            <div class="product-value"><span class="val-old">Valor: $143</span><span class="val-new">Incluido</span></div>
+                            <div class="product-value"><span class="val-old">Valor: $97</span><span class="val-new">Incluido</span></div>
                         </div>
                     </div>
                 </div>
@@ -222,7 +207,7 @@
                 <div class="grid grid-2">
                     <div class="bonus-card">
                         <div class="bonus-img-wrap">
-                            <img src="assets/prompt_vault.png" alt="Master Prompt Vault" class="bonus-img">
+                            <img loading="lazy" decoding="async" src="assets/prompt_vault.webp" alt="Master Prompt Vault" class="bonus-img">
                         </div>
                         <div class="bonus-info">
                             <span class="bonus-tag">ORDER BUMP — Solo en el Checkout</span>
@@ -233,7 +218,7 @@
                     </div>
                     <div class="bonus-card">
                         <div class="bonus-img-wrap">
-                            <img src="assets/bonus_checklist.png" alt="IA Quickstart Checklist" class="bonus-img">
+                            <img loading="lazy" decoding="async" src="assets/bonus_checklist.webp" alt="IA Quickstart Checklist" class="bonus-img">
                         </div>
                         <div class="bonus-info">
                             <span class="bonus-tag">BONUS GRATIS</span>
@@ -255,67 +240,9 @@
                     <p>Escríbenos por WhatsApp. Nuestro equipo resuelve todas tus preguntas sobre el programa antes de que decidas.</p>
                     <form id="wa-form" class="wa-form">
                         <input type="text" id="wa-name" placeholder="Tu nombre" required>
-                        <input type="tel" id="wa-phone" placeholder="+34 600 000 000 (WhatsApp)" required>
                         <button type="submit" class="btn btn-primary">Hablar con el Equipo 🐺</button>
                     </form>
-                    <p class="wa-privacy">🔒 Tu número es privado. Respondemos en menos de 24h.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- TESTIMONIALS SECTION -->
-        <section id="testimonios" class="testimonials section-padding">
-            <div class="container">
-                <div class="text-center mb-4">
-                    <span class="badge">⭐ Lo que dicen quienes ya lo aplicaron</span>
-                    <h2 class="section-title">Resultados <span class="text-gradient">reales de personas reales</span></h2>
-                    <p style="color:var(--text-secondary)">Cada historia es diferente, pero el sistema es el mismo.</p>
-                </div>
-                <div class="testimonials-grid">
-                    <div class="testi-card">
-                        <div class="testi-stars">★★★★★</div>
-                        <p class="testi-text">"Llevaba 2 años intentando monetizar mi conocimiento online sin resultados. Apliqué el Framework CRAFT en mis primeros posts y en 3 semanas conseguí mis primeras 5 ventas. La IA no es magia, pero con el método correcto es un multiplicador brutal."</p>
-                        <div class="testi-author">
-                            <div class="testi-avatar">RP</div>
-                            <div>
-                                <strong>Roberto P.</strong>
-                                <span>Consultor de Negocios · Venezuela 🇻🇪</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-stars">★★★★★</div>
-                        <p class="testi-text">"Soy diseñadora gráfica y tenía miedo de que la IA me dejara sin trabajo. Ahora la uso para generar propuestas, textos y estrategias de marca en minutos. Tripling my output, same hours. El módulo del Arsenal Tecnológico me cambió la perspectiva completamente."</p>
-                        <div class="testi-author">
-                            <div class="testi-avatar">IC</div>
-                            <div>
-                                <strong>Isabel C.</strong>
-                                <span>Diseñadora &amp; Creadora · Perú 🇵🇪</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-stars">★★★★★</div>
-                        <p class="testi-text">"El Método SIAA me ayudó a estructurar mi funnel de WhatsApp desde cero. Antes respondía manualmente y perdía leads. Ahora tengo una secuencia que trabaja sola. En 30 días pasé de 0 a $800 en ventas de mi infoproducto."</p>
-                        <div class="testi-author">
-                            <div class="testi-avatar">TA</div>
-                            <div>
-                                <strong>Tomás A.</strong>
-                                <span>Emprendedor Digital · Chile 🇨🇱</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-stars">★★★★★</div>
-                        <p class="testi-text">"No sabía nada de IA hace 3 meses. Hoy automatizo mi contenido, genero mis propias imágenes de producto y tengo mi primer curso digital en Hotmart. El sistema es honesto: no promete millones, pero entrega las herramientas reales para construirlos."</p>
-                        <div class="testi-author">
-                            <div class="testi-avatar">CR</div>
-                            <div>
-                                <strong>Camila R.</strong>
-                                <span>Coach &amp; Emprendedora · Ecuador 🇪🇨</span>
-                            </div>
-                        </div>
-                    </div>
+                    <p class="wa-privacy">🔒 Al pulsar se abre WhatsApp con tu nombre. Lo usamos solo para responderte (<a href="/privacidad/" style="color:inherit;text-decoration:underline">privacidad</a>). Respondemos en menos de 24 h.</p>
                 </div>
             </div>
         </section>
@@ -325,7 +252,7 @@
             <div class="container">
                 <div class="guarantee-card">
                     <div class="guarantee-left">
-                        <img src="assets/garantia_7dias.png" alt="Garantía 7 Días" class="guarantee-badge-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <img loading="lazy" decoding="async" src="assets/garantia_7dias.webp" alt="Garantía 7 Días" class="guarantee-badge-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
                         <div class="guarantee-badge-fallback" style="display:none">
                             <span class="g-badge-circle">
                                 <span class="g-days">7</span>
@@ -339,12 +266,12 @@
                         <h2>Prueba el sistema <span class="text-gradient">7 días sin riesgo</span></h2>
                         <p>Si en los primeros 7 días sientes que el sistema no es para ti, te devolvemos el <strong>100% de tu dinero</strong> sin preguntas y sin burocracia. Hotmart gestiona la devolución automáticamente.</p>
                         <div class="guarantee-points">
-                            <div class="g-point"><i class="fa-solid fa-check"></i> Devolución en menos de 72h</div>
-                            <div class="g-point"><i class="fa-solid fa-check"></i> Sin formularios complicados</div>
-                            <div class="g-point"><i class="fa-solid fa-check"></i> Solo escribe a soporte de Hotmart</div>
-                            <div class="g-point"><i class="fa-solid fa-check"></i> Cero preguntas, cero juicios</div>
+                            <div class="g-point">✓ Devolución en menos de 72h</div>
+                            <div class="g-point">✓ Sin formularios complicados</div>
+                            <div class="g-point">✓ Solo escribe a soporte de Hotmart</div>
+                            <div class="g-point">✓ Cero preguntas, cero juicios</div>
                         </div>
-                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary" onclick="trackPurchaseClick()">🔒 Empezar sin riesgo — $24.99</a>
+                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary" onclick="trackPurchaseClick()">🔒 Empezar sin riesgo — 24,99 USD</a>
                     </div>
                 </div>
             </div>
@@ -425,7 +352,7 @@
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-a">
-                            <p>No. Es un pago único de $24.99 USD y el acceso es de por vida. Las herramientas de IA que usamos en el Módulo 3 tienen versiones gratuitas suficientes para empezar. El Stack Etapa 2 (opcional) cuesta apenas $30/mes.</p>
+                            <p>No. Es un pago único de 24,99 USD (en España, 26 € con IVA incluido) y el acceso es de por vida. Las herramientas de IA que usamos en el Módulo 3 tienen versiones gratuitas suficientes para empezar. El Stack Etapa 2 (opcional) cuesta apenas $30/mes.</p>
                         </div>
                     </div>
 
@@ -448,8 +375,8 @@
             <div class="container">
                 <div class="cta-card" style="justify-content: center;">
                     <div class="cta-info">
-                        <h2>TODO ESTO POR SOLO $24.99</h2>
-                        <p>La Guía + Checklist Gratis incluido. Precio de lanzamiento, hasta agotar los cupos.</p>
+                        <h2>TODO ESTO POR 24,99 USD</h2>
+                        <p>La Guía + el Checklist de regalo. Precio de lanzamiento, pago único.</p>
                         <div class="value-stack">
                             <div class="vs-item"><span>Guía Dominando la IA PRO</span><span class="vs-val">$97</span></div>
                             <div class="vs-item"><span>IA Quickstart Checklist (Bonus)</span><span class="vs-val">$19</span></div>
@@ -461,10 +388,10 @@
                         </div>
                     </div>
                     <div class="cta-price">
-                        <div class="price-old">Valor Real $116</div>
-                        <div class="price-now">$24.99</div>
-                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary btn-large" id="btn-comprar" onclick="trackPurchaseClick()">🔒 Obtener Mi Guía Ahora — $24.99</a>
-                        <p class="small-text">Pago seguro • Acceso inmediato • Sin mensualidades</p>
+                        <div class="price-old">Valor de los materiales: $116</div>
+                        <div class="price-now">24,99 USD</div>
+                        <a href="https://pay.hotmart.com/P105666440I" target="_blank" class="btn btn-primary btn-large" id="btn-comprar" onclick="trackPurchaseClick()">🔒 Obtener Mi Guía Ahora — 24,99 USD</a>
+                        <p class="small-text">Pago seguro con Hotmart • Acceso inmediato • Sin mensualidades<br>En España: 26 € IVA incluido</p>
                     </div>
                 </div>
             </div>
@@ -480,11 +407,10 @@
                 <h2>¿No estás listo para la guía? <span class="text-gradient">Lo entendemos.</span></h2>
                 <p>Llévate el <strong>Checklist de Arranque IA PRO</strong> — el paso a paso completo para empezar hoy mismo, por el precio de un café.</p>
                 <div class="modal-price">
-                    <span class="old">$19</span>
-                    <span class="new">$4.99</span>
+                    <span class="new">4,99 USD</span>
                 </div>
-                <a href="downsell.html" target="_blank" class="btn btn-primary">Ver la Oferta de $4.99 →</a>
-                <p class="modal-footer">Oferta válida solo por los próximos 10 minutos.</p>
+                <a href="/downsell" class="btn btn-primary">Ver el Checklist →</a>
+                <p class="modal-footer">Pago único · 7 días de garantía de Hotmart</p>
             </div>
         </div>
     </div>
@@ -492,11 +418,12 @@
 
     <footer>
         <div class="container text-center">
-            <p>&copy; 2026 Lobos Visionarios Marketing. Todos los derechos reservados. | <a href="https://lobosvisionarios.es" style="color:var(--text-secondary)">lobosvisionarios.es</a></p>
-            <p class="small">Este sitio no es parte de Facebook ni de Google. Los resultados varían según la ejecución.</p>
+            <p>&copy; 2026 Lobos Visionarios IA · Anderson Jaramillo · Valencia, España 🇨🇴🇪🇸</p>
+            <p class="small"><a href="/aviso-legal/" style="color:var(--text-secondary)">Aviso legal</a> · <a href="/privacidad/" style="color:var(--text-secondary)">Privacidad</a> · <a href="/cookies/" style="color:var(--text-secondary)">Cookies</a> · <a href="#" onclick="lvConfigurarCookies();return false" style="color:var(--text-secondary)">Configurar cookies</a></p>
+            <p class="small">Este sitio no es parte de Facebook ni de Google. Los resultados dependen del trabajo de cada persona; no se garantizan ingresos.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261214"></script>
 </body>
 </html>
