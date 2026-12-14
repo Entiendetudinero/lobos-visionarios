@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.9.0] · 2026-12-14 · Historias con personajes animados
+### Añadido
+- `02-motores/reels-pro/personas.js` y `historia.js`: personajes animados (caminar, sentarse, teclear, mirar el móvil) y escenas de historia: oficina con reloj en time-lapse, calle con paralaje y peatones, móvil con ventas del día, gráfica de ingresos con hitos.
+### Cambiado
+- `voz.py`: locución más humana. Lee frase a frase con pausas reales según la puntuación (`|` = pausa dramática).
+- Borrador storytelling LV-010 "La historia de Dani" (mar 16, 53 s), CTA Comenta IA.
+
 ## [1.8.0] · 2026-12-14 · Auditoría de lobosvisionarios.es
 ### Añadido
 - `00-docs/web-auditoria-y-plan.md`: auditoría de la web de venta (píxel con ID de ejemplo, sin páginas legales ni banner de cookies, escasez simulada, 10 MB por visita, og-image/robots/sitemap inexistentes, precio y nombre distintos a Hotmart, salto de tono entre regalos y web) y plan en 3 fases con textos y código listos. Nada aplicado en la web todavía.
