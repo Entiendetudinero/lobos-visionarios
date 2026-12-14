@@ -1,0 +1,65 @@
+/* ===== Lobos Visionarios · cookies + píxel de Meta =====
+   1) Pega aquí el ID de tu píxel (Administrador de eventos de Meta → Orígenes de datos).
+      Mientras esté vacío, no se carga nada de Meta.                                    */
+var LV_PIXEL_ID = '1476124277386924';
+
+/* 2) El píxel solo se carga si la persona pulsa "Aceptar" (exigencia de la AEPD).    */
+function cargarPixel() {
+  if (!LV_PIXEL_ID || window.fbq) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', LV_PIXEL_ID);
+  fbq('track', 'PageView');
+}
+
+function lvCookies(valor) {
+  try { localStorage.setItem('lv_cookies', valor); } catch (e) {}
+  var b = document.getElementById('lv-cookies');
+  if (b) b.remove();
+  if (valor === 'si') cargarPixel();
+}
+
+function lvConfigurarCookies() {
+  try { localStorage.removeItem('lv_cookies'); } catch (e) {}
+  location.reload();
+}
+
+(function () {
+  var eleccion = null;
+  try { eleccion = localStorage.getItem('lv_cookies'); } catch (e) {}
+  if (eleccion === 'si') { cargarPixel(); return; }
+  if (eleccion === 'no') return;
+
+  function mostrar() {
+    var d = document.createElement('div');
+    d.id = 'lv-cookies';
+    d.setAttribute('role', 'dialog');
+    d.setAttribute('aria-label', 'Aviso de cookies');
+    d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;max-width:560px;margin:0 auto;background:#121820;color:#fff;border:1px solid #1f2a36;border-radius:14px;padding:16px;font:14px/1.45 Inter,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)';
+    d.innerHTML =
+      'Usamos cookies propias y de Meta para saber qué contenido te trajo aquí y mostrarte anuncios relevantes. Solo se activan si aceptas. ' +
+      '<a href="/cookies/" style="color:#2EA8FF">Más información</a>' +
+      '<div style="display:flex;gap:8px;margin-top:12px">' +
+      '<button type="button" onclick="lvCookies(\'no\')" style="flex:1;padding:11px;border-radius:10px;border:1px solid #2EA8FF;background:transparent;color:#fff;font-weight:600;cursor:pointer">Rechazar</button>' +
+      '<button type="button" onclick="lvCookies(\'si\')" style="flex:1;padding:11px;border-radius:10px;border:0;background:#2EA8FF;color:#0B0E10;font-weight:700;cursor:pointer">Aceptar</button>' +
+      '</div>';
+    document.body.appendChild(d);
+  }
+  if (document.body) mostrar(); else document.addEventListener('DOMContentLoaded', mostrar);
+})();
+
+/* 3) Pasa el origen (?src=ig_bio, ?src=mc_guia…) a los enlaces de pago de Hotmart,
+      para ver en Hotmart → Ventas qué canal vendió.                                   */
+document.addEventListener('DOMContentLoaded', function () {
+  var src = new URLSearchParams(location.search).get('src');
+  try {
+    if (src) sessionStorage.setItem('lv_src', src); else src = sessionStorage.getItem('lv_src');
+  } catch (e) {}
+  if (!src) return;
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set('src', src); a.href = u.toString();
+  });
+});

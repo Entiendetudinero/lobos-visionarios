@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Espera — Oferta Especial de $4.99 | Lobos Visionarios</title>
+    <title>Checklist de Arranque IA PRO · 4,99 USD | Lobos Visionarios</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <script src="/lv-consent.js?v=20261214"></script>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -217,20 +220,17 @@
     </style>
 </head>
 <body>
-    <div class="timer-strip" style="width:calc(100% + 40px)">
-        ⏰ Esta oferta expira en: <span id="ds-timer">10:00</span> — Solo para visitantes de esta página
-    </div>
 
     <div class="ds-card">
         <div class="ds-header">
-            <div class="ds-badge">🚨 Última oportunidad</div>
+            <div class="ds-badge">🐺 Antes de irte</div>
             <h1>¿No estás listo para<br>la guía completa? <span class="grad">Entendemos.</span></h1>
             <p>Llévate el <strong>Checklist de Arranque IA PRO — Edición Extendida</strong> por el precio de un café. El primer paso que la mayoría nunca da, ahora sin excusas.</p>
         </div>
 
         <div class="ds-body">
             <!-- Mockup dispositivos -->
-            <img src="assets/mockup_checklist.png" alt="IA Quickstart Checklist en todos tus dispositivos" style="width:100%;border-radius:16px;margin-bottom:20px;box-shadow:0 20px 40px rgba(0,0,0,0.5);">
+            <img src="/assets/mockup_checklist.webp" loading="lazy" alt="IA Quickstart Checklist en todos tus dispositivos" style="width:100%;border-radius:16px;margin-bottom:20px;box-shadow:0 20px 40px rgba(0,0,0,0.5);">
 
             <div class="ds-product">
                 <div class="ds-icon">✅</div>
@@ -247,7 +247,7 @@
                 </div>
                 <div class="include-item">
                     <i class="fa-solid fa-check"></i>
-                    <div><strong>Herramientas exactas</strong> <span>— las que usamos en la agencia (gratuitas)</span></div>
+                    <div><strong>Herramientas exactas</strong> <span>— las que uso yo, todas gratuitas</span></div>
                 </div>
                 <div class="include-item">
                     <i class="fa-solid fa-check"></i>
@@ -265,19 +265,17 @@
 
             <div class="ds-price-block">
                 <div class="price-compare">
-                    <span class="price-was">$19</span>
-                    <span class="price-arrow">→</span>
-                    <span class="price-final">$4.99</span>
+                    <span class="price-final">4,99 USD</span>
                 </div>
-                <div class="price-label">Pago único • Sin suscripción • Acceso de por vida</div>
+                <div class="price-label">Pago único • Sin suscripción • Acceso de por vida<br>Hotmart te muestra el precio en tu moneda</div>
             </div>
 
             <!-- El link correcto al checkout del downsell -->
-            <a href="https://pay.hotmart.com/Y105736747G" class="btn-ds-yes" target="_blank">
-                <i class="fa-solid fa-bolt"></i> Sí, quiero el Checklist por $4.99 →
+            <a href="https://pay.hotmart.com/Y105736747G" class="btn-ds-yes" target="_blank" onclick="if(window.fbq)fbq('track','InitiateCheckout',{content_name:'Checklist de Arranque IA PRO',value:4.99,currency:'USD'})">
+                <i class="fa-solid fa-bolt"></i> Sí, quiero el Checklist por 4,99 USD →
             </a>
-            <a href="https://lobosvisionarios.es/" class="btn-ds-no">
-                No gracias, me voy sin aprovechar la oferta.
+            <a href="/" class="btn-ds-no">
+                No, gracias. Volver a la guía completa.
             </a>
 
             <div class="ds-guarantee">
@@ -286,23 +284,6 @@
             </div>
         </div>
     </div>
-
-    <script>
-        // Countdown de 10 minutos
-        let timeLeft = 10 * 60;
-        const timerEl = document.getElementById('ds-timer');
-        const interval = setInterval(() => {
-            if (timeLeft <= 0) {
-                clearInterval(interval);
-                timerEl.textContent = 'EXPIRADO';
-                timerEl.style.color = '#f87171';
-                return;
-            }
-            timeLeft--;
-            const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
-            const s = String(timeLeft % 60).padStart(2, '0');
-            timerEl.textContent = `${m}:${s}`;
-        }, 1000);
-    </script>
+    <p style="text-align:center;font-size:12px;color:#94a3b8;margin:24px 0"><a href="/aviso-legal/" style="color:inherit">Aviso legal</a> · <a href="/privacidad/" style="color:inherit">Privacidad</a> · <a href="/cookies/" style="color:inherit">Cookies</a></p>
 </body>
 </html>
