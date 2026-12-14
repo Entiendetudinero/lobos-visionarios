@@ -1,0 +1,8 @@
+[
+{"tipo":"hook","dur":3,"kicker":"¡Hola familia!","text":"Esto salió esta semana y te ahorra horas","voz":"¡Hola familia! Esto salió esta semana, y te ahorra horas."},
+{"tipo":"titulo","dur":3,"tag":"NUEVO · 8 DIC","big":"Nano Banana 3","size":140,"sub":"La nueva IA de imágenes de *Google*, dentro de Gemini","text":"Google lanzó Nano Banana 3","voz":"Google lanzó Nano Banana tres, dentro de Gemini."},
+{"tipo":"demo","dur":4,"scan":1.3,"prompt":"Quita el fondo de mi producto","antes":"TU FOTO","despues":"FONDO TRANSPARENTE ✓","text":"Fondo fuera en segundos","voz":"Le pides que quite el fondo de tu producto, y lo tienes listo en segundos."},
+{"tipo":"lista","dur":4,"h":"LO QUE PUEDES HACER","icons":["✂️","🎯","🎨"],"items":["Fondos transparentes|Fotos de producto limpias","Editar un solo objeto|Sin tocar el resto","Tu estilo de marca|Colores y fuentes guardados"],"text":"Fotos de tienda sin fotógrafo","voz":"Fondos transparentes, editar un solo objeto sin tocar el resto, y guardar tu propio estilo de marca."},
+{"tipo":"stat","dur":3,"n":0,"from":0,"pre":"","suf":" €","size":320,"sub":"Gratis en la app de *Gemini*","text":"Desde tu celular","voz":"Y lo puedes usar gratis desde la app de Gemini, en tu celular."},
+{"tipo":"outro","dur":4,"pill":"Comenta IA","kicker":"🔖 Guárdalo","text":"Te mando mi guía de IAs gratis","voz":"Guárdalo, y comenta I A: te mando mi guía con las IAs gratis que uso para vender."}
+]
