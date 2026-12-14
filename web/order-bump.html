@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta Especial — 500+ Prompts de IA Listos para Usar | Lobos Visionarios</title>
+    <meta name="description" content="Añade los 500+ Prompts de IA Listos para Usar a tu pedido — prompts probados para creadores y emprendedores.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg: #05070a;
+            --blue: #3b82f6;
+            --purple: #8b5cf6;
+            --cyan: #06b6d4;
+            --gold: #f59e0b;
+            --green: #22c55e;
+            --white: #ffffff;
+            --gray: #94a3b8;
+            --card: rgba(15, 23, 42, 0.7);
+            --border: rgba(255,255,255,0.08);
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            background: var(--bg);
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* TOP URGENCY STRIP */
+        .strip {
+            background: linear-gradient(90deg, #7c3aed, #2563eb);
+            text-align: center;
+            padding: 10px;
+            font-family: 'Outfit';
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+        .strip span { color: #fbbf24; }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 60px 20px 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .step-badge {
+            display: inline-block;
+            background: rgba(34,197,94,0.15);
+            border: 1px solid rgba(34,197,94,0.4);
+            color: var(--green);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-family: 'Outfit';
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .hero h1 {
+            font-family: 'Outfit';
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+        .grad { background: linear-gradient(135deg, var(--gold), #ef4444); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { color: var(--gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+        /* MAIN CARD */
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px 80px; }
+
+        .bump-card {
+            background: var(--card);
+            border: 2px solid var(--gold);
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 0 60px rgba(245,158,11,0.15);
+        }
+
+        .bump-header {
+            background: linear-gradient(135deg, rgba(245,158,11,0.2), rgba(239,68,68,0.1));
+            padding: 30px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(245,158,11,0.2);
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .bump-tag {
+            background: var(--gold);
+            color: #000;
+            padding: 4px 14px;
+            border-radius: 50px;
+            font-family: 'Outfit';
+            font-weight: 800;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .bump-header h2 { font-family: 'Outfit'; font-size: 1.8rem; margin: 8px 0; }
+        .bump-header p { color: var(--gray); font-size: 0.95rem; }
+
+        .bump-price-wrap { text-align: right; }
+        .price-old { text-decoration: line-through; color: var(--gray); font-size: 1rem; }
+        .price-new { font-family: 'Outfit'; font-size: 2.5rem; font-weight: 900; color: var(--gold); }
+
+        /* CONTENT */
+        .bump-body { padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+
+        .prompt-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .prompt-cat {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+        .prompt-cat .icon { font-size: 1.4rem; margin-bottom: 8px; display: block; }
+        .prompt-cat h4 { font-family: 'Outfit'; font-size: 0.9rem; font-weight: 700; margin-bottom: 4px; }
+        .prompt-cat p { font-size: 0.75rem; color: var(--gray); }
+
+        .bump-benefits h3 { font-family: 'Outfit'; font-size: 1.3rem; margin-bottom: 20px; }
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .benefit-icon { color: var(--green); font-size: 1rem; margin-top: 2px; flex-shrink: 0; }
+        .benefit-text strong { display: block; font-size: 0.95rem; }
+        .benefit-text span { font-size: 0.82rem; color: var(--gray); }
+
+        /* CTA */
+        .bump-cta {
+            padding: 30px 40px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            background: rgba(245,158,11,0.05);
+        }
+        .cta-checkbox {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: rgba(245,158,11,0.1);
+            border: 2px dashed rgba(245,158,11,0.5);
+            border-radius: 16px;
+            padding: 20px 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            max-width: 620px;
+            margin: 0 auto 20px;
+        }
+        .cta-checkbox:hover { background: rgba(245,158,11,0.2); }
+        .cta-checkbox input[type="checkbox"] { width: 22px; height: 22px; cursor: pointer; accent-color: var(--gold); }
+        .cta-checkbox label { font-family: 'Outfit'; font-size: 1rem; font-weight: 700; cursor: pointer; text-align: left; }
+        .cta-checkbox label span { color: var(--gold); }
+
+        .btn-add {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, var(--gold), #ef4444);
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 16px;
+            font-family: 'Outfit';
+            font-size: 1.2rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn-add:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(245,158,11,0.3); }
+
+        .skip-link {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: var(--gray);
+            font-size: 0.85rem;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .skip-link:hover { color: var(--white); }
+
+        /* VAULT MOCKUP */
+        .vault-mockup {
+            background: linear-gradient(135deg, #0f172a, #1e1b4b);
+            border: 1px solid rgba(139,92,246,0.3);
+            border-radius: 20px;
+            padding: 24px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .vault-mockup::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(139,92,246,0.1) 0%, transparent 60%);
+        }
+        .vault-count {
+            font-family: 'Outfit';
+            font-size: 5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--purple), var(--cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+        .vault-label { color: var(--gray); font-size: 0.9rem; margin-top: 5px; }
+        .vault-items {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .vault-item {
+            background: rgba(255,255,255,0.04);
+            border-radius: 8px;
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .vault-item i { color: var(--cyan); font-size: 0.7rem; }
+
+        @media(max-width: 768px) {
+            .bump-body { grid-template-columns: 1fr; }
+            .bump-header { flex-direction: column; text-align: center; }
+            .bump-price-wrap { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="strip">
+        🔐 Paso 2 de 2 — <span>Tu pedido está casi listo.</span> Completa tu experiencia.
+    </div>
+
+    <div class="hero">
+        <div class="step-badge">✅ Compra confirmada — Oferta exclusiva</div>
+        <h1>¡Espera! Añade los <span class="grad">500+ Prompts de IA Listos para Usar</span> por solo $9.99 más</h1>
+        <p>Esta oferta solo aparece ahora mismo. No estará disponible después de cerrar esta página.</p>
+    </div>
+
+    <div class="container">
+        <div class="bump-card">
+            <div class="bump-header">
+                <div>
+                    <div class="bump-tag">⚡ Oferta única — Solo hoy</div>
+                    <h2>500+ Prompts de IA Listos para Usar</h2>
+                    <p>La biblioteca de prompts probados que usan los mejores creadores hispanohablantes.</p>
+                </div>
+                <div class="bump-price-wrap">
+                    <div class="price-old">Valor: $47</div>
+                    <div class="price-new">+$9.99</div>
+                    <p style="font-size:0.75rem; color:var(--gray);">a tu pedido de hoy</p>
+                </div>
+            </div>
+
+            <div class="bump-body">
+                <div class="vault-mockup">
+                    <img src="assets/mockup_prompt_vault.png" alt="Master Prompt Vault en todos tus dispositivos" style="width:100%; border-radius:16px; box-shadow:0 20px 40px rgba(0,0,0,0.5);">
+                    <div class="vault-items" style="margin-top:16px;">
+                        <div class="vault-item"><i class="fa-solid fa-circle"></i> 80 prompts de ventas y copywriting</div>
+                        <div class="vault-item"><i class="fa-solid fa-circle"></i> 60 prompts de contenido viral</div>
+                        <div class="vault-item"><i class="fa-solid fa-circle"></i> 50 prompts de estrategia de negocio</div>
+                        <div class="vault-item"><i class="fa-solid fa-circle"></i> 40 prompts de email marketing</div>
+                        <div class="vault-item"><i class="fa-solid fa-circle"></i> + 270 prompts en otras categorías</div>
+                    </div>
+                </div>
+
+                <div class="bump-benefits">
+                    <h3>¿Por qué lo necesitas?</h3>
+                    <div class="benefit-item">
+                        <i class="fa-solid fa-check benefit-icon"></i>
+                        <div class="benefit-text">
+                            <strong>Copia, pega y ejecuta</strong>
+                            <span>Cada prompt ya está optimizado con el Framework CRAFT. Solo tienes que personalizarlo con tu nicho.</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fa-solid fa-check benefit-icon"></i>
+                        <div class="benefit-text">
+                            <strong>Ahorra 200+ horas al año</strong>
+                            <span>No más pantalla en blanco. Tienes un arsenal listo para cada situación de negocio.</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fa-solid fa-check benefit-icon"></i>
+                        <div class="benefit-text">
+                            <strong>Funciona con cualquier IA</strong>
+                            <span>ChatGPT, Claude, Gemini, Llama. Los prompts son compatibles con todos los modelos actuales.</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fa-solid fa-check benefit-icon"></i>
+                        <div class="benefit-text">
+                            <strong>Acceso inmediato</strong>
+                            <span>Se añade automáticamente a tu compra. Descarga inmediata en Hotmart.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bump-cta">
+                <div class="cta-checkbox" onclick="document.getElementById('bump-check').checked = !document.getElementById('bump-check').checked">
+                    <input type="checkbox" id="bump-check">
+                    <label for="bump-check">
+                        SÍ, quiero añadir los <span>500+ Prompts de IA Listos para Usar</span> por solo <span>$9.99 más</span> a mi pedido.
+                    </label>
+                </div>
+                <!-- Link al checkout del producto de prompts -->
+                <a href="https://pay.hotmart.com/R105736430Q" class="btn-add" target="_blank">
+                    <i class="fa-solid fa-bolt"></i> Sí, añadir los 500+ Prompts por $9.99 →
+                </a>
+                <a href="https://pay.hotmart.com/P105666440I" class="skip-link" target="_blank">
+                    No gracias, no quiero los 500+ prompts.
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
