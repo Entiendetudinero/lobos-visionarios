@@ -138,7 +138,14 @@
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-15T10:16+01:00",
+     "id": "1685191419740947",
+     "enlace": "https://www.facebook.com/reel/1685191419740947/"
+    }
+   },
    "instagram": "https://www.instagram.com/reel/Dg2-G3_tZr9/",
    "textos": {
     "tiktok": "¡Hola familia! 🎮🐺\n¿Tus posts no venden? Este es el prompt que uso. Cópialo, pégalo en ChatGPT y cambia lo que va entre [corchetes]:\n\n\"Actúa como experto en ventas. Escribe un post de Instagram sobre [tu producto] para [tu cliente]. Empieza con un gancho, cuenta un problema real, da la solución y cierra con: comenta QUIERO.\"\n\nGuárdalo para tenerlo a mano 🔖\n👉 Comenta PROMPT en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",

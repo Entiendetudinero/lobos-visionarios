@@ -204,7 +204,14 @@
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-15T10:16+01:00",
+          "id": "1685191419740947",
+          "enlace": "https://www.facebook.com/reel/1685191419740947/"
+        }
+      }
     },
     {
       "id": "LV-006",
