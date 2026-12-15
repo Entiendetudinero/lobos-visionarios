@@ -505,6 +505,35 @@ def otras_redes(it, solo=None):
             log(f"  ❌ {red}:", e)
 
 
+def cmd_fb_diagnostico():
+    """Explica por qué Facebook rechaza publicar (sin imprimir el token)."""
+    page = os.environ["FB_PAGE_ID"]
+    token = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")
+    try:
+        d = fb("GET", "debug_token", input_token=token).get("data", {})
+        print("Token:", {k: d.get(k) for k in ("type", "app_id", "application", "is_valid", "expires_at", "profile_id", "scopes")})
+        for g in d.get("granular_scopes", []):
+            print("  ", g.get("scope"), g.get("target_ids"))
+    except RuntimeError as e:
+        print("debug_token:", e)
+    for nombre, ruta, kw in (("yo", "me", {"fields": "id,name"}),
+                             ("página", page, {"fields": "id,name,is_published"})):
+        try:
+            print(nombre + ":", fb("GET", ruta, **kw))
+        except RuntimeError as e:
+            print(nombre + ":", e)
+    try:
+        r = fb("POST", f"{page}/feed", message="prueba del robot (no publicada)", published="false")
+        print("feed sin publicar: OK", r.get("id"))
+    except RuntimeError as e:
+        print("feed sin publicar:", e)
+    try:
+        r = fb("POST", f"{page}/video_reels", upload_phase="start")
+        print("reels start: OK", r.get("video_id"))
+    except RuntimeError as e:
+        print("reels start:", e)
+
+
 def cmd_redes(forzar_id=None, red=None):
     if not forzar_id:
         print("Facebook:", "configurado" if fb_listo() else "sin configurar (faltan FB_PAGE_ID y FB_PAGE_TOKEN)")
@@ -566,6 +595,8 @@ def main():
     elif c == "limite":
         ig_id = mi_id()
         print(llamar("GET", f"{ig_id}/content_publishing_limit", fields="config,quota_usage"))
+    elif c == "redes" and "--diagnostico" in args:
+        cmd_fb_diagnostico()
     elif c == "redes":
         fid = args[args.index("--id") + 1] if "--id" in args else None
         red = args[args.index("--red") + 1] if "--red" in args else None
