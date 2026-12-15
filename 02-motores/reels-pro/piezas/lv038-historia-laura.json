@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "bar",
+  "pj": "laura",
+  "dur": 4,
+  "kicker": "¡Hola familia!",
+  "text": "Esta es la historia de Laura",
+  "voz": "¡Hola familia! | Esta es Laura. Camarera en una terraza de Valencia. Diez horas de pie, bandeja en mano."
+ },
+ {
+  "tipo": "bar",
+  "pj": "laura",
+  "modo": "descanso",
+  "dur": 4.5,
+  "text": "Los bares casi no publican",
+  "voz": "Un día se da cuenta de algo: los bares de su calle casi no publican en Instagram. Y ella sabe, mejor que nadie, qué le gusta a la gente."
+ },
+ {
+  "tipo": "dia",
+  "pj": "laura",
+  "dur": 4,
+  "dia": 1,
+  "valor": 0,
+  "barras": [
+   0
+  ],
+  "app": "REDES PARA BARES",
+  "etq": "Clientes",
+  "tareas": [
+   "30 ideas de posts con IA",
+   "Plantillas de Canva"
+  ],
+  "text": "Día 1: preparar el terreno",
+  "voz": "Día uno. Le pide a la IA treinta ideas de publicaciones para un bar. Y prepara sus plantillas en Canva."
+ },
+ {
+  "tipo": "dia",
+  "pj": "laura",
+  "dur": 4,
+  "dia": 6,
+  "valor": 0,
+  "barras": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "app": "REDES PARA BARES",
+  "etq": "Clientes",
+  "tareas": [
+   "Una semana gratis a su bar",
+   "Fotos con móvil + texto con IA"
+  ],
+  "text": "Día 6: empieza por su jefe",
+  "voz": "Día seis. Le ofrece a su propio jefe una semana gratis. Fotos con el móvil, y textos con la IA."
+ },
+ {
+  "tipo": "dia",
+  "pj": "laura",
+  "dur": 4.5,
+  "dia": 20,
+  "desde": 0,
+  "valor": 90,
+  "barras": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   90
+  ],
+  "app": "REDES PARA BARES",
+  "etq": "Su primer cliente",
+  "tareas": [
+   "El bar de enfrente pregunta",
+   "Primer cliente: 90 € al mes"
+  ],
+  "text": "Día 20: primer cliente",
+  "voz": "Día veinte. El bar de enfrente lo ve, y le pregunta cuánto cobra. | Ya tiene su primer cliente."
+ },
+ {
+  "tipo": "lista",
+  "dur": 4.5,
+  "h": "EL MÉTODO DE LAURA",
+  "icons": [
+   "🔎",
+   "⚡",
+   "🤝"
+  ],
+  "items": [
+   "Detecta un problema|Bares sin redes",
+   "IA + Canva|Contenido en minutos",
+   "Empieza cerca|Con quien ya te conoce"
+  ],
+  "text": "Un problema cerca de ti",
+  "voz": "Su método: detecta un problema cerca de ti. Resuélvelo con la IA y Canva. Y empieza con quien ya te conoce."
+ },
+ {
+  "tipo": "bar",
+  "pj": "laura",
+  "mood": "feliz",
+  "dur": 4,
+  "notifs": [
+   [
+    "+90 €",
+    "Cliente nuevo",
+    1
+   ]
+  ],
+  "text": "Ya no depende de una sola nómina",
+  "voz": "Laura sigue sirviendo cafés. Pero ya no depende de una sola nómina."
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Tu turno",
+  "text": "¿Qué problema ves tú?",
+  "voz": "¿Qué problema ves tú cerca? | Comenta I A, y te mando la guía para empezar.",
+  "nota": "Historia ilustrativa · los resultados dependen de cada persona"
+ }
+]

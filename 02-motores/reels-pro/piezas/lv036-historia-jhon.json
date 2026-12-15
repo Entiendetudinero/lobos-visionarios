@@ -1,0 +1,126 @@
+[
+ {
+  "tipo": "obra",
+  "pj": "jhon",
+  "dur": 4,
+  "kicker": "¡Hola familia!",
+  "text": "Esta es la historia de Jhon",
+  "voz": "¡Hola familia! | Este es Jhon. Peón de obra en Madrid. Se levanta a las seis, carga sacos, y vuelve molido a casa."
+ },
+ {
+  "tipo": "obra",
+  "pj": "jhon",
+  "modo": "descanso",
+  "dur": 4,
+  "text": "En el descanso, le habla al móvil",
+  "voz": "Pero en el descanso, en vez de mirar vídeos, le habla al móvil. Usa la voz de ChatGPT, sin escribir nada."
+ },
+ {
+  "tipo": "dia",
+  "pj": "jhon",
+  "dur": 4,
+  "dia": 1,
+  "valor": 0,
+  "barras": [
+   0
+  ],
+  "app": "LA IDEA DE JHON",
+  "tareas": [
+   "Le cuenta a la IA lo que sabe",
+   "Idea: reformar sin estafas"
+  ],
+  "text": "Día 1: lo que sabe vale",
+  "voz": "Día uno. Le cuenta a la inteligencia artificial lo que sabe hacer. Y la idea sale sola: una guía para reformar tu baño, sin que te estafen."
+ },
+ {
+  "tipo": "dia",
+  "pj": "jhon",
+  "dur": 4,
+  "dia": 5,
+  "valor": 0,
+  "barras": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "app": "LA IDEA DE JHON",
+  "tareas": [
+   "Portada en Canva, desde el móvil",
+   "Texto ordenado con IA"
+  ],
+  "text": "Día 5: su guía, lista",
+  "voz": "Día cinco. Hace la portada en Canva, desde el móvil. Y la IA le ayuda a ordenar el texto, y a corregir la ortografía."
+ },
+ {
+  "tipo": "dia",
+  "pj": "jhon",
+  "dur": 4,
+  "dia": 12,
+  "desde": 0,
+  "valor": 12,
+  "barras": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12
+  ],
+  "app": "LA IDEA DE JHON",
+  "tareas": [
+   "Publica en sus redes",
+   "Primera venta: 12 €"
+  ],
+  "text": "Día 12: primera venta",
+  "voz": "Día doce. | Primera venta. Doce euros, de alguien que iba a reformar su baño, y tenía miedo de que lo engañaran."
+ },
+ {
+  "tipo": "lista",
+  "dur": 4.5,
+  "h": "EL KIT DE JHON",
+  "icons": [
+   "🎙️",
+   "🎨",
+   "💳"
+  ],
+  "items": [
+   "ChatGPT con voz|Ideas y textos sin escribir",
+   "Canva|La portada, desde el móvil",
+   "Hotmart|Cobra y entrega por él"
+  ],
+  "text": "Tres herramientas, cero oficina",
+  "voz": "Su kit: ChatGPT con voz para las ideas. Canva para la portada. Y una plataforma como Hotmart, que cobra y entrega por él."
+ },
+ {
+  "tipo": "obra",
+  "pj": "jhon",
+  "mood": "feliz",
+  "dur": 4,
+  "notifs": [
+   [
+    "+12 €",
+    "Venta mientras trabaja",
+    1
+   ]
+  ],
+  "text": "Lo que sabe, trabaja para él",
+  "voz": "Jhon sigue en la obra. Pero ahora, lo que sabe también trabaja para él."
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Tu turno",
+  "text": "Lo que sabes también vale",
+  "voz": "Lo que tú sabes, también vale. | Comenta I A, y te mando la guía para empezar.",
+  "nota": "Historia ilustrativa · los resultados dependen de cada persona"
+ }
+]

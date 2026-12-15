@@ -1,0 +1,131 @@
+[
+ {
+  "tipo": "reparto",
+  "pj": "kevin",
+  "dur": 4,
+  "kicker": "¡Hola familia!",
+  "text": "Esta es la historia de Kevin",
+  "voz": "¡Hola familia! | Este es Kevin. Repartidor. Ciento veinte paquetes al día, de puerta en puerta."
+ },
+ {
+  "tipo": "reparto",
+  "pj": "kevin",
+  "accion": "walkphone",
+  "dur": 4.5,
+  "text": "¿Y si una parte fuera mía?",
+  "voz": "Entregando cosas que otros venden, un día se pregunta: ¿y si una parte de esas ventas fuera mía?"
+ },
+ {
+  "tipo": "dia",
+  "pj": "kevin",
+  "dur": 4,
+  "dia": 1,
+  "valor": 0,
+  "barras": [
+   0
+  ],
+  "app": "AFILIADO",
+  "etq": "Comisiones",
+  "tareas": [
+   "Alta gratis como afiliado",
+   "La IA le explica cómo va"
+  ],
+  "text": "Día 1: vender lo de otros",
+  "voz": "Día uno. Se registra gratis como afiliado en Hotmart. Recomienda productos de otros, y se lleva una comisión por cada venta."
+ },
+ {
+  "tipo": "dia",
+  "pj": "kevin",
+  "dur": 4,
+  "dia": 4,
+  "valor": 0,
+  "barras": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "app": "AFILIADO",
+  "etq": "Comisiones",
+  "tareas": [
+   "Elige algo que sí usaría",
+   "Guion de 30 s con IA"
+  ],
+  "text": "Día 4: elegir bien",
+  "voz": "Día cuatro. Elige un curso que de verdad le sirve. Y le pide a la IA un guion, para recomendarlo en treinta segundos."
+ },
+ {
+  "tipo": "dia",
+  "pj": "kevin",
+  "dur": 4,
+  "dia": 15,
+  "desde": 0,
+  "valor": 18,
+  "barras": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   18
+  ],
+  "app": "AFILIADO",
+  "etq": "Comisiones",
+  "tareas": [
+   "Graba en su descanso",
+   "Primera comisión: 18 €"
+  ],
+  "text": "Día 15: primera comisión",
+  "voz": "Día quince. Graba en la furgoneta, en su descanso. | Y llega su primera comisión."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "OJO, LOBO",
+  "icons": [
+   "✅",
+   "📢",
+   "🔁"
+  ],
+  "items": [
+   "Recomienda lo que usarías|Tu confianza vale más",
+   "Sé transparente|Di que es enlace de afiliado",
+   "Constancia|Un vídeo al día"
+  ],
+  "text": "Confianza antes que comisión",
+  "voz": "Ojo, lobo: recomienda solo lo que usarías. Di siempre que es un enlace de afiliado. Y sé constante."
+ },
+ {
+  "tipo": "reparto",
+  "pj": "kevin",
+  "mood": "feliz",
+  "dur": 4,
+  "notifs": [
+   [
+    "+18 €",
+    "Comisión · Día 15",
+    1
+   ]
+  ],
+  "text": "También cobra por recomendar",
+  "voz": "Kevin sigue repartiendo. Pero ahora, también cobra por lo que recomienda."
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Tu turno",
+  "text": "Tu día 1 puede ser hoy",
+  "voz": "Tu día uno puede ser hoy. | Comenta I A, y te mando la guía para empezar.",
+  "nota": "Historia ilustrativa · los resultados dependen de cada persona"
+ }
+]
