@@ -79,7 +79,14 @@
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-15T10:18+01:00",
+     "id": "1107069789050693",
+     "enlace": "https://www.facebook.com/reel/1107069789050693/"
+    }
+   },
    "instagram": "https://www.instagram.com/reel/Dgsq7lgCCh1/",
    "textos": {
     "tiktok": "¡Hola familia! 📲\nSi tienes un celular, ya tienes una oficina. 3 IAs gratis que uso para vender por internet:\n1. ChatGPT: textos de venta y respuestas a clientes\n2. Canva con IA: diseños y videos sin saber diseñar\n3. NotebookLM: convierte lo que sabes en un producto\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
