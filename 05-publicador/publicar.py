@@ -315,8 +315,31 @@ def fb_listo():
     return bool(os.environ.get("FB_PAGE_ID") and (os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")))
 
 
+_fb_token = None
+
+
+def fb_token():
+    """Token de la PÁGINA. Si en FB_PAGE_TOKEN hay un token de usuario, se pide con él
+    el de la página en cada ejecución (nunca se imprime)."""
+    global _fb_token
+    if _fb_token:
+        return _fb_token
+    base = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")
+    _fb_token = base
+    try:
+        url = f"{FB}/{os.environ['FB_PAGE_ID']}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": base})
+        with urllib.request.urlopen(url, timeout=60) as r:
+            pag = json.loads(r.read()).get("access_token")
+        if pag and pag != base:
+            _fb_token = pag
+            log("  facebook: uso el token de la página (el guardado es de usuario)")
+    except Exception:  # noqa: BLE001  (si ya es de página, se usa tal cual)
+        pass
+    return _fb_token
+
+
 def fb(metodo, ruta, cabeceras=None, **params):
-    token = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")
+    token = fb_token()
     url = ruta if ruta.startswith("http") else f"{FB}/{ruta}"
     if cabeceras is None:
         params["access_token"] = token
@@ -508,7 +531,7 @@ def otras_redes(it, solo=None):
 def cmd_fb_diagnostico():
     """Explica por qué Facebook rechaza publicar (sin imprimir el token)."""
     page = os.environ["FB_PAGE_ID"]
-    token = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_TOKEN")
+    token = fb_token()
     try:
         d = fb("GET", "debug_token", input_token=token).get("data", {})
         print("Token:", {k: d.get(k) for k in ("type", "app_id", "application", "is_valid", "expires_at", "profile_id", "scopes")})
