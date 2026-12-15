@@ -50,7 +50,14 @@
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-15T10:17+01:00",
+     "id": "1527975407061901_122103202095578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122103202095578854"
+    }
+   },
    "instagram": "https://www.instagram.com/p/DgqGuVgF4QK/",
    "textos": {
     "tiktok": "Bienvenido a la manada 🐺\nGuarda este post: aquí tienes todo lo que vas a aprender y tu primer paso.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
