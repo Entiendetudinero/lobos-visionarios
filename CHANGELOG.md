@@ -18,6 +18,13 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - Página del móvil `perfiles/`: portada de Facebook (1640 × 924, zona segura para móvil y ordenador), foto de perfil, y todos los textos con botón de copiar (nombre, usuario, bio, categorías, botón de acción, historia) para la página de Facebook y el perfil de TikTok, más los pasos desde el iPhone y cómo vincular Instagram con Facebook.
 - `01-marca/perfiles-redes/`: fuente de la portada (`portada.html` + `shot.js`, usa `lobo-real.png` y Montserrat de `01-marca`).
 
+## [1.6.1] · 2026-12-15 · Facebook funcionando
+### Arreglado
+- Si `FB_PAGE_TOKEN` es un token de usuario, el publicador pide con él el de la página (Facebook rechazaba los Reels con "#200 Subject does not have permission").
+### Añadido
+- `publicar.py redes --diagnostico` (y `red: diagnostico` en el workflow): tipo de token, permisos y pruebas sin publicar.
+- Primer Reel en la página: LV-008 https://www.facebook.com/reel/2376361589791761/
+
 ## [1.6.0] · 2026-12-14 · 2 al día en Instagram, Facebook y TikTok
 ### Añadido
 - Calendario a **2 publicaciones al día** desde el 15 dic: franja nueva de mediodía (13:40 Madrid / 07:40 Colombia) con 22 piezas LV-032 … LV-053 (por producir); la de las 19:40 sigue igual.
