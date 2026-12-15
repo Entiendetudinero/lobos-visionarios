@@ -1,0 +1,10 @@
+[
+{"tipo":"oficina","dur":4,"h0":8,"hv":2.2,"kicker":"¡Hola familia!","text":"Esta es la historia de Dani","voz":"¡Hola familia! | Te cuento la historia de Dani. Trabaja ocho horas en una oficina, en Valencia."},
+{"tipo":"calle","dur":4,"vel":150,"text":"Cansado, como todos","voz":"Sale cansado, como todos. Y un día, se pregunta: ¿y si mi móvil trabajara para mí?"},
+{"tipo":"dia","dur":4.5,"dia":1,"valor":0,"barras":[0],"tareas":["Pregunta a la IA qué vender","Crea su primera oferta"],"etq":"Ventas de hoy","text":"Día 1: empezar con lo que sabe","voz":"Día uno. Le pregunta a la inteligencia artificial qué puede vender con lo que ya sabe, y crea su primera oferta."},
+{"tipo":"dia","dur":4.5,"dia":7,"desde":0,"valor":9,"barras":[0,0,0,2,0,5,9],"tareas":["Publica todos los días","Primera venta"],"text":"Día 7: su primera venta","voz":"Día siete. | Primera venta: nueve euros. Poco, sí. Pero es la prueba de que funciona."},
+{"tipo":"oficina","dur":4.5,"h0":11,"hv":1.6,"mira":1,"notifs":[["+12 €","Venta automática · Día 15",1.2],["💬 3 mensajes","Respondidos solos",2.6]],"text":"Día 15: su Instagram responde solo","voz":"Día quince. Automatiza sus mensajes. Mientras él trabaja, su Instagram responde solo, y vende."},
+{"tipo":"grafica","dur":5.5,"puntos":[0,0,0,2,0,5,9,7,12,9,14,11,16,15,18,14,20,19,22,21,24,22,27,25,26,29,28,31,30,34],"hitos":[[1,"🤖 IA"],[6,"🛒 1ª venta"],[14,"⚡ Auto"],[26,"🎨 Marca"]],"text":"Constancia + herramientas","voz":"No es magia. Es constancia, herramientas, y lo que va aprendiendo cada día. Cada semana, un poco más."},
+{"tipo":"calle","dur":4,"atardecer":1,"vel":120,"movil":1,"notifs":[["+34 €","Hoy · Día 30",0.8]],"text":"Mismo trabajo. Con un plus.","voz":"Dani sigue en su trabajo. Pero ahora, lleva un plus en el bolsillo."},
+{"tipo":"outro","dur":5,"pill":"Comenta IA","kicker":"🐺 Tu turno","text":"Tu día 1 empieza hoy","voz":"Tu día uno puede ser hoy. Comenta I A, y te mando la guía para dar tu primer paso."}
+]

@@ -2,6 +2,15 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.10.0] · 2026-12-15 · Historias de la manada v2
+### Añadido
+- Escenas `obra`, `bar` y `reparto` en `reels-pro/historia.js`, con cámara lenta hacia dentro, polvo, vapor, grúa y furgoneta.
+- Personajes: Jhon (obra), Laura (camarera) y Kevin (repartidor), con casco, chaleco, delantal y gorra; acciones `carry`, `tray`, `shoulder` y `sitphone`.
+- Borradores: LV-036 Jhon (sáb 19), LV-038 Laura (lun 21) y LV-040 Kevin (mié 23), a las 13:40, y Dani v2.
+### Cambiado
+- `personas.js` v2: paso con cadera, inclinación, brazos con inercia, rodilla en el vuelo, respiración, parpadeo y pelo con rebote.
+- `render.js`: 3 hilos en paralelo y render a 60 fps mezclado a 30 (desenfoque de movimiento).
+
 ## [1.9.0] · 2026-12-14 · Historias con personajes animados
 ### Añadido
 - `02-motores/reels-pro/personas.js` y `historia.js`: personajes animados (caminar, sentarse, teclear, mirar el móvil) y escenas de historia: oficina con reloj en time-lapse, calle con paralaje y peatones, móvil con ventas del día, gráfica de ingresos con hitos.
