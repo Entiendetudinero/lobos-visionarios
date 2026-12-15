@@ -16,7 +16,14 @@
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-15T10:15+01:00",
+     "id": "1147810991214070",
+     "enlace": "https://www.facebook.com/reel/1147810991214070/"
+    }
+   },
    "instagram": "https://www.instagram.com/reel/DglfeCRyWFZ/",
    "textos": {
     "tiktok": "¡Hola familia! 🐺\nAquí nadie emprende solo.\nSoy Anderson, colombiano en Valencia. En 2020 hice mi primera venta por internet, la vida me llevó por otros caminos y hoy vuelvo con lo que mejor sé hacer: vender con el celular y la IA.\nEsta es la manada para que tú no sufras lo que yo sufrí.\nSígueme y empezamos juntos 👇\nMi historia completa en Anderson\n\n#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios #aprendeentiktok",
