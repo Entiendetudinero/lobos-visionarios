@@ -137,7 +137,14 @@
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-15T10:20+01:00",
+     "id": "1026675017184853",
+     "enlace": "https://www.facebook.com/reel/1026675017184853/"
+    }
+   },
    "instagram": "https://www.instagram.com/reel/Dg0ZYJRCxOw/",
    "textos": {
     "tiktok": "¡Hola familia! 🎄🐺\n¿Quieres vender esta Navidad pero no tienes producto? 3 ideas:\n1. Una guía en PDF con lo que ya sabes (ChatGPT + Canva)\n2. Diseños por encargo con IA para negocios de tu barrio\n3. Afiliados: vendes productos de otros y ganas comisión, sin stock\n👉 Comenta NAVIDAD en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
