@@ -231,9 +231,10 @@
    ],
    "estado_redes": {
     "facebook": {
-     "estado": "error",
-     "en": "2026-12-16T19:42+01:00",
-     "error": "Facebook HTTP 422 en https://rupload.facebook.com/video-upload/v27.0/29412866898355152: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 404 Not Found\"}}"
+     "estado": "publicado",
+     "en": "2026-12-16T19:45+01:00",
+     "id": "1841648000289490",
+     "enlace": "https://www.facebook.com/reel/1841648000289490/"
     },
     "tiktok": {
      "estado": "manual",
