@@ -1,0 +1,68 @@
+[
+ {
+  "portada": 1,
+  "tag": "RESUMEN IA · SEMANA DEL 15 DIC",
+  "h1": "La IA ya *hace cosas* por ti",
+  "p": [
+   "Lo más importante de la semana, explicado para quien vende por internet."
+  ]
+ },
+ {
+  "tag": "GOOGLE",
+  "h2": "Gemini estrena *agente gratis*",
+  "p": [
+   "Una pestaña nueva que organiza tu agenda y tu correo, y hasta hace recados."
+  ],
+  "nota": "Primero en EE. UU., Canadá, Australia y Corea del Sur. Más países, a principios de 2027.",
+  "emoji": "🗓️"
+ },
+ {
+  "tag": "OPENAI",
+  "h2": "*Skydive*: usa tu ordenador por ti",
+  "p": [
+   "En la app de ChatGPT para Mac: ve tu pantalla, hace clic y escribe mientras tú le hablas."
+  ],
+  "nota": "Solo Mac. Para Europa, «próximamente».",
+  "emoji": "🖱️"
+ },
+ {
+  "tag": "GOOGLE",
+  "h2": "Gemini en Mac, *gratis*",
+  "p": [
+   "Ya hace tareas repetitivas en tu ordenador sin suscripción, en su propia pantalla virtual."
+  ],
+  "nota": "De momento en inglés, en EE. UU., India, Japón y Corea.",
+  "emoji": "💻"
+ },
+ {
+  "tag": "YA DISPONIBLE",
+  "h2": "*Nano Banana 3* en Gemini",
+  "p": [
+   "Fondos transparentes y edición de un solo objeto para tus fotos de producto."
+  ],
+  "nota": "Para usuarios de Gemini mayores de 18 años (desde el 8 dic).",
+  "emoji": "🍌"
+ },
+ {
+  "tag": "¿Y A TI QUÉ?",
+  "h2": "Lo que significa para tu negocio",
+  "icons": [
+   "🤖",
+   "🎯",
+   "🆓"
+  ],
+  "items": [
+   "Lo repetitivo se va a delegar|Agenda, correos, respuestas",
+   "Gana quien sabe pedir|Prompts claros = buenos resultados",
+   "Empieza hoy con lo gratis|ChatGPT, Gemini, Nano Banana"
+  ]
+ },
+ {
+  "final": 1,
+  "h2": "Guárdalo y compártelo con *tu socio*",
+  "pill": "Comenta IA",
+  "p": [
+   "y te mando mi guía con las IAs gratis que uso 🐺"
+  ]
+ }
+]

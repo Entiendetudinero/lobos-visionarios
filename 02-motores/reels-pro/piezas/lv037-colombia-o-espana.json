@@ -1,0 +1,83 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "¿Colombia o España?",
+  "voz": "¡Hola familia! | ¿Dónde es más fácil vender por internet: en Colombia, o en España?"
+ },
+ {
+  "tipo": "ciudades",
+  "dur": 4.5,
+  "cstep": 0.4,
+  "cities": [
+   [
+    "Medellín",
+    60,
+    700
+   ],
+   [
+    "Bogotá",
+    330,
+    820
+   ],
+   [
+    "Cali",
+    110,
+    920
+   ],
+   [
+    "Valencia",
+    640,
+    560
+   ],
+   [
+    "Madrid",
+    720,
+    660
+   ],
+   [
+    "Barcelona",
+    600,
+    760
+   ]
+  ],
+  "text": "Te lo digo desde los dos lados",
+  "voz": "Te lo digo desde los dos lados: soy colombiano, y vivo en Valencia."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "LO QUE CAMBIA",
+  "icons": [
+   "💳",
+   "⏰",
+   "💬"
+  ],
+  "items": [
+   "Cómo te pagan|Bizum en España · Nequi en Colombia",
+   "La hora|6 horas de diferencia en invierno",
+   "Cómo hablas|«Vosotros» o «ustedes»: habla como tu cliente"
+  ],
+  "text": "Cambian tres cosas",
+  "voz": "Cambian tres cosas: cómo te pagan, Bizum en España, Nequi en Colombia. La hora: seis horas de diferencia en invierno. Y cómo hablas: háblale como habla tu cliente."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "LO QUE NO CAMBIA",
+  "big": "El móvil",
+  "size": 170,
+  "sub": "En los dos países, la gente *compra desde el celular*",
+  "text": "La venta pasa en el móvil",
+  "voz": "Y lo que no cambia: en los dos países, la gente compra desde el celular. Ahí tienes que estar."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta tu país",
+  "kicker": "🇨🇴🇪🇸 La manada",
+  "text": "¿Desde cuál nos lees?",
+  "voz": "Comenta tu país, y a qué te dedicas. Veamos quién gana: ¿Colombia, o España?"
+ }
+]

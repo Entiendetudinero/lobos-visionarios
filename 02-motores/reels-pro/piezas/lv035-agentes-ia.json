@@ -1,0 +1,71 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "La IA empezó a hacer tareas por ti",
+  "voz": "¡Hola familia! | Esta semana pasó algo grande: la IA empezó a hacer tareas por ti."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 3.5,
+  "tag": "14–15 DIC",
+  "big": "Agentes de IA",
+  "size": 140,
+  "sub": "No solo responden: *hacen*",
+  "text": "Se llaman agentes",
+  "voz": "Se llaman agentes. No solo te responden: hacen cosas por ti."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "LO QUE LLEGÓ",
+  "icons": [
+   "🗓️",
+   "🖱️",
+   "💻"
+  ],
+  "items": [
+   "Gemini: agente gratis|Agenda, correo y recados",
+   "OpenAI Skydive|Usa tu Mac mientras le hablas",
+   "Gemini en Mac, gratis|Tareas repetitivas por ti"
+  ],
+  "text": "Google y OpenAI, a la vez",
+  "voz": "Google lanzó un agente gratis dentro de Gemini, que organiza tu agenda y tu correo. OpenAI presentó Skydive, que usa tu Mac por ti. Y Gemini en Mac ya hace tareas repetitivas, sin pagar."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "OJO",
+  "big": "Aún no en España",
+  "size": 120,
+  "sub": "Primero EE. UU. y otros países; Google habla de más países a *principios de 2027*",
+  "text": "Todavía no llega aquí",
+  "voz": "Ojo: de momento, casi todo es solo para Estados Unidos y unos pocos países. A España y Latinoamérica llegará más adelante."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "PREPÁRATE HOY",
+  "icons": [
+   "📝",
+   "🪜",
+   "🤖"
+  ],
+  "items": [
+   "Apunta tus tareas repetitivas|Las que harías con los ojos cerrados",
+   "Escríbelas paso a paso|Así podrás delegarlas",
+   "Practica con lo gratis|ChatGPT y Gemini, ya"
+  ],
+  "text": "Cuando llegue, irás por delante",
+  "voz": "¿Qué haces mientras tanto? Apunta tus tareas repetitivas. Escríbelas paso a paso. Y practica ya con lo que tienes. Cuando llegue, irás por delante."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Tu kit",
+  "text": "Las IAs gratis que ya puedes usar",
+  "voz": "Comenta I A, y te mando mi guía con las IAs gratis que ya puedes usar."
+ }
+]

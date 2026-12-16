@@ -1,0 +1,75 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "El error que mata tus ventas en Navidad",
+  "voz": "¡Hola familia! | El error que mata tus ventas en Navidad. Y casi todos lo cometen."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "EL ERROR",
+  "big": "Solo descuentos",
+  "size": 130,
+  "sub": "Todos bajan precios. *Nadie te recuerda* por eso",
+  "text": "Todos bajan precios",
+  "voz": "El error: hablar solo de descuentos. Todos bajan precios, y nadie te recuerda por eso."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "LO QUE BUSCAN",
+  "big": "Regalos listos",
+  "size": 140,
+  "sub": "En Navidad la gente busca *resolver rápido*",
+  "text": "Quieren resolver rápido",
+  "voz": "En Navidad, la gente no busca lo más barato. Busca resolver rápido: un regalo listo."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "CONVIÉRTELO EN REGALO",
+  "icons": [
+   "🎁",
+   "⚡",
+   "💌"
+  ],
+  "items": [
+   "Haz un pack|Producto + extra con nombre navideño",
+   "Entrega inmediata|Digital: llega al momento",
+   "Tarjeta para regalar|Un PDF bonito hecho en Canva"
+  ],
+  "text": "Tu producto, en modo regalo",
+  "voz": "Conviértelo en regalo: haz un pack con nombre navideño. Ofrece entrega inmediata. Y añade una tarjeta para regalar, hecha en Canva."
+ },
+ {
+  "tipo": "phone",
+  "dur": 5,
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "Pídeselo así 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Convierte mi producto [X] en un pack de regalo de Navidad: nombre, qué incluye y un texto de 3 líneas para Instagram."
+   },
+   {
+    "de": "bot",
+    "t": 2.6,
+    "txt": "🎄 «Pack Noche Buena»: incluye…"
+   }
+  ],
+  "text": "La IA te lo arma",
+  "voz": "Y la IA te lo arma en un minuto. Pídele que convierta tu producto en un pack de regalo, con nombre y texto."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "pill": "Guárdalo 🔖",
+  "kicker": "🎄 Aún llegas",
+  "text": "Todavía estás a tiempo",
+  "voz": "Guárdalo. Todavía estás a tiempo."
+ }
+]

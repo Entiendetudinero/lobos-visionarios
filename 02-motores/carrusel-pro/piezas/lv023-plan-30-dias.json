@@ -1,0 +1,66 @@
+[
+ {
+  "portada": 1,
+  "tag": "PLAN 2027",
+  "h1": "30 días para tu *primer ingreso online*",
+  "p": [
+   "Un paso pequeño cada día. Guárdalo y empieza el lunes."
+  ]
+ },
+ {
+  "emoji": "🧭",
+  "tag": "DÍAS 1–7 · ELIGE",
+  "h2": "Qué vas a *vender*",
+  "items": [
+   "Apunta 10 cosas que sabes|Del trabajo, la casa o tus aficiones",
+   "Pregunta a la IA qué se puede vender|«¿Quién pagaría por esto?»",
+   "Habla con 5 personas|¿Lo comprarían?"
+  ]
+ },
+ {
+  "emoji": "🛠️",
+  "tag": "DÍAS 8–14 · CREA",
+  "h2": "Tu *versión 1*",
+  "items": [
+   "Elige un formato sencillo|Guía, plantilla o mini curso",
+   "Créalo con IA + Canva|Desde el móvil",
+   "Ponle precio de inicio|Entre 7 y 27 €"
+  ]
+ },
+ {
+  "emoji": "📣",
+  "tag": "DÍAS 15–21 · CUENTA",
+  "h2": "Que la gente *te vea*",
+  "items": [
+   "Bio clara|A quién ayudas y cómo",
+   "1 publicación al día|Consejos sobre tu tema",
+   "Responde cada comentario|En la primera hora"
+  ]
+ },
+ {
+  "emoji": "💳",
+  "tag": "DÍAS 22–30 · VENDE",
+  "h2": "Pide la *venta*",
+  "items": [
+   "Post de venta en 4 partes|Gancho, problema, solución, acción",
+   "Habla por mensaje con interesados|Sin presionar",
+   "Mide y mejora|¿Qué preguntan? Ajusta"
+  ]
+ },
+ {
+  "tag": "LA REGLA",
+  "h2": "Hecho es mejor que *perfecto*",
+  "p": [
+   "La versión 1 vende más que la que nunca publicas."
+  ],
+  "box": "Si un día fallas, no pasa nada: retoma al día siguiente."
+ },
+ {
+  "final": 1,
+  "h2": "Guárdalo y empieza *el lunes*",
+  "pill": "Guárdalo 📌",
+  "p": [
+   "y comparte con quien también quiere empezar 🐺"
+  ]
+ }
+]

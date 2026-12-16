@@ -1,0 +1,60 @@
+[
+ {
+  "portada": 1,
+  "tag": "PLANTILLA",
+  "h1": "Tu post de venta en *4 partes*",
+  "p": [
+   "La estructura que uso en cada post que vende. Con ejemplo."
+  ]
+ },
+ {
+  "emoji": "🪝",
+  "tag": "1 · GANCHO",
+  "h2": "Para el dedo en *1 segundo*",
+  "p": [
+   "Una frase que nombre el problema de tu cliente."
+  ],
+  "box": "«¿Llegas a casa sin ganas de cocinar?»"
+ },
+ {
+  "emoji": "😩",
+  "tag": "2 · PROBLEMA",
+  "h2": "Que se sienta *entendido*",
+  "p": [
+   "Describe lo que vive, con sus palabras, no con las tuyas."
+  ],
+  "box": "«Trabajas 9 horas, llegas tarde y acabas pidiendo comida cara y poco sana.»"
+ },
+ {
+  "emoji": "💡",
+  "tag": "3 · SOLUCIÓN",
+  "h2": "Vende el *después*",
+  "p": [
+   "No expliques el producto: muestra cómo cambia su día."
+  ],
+  "box": "«Te dejamos la semana cocinada: solo calientas y cenas en 5 minutos.»"
+ },
+ {
+  "emoji": "👉",
+  "tag": "4 · LLAMADA A LA ACCIÓN",
+  "h2": "Dile *qué hacer*",
+  "p": [
+   "Una sola acción, fácil y concreta."
+  ],
+  "box": "«Comenta MENÚ y te paso los platos de esta semana.»"
+ },
+ {
+  "tag": "TRUCO",
+  "h2": "Que la IA te dé *5 versiones*",
+  "box": "«Escribe 5 posts de venta para [producto] dirigidos a [cliente] con esta estructura: gancho, problema, solución y llamada a la acción.»",
+  "nota": "Cópialo en ChatGPT o Gemini y cambia lo que va entre corchetes."
+ },
+ {
+  "final": 1,
+  "h2": "Guárdala para tu *próximo post*",
+  "pill": "Guárdalo 🔖",
+  "p": [
+   "Y si te sirve, compártela con quien está empezando 🐺"
+  ]
+ }
+]

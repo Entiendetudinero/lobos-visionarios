@@ -1,0 +1,80 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "Diciembre de 2020",
+  "voz": "¡Hola familia! | Diciembre de 2020. Hice mi primera venta por internet."
+ },
+ {
+  "tipo": "stat",
+  "dur": 4.5,
+  "n": 2020,
+  "from": 2026,
+  "size": 300,
+  "sub": "Mi primera venta *online*",
+  "text": "Vendí lo que sabía",
+  "voz": "No vendí nada físico. Vendí lo que sabía: un curso para aprender a vender online, que creamos en equipo."
+ },
+ {
+  "tipo": "phone",
+  "dur": 4.5,
+  "titulo": "Ventas",
+  "subt": "Notificaciones",
+  "label": "Esa sensación 👇",
+  "msgs": [
+   {
+    "de": "bot",
+    "t": 0.6,
+    "txt": "🔔 Nueva venta",
+    "att": [
+     "Pago recibido",
+     "Curso: vender online",
+     "💳"
+    ]
+   },
+   {
+    "de": "yo",
+    "t": 2.4,
+    "txt": "¡¿En serio?! 😱🙌"
+   }
+  ],
+  "text": "La primera nunca se olvida",
+  "voz": "Y esa primera notificación, no se olvida. Ahí entiendes que sí se puede."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "LO QUE APRENDÍ",
+  "icons": [
+   "💡",
+   "🐺",
+   "🧠"
+  ],
+  "items": [
+   "Lo que sabes vale|Alguien lo necesita hoy",
+   "No se hace solo|Rodéate de una manada",
+   "La primera venta te cambia|Después, ya sabes que se puede"
+  ],
+  "text": "Tres lecciones",
+  "voz": "Aprendí tres cosas. Lo que sabes, vale. No se hace solo: necesitas una manada. Y la primera venta te cambia la cabeza."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "HOY",
+  "big": "Con IA",
+  "size": 180,
+  "sub": "Lo que antes llevaba semanas, hoy se hace en *una tarde*",
+  "text": "Por eso volví",
+  "voz": "Lo que antes llevaba semanas, hoy con la inteligencia artificial se hace en una tarde. | Por eso volví."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "pill": "Sígueme 🐺",
+  "kicker": "Esta vez",
+  "text": "Vamos juntos",
+  "voz": "Sígueme. Que esta vez, vamos juntos."
+ }
+]

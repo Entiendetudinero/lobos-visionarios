@@ -1,0 +1,82 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "Tu bio tiene 3 segundos",
+  "voz": "¡Hola familia! | Tu bio de Instagram tiene tres segundos para convencer. | ¿Los está aprovechando?"
+ },
+ {
+  "tipo": "demo",
+  "dur": 4.5,
+  "scan": 1.2,
+  "prompt": "Me gusta viajar ✈️ | Amante del café ☕",
+  "antes": "BIO DE DIARIO",
+  "despues": "BIO QUE VENDE ✓",
+  "text": "Una bio que no dice nada",
+  "voz": "Me gusta viajar, amante del café. Bonito... pero nadie sabe qué haces ni por qué seguirte."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "LA FÓRMULA",
+  "icons": [
+   "🎯",
+   "🏆",
+   "👉"
+  ],
+  "items": [
+   "A quién ayudas|«Ayudo a camareros a…»",
+   "Qué consiguen|«…vender online desde el móvil»",
+   "Qué hacer ahora|«Guía gratis 👇»"
+  ],
+  "text": "Tres líneas, nada más",
+  "voz": "La fórmula son tres líneas. A quién ayudas. Qué consiguen contigo. Y qué tienen que hacer ahora."
+ },
+ {
+  "tipo": "phone",
+  "dur": 6,
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "Cópialo 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Escribe 3 bios de Instagram de 150 caracteres para alguien que ayuda a [quién] a conseguir [qué]. Incluye una llamada a la acción."
+   },
+   {
+    "de": "bot",
+    "t": 3.4,
+    "txt": "Opción 1: Ayudo a… ✨"
+   }
+  ],
+  "text": "Que la IA te dé 3 opciones",
+  "voz": "Pídeselo así a la IA: escribe tres bios de Instagram, de ciento cincuenta caracteres, para alguien que ayuda a tal persona a conseguir tal cosa. Y elige la que suene a ti."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "REMATA",
+  "icons": [
+   "🖼️",
+   "🔗",
+   "📌"
+  ],
+  "items": [
+   "Foto con tu cara|O tu logo, si es marca",
+   "Un solo enlace|Que lleve a un solo sitio",
+   "Destacadas claras|Empieza aquí, Resultados, Contacto"
+  ],
+  "text": "Foto, enlace y destacadas",
+  "voz": "Y remata con tres detalles: una foto donde se te vea, un solo enlace, y destacadas que se entiendan."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Hoy mismo",
+  "text": "Cambia tu bio antes de 2027",
+  "voz": "Guárdalo, y cambia tu bio hoy mismo. Que 2027 te encuentre listo."
+ }
+]

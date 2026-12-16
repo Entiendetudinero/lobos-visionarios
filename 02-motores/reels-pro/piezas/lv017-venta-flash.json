@@ -1,0 +1,67 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "Una venta flash en 20 minutos",
+  "voz": "¡Hola familia! | Todavía estás a tiempo de vender en Navidad. Así armas una venta flash en veinte minutos, con la IA."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "LA VENTA FLASH",
+  "icons": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "items": [
+   "Una oferta clara|Qué es, para quién y qué incluye",
+   "Fecha límite real|Hasta el 24 a medianoche",
+   "Un regalo extra|Algo pequeño que sume",
+   "Un post y 3 historias|Hoy, mañana y la última hora"
+  ],
+  "text": "Cuatro piezas",
+  "voz": "Necesitas cuatro piezas. Una oferta clara. Una fecha límite real. Un regalo extra. Y un post con tres historias: hoy, mañana, y la última hora."
+ },
+ {
+  "tipo": "phone",
+  "dur": 5.5,
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "El prompt 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Escribe una venta flash de Navidad para [mi producto], para [mi cliente], válida hasta el 24 a las 23:59. Dame 1 post y 3 historias."
+   },
+   {
+    "de": "bot",
+    "t": 3,
+    "txt": "⏰ Post: «Solo hasta Nochebuena…»"
+   }
+  ],
+  "text": "La IA escribe todo",
+  "voz": "Copia este prompt: escribe una venta flash de Navidad para mi producto, para mi cliente, válida hasta el veinticuatro. Dame un post, y tres historias."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "OJO, LOBO",
+  "big": "Cumple la fecha",
+  "size": 140,
+  "sub": "Si dices que termina, *que termine*",
+  "text": "La confianza vale más",
+  "voz": "Y una regla: si dices que termina, que termine. Tu palabra vale más que una venta."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "pill": "Guárdalo 🔖",
+  "kicker": "🎄 Hoy mismo",
+  "text": "Hazla hoy",
+  "voz": "Guárdalo, y hazla hoy. Después me cuentas cómo te fue."
+ }
+]

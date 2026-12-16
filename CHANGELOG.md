@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.11.0] · 2026-12-16 · Lote del mes: 17 dic – 4 ene
+### Añadido
+- `02-motores/carrusel-pro`: motor de carruseles e imágenes PRO (JSON de láminas → JPEG 1080x1350, lobo real, Montserrat). Láminas `portada`, `final`, listas, cajas de ejemplo y notas.
+- Borradores de la franja 13:40 y 19:40 hasta el 4 ene: reels LV-033, 034, 035, 013, 037, 039, 017, 043, 045, 022, 046, 047, 049, 050, 052; carruseles LV-012, 016, 020, 023, 027; imágenes LV-018 y LV-025.
+### Cambiado
+- Llamadas a la acción sin flujo de ManyChat (ERRORES, FLASH, AUTO, PRODUCTO, HOTMART) pasan a Guárdalo, Sígueme o Comenta IA. Las piezas nuevas no dependen del infoproducto actual.
+- Títulos: LV-035 "Esta semana la IA empezó a hacer tareas por ti", LV-013 "3 errores en tu primera venta", LV-052 "Vender sin producto propio: afiliados".
+
 ## [1.10.0] · 2026-12-15 · Historias de la manada v2
 ### Añadido
 - Escenas `obra`, `bar` y `reparto` en `reels-pro/historia.js`, con cámara lenta hacia dentro, polvo, vapor, grúa y furgoneta.

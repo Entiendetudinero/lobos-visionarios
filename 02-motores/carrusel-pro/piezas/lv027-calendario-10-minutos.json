@@ -1,0 +1,53 @@
+[
+ {
+  "portada": 1,
+  "tag": "PLANTILLA",
+  "h1": "Tu calendario de contenido en *10 minutos*",
+  "p": [
+   "Con IA, para todo el mes. Sin quedarte en blanco."
+  ]
+ },
+ {
+  "emoji": "🧱",
+  "tag": "PASO 1 · 2 MIN",
+  "h2": "Elige tus *3 pilares*",
+  "p": [
+   "Los 3 temas de los que siempre hablarás."
+  ],
+  "box": "Ej.: consejos · historias · lo que vendes"
+ },
+ {
+  "emoji": "🤖",
+  "tag": "PASO 2 · 3 MIN",
+  "h2": "Pide *30 ideas* a la IA",
+  "box": "«Dame 30 ideas de publicaciones para [mi negocio], 10 por pilar, con un gancho para cada una.»"
+ },
+ {
+  "emoji": "🗓️",
+  "tag": "PASO 3 · 3 MIN",
+  "h2": "Repártelas en la *semana*",
+  "items": [
+   "Lunes y jueves|Consejo",
+   "Martes y sábado|Historia",
+   "Miércoles y viernes|Venta suave",
+   "Domingo|Descanso o resumen"
+  ]
+ },
+ {
+  "emoji": "⏰",
+  "tag": "PASO 4 · 2 MIN",
+  "h2": "Fija *día y hora*",
+  "p": [
+   "Siempre a la misma hora: tu público se acostumbra."
+  ],
+  "box": "Programa la semana el domingo con Meta Business Suite (gratis)."
+ },
+ {
+  "final": 1,
+  "h2": "10 minutos hoy, *un mes* tranquilo",
+  "pill": "Guárdalo 📌",
+  "p": [
+   "y sígueme para más plantillas 🐺"
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Feliz 2027, familia!",
+  "text": "El primer paso: 5 minutos",
+  "voz": "¡Feliz dos mil veintisiete, familia! | Hoy no te pido grandes cambios. | Solo cinco minutos."
+ },
+ {
+  "tipo": "calle",
+  "pj": "dani",
+  "dur": 4.5,
+  "vel": 130,
+  "movil": 1,
+  "text": "Mientras vas de camino",
+  "voz": "Cinco minutos. En el bus, en el descanso, o de camino a casa."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6.5,
+  "h": "TUS 5 MINUTOS",
+  "icons": [
+   "⏱️",
+   "🤖",
+   "📝"
+  ],
+  "items": [
+   "Min 1: abre una IA gratis|ChatGPT o Gemini",
+   "Min 2–4: pregúntale esto|«¿Qué podría vender con lo que sé?»",
+   "Min 5: apunta una idea|Solo una"
+  ],
+  "text": "Abre, pregunta, apunta",
+  "voz": "Minuto uno: abre una IA gratis. Del dos al cuatro: pregúntale qué podrías vender con lo que sabes. Y en el minuto cinco, apunta una idea. | Solo una."
+ },
+ {
+  "tipo": "dia",
+  "pj": "dani",
+  "dur": 4.5,
+  "dia": 1,
+  "valor": 0,
+  "barras": [
+   0
+  ],
+  "app": "MI 2027",
+  "tareas": [
+   "5 minutos con la IA",
+   "Una idea apuntada"
+  ],
+  "text": "Día 1: hecho",
+  "voz": "Y ya está. Día uno, hecho."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "EL SECRETO",
+  "big": "Mañana, otros 5",
+  "size": 120,
+  "sub": "Pequeño, pero *todos los días*",
+  "text": "La constancia gana",
+  "voz": "El secreto no es el primer día. Es repetirlo mañana. Pequeño, pero todos los días."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Día 1",
+  "text": "Empieza hoy",
+  "voz": "Guárdalo, y empieza hoy. Tu día uno es ahora."
+ }
+]
