@@ -257,9 +257,10 @@ def cmd_publicar(forzar_id=None):
                       publicado_en=datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"),
                       notas=(it.get("notas", "") + f" {link}").strip())
             log("  ✅ publicado:", link)
+            guardar(cal)
+            otras_redes(it)  # antes de archivar: Pages aún sirve los archivos en su ruta de aprobado
             archivar(it)
             guardar(cal)
-            otras_redes(it)
         except RuntimeError as e:
             if it.get("colaboradores") and "collaborator" in str(e).lower():
                 log("  colaboradores no aceptados por la API; reintento sin ellos")
