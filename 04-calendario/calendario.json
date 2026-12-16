@@ -459,9 +459,10 @@
           "enlace": "https://www.facebook.com/reel/1841648000289490/"
         },
         "tiktok": {
-          "estado": "manual",
-          "en": "2026-12-16T19:42+01:00",
-          "texto": "Súbelo desde el móvil: /movil/"
+          "estado": "en-bandeja",
+          "en": "2026-12-17T00:13+01:00",
+          "id": "v_inbox_file~v2.7720043294318725141",
+          "tiktok": "SEND_TO_USER_INBOX"
         }
       }
     },
