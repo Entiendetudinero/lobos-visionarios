@@ -1,0 +1,74 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "¿Qué quieres lograr en 2027?",
+  "voz": "¡Hola familia! | Faltan dos días para 2027. | Así que te pregunto: ¿qué quieres lograr?"
+ },
+ {
+  "tipo": "calle",
+  "pj": "laura",
+  "dur": 4.5,
+  "atardecer": 1,
+  "vel": 120,
+  "movil": 1,
+  "text": "Una meta que quepa en una frase",
+  "voz": "No te pido una lista de veinte propósitos. Te pido una meta, que quepa en una frase."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "HAZLA REAL",
+  "icons": [
+   "🎯",
+   "📅",
+   "👀"
+  ],
+  "items": [
+   "Con número|«Mi primera venta de 20 €»",
+   "Con fecha|«Antes del 31 de marzo»",
+   "A la vista|Escríbela donde la veas"
+  ],
+  "text": "Número, fecha y a la vista",
+  "voz": "Hazla real. Con un número. Con una fecha. Y escríbela donde la veas cada día."
+ },
+ {
+  "tipo": "stat",
+  "dur": 4.5,
+  "n": 1,
+  "from": 20,
+  "size": 320,
+  "sub": "Una meta, *un paso al día*",
+  "text": "Menos es más",
+  "voz": "Una sola meta, y un paso pequeño cada día. Eso es lo que funciona."
+ },
+ {
+  "tipo": "phone",
+  "dur": 5,
+  "titulo": "Comentarios",
+  "subt": "Reel · Lobos Visionarios",
+  "label": "Tu turno 👇",
+  "msgs": [
+   {
+    "de": "bot",
+    "t": 0.3,
+    "txt": "¿Qué quieres lograr en 2027? 👇"
+   }
+  ],
+  "text": "Escríbela en comentarios",
+  "voz": "Y ahora, escríbela en comentarios. Lo que se escribe, se cumple más.",
+  "ph": "Añade un comentario…",
+  "input": "Mi primera venta antes de marzo 🐺",
+  "i0": 0.8,
+  "idur": 2
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta tu meta",
+  "kicker": "🐺 La manada",
+  "text": "Te leo una por una",
+  "voz": "Comenta tu meta. Te leo, una por una."
+ }
+]

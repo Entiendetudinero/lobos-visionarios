@@ -1,0 +1,64 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "3 errores en tu primera venta",
+  "voz": "¡Hola familia! | Tres errores que casi todos cometemos en la primera venta."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "ERROR 1",
+  "big": "Vender a todos",
+  "size": 130,
+  "sub": "Si le hablas a todos, *no le hablas a nadie*",
+  "text": "Elige a una persona",
+  "voz": "Uno: querer venderle a todo el mundo. Elige una persona concreta, con un problema concreto."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "ERROR 2",
+  "big": "Esperar lo perfecto",
+  "size": 120,
+  "sub": "Lo perfecto no vende; *lo publicado, sí*",
+  "text": "Publica la versión 1",
+  "voz": "Dos: esperar a tenerlo perfecto. La primera versión vende más que la que nunca publicas."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "ERROR 3",
+  "big": "Hablar del producto",
+  "size": 115,
+  "sub": "Habla del *resultado*",
+  "text": "Vende el después",
+  "voz": "Tres: hablar del producto en vez del resultado. Nadie compra un curso: compra lo que va a conseguir con él."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "HAZ ESTO",
+  "icons": [
+   "🎯",
+   "🚀",
+   "✨"
+  ],
+  "items": [
+   "Una persona, un problema|Escríbelo en una frase",
+   "Publica la versión 1|Mejórala con lo que te pregunten",
+   "Vende el después|Cómo vive tu cliente al terminar"
+  ],
+  "text": "Tu plan para la primera venta",
+  "voz": "Haz esto: una persona y un problema. Publica la versión uno. Y vende el después."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 🔖",
+  "kicker": "🐺 Cuéntame",
+  "text": "¿Cuál te ha pasado?",
+  "voz": "Guárdalo para tu primera venta. Y si ya la hiciste, cuéntame en comentarios cuál de estos te pasó."
+ }
+]

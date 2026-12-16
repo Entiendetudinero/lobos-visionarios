@@ -1,0 +1,82 @@
+[
+ {
+  "tipo": "hook",
+  "dur": 3,
+  "kicker": "¡Hola familia!",
+  "text": "Tu logo gratis, con IA",
+  "voz": "¡Hola familia! | ¿Ves este lobo? Lo hicimos con inteligencia artificial. Gratis. Así haces el tuyo."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "3 PASOS",
+  "icons": [
+   "✍️",
+   "🍌",
+   "🎨"
+  ],
+  "items": [
+   "Describe tu marca|Qué haces, para quién y qué sientes",
+   "Genéralo en Gemini|Nano Banana, en la app gratis",
+   "Termínalo en Canva|Nombre, colores y formatos"
+  ],
+  "text": "Tres pasos, desde el móvil",
+  "voz": "Tres pasos. Describe tu marca. Genera el logo en Gemini, con Nano Banana. Y termínalo en Canva, con tu nombre y tus colores."
+ },
+ {
+  "tipo": "phone",
+  "dur": 6,
+  "titulo": "Gemini",
+  "subt": "Prompt",
+  "label": "Cópialo 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Crea un logo para [mi negocio], que transmita [confianza / energía]. Estilo [moderno, minimalista], colores [azul y blanco], fondo transparente."
+   },
+   {
+    "de": "bot",
+    "t": 3.4,
+    "txt": "Aquí tienes 4 propuestas ✨"
+   }
+  ],
+  "text": "El prompt",
+  "voz": "Escríbele así: crea un logo para mi negocio, que transmita confianza. Estilo moderno, colores azul y blanco, con fondo transparente."
+ },
+ {
+  "tipo": "demo",
+  "dur": 4.5,
+  "scan": 1.2,
+  "prompt": "Quita el fondo y déjalo listo para mi perfil",
+  "antes": "BOCETO",
+  "despues": "LOGO LISTO ✓",
+  "text": "Fondo transparente, listo",
+  "voz": "Pídele el fondo transparente, y lo tienes listo para tu perfil, tus etiquetas, o tus historias."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "OJO, LOBO",
+  "icons": [
+   "🔍",
+   "🔤",
+   "📐"
+  ],
+  "items": [
+   "Que se lea pequeño|Pruébalo del tamaño de tu foto de perfil",
+   "Nombre en Canva|La IA aún falla con las letras",
+   "Revisa que sea único|Búscalo antes de imprimirlo"
+  ],
+  "text": "Antes de usarlo",
+  "voz": "Antes de usarlo: que se lea en pequeño. Pon el nombre en Canva, porque la IA aún falla con las letras. Y revisa que sea único."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "pill": "Guárdalo 🔖",
+  "kicker": "🐺 Tu marca",
+  "text": "Hazlo hoy",
+  "voz": "Guárdalo, y enséñame tu logo en comentarios."
+ }
+]
