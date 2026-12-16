@@ -7,12 +7,12 @@
   "voz": "¡Hola familia! | Tu bio de Instagram tiene tres segundos para convencer. | ¿Los está aprovechando?"
  },
  {
-  "tipo": "demo",
+  "tipo": "titulo",
   "dur": 4.5,
-  "scan": 1.2,
-  "prompt": "Me gusta viajar ✈️ | Amante del café ☕",
-  "antes": "BIO DE DIARIO",
-  "despues": "BIO QUE VENDE ✓",
+  "tag": "ASÍ NO",
+  "big": "«Me gusta viajar ✈️»",
+  "size": 100,
+  "sub": "Bonito, pero nadie sabe *qué haces* ni por qué seguirte",
   "text": "Una bio que no dice nada",
   "voz": "Me gusta viajar, amante del café. Bonito... pero nadie sabe qué haces ni por qué seguirte."
  },
