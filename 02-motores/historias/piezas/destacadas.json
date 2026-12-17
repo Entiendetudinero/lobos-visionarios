@@ -1,0 +1,106 @@
+[
+ {
+  "id": "d-empieza-1",
+  "destacada": "Empieza aquí",
+  "tag": "EMPIEZA AQUÍ",
+  "h1": "¡Hola, *familia*!",
+  "p": [
+   "Soy Anderson: colombiano en Valencia desde 2022.",
+   "Aquí aprendes a vender por internet con el *celular* y la *IA*."
+  ],
+  "esquina": "🐺",
+  "pie": "Empieza aquí"
+ },
+ {
+  "id": "d-empieza-2",
+  "destacada": "Empieza aquí",
+  "tag": "QUÉ VAS A ENCONTRAR",
+  "h2": "Cada día, *2 publicaciones*",
+  "items": [
+   "13:40|Un tip o una historia",
+   "19:40|Una herramienta o un plan",
+   "Historias|Prompts que puedes copiar"
+  ],
+  "esquina": "🐺",
+  "pie": "Empieza aquí"
+ },
+ {
+  "id": "d-empieza-3",
+  "destacada": "Empieza aquí",
+  "tag": "TU PRIMER PASO",
+  "h2": "Comenta *IA* en cualquier reel",
+  "p": [
+   "y te mando mi guía gratis para vender con tu celular 📩"
+  ],
+  "esquina": "🐺",
+  "pie": "Empieza aquí"
+ },
+ {
+  "id": "d-curso-1",
+  "destacada": "Curso",
+  "tag": "EL CURSO",
+  "h1": "Domina la IA PRO · *Edición Lobo*",
+  "p": [
+   "7 misiones de 15 minutos, desde el celular.",
+   "*14,99 €*"
+  ],
+  "pill": "Escríbeme *CURSO* por DM",
+  "esquina": "🐺",
+  "pie": "Curso"
+ },
+ {
+  "id": "d-curso-2",
+  "destacada": "Curso",
+  "tag": "QUÉ HAY DENTRO",
+  "h2": "Tus *7 misiones*",
+  "items": [
+   "Tu oferta en una frase",
+   "Un perfil que vende",
+   "Tu fábrica de contenido",
+   "Reels sin salir a cámara",
+   "Publica en automático",
+   "Mensajes que venden",
+   "Tu primera venta"
+  ],
+  "esquina": "🐺",
+  "pie": "Curso"
+ },
+ {
+  "id": "d-curso-3",
+  "destacada": "Curso",
+  "tag": "PREGUNTAS",
+  "h2": "Lo que más me *preguntan*",
+  "items": [
+   "¿Necesito ordenador?|No, todo desde el celular",
+   "¿Tengo que salir a cámara?|No",
+   "¿Cuánto tiempo al día?|15 minutos"
+  ],
+  "esquina": "🐺",
+  "pie": "Curso"
+ },
+ {
+  "id": "d-curso-4",
+  "destacada": "Curso",
+  "tag": "CÓMO ENTRAR",
+  "h2": "Escríbeme *CURSO* por DM",
+  "p": [
+   "o entra en *lobosvisionarios.es/ig* (enlace en la bio)."
+  ],
+  "esquina": "🐺",
+  "pie": "Curso"
+ },
+ {
+  "id": "d-herr-1",
+  "destacada": "Herramientas IA",
+  "tag": "HERRAMIENTAS IA",
+  "h2": "Las que *uso yo*, gratis",
+  "items": [
+   "ChatGPT|Textos e ideas",
+   "Gemini + Nano Banana|Imágenes y fotos de producto",
+   "Canva|Diseños desde el móvil",
+   "Meta Business Suite|Programar publicaciones"
+  ],
+  "esquina": "🐺",
+  "pie": "Herramientas IA"
+ }
+]
