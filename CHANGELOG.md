@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.12.0] · 2026-12-17 · Historias diarias
+### Añadido
+- `02-motores/historias`: motor de historias 1080x1920 (`generar.py` crea el calendario y `render.js` las imágenes).
+- Calendario de historias del 18 dic al 5 ene (LV-H001…LV-H051, borrador): 13:40 aviso del post nuevo; 19:40 prompt o tip del día y una historia de manada o de venta de Domina la IA PRO: Edición Lobo (14,99 €, desde el lun 21).
+- Historias para destacadas (Empieza aquí, Curso, Herramientas IA) y portada nueva «Curso».
+
 ## [1.11.0] · 2026-12-16 · Lote del mes: 17 dic – 4 ene
 ### Añadido
 - `02-motores/carrusel-pro`: motor de carruseles e imágenes PRO (JSON de láminas → JPEG 1080x1350, lobo real, Montserrat). Láminas `portada`, `final`, listas, cajas de ejemplo y notas.
