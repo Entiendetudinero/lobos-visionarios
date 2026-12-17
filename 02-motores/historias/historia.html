@@ -25,13 +25,25 @@ p{font-size:46px;line-height:1.38;color:#d3deea;margin:0 0 26px;font-weight:600}
 .note{font-size:26px;color:#7f99b5;font-weight:600;margin-top:18px}
 .pill{display:inline-block;background:#2EA8FF;color:#04070d;font-weight:900;font-size:52px;padding:24px 50px;border-radius:999px;box-shadow:0 0 40px #2EA8FF88;align-self:flex-start;margin-top:20px}
 .box{padding:40px 44px;font-size:38px;line-height:1.4;font-weight:600;color:#dcecff}
-.compacto .it{padding:18px 28px;margin-bottom:14px;font-size:34px}.compacto .it i{flex-basis:64px;height:64px;font-size:32px}</style></head><body>
+.compacto .it{padding:18px 28px;margin-bottom:14px;font-size:34px}.compacto .it i{flex-basis:64px;height:64px;font-size:32px}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+@keyframes glow{0%,100%{box-shadow:0 0 40px #2EA8FF88}50%{box-shadow:0 0 90px #2EA8FFee}}
+@keyframes drift{from{background-position:0 0}to{background-position:0 120px}}
+.anim #c>*{opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+.anim .pill{animation:pop .6s forwards,glow 1.6s 1s infinite!important}
+.anim #ghost{animation:zoom 8s linear forwards}
+.anim #grid{animation:drift 8s linear forwards}
+.anim .it{opacity:0;animation:up .55s forwards}
+</style></head><body>
 <div id="bg" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
 <div id="bug" class="abs"><div class="b"></div><div class="t">LOBOS VISIONARIOS <b>IA</b><small>LA MANADA DIGITAL</small></div></div>
 <div id="num" class="abs"></div><div id="c" class="abs"></div>
 <div id="foot" class="abs"><span>@lobosvisionariosia</span><div class="dots" id="dots"></div><span id="sw">Desliza →</span></div>
 <script>
 const hl=s=>(s||'').replace(/\*(.+?)\*/g,'<span class="a">$1</span>');
+window.seek=t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
 window.slide=(S,i)=>{const s=S[i],n=S.length;document.getElementById('num').textContent=s.esquina||'';
  document.getElementById('dots').innerHTML='';document.getElementById('sw').textContent=s.pie||'';
  const g=document.getElementById('ghost');g.style.opacity=s.portada||s.final?.55:.22;g.style.width=s.portada||s.final?'1000px':'900px';g.style.filter=s.portada||s.final?'drop-shadow(0 0 40px rgba(46,168,255,.5))':'none';
@@ -42,5 +54,5 @@ window.slide=(S,i)=>{const s=S[i],n=S.length;document.getElementById('num').text
  if(s.box)h+=`<div class="glass box">${hl(s.box)}</div>`;
  if(s.pill)h+=`<div class="pill">${(s.pill||'').replace(/\*/g,'')}</div>`;
  if(s.nota)h+=`<div class="note">${s.nota}</div>`;
- const c=document.getElementById('c');c.innerHTML=h;c.classList.toggle('compacto',(s.items||[]).length>4);};
+ const c=document.getElementById('c');c.innerHTML=h;c.classList.toggle('compacto',(s.items||[]).length>4);let d=.25;[...c.children].forEach(e=>{e.style.animationDelay=d+'s';d+=.35;if(e.classList.contains('it')){}});[...c.querySelectorAll('.it')].forEach((e,k)=>e.style.animationDelay=(.9+k*.25)+'s');};
 </script></body></html>
