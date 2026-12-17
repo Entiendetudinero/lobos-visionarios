@@ -165,3 +165,95 @@ button, input { font: inherit; color: inherit; }
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-5px); }
 }
+
+/* Pantalla 4 · Misión */
+.mision-cabecera { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.mision-cabecera small { color: var(--azul); font-weight: 700; font-size: 13px; }
+.mision-cabecera h1 { font-size: 21px; font-weight: 900; line-height: 1.2; }
+.volver {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--borde);
+  background: var(--fondo-2); font-size: 28px; line-height: 1; padding-bottom: 4px; cursor: pointer;
+}
+
+.mision-video {
+  position: relative; aspect-ratio: 9 / 16; max-height: 72dvh; margin: 0 auto;
+  border-radius: var(--radio); overflow: hidden; background: #000; border: 1px solid var(--borde);
+}
+.mision-video video { width: 100%; height: 100%; object-fit: cover; background: #000; }
+.mision-video-pronto {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px;
+  padding: 24px; text-align: center; color: var(--texto-2); font-size: 15px;
+  background: radial-gradient(circle at 50% 40%, #0f2a40, #05080b 70%);
+}
+.mision-video-pronto img { opacity: .9; }
+.mision-video.sin-video { aspect-ratio: auto; height: 230px; }
+.mision-video.sin-video .mision-video-pronto img { width: 72px; }
+
+.mision-guion { margin-top: 12px; padding: 4px 16px; border-radius: 14px; background: var(--fondo-2); border: 1px solid var(--borde); }
+.mision-guion summary { padding: 12px 0; font-weight: 700; cursor: pointer; }
+.mision-guion p { color: var(--texto-2); font-size: 15px; margin-bottom: 10px; }
+
+.tarjetas-nav {
+  position: sticky; top: 0; z-index: 4; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  margin: 18px calc(-1 * var(--gutter)) 0; padding: calc(var(--arriba) + 8px) var(--gutter) 8px;
+  background: var(--fondo);
+}
+.tarjetas-nav::-webkit-scrollbar { display: none; }
+.tarjetas-nav button {
+  flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--borde); background: var(--fondo-2); color: var(--texto-2); font-size: 14px; font-weight: 700;
+}
+.tarjetas-nav button.activa { background: var(--azul); border-color: var(--azul); color: #00121f; }
+
+.tarjetas {
+  display: flex; align-items: flex-start; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+  scrollbar-width: none; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 8px;
+  scroll-padding: 0 var(--gutter);
+}
+.tarjetas::-webkit-scrollbar { display: none; }
+.tarjeta {
+  flex: 0 0 100%; scroll-snap-align: start; padding: 20px 18px; border-radius: var(--radio);
+  background: var(--fondo-2); border: 1px solid var(--borde);
+}
+.tarjeta h2 { font-size: 19px; font-weight: 900; margin-bottom: 10px; }
+.tarjeta > p { color: var(--texto-2); }
+.tarjeta > img { margin-top: 14px; border-radius: 12px; }
+
+.pasos { list-style: none; padding: 0; display: grid; gap: 8px; }
+.pasos label {
+  display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 14px; cursor: pointer;
+  background: var(--fondo); border: 1px solid var(--borde); color: var(--texto-2); font-size: 15px;
+}
+.pasos input {
+  flex: none; appearance: none; width: 26px; height: 26px; margin: 0; border-radius: 8px;
+  border: 2px solid var(--texto-3); display: grid; place-items: center; cursor: pointer;
+}
+.pasos input:checked { background: var(--azul); border-color: var(--azul); }
+.pasos input:checked::after { content: '✓'; color: #00121f; font-weight: 900; font-size: 16px; }
+.pasos input:checked + span { color: var(--texto-3); text-decoration: line-through; }
+
+.reto-texto { font-size: 17px; font-weight: 600; color: var(--texto) !important; margin-bottom: 18px; }
+.reto-nota { display: block; margin-top: 10px; text-align: center; color: var(--texto-3); font-size: 13px; }
+.reto-hecho { color: var(--azul); font-weight: 800; margin-bottom: 12px; }
+
+/* Pantalla 5 · Prompt */
+.prompt + .prompt { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--borde); }
+.prompt h3 { font-size: 16px; font-weight: 800; margin-bottom: 10px; }
+.prompt-sub { display: block; color: var(--azul); font-size: 12px; font-weight: 700; margin-bottom: 2px; }
+.prompt-huecos { display: grid; gap: 10px; margin-bottom: 12px; }
+.prompt-huecos p { font-size: 14px; color: var(--texto-2); }
+.prompt-huecos label { display: grid; gap: 4px; font-size: 13px; font-weight: 700; color: var(--texto-3); }
+.prompt-huecos input {
+  min-height: 48px; padding: 0 14px; border-radius: 12px; font-size: 16px;
+  border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); font-weight: 600;
+}
+.prompt-huecos input::placeholder, .entrada-form input::placeholder { color: #4d5b69; font-weight: 500; }
+.prompt-huecos input:focus { outline: 2px solid var(--azul); border-color: transparent; }
+.prompt-texto {
+  white-space: pre-wrap; word-break: break-word; margin: 0 0 12px; padding: 16px; border-radius: 14px;
+  background: #05080b; border: 1px solid #16202b; color: #dbe6f0;
+  font: 500 14px/1.6 'Montserrat', system-ui, sans-serif; user-select: text; -webkit-user-select: text;
+}
+.prompt-texto mark { background: rgba(255, 196, 0, .16); color: #ffd666; border-radius: 4px; padding: 0 2px; }
+.prompt-texto mark.lleno { background: rgba(46, 168, 255, .18); color: #8fd0ff; }
+.prompt-copiar.copiado { background: #3ddc97; }

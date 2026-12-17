@@ -54,3 +54,17 @@ export function racha(ahora = new Date()) {
   }
   return n;
 }
+
+// Casillas de «Hazlo ahora» marcadas en cada misión: { dia: [índices] }
+export function pasosHechos(dia) {
+  return estado().pasos?.[dia] || [];
+}
+
+export function marcarPaso(dia, indice, marcado) {
+  const e = estado();
+  e.pasos ??= {};
+  const lista = new Set(e.pasos[dia] || []);
+  marcado ? lista.add(indice) : lista.delete(indice);
+  e.pasos[dia] = [...lista];
+  guardar('progreso', e);
+}

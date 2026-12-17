@@ -2,12 +2,13 @@
 import { cargarContenido, sesion } from './api.js';
 import * as entrada from './entrada.js';
 import * as ruta from './ruta.js';
+import * as mision from './mision.js';
 
 const vista = document.getElementById('vista');
 const ctx = { contenido: null, ir };
 
 // Las pantallas se añaden aquí a medida que se construyen.
-const pantallas = { entrada, ruta };
+const pantallas = { entrada, ruta, mision };
 
 export function ir(ruta) {
   if (location.hash === `#${ruta}`) mostrar();
