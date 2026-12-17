@@ -176,5 +176,9 @@
       ],
       "reto": "Publica hoy una historia con la idea número 1 de tu lista, aunque sea solo texto sobre fondo de color. La primera pieza es la que más cuesta."
     }
+  ],
+  "bonos": [
+    { "titulo": "IA Quickstart Checklist", "texto": "El checklist de la web para arrancar con la IA paso a paso.", "url": "/checklist.html" },
+    { "titulo": "Calendario de 30 días", "texto": "Qué publicar cada día durante un mes, listo para descargar.", "url": "" }
   ]
 }

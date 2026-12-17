@@ -29,7 +29,7 @@ export function render(vista, { contenido, ir }) {
         <img src="img/lobo-512.webp" alt="" width="40" height="41">
         <div class="ruta-titulo">
           <strong>Tu ruta de lobo</strong>
-          <span>${diag ? esc(diag.nivel) : 'Edición Lobo'} · ${hechas} de ${TOTAL_DIAS} misiones</span>
+          <span>${diag ? esc(diag.nivel) : 'Edición Lobo'} · ${hechas} de ${TOTAL_DIAS}</span>
         </div>
         <div class="ruta-racha" title="Días seguidos completando retos">🔥 <b>${dias}</b><small>${dias === 1 ? 'día' : 'días'}</small></div>
       </div>
