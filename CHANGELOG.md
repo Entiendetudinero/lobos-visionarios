@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.12.1] · 2026-12-17 · Historias animadas
+### Cambiado
+- Las 51 historias pasan a MP4 animado de 7 s con música (`historias/render-video.js`, `hacer-video.sh`); el robot publica las animadas (elegido por Anderson).
+
 ## [1.12.0] · 2026-12-17 · Historias diarias
 ### Añadido
 - `02-motores/historias`: motor de historias 1080x1920 (`generar.py` crea el calendario y `render.js` las imágenes).
