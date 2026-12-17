@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.13.0] · 2026-12-18 · Reels con formato de valor
+### Añadido
+- Motor reels-pro: escenas `antesdespues` y `mito` (sello FALSO), y texto tecleado (`tw`) en los mensajes del móvil.
+- Guiones v2 (`piezas/*-v2.json`) de los reels del 18 dic al 4 ene: abren con un caso, un mito o un antes y después; el lobo solo al final.
+### Cambiado
+- LV-035, LV-013 y LV-037 usan la versión v2 (aprobada por Anderson el 18 dic 00:32).
+
 ## [1.12.1] · 2026-12-17 · Historias animadas
 ### Cambiado
 - Las 51 historias pasan a MP4 animado de 7 s con música (`historias/render-video.js`, `hacer-video.sh`); el robot publica las animadas (elegido por Anderson).

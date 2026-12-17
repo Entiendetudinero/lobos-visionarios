@@ -113,7 +113,7 @@ const T={
  phone(c,lt,t){const e=ease(lt/.6),ry=lerp(-28,-8,eio(lt/c.dur)),rx=lerp(10,4,eio(lt/c.dur));
   let ms='';for(const m of c.msgs){const st=m.t;if(m.de==='bot'&&lt>st-.9&&lt<st){ms+=`<div class="typing">${[0,1,2].map(i=>`<i style="opacity:${.35+.65*Math.abs(Math.sin(t*6+i))}"></i>`).join('')}</div>`;continue}
    if(lt<st)continue;const p=back((lt-st)/.35);
-   ms+=`<div class="m ${m.de}" style="transform:scale(${.6+.4*p});transform-origin:${m.de==='yo'?'100%':'0'} 100%;opacity:${cl((lt-st)/.15)}">${m.txt||''}${m.att?`<div class="att"><div class="ic">${m.att[2]||'📘'}</div><div><b>${m.att[0]}</b><small>${m.att[1]}</small></div></div>`:''}${m.btn?`<div class="btn">${m.btn}</div>`:''}</div>`}
+   const tx=m.tw?(m.txt||'').slice(0,Math.floor(cl((lt-st)/(m.tw))*(m.txt||'').length)):(m.txt||'');ms+=`<div class="m ${m.de}" style="white-space:pre-line;transform:scale(${.6+.4*p});transform-origin:${m.de==='yo'?'100%':'0'} 100%;opacity:${cl((lt-st)/.15)}">${tx}${m.att?`<div class="att"><div class="ic">${m.att[2]||'📘'}</div><div><b>${m.att[0]}</b><small>${m.att[1]}</small></div></div>`:''}${m.btn?`<div class="btn">${m.btn}</div>`:''}</div>`}
   const ty=c.input?c.input.slice(0,Math.floor(cl((lt-(c.i0||.4))/(c.idur||1.2))*c.input.length)):'';
   return `<div class="abs" style="left:230px;top:250px;perspective:1600px"><div class="phone" style="position:relative;transform:translateY(${(1-e)*500}px) rotateY(${ry}deg) rotateX(${rx}deg)">
    <div class="scr"><div class="top"><div class="av"></div><div class="n">${c.titulo||'lobosvisionariosia'}<small>${c.subt||'Mensajes'}</small></div></div><div class="msgs">${ms}</div>
@@ -145,6 +145,19 @@ const T={
  stat(c,lt){const n=Math.round(lerp(c.from||0,c.n,eio((lt-.2)/1.1)));return `<div class="abs" style="left:0;right:0;top:480px;text-align:center">
    <div class="big" style="font-size:${c.size||300}px;letter-spacing:-8px">${c.pre||''}${n}${c.suf||''}</div>
    <div style="font-size:52px;font-weight:800;color:#cfe6ff;margin-top:20px;opacity:${ease((lt-.8)/.4)}">${hl(c.sub)}</div></div>`},
+ antesdespues(c,lt,t){const a=ease((lt-.1)/.4),b=back((lt-(c.t2||1.6))/.6),bo=ease((lt-(c.t2||1.6))/.3);
+  const card=(lab,txt,on,op,tr)=>`<div class="glass" style="position:relative;padding:40px 44px;margin-bottom:40px;opacity:${op};transform:${tr};${on?'border-color:#2EA8FF;box-shadow:0 0 60px rgba(46,168,255,.45)':(c.suave?'filter:brightness(.9)':'filter:saturate(.2) brightness(.8)')}">
+    <div class="tag" style="margin-bottom:22px;${on?'':'background:#5b6878;color:#e8eef5'}">${lab}</div><div style="font-size:${c.fs||40}px;line-height:1.38;font-weight:600;color:${on?'#fff':'#aab6c4'};white-space:pre-line">${hl(txt)}</div>
+    ${on||c.suave?'':`<div class="abs" style="left:30px;right:30px;top:50%;height:5px;background:#ff5a6a;transform:scaleX(${ease((lt-(c.t2||1.6)+.2)/.4)});transform-origin:0 50%;opacity:.85"></div>`}</div>`;
+  return `<div class="abs" style="left:70px;right:70px;top:${c.top||340}px">${c.h?`<div style="font-size:34px;font-weight:800;letter-spacing:6px;color:#2EA8FF;margin:0 0 30px 10px;opacity:${a}">${c.h}</div>`:''}
+   ${card(c.la||'ANTES',c.antes,false,a,`translateY(${(1-a)*80}px)`)}${card(c.lb||'DESPUÉS',c.despues,true,bo,`scale(${lerp(.8,1,b)})`)}</div>`},
+ mito(c,lt,t){const a=ease(lt/.35),st=c.t2||1.4,k=back((lt-st)/.5),v=ease((lt-st-.5)/.4);
+  return `<div class="abs" style="left:80px;right:80px;top:380px">
+   <div class="tag" style="opacity:${a};background:#ff5a6a;color:#fff">MITO</div>
+   <div style="font-size:${c.size||92}px;font-weight:900;line-height:1.02;letter-spacing:-2px;margin-top:30px;opacity:${a};position:relative">«${c.mito}»
+    <div class="abs" style="right:-10px;top:-175px;padding:6px 26px;border:8px solid #ff5a6a;color:#ff5a6a;font-size:90px;font-weight:900;letter-spacing:6px;border-radius:18px;transform:rotate(-12deg) scale(${lerp(2.2,1,k)});opacity:${ease((lt-st)/.15)};background:rgba(4,7,13,.55)">FALSO</div></div>
+   <div class="tag" style="margin-top:70px;opacity:${v}">LA VERDAD</div>
+   <div style="font-size:54px;font-weight:700;line-height:1.3;color:#dcecff;margin-top:24px;opacity:${v};transform:translateY(${(1-v)*40}px)">${hl(c.verdad)}</div></div>`},
  outro(c,lt,t){const k=back(lt/.9),e=ease(lt/.6);const sw=((lt*.6)%1.4)*1500-300;
   return `${[0,1,2].map(i=>{const r=((lt*.7+i/3)%1);return `<div class="abs" style="left:540px;top:620px;width:${300+r*900}px;height:${300+r*900}px;margin:-${(300+r*900)/2}px 0 0 -${(300+r*900)/2}px;border-radius:50%;border:3px solid rgba(46,168,255,${.5*(1-r)})"></div>`}).join('')}
    <img src="lobo-real.png" class="abs" style="left:50%;top:620px;width:760px;margin:-393px 0 0 -380px;transform:scale(${lerp(1.35,1,k)});opacity:${e};filter:drop-shadow(0 0 60px rgba(46,168,255,.45))">

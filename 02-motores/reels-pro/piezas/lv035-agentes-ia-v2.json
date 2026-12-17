@@ -1,0 +1,81 @@
+[
+ {
+  "tipo": "phone",
+  "dur": 5,
+  "titulo": "Gemini",
+  "subt": "Agente",
+  "label": "Esto ya existe 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.4,
+    "txt": "Revisa mi correo y apúntame en la agenda las citas de esta semana"
+   },
+   {
+    "de": "bot",
+    "t": 2.6,
+    "tw": 1.2,
+    "txt": "✅ Listo. Añadí 3 citas a tu calendario y te recordaré cada una."
+   }
+  ],
+  "text": "La IA ya no solo responde",
+  "voz": "Le pides que revise tu correo y te apunte las citas. | Y lo hace sola. | Esto ya existe."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 3.5,
+  "tag": "LA NOTICIA",
+  "big": "Agentes de IA",
+  "size": 140,
+  "sub": "No solo responden: *hacen*",
+  "text": "Se llaman agentes",
+  "voz": "Se llaman agentes de I A. No solo te responden: hacen cosas por ti."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "LO QUE LLEGÓ",
+  "icons": [
+   "🗓️",
+   "🖱️",
+   "💻"
+  ],
+  "items": [
+   "Gemini: agente gratis|Agenda, correo y recados",
+   "OpenAI Skydive|Usa tu Mac mientras le hablas",
+   "Gemini en Mac, gratis|Tareas repetitivas por ti"
+  ],
+  "text": "Google y OpenAI, a la vez",
+  "voz": "Google lanzó un agente gratis dentro de Gemini, que organiza tu agenda y tu correo. OpenAI presentó Skydive, que usa tu Mac por ti. Y Gemini en Mac ya hace tareas repetitivas, sin pagar."
+ },
+ {
+  "tipo": "mito",
+  "dur": 4.5,
+  "mito": "Ya lo puedo usar en España",
+  "verdad": "Primero *EE. UU.* y pocos países. Google habla de más países a *principios de 2027*",
+  "t2": 1.6,
+  "text": "Todavía no llega aquí",
+  "voz": "Ahora, ojo. ¿Ya lo puedes usar en España o en Colombia? | Todavía no. Primero Estados Unidos y unos pocos países. Lo demás, más adelante."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 6,
+  "h": "PREPÁRATE HOY",
+  "la": "HOY",
+  "lb": "LISTO PARA EL AGENTE",
+  "suave": 1,
+  "t2": 2,
+  "antes": "Contesto correos, agendo citas y paso datos a mano… cada día",
+  "despues": "Mi tarea, paso a paso:\n1. Abrir el correo\n2. Buscar citas nuevas\n3. *Pasarlas a la agenda*",
+  "text": "Escribe tus tareas paso a paso",
+  "voz": "¿Qué haces mientras tanto? Apunta tus tareas repetitivas, paso a paso. El día que llegue el agente, solo se las pasas. Y vas por delante."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Tu kit",
+  "text": "Las IAs gratis que ya puedes usar",
+  "voz": "Comenta I A, y te mando mi guía con las IAs gratis que ya puedes usar."
+ }
+]
