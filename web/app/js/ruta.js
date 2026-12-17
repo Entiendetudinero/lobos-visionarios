@@ -1,6 +1,7 @@
 // Pantalla 3 · Ruta: camino vertical con las misiones 0 a 7. Hechas en azul, la de hoy late,
 // las bloqueadas en gris con candado. Arriba, racha de días y barra de progreso.
 import { TOTAL_DIAS, apertura, completadas, racha, situacion } from './progreso.js';
+import { leer } from './almacen.js';
 import { esc } from './util.js';
 
 const NODO = 68;       // diámetro de cada parada
@@ -20,6 +21,7 @@ export function render(vista, { contenido, ir }) {
   const misiones = new Map(contenido.misiones.map((m) => [m.dia, m]));
   const hechas = completadas();
   const dias = racha();
+  const diag = leer('diagnostico');
 
   vista.innerHTML = `
     <header class="ruta-cabecera">
@@ -27,7 +29,7 @@ export function render(vista, { contenido, ir }) {
         <img src="img/lobo-512.webp" alt="" width="40" height="41">
         <div class="ruta-titulo">
           <strong>Tu ruta de lobo</strong>
-          <span>Edición Lobo · ${hechas} de ${TOTAL_DIAS} misiones</span>
+          <span>${diag ? esc(diag.nivel) : 'Edición Lobo'} · ${hechas} de ${TOTAL_DIAS} misiones</span>
         </div>
         <div class="ruta-racha" title="Días seguidos completando retos">🔥 <b>${dias}</b><small>${dias === 1 ? 'día' : 'días'}</small></div>
       </div>
@@ -87,6 +89,7 @@ export function render(vista, { contenido, ir }) {
         <small>${estado === 'hoy' ? 'Hoy · ' : ''}Misión ${dia}</small>
         <b>${mision ? esc(mision.titulo) : 'Muy pronto'}</b>
         ${mision && estado !== 'hecha' ? `<small>${mision.minutos} min</small>` : ''}
+        ${diag?.mision_clave === dia ? '<small class="parada-clave">⭐ Tu misión clave</small>' : ''}
       </span>`;
     parada.setAttribute('aria-label', `Misión ${dia}: ${mision ? mision.titulo : 'muy pronto'} (${estado})`);
 

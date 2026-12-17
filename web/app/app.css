@@ -299,3 +299,26 @@ button, input { font: inherit; color: inherit; }
   from { transform: translateY(12px); opacity: 0; }
   to { transform: none; opacity: 1; }
 }
+
+/* Pantalla 2 · Diagnóstico */
+.diag { position: relative; min-height: calc(100dvh - 40px); display: flex; flex-direction: column; justify-content: center; }
+.diag-portada, .diag-resultado { text-align: center; }
+.diag img { margin: 0 auto 14px; filter: drop-shadow(0 0 26px rgba(46, 168, 255, .35)); }
+.diag h1 { font-size: 30px; font-weight: 900; line-height: 1.15; margin-bottom: 12px; }
+.diag h2 { font-size: 25px; font-weight: 900; line-height: 1.2; margin: 6px 0 24px; }
+.diag p { color: var(--texto-2); margin-bottom: 22px; }
+.diag small { color: var(--azul); font-weight: 700; font-size: 13px; }
+.diag-puntos { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; }
+.diag-puntos span { width: 34px; height: 6px; border-radius: 999px; background: var(--borde); }
+.diag-puntos .hecho { background: var(--azul); }
+.diag-puntos .actual { background: #8fd0ff; }
+.diag-atras {
+  position: absolute; top: 24px; left: 0;
+  background: none; border: 0; color: var(--texto-3); font-weight: 700; padding: 8px 0; cursor: pointer;
+}
+.diag-opciones { display: grid; gap: 12px; }
+.diag-opciones .boton { min-height: 64px; font-size: 17px; justify-content: flex-start; text-align: left; }
+.diag-opciones .boton.elegida { background: var(--azul); color: #00121f; border-color: var(--azul); }
+.diag-clave { padding: 14px; border-radius: 14px; background: var(--fondo-2); border: 1px solid var(--borde); font-size: 15px; }
+.diag-clave b { color: var(--azul); }
+.parada-clave { color: #ffd666 !important; }
