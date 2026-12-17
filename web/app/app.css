@@ -85,3 +85,83 @@ button, input { font: inherit; color: inherit; }
 .entrada-form .boton { margin-top: 6px; }
 .entrada-ayuda { margin-top: 24px; font-size: 14px; color: var(--texto-3); }
 .entrada-ayuda a { color: var(--azul); }
+
+/* Pantalla 3 · Ruta */
+.ruta-cabecera {
+  position: sticky; top: 0; z-index: 5;
+  margin: calc(-16px - var(--arriba)) calc(-1 * var(--gutter)) 0;
+  padding: calc(var(--arriba) + 12px) var(--gutter) 14px;
+  background: linear-gradient(var(--fondo) 80%, transparent);
+}
+.ruta-fila { display: flex; align-items: center; gap: 10px; }
+.ruta-titulo { flex: 1; display: grid; line-height: 1.25; }
+.ruta-titulo strong { font-size: 18px; font-weight: 900; }
+.ruta-titulo span { font-size: 13px; color: var(--texto-3); }
+.ruta-racha {
+  display: flex; align-items: baseline; gap: 4px; padding: 8px 12px; border-radius: 999px;
+  background: var(--fondo-2); border: 1px solid var(--borde); font-size: 15px;
+}
+.ruta-racha b { font-size: 18px; font-weight: 900; }
+.ruta-racha small { color: var(--texto-3); font-size: 12px; }
+.ruta-barra { height: 10px; margin-top: 12px; border-radius: 999px; background: var(--fondo-2); overflow: hidden; }
+.ruta-barra span { display: block; height: 100%; min-width: 10px; border-radius: inherit; background: linear-gradient(90deg, var(--azul-oscuro), var(--azul)); transition: width .6s; }
+
+.ruta-camino { position: relative; }
+.ruta-linea { position: absolute; inset: 0; overflow: visible; }
+.ruta-linea path { fill: none; stroke-width: 8; stroke-linecap: round; }
+.ruta-linea-base { stroke: var(--borde); stroke-dasharray: 2 14; }
+.ruta-linea-hecha { stroke: var(--azul); filter: drop-shadow(0 0 6px rgba(46, 168, 255, .6)); }
+
+.parada {
+  position: absolute; width: 68px; height: 68px; padding: 0; transform: translate(-50%, -50%);
+  background: none; border: 0; cursor: pointer;
+}
+.parada-nodo {
+  position: relative; z-index: 1; display: grid; place-items: center; width: 100%; height: 100%;
+  border-radius: 50%; font-size: 26px; font-weight: 900;
+  background: var(--fondo-2); color: var(--texto-3); border: 3px solid var(--borde);
+  box-shadow: 0 6px 0 #070a0c;
+  transition: transform .12s;
+}
+.parada:active .parada-nodo { transform: translateY(3px); box-shadow: 0 3px 0 #070a0c; }
+.parada.hecha .parada-nodo { background: var(--azul); color: #00121f; border-color: #8fd0ff; box-shadow: 0 6px 0 var(--azul-oscuro); }
+.parada.abierta .parada-nodo { color: var(--azul); border-color: var(--azul); }
+.parada.hoy .parada-nodo {
+  background: radial-gradient(circle at 35% 30%, #6cc4ff, var(--azul) 60%); color: #00121f;
+  border-color: #cdeaff; box-shadow: 0 6px 0 var(--azul-oscuro);
+}
+.parada.hoy::before {
+  content: ''; position: absolute; inset: -8px; border-radius: 50%;
+  border: 3px solid var(--azul); animation: onda 1.6s ease-out infinite;
+}
+.parada-lobo {
+  position: absolute; z-index: 2; width: 44px; height: auto; right: -18px; top: -26px;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .6)); animation: saltar 1.6s ease-in-out infinite;
+}
+/* El lobo se sienta en el lado contrario a la etiqueta */
+.parada:not(.izq) .parada-lobo { right: auto; left: -18px; }
+.parada-texto {
+  position: absolute; top: 50%; left: calc(100% + 14px); transform: translateY(-50%);
+  width: max-content; max-width: var(--texto-max, 150px); display: grid; gap: 1px; text-align: left; line-height: 1.25;
+}
+.parada.izq .parada-texto { left: auto; right: calc(100% + 14px); text-align: right; }
+.parada-texto b { font-size: 15px; font-weight: 800; color: var(--texto); }
+.parada-texto small { font-size: 12px; font-weight: 600; color: var(--texto-3); }
+.parada.hoy .parada-texto small:first-child { color: var(--azul); }
+.parada.bloqueada .parada-texto b, .parada.pronto .parada-texto b { color: var(--texto-3); }
+
+.ruta-aviso {
+  position: fixed; left: 50%; bottom: calc(var(--abajo) + 20px); transform: translateX(-50%); z-index: 10;
+  width: min(440px, calc(100% - 2 * var(--gutter))); padding: 14px 16px; border-radius: 14px;
+  background: #1b2633; border: 1px solid var(--borde); font-size: 14px; text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+}
+
+@keyframes onda {
+  0% { transform: scale(.9); opacity: .9; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+@keyframes saltar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
