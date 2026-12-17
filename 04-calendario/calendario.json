@@ -521,22 +521,34 @@
       "gancho": "Te regalo lo que a mí me costó años",
       "cta": "Comenta GUÍA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-17_reel_guia-gratis_pro.mp4"
+        "03-contenido/publicado/2026-12-17_reel_guia-gratis_pro.mp4"
       ],
       "pie": "¡Hola familia! 🎁\nTe regalo la guía que me habría gustado tener en 2020: cómo vender por internet con tu celular y la IA, paso a paso.\nComenta GUÍA y te la mando por mensaje 👇",
       "hashtags": "#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "14 dic: reel PRO (motor reels-pro). Comenta GUÍA → flujo F1 activo (Guía del Lobo). Aprobado por Anderson el 14 dic 12:00.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "14 dic: reel PRO (motor reels-pro). Comenta GUÍA → flujo F1 activo (Guía del Lobo). Aprobado por Anderson el 14 dic 12:00. https://www.instagram.com/reel/DhD2MiqJE9w/",
+      "publicado_id": "17994070284093567",
+      "publicado_en": "2026-12-17T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-17T19:43+01:00",
+          "id": "1862656378283251",
+          "enlace": "https://www.facebook.com/reel/1862656378283251/"
+        },
+        "tiktok": {
+          "estado": "error",
+          "en": "2026-12-17T19:43+01:00",
+          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261218024352AA8C0124A61D1B762E7F'}"
+        }
+      }
     },
     {
       "id": "LV-035",
