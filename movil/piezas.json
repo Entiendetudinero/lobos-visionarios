@@ -289,17 +289,29 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Mi guía gratis para vender con el celular",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-17_reel_guia-gratis_pro.mp4"
+    "03-contenido/publicado/2026-12-17_reel_guia-gratis_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-17T19:43+01:00",
+     "id": "1862656378283251",
+     "enlace": "https://www.facebook.com/reel/1862656378283251/"
+    },
+    "tiktok": {
+     "estado": "error",
+     "en": "2026-12-17T19:43+01:00",
+     "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261218024352AA8C0124A61D1B762E7F'}"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhD2MiqJE9w/",
    "textos": {
     "tiktok": "¡Hola familia! 🎁\nTe regalo la guía que me habría gustado tener en 2020: cómo vender por internet con tu celular y la IA, paso a paso.\n👉 Comenta GUÍA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Hola familia! 🎁\nTe regalo la guía que me habría gustado tener en 2020: cómo vender por internet con tu celular y la IA, paso a paso.\n👉 Comenta GUÍA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios"
