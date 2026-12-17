@@ -255,17 +255,29 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Mi primera venta online (2020)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-17_reel_mi-primera-venta-2020_pro.mp4"
+    "03-contenido/publicado/2026-12-17_reel_mi-primera-venta-2020_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-17T18:53+01:00",
+     "id": "1695974875268155",
+     "enlace": "https://www.facebook.com/reel/1695974875268155/"
+    },
+    "tiktok": {
+     "estado": "error",
+     "en": "2026-12-17T18:53+01:00",
+     "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612180153381B0A0E0C87470B66B754'}"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhDwd8_J7Xe/",
    "textos": {
     "tiktok": "¡Hola familia! 🐺\nDiciembre de 2020: mi primera venta por internet. No vendí nada físico: vendí lo que sabía, un curso para vender online que creamos en equipo.\nTres lecciones: lo que sabes vale, no se hace solo y la primera venta te cambia la cabeza.\nHoy, con IA, lo que antes llevaba semanas se hace en una tarde. Por eso volví. Sígueme: esta vez vamos juntos 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Hola familia! 🐺\nDiciembre de 2020: mi primera venta por internet. No vendí nada físico: vendí lo que sabía, un curso para vender online que creamos en equipo.\nTres lecciones: lo que sabes vale, no se hace solo y la primera venta te cambia la cabeza.\nHoy, con IA, lo que antes llevaba semanas se hace en una tarde. Por eso volví. Sígueme: esta vez vamos juntos 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
