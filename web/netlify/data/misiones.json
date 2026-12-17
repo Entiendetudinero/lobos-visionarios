@@ -1,7 +1,7 @@
 {
   "curso": "Domina la IA PRO: Edición Lobo",
   "precio": "14,99 €",
-  "version": "2026-12-17 (misiones 0 a 3; 4 a 7 llegan el 18 dic)",
+  "version": "2026-12-17 (misiones 0 a 7)",
   "diagnostico": {
     "titulo": "¿Qué lobo eres hoy?",
     "intro": "¡Hola familia! Antes de arrancar, 5 preguntas rápidas. No hay respuestas malas: solo queremos saber desde dónde sales.",
@@ -175,6 +175,158 @@
         "Guarda la tabla en tu nota o en una hoja de cálculo."
       ],
       "reto": "Publica hoy una historia con la idea número 1 de tu lista, aunque sea solo texto sobre fondo de color. La primera pieza es la que más cuesta."
+    },
+    {
+      "dia": 4,
+      "titulo": "Reels sin salir a cámara",
+      "minutos": 20,
+      "video": "videos/dia4.mp4",
+      "guion": [
+        "No hace falta salir a cámara para que te vean. Nosotros llevamos semanas publicando reels sin poner la cara.",
+        "Un reel sin cámara tiene tres capas: una voz, unas imágenes y unos subtítulos.",
+        "La voz puede ser la tuya grabada con el móvil o una voz de IA. Lo importante es que suene natural: frases cortas y pausas.",
+        "Las imágenes salen de Canva, de capturas de pantalla o de imágenes hechas con IA. Cambia de imagen cada 2 o 3 segundos para que no se aburran.",
+        "Los subtítulos, siempre. La mayoría ve los reels sin sonido.",
+        "Y la música, libre de derechos dentro del vídeo, o el sonido en tendencia que añades desde la app al publicar.",
+        "Hoy coges el guion número 1 de tu fábrica y lo conviertes en tu primer reel. Que no sea perfecto: que esté publicado."
+      ],
+      "ejemplo": {
+        "texto": "Todos los reels de Lobos llevan la voz de IA «Alex», música hecha para nosotros y el logo del lobo real. Los primeros eran sencillos; los mejoramos semana a semana. Si hubiéramos esperado a que fueran perfectos, todavía no habríamos publicado ninguno.",
+        "imagen": "img/dia4-reel-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Guion para voz",
+          "texto": "Convierte este guion en un texto para leer en voz alta en 30 a 40 segundos: [pega tu guion]. Frases de máximo 12 palabras, comas y puntos donde haya que respirar, y marca con [PAUSA] los silencios. Que suene a [tu país], cercano, como si se lo contaras a un amigo."
+        },
+        {
+          "titulo": "Plano a plano",
+          "texto": "Divide este texto en escenas de 2 a 3 segundos: [pega el texto]. Para cada escena dime: qué imagen poner (captura, foto o imagen de IA), el texto corto en pantalla (máximo 5 palabras) y, si es imagen de IA, el prompt para generarla en formato vertical 9:16."
+        },
+        {
+          "titulo": "Portada que para el dedo",
+          "texto": "Dame 5 textos de portada para este reel sobre [tema], de máximo 6 palabras, que den curiosidad sin mentir. Que se lean bien en pequeño."
+        }
+      ],
+      "pasos": [
+        "Elige el guion número 1 de tu fábrica (misión 3).",
+        "Pásalo por el prompt «Guion para voz» y grábalo con tu voz o con la voz de IA de CapCut.",
+        "Saca las escenas con el prompt «Plano a plano» y móntalas en CapCut o Canva en formato vertical.",
+        "Activa los subtítulos automáticos y añade música libre.",
+        "Exporta y guárdalo. Mañana lo programas."
+      ],
+      "reto": "Termina tu primer reel y súbelo a tus historias con el texto «Mi primer reel sin cámara». Si te da vergüenza, mejor: eso significa que estás avanzando."
+    },
+    {
+      "dia": 5,
+      "titulo": "Publica en automático",
+      "minutos": 20,
+      "video": "videos/dia5.mp4",
+      "guion": [
+        "Aquí está el secreto de Lobos: el contenido sale aunque yo esté trabajando.",
+        "Hay dos niveles. El nivel 1 es gratis y lo montas hoy: programar en Meta Business Suite.",
+        "Desde Business Suite programas Instagram y Facebook a la vez, con fecha y hora. Subes la semana entera de una sentada.",
+        "TikTok también deja programar desde TikTok Studio en el ordenador.",
+        "El nivel 2 es lo que hicimos nosotros: un robot con la API oficial que lee un calendario y publica solo en las tres redes, dos veces al día.",
+        "Empieza por el nivel 1. Cuando publiques sin fallar durante un mes, el nivel 2 tiene sentido.",
+        "Una regla para no tener problemas: marca siempre el contenido hecho con IA, no publiques lo mismo diez veces y no compres seguidores."
+      ],
+      "ejemplo": {
+        "texto": "El publicador de Lobos es un robot gratuito en GitHub. Cada día, a las 13:40 y a las 19:40 (hora de España), mira el calendario, coge la pieza aprobada y la publica en Instagram y Facebook, y deja el borrador en TikTok. Nada sale sin que yo lo haya aprobado antes.",
+        "imagen": "img/dia5-publicador-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Textos de la semana",
+          "texto": "Tengo estas 7 piezas para la semana: [lista de ideas]. Escribe para cada una el texto de la publicación: primera línea gancho, 3 a 5 líneas de valor, llamada a la acción «Comenta [PALABRA]» y 5 hashtags de [tema] en español. Versión para Instagram y versión corta para TikTok."
+        },
+        {
+          "titulo": "Mejor hora para publicar",
+          "texto": "Mi público está en [país o países] y son [tipo de persona, por ejemplo: trabajadores, madres, estudiantes]. Propón 2 horas al día para publicar, explicando por qué, y ten en cuenta la diferencia horaria si son varios países."
+        }
+      ],
+      "pasos": [
+        "Entra en business.facebook.com con tu cuenta y conecta Instagram si aún no lo está.",
+        "Ve a Planificador y crea una publicación nueva para Instagram y Facebook.",
+        "Sube tu reel de la misión 4 con su texto y prográmalo para mañana.",
+        "Programa al menos 3 piezas más de tu calendario.",
+        "Activa la etiqueta de contenido IA cuando la app te la pida."
+      ],
+      "reto": "Deja programados como mínimo 3 días de contenido y haz una captura del planificador lleno. Esa captura es tu primera semana en piloto automático."
+    },
+    {
+      "dia": 6,
+      "titulo": "Mensajes que venden",
+      "minutos": 15,
+      "video": "videos/dia6.mp4",
+      "guion": [
+        "Publicar trae visitas. Las ventas llegan por mensaje.",
+        "La gente no compra desde un reel: comenta, te escribe, pregunta, y ahí decide.",
+        "Por eso cada pieza termina con «comenta una palabra». Cuando alguien la comenta, un asistente como ManyChat le manda tu regalo o tu enlace por mensaje directo, al momento.",
+        "ManyChat tiene un plan gratis para empezar: una palabra, una respuesta y un enlace.",
+        "Y en WhatsApp Business preparas un mensaje de bienvenida y respuestas rápidas para las preguntas de siempre: precio, cómo se paga, si sirve para mí.",
+        "La IA te escribe esas respuestas. Tú les das tu tono.",
+        "Responder rápido vende más que responder perfecto."
+      ],
+      "ejemplo": {
+        "texto": "En Lobos, quien comenta «IA» en un reel recibe por mensaje directo la Guía del Lobo gratis, en segundos y sin que yo toque el móvil. Así empieza la conversación y, a partir de ahí, la venta.",
+        "imagen": "img/dia6-manychat-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Respuestas a las preguntas de siempre",
+          "texto": "Vendo [tu producto] a [precio] para [público]. Escribe respuestas cortas de WhatsApp (máximo 3 líneas) para estas preguntas: ¿cuánto cuesta?, ¿cómo pago?, ¿sirve si empiezo de cero?, ¿y si no me funciona?, lo pienso y te digo. Tono cercano, sin presionar, y cada respuesta termina con una pregunta que siga la conversación."
+        },
+        {
+          "titulo": "Mensaje automático de la palabra clave",
+          "texto": "Alguien comentó [PALABRA] en mi reel sobre [tema]. Escribe el mensaje directo automático que recibe: saludo, el regalo prometido con el enlace [enlace], y una pregunta para saber qué necesita. Máximo 4 líneas."
+        }
+      ],
+      "pasos": [
+        "Crea una cuenta gratis en ManyChat y conéctala con tu Instagram.",
+        "Monta la automatización «Enviar enlace desde comentarios» con tu palabra clave.",
+        "Instala WhatsApp Business si no lo tienes y escribe el mensaje de bienvenida.",
+        "Crea 5 respuestas rápidas con el primer prompt.",
+        "Pruébalo: comenta tu palabra desde otra cuenta y mira si llega el mensaje."
+      ],
+      "reto": "Haz que un amigo comente tu palabra clave y te escriba por WhatsApp. Si las dos cosas le llegan sin que tú hagas nada, tu sistema de mensajes funciona."
+    },
+    {
+      "dia": 7,
+      "titulo": "Tu primera venta",
+      "minutos": 20,
+      "video": "videos/dia7.mp4",
+      "guion": [
+        "Último día, y es el que más importa: hoy pones algo a la venta.",
+        "No hace falta un curso enorme. Puede ser una guía, una plantilla, una sesión o un servicio. Lo que salió en tu misión 1.",
+        "Para cobrar por internet desde Colombia o España, Hotmart te lo pone fácil: subes el producto, pones el precio y te da un enlace de pago.",
+        "El precio: empieza bajo, para que comprar sea fácil. Entre 5 y 20 euros, o su equivalente en pesos.",
+        "Y para venderlo, un post en cuatro partes: el problema, lo que cambia con tu producto, qué incluye y la llamada a la acción.",
+        "Tu primera venta no te hará rico. Te demostrará que funciona, y eso lo cambia todo.",
+        "Bienvenido de verdad a la manada. Ahora a repetir cada semana."
+      ],
+      "ejemplo": {
+        "texto": "Este mismo curso es nuestro ejemplo: lo creamos con IA, lo subimos a Hotmart a 14,99 € y lo vendemos con el sistema de los días 3 a 6. Mi primera venta por internet fue en diciembre de 2020; empezar pequeño fue lo que me permitió seguir.",
+        "imagen": "img/dia7-hotmart-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Tu producto en una página",
+          "texto": "Mi oferta es: [tu frase de la misión 1]. Diseña un producto digital sencillo que pueda crear en 3 días: nombre, qué incluye (máximo 5 partes), formato (PDF, vídeos, plantillas o sesión) y precio de entrada en euros y en pesos colombianos. Dame también la descripción para Hotmart en 5 líneas."
+        },
+        {
+          "titulo": "Post de venta en 4 partes",
+          "texto": "Escribe un carrusel de venta de 6 láminas para [producto] a [precio], dirigido a [público]. Lámina 1: gancho con el problema. 2 y 3: el problema y lo que cuesta no resolverlo. 4: lo que cambia con el producto. 5: qué incluye y precio. 6: llamada a la acción «Comenta [PALABRA]». Máximo 20 palabras por lámina. Sin testimonios ni cifras inventadas."
+        }
+      ],
+      "pasos": [
+        "Saca tu producto con el primer prompt y créalo (empieza por la parte más pequeña).",
+        "Crea tu cuenta en Hotmart y da de alta el producto con su precio.",
+        "Copia tu enlace de pago y ponlo en la respuesta automática de ManyChat.",
+        "Haz el carrusel de venta con el segundo prompt y prográmalo.",
+        "Cuéntaselo a 10 personas que conozcas por WhatsApp."
+      ],
+      "reto": "Publica tu post de venta y manda tu enlace a 10 personas. Cuando llegue tu primera venta, cuéntanoslo en @lobosvisionariosia: lo celebramos con toda la manada."
     }
   ],
   "bonos": [
