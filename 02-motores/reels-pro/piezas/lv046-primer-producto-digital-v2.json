@@ -1,0 +1,91 @@
+[
+ {
+  "tipo": "mito",
+  "dur": 4.5,
+  "mito": "Para vender un producto digital hay que ser experto",
+  "size": 84,
+  "verdad": "Te basta con saber *un poco más* que quien empieza",
+  "t2": 1.8,
+  "text": "No necesitas ser experto",
+  "voz": "¡Hola familia! | Mito: para vender un producto digital tienes que ser experto. | Falso."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 5,
+  "h": "LO QUE YA SABES",
+  "la": "LO QUE SABES",
+  "lb": "TU PRODUCTO",
+  "suave": 1,
+  "t2": 1.8,
+  "antes": "Cocino arepas desde niña",
+  "despues": "📘 Guía *«10 arepas rellenas para vender en tu barrio»*",
+  "text": "Tu saber, convertido en producto",
+  "voz": "Te basta con saber un poco más que quien empieza. Por ejemplo: si cocinas arepas desde niña, eso puede ser una guía para vender arepas en tu barrio."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "4 FORMATOS FÁCILES",
+  "icons": [
+   "📘",
+   "✅",
+   "🎥",
+   "🧩"
+  ],
+  "items": [
+   "Guía corta en PDF|10 a 20 páginas",
+   "Plantilla o checklist|Lista que ahorra tiempo",
+   "Mini curso en vídeo|5 vídeos desde el móvil",
+   "Pack de recursos|Prompts, plantillas, ejemplos"
+  ],
+  "text": "Elige uno solo",
+  "voz": "Hay cuatro formatos fáciles. Una guía corta. Una plantilla o un checklist. Un mini curso grabado con el móvil. O un pack de recursos. | Elige uno solo."
+ },
+ {
+  "tipo": "phone",
+  "dur": 6.5,
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "Cópialo 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Sé mucho de [tema]. Dame 5 ideas de producto digital sencillo que alguien pagaría, para quién es y qué problema resuelve."
+   },
+   {
+    "de": "bot",
+    "t": 3.4,
+    "tw": 2,
+    "txt": "1. Guía «…» para principiantes\n2. Checklist de …\n3. Mini curso en 5 vídeos…"
+   }
+  ],
+  "text": "Que la IA te ordene la idea",
+  "voz": "Y pídele ideas a la IA así: sé mucho de este tema, dame cinco ideas de producto digital, para quién es, y qué problema resuelve."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "TU PLAN",
+  "icons": [
+   "1️⃣",
+   "2️⃣",
+   "3️⃣"
+  ],
+  "items": [
+   "Semana 1: elige la idea|Pregunta a 5 personas",
+   "Semana 2: créalo|Con IA y Canva",
+   "Semana 3: véndelo|Publica cada día"
+  ],
+  "text": "Tres semanas",
+  "voz": "Tu plan: semana uno, elige la idea y pregúntale a cinco personas. Semana dos, créalo con IA. Semana tres, véndelo publicando cada día."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 2027",
+  "text": "El año de tu primer producto",
+  "voz": "Guárdalo. Que 2027, sea el año de tu primer producto."
+ }
+]
