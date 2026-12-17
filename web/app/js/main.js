@@ -1,0 +1,41 @@
+// Arranque y router por #hash. Cada pantalla es un módulo que exporta render(vista, ctx).
+import { cargarContenido, sesion } from './api.js';
+
+const vista = document.getElementById('vista');
+const ctx = { contenido: null, ir };
+
+// Las pantallas se añaden aquí a medida que se construyen.
+const pantallas = {};
+
+export function ir(ruta) {
+  if (location.hash === `#${ruta}`) mostrar();
+  else location.hash = ruta;
+}
+
+async function mostrar() {
+  const [nombre, ...params] = location.hash.slice(1).split('/');
+
+  if (!sesion()) return pintar('entrada', params);
+  if (!ctx.contenido) ctx.contenido = await cargarContenido();
+  if (!ctx.contenido) return pintar('entrada', params);
+
+  pintar(nombre || 'ruta', params);
+}
+
+function pintar(nombre, params) {
+  const pantalla = pantallas[nombre];
+  vista.replaceChildren();
+  if (!pantalla) {
+    vista.innerHTML = `<div class="cargando"><img src="img/lobo-512.webp" alt="" width="120" height="124"></div>`;
+    return;
+  }
+  pantalla.render(vista, { ...ctx, params });
+  window.scrollTo(0, 0);
+}
+
+addEventListener('hashchange', mostrar);
+mostrar();
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}

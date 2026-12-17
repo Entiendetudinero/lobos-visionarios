@@ -1,6 +1,11 @@
 [build]
   publish = "."
 
+# Funciones de la app (web/app): acceso con email de compra y contenido del curso
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
 # Sin redirección general: cada página existe de verdad y lo que no existe muestra 404.html
 
 # Enlaces cortos por canal: la persona ve lobosvisionarios.es y Hotmart recibe el origen
@@ -29,6 +34,28 @@
   to = "/?src=mc_navidad"
   status = 302
 
+# El código y el contenido de las funciones no se sirven como archivos públicos
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/node_modules/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -41,3 +68,8 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/app/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
