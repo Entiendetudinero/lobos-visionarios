@@ -1,11 +1,12 @@
 // Arranque y router por #hash. Cada pantalla es un módulo que exporta render(vista, ctx).
 import { cargarContenido, sesion } from './api.js';
+import * as entrada from './entrada.js';
 
 const vista = document.getElementById('vista');
 const ctx = { contenido: null, ir };
 
 // Las pantallas se añaden aquí a medida que se construyen.
-const pantallas = {};
+const pantallas = { entrada };
 
 export function ir(ruta) {
   if (location.hash === `#${ruta}`) mostrar();
@@ -19,7 +20,7 @@ async function mostrar() {
   if (!ctx.contenido) ctx.contenido = await cargarContenido();
   if (!ctx.contenido) return pintar('entrada', params);
 
-  pintar(nombre || 'ruta', params);
+  pintar(!nombre || nombre === 'entrada' ? 'ruta' : nombre, params);
 }
 
 function pintar(nombre, params) {

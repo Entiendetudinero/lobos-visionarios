@@ -66,3 +66,22 @@ button, input { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Pantalla 1 · Entrada */
+.entrada { min-height: calc(100dvh - 64px); display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.entrada-logo { width: 180px; height: auto; margin: 0 auto 12px; filter: drop-shadow(0 0 28px rgba(46, 168, 255, .35)); }
+.entrada h1 { font-size: 34px; font-weight: 900; line-height: 1.1; }
+.entrada-sub { color: var(--texto-2); margin: 10px 0 28px; }
+.entrada-sub strong { color: var(--azul); }
+.entrada-form { display: grid; gap: 10px; text-align: left; }
+.entrada-form label { font-size: 14px; font-weight: 700; color: var(--texto-2); }
+.entrada-form input {
+  min-height: 56px; padding: 0 16px; border-radius: 16px;
+  border: 1px solid var(--borde); background: var(--fondo-2);
+  font-size: 17px; /* 16 px o más: iOS no hace zoom al escribir */
+}
+.entrada-form input:focus { outline: 2px solid var(--azul); outline-offset: 1px; border-color: transparent; }
+.entrada-error { color: #ffb4a8; font-size: 14px; line-height: 1.45; }
+.entrada-form .boton { margin-top: 6px; }
+.entrada-ayuda { margin-top: 24px; font-size: 14px; color: var(--texto-3); }
+.entrada-ayuda a { color: var(--azul); }
