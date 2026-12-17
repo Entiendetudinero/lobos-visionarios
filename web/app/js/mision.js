@@ -2,6 +2,7 @@
 // Ejemplo real → Prompt → Hazlo ahora → Reto. Marcar el reto desbloquea la misión siguiente.
 import { crearPrompt } from './prompt.js';
 import { hecha, marcarHecha, marcarPaso, pasosHechos, situacion } from './progreso.js';
+import { preparar } from './sonido.js';
 import { esc } from './util.js';
 
 export function render(vista, { contenido, params, ir }) {
@@ -85,8 +86,9 @@ export function render(vista, { contenido, params, ir }) {
     const accion = e.target.dataset.accion;
     if (accion === 'ruta') ir('ruta');
     if (accion === 'hecho') {
+      preparar();
       marcarHecha(dia);
-      ir('ruta');
+      ir(`reto/${dia}`);
     }
   });
 

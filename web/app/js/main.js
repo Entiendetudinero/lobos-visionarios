@@ -3,12 +3,13 @@ import { cargarContenido, sesion } from './api.js';
 import * as entrada from './entrada.js';
 import * as ruta from './ruta.js';
 import * as mision from './mision.js';
+import * as reto from './reto.js';
 
 const vista = document.getElementById('vista');
 const ctx = { contenido: null, ir };
 
 // Las pantallas se añaden aquí a medida que se construyen.
-const pantallas = { entrada, ruta, mision };
+const pantallas = { entrada, ruta, mision, reto };
 
 export function ir(ruta) {
   if (location.hash === `#${ruta}`) mostrar();

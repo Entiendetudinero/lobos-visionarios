@@ -257,3 +257,45 @@ button, input { font: inherit; color: inherit; }
 .prompt-texto mark { background: rgba(255, 196, 0, .16); color: #ffd666; border-radius: 4px; padding: 0 2px; }
 .prompt-texto mark.lleno { background: rgba(46, 168, 255, .18); color: #8fd0ff; }
 .prompt-copiar.copiado { background: #3ddc97; }
+
+/* Pantalla 6 · Reto completado */
+.celebra { min-height: calc(100dvh - 40px); display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.celebra-lobo { position: relative; width: 200px; height: 207px; margin: 0 auto; }
+.celebra-lobo img {
+  position: relative; z-index: 1; width: 100%; height: auto;
+  filter: drop-shadow(0 0 30px rgba(46, 168, 255, .55));
+  animation: aullido 1.2s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+.onda {
+  position: absolute; left: 50%; top: 45%; width: 160px; height: 160px; margin: -80px 0 0 -80px;
+  border-radius: 50%; border: 3px solid var(--azul); opacity: 0;
+  animation: onda-aullido 2.1s ease-out .35s 2;
+}
+.onda:nth-child(2) { animation-delay: .65s; }
+.onda:nth-child(3) { animation-delay: .95s; }
+.celebra-auu {
+  margin-top: 8px; font-size: 22px; font-weight: 900; color: var(--azul); letter-spacing: 1px;
+  animation: aparecer .5s .4s both;
+}
+.celebra h1 { font-size: 30px; font-weight: 900; line-height: 1.15; margin-top: 10px; animation: aparecer .5s .55s both; }
+.celebra-titulo { font-size: 18px; color: var(--texto-2); margin-top: 4px; animation: aparecer .5s .65s both; }
+.celebra-datos {
+  margin: 22px 0 26px; padding: 14px; border-radius: 14px; font-size: 14px; color: var(--texto-2);
+  background: var(--fondo-2); border: 1px solid var(--borde); animation: aparecer .5s .8s both;
+}
+.celebra-datos b { color: var(--texto); }
+.celebra-botones { display: grid; gap: 10px; animation: aparecer .5s .95s both; }
+
+@keyframes aullido {
+  0% { transform: translateY(40px) scale(.6); opacity: 0; }
+  60% { transform: translateY(-10px) scale(1.05) rotate(-4deg); opacity: 1; }
+  100% { transform: none; }
+}
+@keyframes onda-aullido {
+  0% { transform: scale(.6); opacity: .8; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+@keyframes aparecer {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
