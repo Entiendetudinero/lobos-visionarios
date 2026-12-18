@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.14.0] · 2026-12-18 · Neuroventas
+### Añadido
+- `00-docs/neuroventas.md` y campo `formula` en el calendario (AIDA, PAS, PASTOR, Antes-Después-Puente, Pertenencia).
+### Cambiado
+- Textos (pie) de las 24 piezas aprobadas del 18 dic al 4 ene reescritos con su fórmula y gancho en la primera línea.
+
 ## [1.13.0] · 2026-12-18 · Reels con formato de valor
 ### Añadido
 - Motor reels-pro: escenas `antesdespues` y `mito` (sello FALSO), y texto tecleado (`tw`) en los mensajes del móvil.
