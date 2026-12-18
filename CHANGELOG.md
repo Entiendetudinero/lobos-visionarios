@@ -11,6 +11,10 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 ### Cambiado
 - Calendario: los 6 huecos sin producir del 21 al 27 dic (LV-015, 041, 042, 019, 044, 021) pasan a piezas de los 4 pilares en estado borrador, con pie y fórmula.
 - 18 dic 22:07: Anderson aprobó las 6; MP4 en `03-contenido/aprobado`.
+## [1.17.0] · 2026-12-18 · TikTok por publicar
+### Añadido
+- Página del móvil (`movil/`): pestaña "TikTok por publicar", con los borradores en el orden en que llegan a la bandeja, botón para copiar descripción + hashtags y "Publicado ✓".
+
 ## [1.16.0] · 2026-12-18 · Colaborador y métricas
 ### Añadido
 - `publicar.py metricas` (workflow publicar con red=metricas): seguidores, publicaciones y estadísticas (las estadísticas necesitan un token con permiso de insights).
