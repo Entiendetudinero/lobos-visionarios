@@ -324,17 +324,29 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Esta semana la IA empezó a hacer tareas por ti",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-18_reel_agentes-ia_v2.mp4"
+    "03-contenido/publicado/2026-12-18_reel_agentes-ia_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-18T13:43+01:00",
+     "id": "1550282693581981",
+     "enlace": "https://www.facebook.com/reel/1550282693581981/"
+    },
+    "tiktok": {
+     "estado": "error",
+     "en": "2026-12-18T13:43+01:00",
+     "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612182043536CB3FF4D74A3199F373A'}"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhFxwOOKtbq/",
    "textos": {
     "tiktok": "La IA ya no solo te responde: ahora hace el trabajo por ti 🤖\nEsta semana Gemini estrenó un agente gratis, OpenAI presentó Skydive para Mac y Gemini ya hace tareas repetitivas sin pagar.\nImagina abrir el móvil y tener las citas apuntadas, los correos ordenados y tu día listo, sin tocar nada.\nAún llega primero a EE. UU., así que tienes ventaja: apunta hoy tus tareas repetitivas paso a paso. Cuando llegue, solo se las pasas.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "La IA ya no solo te responde: ahora hace el trabajo por ti 🤖\nEsta semana Gemini estrenó un agente gratis, OpenAI presentó Skydive para Mac y Gemini ya hace tareas repetitivas sin pagar.\nImagina abrir el móvil y tener las citas apuntadas, los correos ordenados y tu día listo, sin tocar nada.\nAún llega primero a EE. UU., así que tienes ventaja: apunta hoy tus tareas repetitivas paso a paso. Cuando llegue, solo se las pasas.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -346,15 +358,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: Esta semana la IA empezó a hacer tareas por ti",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-18_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-18_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4054867011938107593",
    "textos": {
     "tiktok": "",
     "facebook": ""

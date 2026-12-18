@@ -564,22 +564,34 @@
       "gancho": "Esta IA es gratis y casi nadie la usa",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-18_reel_agentes-ia_v2.mp4"
+        "03-contenido/publicado/2026-12-18_reel_agentes-ia_v2.mp4"
       ],
       "pie": "La IA ya no solo te responde: ahora hace el trabajo por ti 🤖\nEsta semana Gemini estrenó un agente gratis, OpenAI presentó Skydive para Mac y Gemini ya hace tareas repetitivas sin pagar.\nImagina abrir el móvil y tener las citas apuntadas, los correos ordenados y tu día listo, sin tocar nada.\nAún llega primero a EE. UU., así que tienes ventaja: apunta hoy tus tareas repetitivas paso a paso. Cuando llegue, solo se las pasas.\nComenta IA y te mando mi guía con las IAs gratis que ya puedes usar 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson. https://www.instagram.com/reel/DhFxwOOKtbq/",
+      "publicado_id": "17973706725212419",
+      "publicado_en": "2026-12-18T13:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-18T13:43+01:00",
+          "id": "1550282693581981",
+          "enlace": "https://www.facebook.com/reel/1550282693581981/"
+        },
+        "tiktok": {
+          "estado": "error",
+          "en": "2026-12-18T13:43+01:00",
+          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612182043536CB3FF4D74A3199F373A'}"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -595,15 +607,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-18_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-18_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4054867011938107593",
+      "publicado_id": "18108508454544579",
+      "publicado_en": "2026-12-18T13:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
