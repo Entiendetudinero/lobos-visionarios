@@ -37,6 +37,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 07-radar/radar.py
+      - name: Aviso por WhatsApp (solo el barrido de la mañana)
+        if: github.event.schedule == '15 5 * * *' || github.event_name == 'workflow_dispatch'
+        env:
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: |
+          if [ -z "$WHATSAPP_PHONE" ] || [ -z "$CALLMEBOT_APIKEY" ]; then echo "WhatsApp sin configurar (faltan WHATSAPP_PHONE y CALLMEBOT_APIKEY)"; exit 0; fi
+          curl -sS -G "https://api.callmebot.com/whatsapp.php" \
+            --data-urlencode "phone=$WHATSAPP_PHONE" \
+            --data-urlencode "text@07-radar/whatsapp.txt" \
+            --data-urlencode "apikey=$CALLMEBOT_APIKEY" | sed 's/<[^>]*>//g' | head -c 400 || echo "::warning::CallMeBot no respondió"
       - name: Guardar el informe
         run: |
           git config user.name "lobos-radar"
