@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.14.0] · 2026-12-18 · Radar de tendencias
+### Añadido
+- `07-radar/`: radar diario (06:15 y 18:15 España) con Google Trends Colombia/España, Google Noticias del nicho, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub. Puntúa temas, detecta lo que sube frente a la última semana y propone 5 ideas con fórmulas de venta (PAS, AIDA, PASTOR…). Versión móvil en GitHub Pages.
+
 ## [1.13.0] · 2026-12-18 · Reels con formato de valor
 ### Añadido
 - Motor reels-pro: escenas `antesdespues` y `mito` (sello FALSO), y texto tecleado (`tw`) en los mensajes del móvil.
