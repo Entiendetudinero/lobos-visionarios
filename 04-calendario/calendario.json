@@ -587,9 +587,10 @@
           "enlace": "https://www.facebook.com/reel/1550282693581981/"
         },
         "tiktok": {
-          "estado": "error",
-          "en": "2026-12-18T13:43+01:00",
-          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612182043536CB3FF4D74A3199F373A'}"
+          "estado": "en-bandeja",
+          "en": "2026-12-18T22:05+01:00",
+          "id": "v_inbox_file~v2.7720752875814782997",
+          "tiktok": "SEND_TO_USER_INBOX"
         }
       },
       "formula": "AIDA"
