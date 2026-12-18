@@ -1,0 +1,90 @@
+// Escenas "de verdad": app recreada (entrar a ChatGPT/Gemini, escribir, enviar, ver la respuesta),
+// titular de noticia, referente del nicho y pantalla (captura con zoom y foco).
+(function(){
+const esc=s=>(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+const APPS={
+ chatgpt:{n:'ChatGPT',bg:'#212121',fg:'#ececec',ic:'#0f0f0f',icf:'#fff',glyph:'✺',inp:'Pregunta lo que quieras',hola:'¿En qué puedo ayudarte?',bub:'#303030',acc:'#fff'},
+ gemini:{n:'Gemini',bg:'#131314',fg:'#e3e3e3',ic:'linear-gradient(135deg,#4f8cff,#a46bff 60%,#ff7aa8)',icf:'#fff',glyph:'✦',inp:'Pregúntale a Gemini',hola:'Hola, ¿qué hacemos hoy?',bub:'#2a2b2e',acc:'#8ab4ff'},
+ claude:{n:'Claude',bg:'#262624',fg:'#f0eee6',ic:'#d97757',icf:'#fff',glyph:'✳',inp:'¿Cómo puedo ayudarte hoy?',hola:'Buenas tardes',bub:'#141413',acc:'#d97757'}
+};
+const HOME=[['ChatGPT','#0f0f0f','✺'],['Gemini','linear-gradient(135deg,#4f8cff,#a46bff 60%,#ff7aa8)','✦'],['Canva','linear-gradient(135deg,#00c4cc,#7d2ae8)','C'],['Instagram','linear-gradient(45deg,#feda75,#d62976 50%,#4f5bd5)','◎'],
+ ['WhatsApp','#25d366','✆'],['CapCut','#111','✂'],['Claude','#d97757','✳'],['Hotmart','#f04e23','H'],['Notas','#f7c948','✎'],['Calendario','#fff','17'],['Cámara','#2b2b2b','●'],['Ajustes','#8e8e93','⚙']];
+// tiempos de la escena (s desde su inicio)
+function TL(c){const home=c.home!==false,o=home?1.6:0.2,cps=c.cps||20,wps=c.wps||8;
+ const p=c.prompt||'',tt=o+0.6,td=Math.max(1,p.length/cps),send=tt+td+0.35,r0=send+(c.piensa??1.0),rw=(c.respuesta||'').split(/(\s+)/),rd=rw.filter(w=>w.trim()).length/wps;
+ return {home,o,tt,td,send,r0,rd,rw,end:r0+rd}}
+window.EXTRA_EV=Object.assign(window.EXTRA_EV||{},{
+ app(c,a,ev){const L=TL(c);if(L.home)ev.push({t:a+1.0,k:'tick'});ev.push({t:a+L.tt-.3,k:'tick'},{t:a+L.send,k:'pop'},{t:a+L.r0,k:'pop'})},
+ noticia(c,a,ev){ev.push({t:a+.2,k:'boom'})},
+ referente(c,a,ev){ev.push({t:a+.3,k:'pop'},{t:a+1.2,k:'tick'})},
+ pantalla(c,a,ev){(c.focos||[]).forEach(f=>ev.push({t:a+f.t,k:'tick'}))}
+});
+const finger=(x,y,press,op)=>`<div class="abs" style="left:${x-45}px;top:${y-45}px;width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,${.28+.25*press});border:3px solid rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.5);transform:scale(${1-.18*press});opacity:${op};z-index:9"></div>
+ ${press>0?`<div class="abs" style="left:${x-70}px;top:${y-70}px;width:140px;height:140px;border-radius:50%;border:4px solid rgba(255,255,255,${.6*(1-press)});transform:scale(${.6+press*.8});z-index:9"></div>`:''}`;
+T.app=(c,lt,t)=>{const A=APPS[c.app||'chatgpt'],L=TL(c),W=c.w||680,H=c.h||1250,SW=W-44,SH=H-44;
+ const e=ease(lt/.5);
+ // pantalla de inicio -> abrir app
+ let scr='';const open=L.home?ease((lt-1.05)/.45):1;
+ const idx=Math.max(0,HOME.findIndex(h=>h[0]===A.n)),col=idx%4,row=Math.floor(idx/4),ix=48+col*160+50,iy=210+row*190+50;
+ if(L.home&&open<1){scr+=`<div class="abs" style="inset:0;background:radial-gradient(circle at 30% 20%,#27406b,#0d1628 70%);opacity:${1-open}">
+   ${HOME.map((h,j)=>`<div class="abs" style="left:${48+(j%4)*160}px;top:${210+Math.floor(j/4)*190}px;width:100px;text-align:center">
+    <div style="width:100px;height:100px;border-radius:26px;background:${h[1]};display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:900;color:${h[0]==='Calendario'?'#e33':'#fff'};box-shadow:0 6px 16px rgba(0,0,0,.4);transform:scale(${j===idx&&lt>.95&&lt<1.15?.88:1})">${h[2]}</div>
+    <div style="font-size:20px;margin-top:10px;font-weight:600;color:#fff">${h[0]}</div></div>`).join('')}</div>`}
+ // app abierta
+ const typed=(c.prompt||'').slice(0,Math.floor(Math.max(0,Math.min(1,(lt-L.tt)/L.td))*(c.prompt||'').length));
+ const sent=lt>=L.send,nW=L.rw.filter(w=>w.trim()).length,shownW=Math.floor(Math.max(0,Math.min(1,(lt-L.r0)/L.rd))*nW);
+ let k=0,resp='';for(const w of L.rw){if(w.trim()){if(k>=shownW)break;k++}resp+=w}
+ const thinking=sent&&lt<L.r0;
+ const body=!sent?`<div style="position:absolute;left:0;right:0;top:42%;text-align:center;font-size:40px;font-weight:600;color:${A.fg};opacity:.9">${A.hola}</div>`:
+  `<div style="position:absolute;left:30px;right:30px;bottom:150px;display:flex;flex-direction:column;gap:26px">
+    <div style="align-self:flex-end;max-width:80%;background:${A.bub};color:${A.fg};font-size:28px;line-height:1.35;padding:22px 28px;border-radius:30px">${md(c.prompt)}</div>
+    ${thinking?`<div style="font-size:46px;color:${A.acc};opacity:${.4+.6*Math.abs(Math.sin(t*5))}">●</div>`:`<div style="color:${A.fg};font-size:29px;line-height:1.45;font-weight:500">${md(resp)}${shownW<nW?`<span style="opacity:${Math.floor(t*4)%2}">▍</span>`:''}</div>`}
+   </div>`;
+ const appScr=`<div class="abs" style="inset:0;background:${A.bg};opacity:${open};transform:scale(${L.home?lerp(.2,1,open):1});transform-origin:${ix}px ${iy}px">
+   <div class="abs" style="left:0;right:0;top:0;height:160px;padding-top:70px;z-index:3;background:${A.bg};display:flex;align-items:center;justify-content:space-between;padding:0 34px;color:${A.fg};font-size:34px;font-weight:700"><span style="font-size:38px">☰</span><span>${A.n} <span style="opacity:.5;font-size:26px">▾</span></span><span style="font-size:34px">✎</span></div>
+   ${body}
+   <div class="abs" style="left:24px;right:24px;bottom:34px;min-height:96px;border-radius:48px;background:${A.bub};border:1px solid #ffffff22;display:flex;align-items:center;padding:16px 20px 16px 34px;gap:16px">
+    <div style="flex:1;font-size:27px;line-height:1.3;color:${typed&&!sent?A.fg:'#9a9a9a'}">${sent?A.inp:(typed?md(typed)+`<span style="opacity:${Math.floor(t*3)%2}">|</span>`:A.inp)}</div>
+    <div style="flex:none;width:64px;height:64px;border-radius:50%;background:${typed&&!sent?A.acc:'#ffffff22'};color:${A.bg};display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;transform:scale(${lt>L.send-.15&&lt<L.send+.1?.85:1})">↑</div></div>
+  </div>`;
+ scr+=appScr;
+ // dedo
+ let fx=-200,fy=0,pr=0,fo=0;
+ const inpY=SH-80,sendX=SW-60;
+ if(L.home&&lt<1.4){fx=lerp(SW*0.6,ix,ease((lt-.2)/.7));fy=lerp(SH*0.8,iy,ease((lt-.2)/.7));pr=lt>.95&&lt<1.15?1-Math.abs(lt-1.05)/.1:0;fo=ease((lt-.1)/.3)*(1-ease((lt-1.2)/.2))}
+ else if(lt<L.tt+.1){fx=lerp(SW*.6,SW*.4,ease((lt-L.o)/.4));fy=inpY;pr=lt>L.tt-.35&&lt<L.tt-.15?1:0;fo=ease((lt-L.o)/.2)*(1-ease((lt-L.tt)/.15))}
+ else if(lt>L.send-.6&&lt<L.send+.4){fx=lerp(SW*.5,sendX,ease((lt-L.send+.6)/.4));fy=inpY;pr=lt>L.send-.12&&lt<L.send+.08?1:0;fo=ease((lt-L.send+.6)/.15)*(1-ease((lt-L.send-.2)/.2))}
+ // cámara: acerca al teclear y al leer la respuesta
+ const zIn=ease((lt-L.tt+.2)/.5)*(1-ease((lt-L.send)/.5)),zR=ease((lt-L.r0-.4)/.8);
+ const sc=1+.08*zIn+.05*zR,oy=zIn>0.01?'92%':'70%';
+ const lab=c.paso?`<div class="abs glass" style="right:60px;top:200px;z-index:12;padding:14px 24px;font-size:30px;font-weight:900;transform:rotate(-3deg) scale(${back((lt-.3)/.5)});opacity:${ease((lt-.3)/.3)}"><span style="color:#2EA8FF">${c.paso}</span>${c.pasoTxt?` · ${c.pasoTxt}`:''}</div>`:'';
+ return `${lab}<div class="abs" style="left:${(1080-W)/2}px;top:${c.top||310}px;width:${W}px;height:${H}px;transform:translateY(${(1-e)*400}px) scale(${sc});transform-origin:50% ${oy}">
+  <div class="phone" style="width:${W}px;height:${H}px;position:relative"><div class="scr" style="inset:22px;border-radius:64px;background:#000">${scr}
+   <div class="abs" style="left:40px;top:22px;font-size:24px;font-weight:700;color:#fff;z-index:6">9:41</div>${finger(fx,fy,pr,fo)}</div><div class="isl"></div></div></div>`};
+// Titular de noticia
+T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
+ return `<div class="abs" style="left:0;right:0;top:300px;height:80px;background:#e5243b;overflow:hidden;opacity:${e}"><div style="white-space:nowrap;font-size:38px;font-weight:900;letter-spacing:4px;line-height:80px;transform:translateX(${-tk}px)">${('● '+(c.ticker||'ÚLTIMA HORA IA')+'  ').repeat(8)}</div></div>
+ <div class="abs glass" style="left:60px;right:60px;top:430px;padding:46px;transform:scale(${lerp(.85,1,k)});opacity:${e}">
+  <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:800;color:#8fb2d3;letter-spacing:2px"><span>${c.fuente||''}</span><span>${c.fecha||''}</span></div>
+  <div style="font-size:${c.size||62}px;font-weight:900;line-height:1.1;margin-top:26px">${hl(c.titular)}</div>
+  ${c.dato?`<div style="margin-top:30px;font-size:40px;font-weight:700;color:#cfe6ff;opacity:${ease((lt-1)/.4)}">${hl(c.dato)}</div>`:''}</div>
+ ${c.que?`<div class="abs" style="left:60px;right:60px;top:${c.queTop||1080}px;opacity:${ease((lt-1.6)/.4)};transform:translateY(${(1-ease((lt-1.6)/.4))*40}px)"><div class="tag">QUÉ SIGNIFICA PARA TI</div><div style="font-size:46px;font-weight:800;margin-top:20px;line-height:1.2">${hl(c.que)}</div></div>`:''}`};
+// Referente del nicho (sin foto: iniciales + dato verificable + fuente)
+T.referente=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.15)/.6),ini=(c.nombre||'').split(' ').map(w=>w[0]).slice(0,2).join('');
+ return `<div class="abs" style="left:70px;right:70px;top:330px;text-align:center;opacity:${e}">
+  <div style="margin:0 auto;width:220px;height:220px;border-radius:50%;background:linear-gradient(150deg,#2EA8FF,#6b3cff);display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;box-shadow:0 0 60px #2EA8FF88;transform:scale(${k})">${ini}</div>
+  <div style="font-size:64px;font-weight:900;margin-top:34px">${c.nombre||''}</div>
+  <div style="font-size:32px;font-weight:700;color:#8fb2d3;margin-top:8px">${c.quien||''}</div></div>
+ <div class="abs glass" style="left:70px;right:70px;top:900px;padding:40px 44px;opacity:${ease((lt-1)/.4)};transform:translateY(${(1-ease((lt-1)/.4))*60}px)">
+  <div style="font-size:46px;font-weight:800;line-height:1.25">${hl(c.dato)}</div>
+  ${c.fuente?`<div style="font-size:24px;color:#7f9bb8;margin-top:22px;font-weight:600">Fuente: ${c.fuente}</div>`:''}</div>`};
+// Pantalla: captura real con zoom/pan y foco circular
+T.pantalla=(c,lt,t)=>{const fs=c.focos||[];let cur=null;for(const f of fs)if(lt>=f.t)cur=f;const e=ease(lt/.5);
+ const z=cur?lerp(1,cur.z||1.6,ease((lt-cur.t)/.6)):1,ox=cur?cur.x:50,oy=cur?cur.y:40;
+ return `<div class="abs" style="left:200px;top:${c.top||310}px;width:680px;height:1250px;transform:translateY(${(1-e)*400}px)"><div class="phone" style="width:680px;height:1250px;position:relative"><div class="scr" style="inset:22px;border-radius:64px;background:#000">
+  <img src="${c.img}" style="position:absolute;left:0;top:${-(c.scroll||0)*ease((lt-(c.s0||0))/(c.sd||2))}px;width:100%;transform:scale(${z});transform-origin:${ox}% ${oy}%">
+  ${cur&&cur.r?`<div class="abs" style="left:${cur.x}%;top:${cur.y}%;width:${cur.r*2}px;height:${cur.r*2}px;margin:-${cur.r}px 0 0 -${cur.r}px;border-radius:50%;box-shadow:0 0 0 3000px rgba(0,0,0,${.55*ease((lt-cur.t)/.4)}),0 0 0 6px #2EA8FF"></div>`:''}
+ </div><div class="isl"></div></div></div>
+ ${cur&&cur.txt?`<div class="abs glass" style="left:60px;right:60px;top:${cur.ty||1190}px;padding:22px 30px;font-size:38px;font-weight:800;z-index:12;opacity:${ease((lt-cur.t-.2)/.3)}">${hl(cur.txt)}</div>`:''}`};
+})();

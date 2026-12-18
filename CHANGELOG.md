@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.17.0] · 2026-12-18 · Cuatro pilares de contenido
+### Añadido
+- `02-motores/reels-pro/apps.js`: escena `app` (móvil con ChatGPT/Gemini/Claude: se abre la app, se teclea el prompt y sale la respuesta), `noticia` (titular con cinta de última hora y fuente), `referente` (persona real con dato y fuente) y `pantalla` (captura real de la app del curso con zoom, desplazamiento y focos).
+- Fondos dinámicos en `engine.html` (aurora, túnel, ondas, datos, prisma) con paletas por pilar; `fondo`/`tono` por escena o `fondoTodo`/`tonoTodo` para todo el vídeo.
+- `capturas/`: pantallas de la app Edición Lobo (diagnóstico, resultado, ruta, misión 0).
+- Guiones (borrador): `piezas/p1-noticia-whatsapp-ia.json`, `p2-paso-a-paso-bio.json`, `p3-referente-shopify.json`, `p4-curso-por-dentro.json`, `p5-noticias-diciembre.json`, `p6-curso-fabrica.json`.
+### Cambiado
+- Calendario: los 6 huecos sin producir del 21 al 27 dic (LV-015, 041, 042, 019, 044, 021) pasan a piezas de los 4 pilares en estado borrador, con pie y fórmula.
 ## [1.16.0] · 2026-12-18 · Colaborador y métricas
 ### Añadido
 - `publicar.py metricas` (workflow publicar con red=metricas): seguidores, publicaciones y estadísticas (las estadísticas necesitan un token con permiso de insights).

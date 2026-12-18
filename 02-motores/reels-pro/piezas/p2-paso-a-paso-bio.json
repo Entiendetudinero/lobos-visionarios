@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "antesdespues",
+  "dur": 5,
+  "fondoTodo": "aurora",
+  "tonoTodo": "valor",
+  "h": "TU BIO",
+  "t2": 2,
+  "antes": "Me gusta viajar ✈️ | Amante del café ☕",
+  "despues": "Tortas *sin azúcar* en Valencia 🎂\nEncargos con 48 h 👇",
+  "text": "Hoy la cambiamos juntos",
+  "voz": "Tu bio tiene tres segundos para convencer. | Hoy la cambiamos juntos, paso a paso, desde el móvil."
+ },
+ {
+  "tipo": "app",
+  "app": "chatgpt",
+  "dur": 17,
+  "paso": "PASO 1",
+  "pasoTxt": "Abre ChatGPT y escribe",
+  "cps": 24,
+  "wps": 8,
+  "prompt": "Escribe 3 bios de Instagram de 150 caracteres para una repostera de Valencia que vende tortas sin azúcar. Termina con una llamada a la acción.",
+  "respuesta": "Aquí tienes 3 opciones:\n\n**1.** Tortas sin azúcar en Valencia 🎂 Dulce sin culpa para diabéticos y familias. Pide la tuya 👇\n\n**2.** Repostería sin azúcar hecha en casa ✨ Encargos con 48 h. Escríbeme por DM.\n\n**3.** Celebra sin azúcar 🎉 Tortas caseras en Valencia. Reserva aquí 👇",
+  "text": "Abre, escribe y envía",
+  "voz": "Paso uno: | abre ChatGPT. | Escríbele así: tres bios de Instagram, de ciento cincuenta caracteres, para tu negocio y tu cliente. Que termine con una llamada a la acción. | Envía, | y en segundos tienes tres opciones listas."
+ },
+ {
+  "tipo": "app",
+  "app": "chatgpt",
+  "home": false,
+  "dur": 10,
+  "paso": "PASO 2",
+  "pasoTxt": "Que suene a ti",
+  "cps": 24,
+  "wps": 8,
+  "prompt": "Me gusta la 2. Hazla más cercana, en segunda persona y con un emoji.",
+  "respuesta": "¡Hecho! ✨\n\nTu torta sin azúcar, hecha en casa para ti 🎂 Encargos con 48 h en Valencia. Escríbeme y te la preparo 👇",
+  "text": "Pídele que suene a ti",
+  "voz": "Paso dos: | elige la que más te guste, y pídele que suene a ti: más cercana, y con un emoji."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "PASO 3 · PÉGALA EN INSTAGRAM",
+  "icons": [
+   "✏️",
+   "🔢",
+   "🔗"
+  ],
+  "items": [
+   "Editar perfil → Presentación|Pega tu bio nueva",
+   "Máximo 150 caracteres|Si se pasa, pídele una más corta",
+   "Un solo enlace debajo|El que lleva a tu venta"
+  ],
+  "text": "Pégala en Instagram",
+  "voz": "Paso tres: | entra en editar perfil, presentación, y pégala. Revisa que no pase de ciento cincuenta caracteres, | y deja un solo enlace debajo."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Paso a paso",
+  "text": "Cambia tu bio hoy",
+  "voz": "Guárdalo, y cambia tu bio hoy. Mañana te enseño el siguiente paso."
+ }
+]

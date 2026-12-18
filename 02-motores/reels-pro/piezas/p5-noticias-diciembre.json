@@ -1,0 +1,81 @@
+[
+ {
+  "tipo": "noticia",
+  "dur": 6,
+  "fondoTodo": "tunel",
+  "tonoTodo": "noticia",
+  "ticker": "RESUMEN IA · DICIEMBRE",
+  "fuente": "Google",
+  "fecha": "2 dic 2026",
+  "titular": "Gemini traduce tu voz *en directo* a más de 70 idiomas",
+  "dato": "Gemini 4 Live Translate",
+  "text": "4 noticias que te tocan",
+  "voz": "Cuatro noticias de I A de diciembre que te tocan si vendes por internet. | Una: Google lanzó Gemini cuatro Live Translate. Traduce tu voz en directo a más de setenta idiomas.",
+  "que": "Atiende a clientes de *otro idioma* por voz",
+  "queTop": 960
+ },
+ {
+  "tipo": "noticia",
+  "dur": 5.5,
+  "ticker": "RESUMEN IA · DICIEMBRE",
+  "fuente": "Black Forest Labs",
+  "fecha": "3 dic 2026",
+  "titular": "FLUX 3.1 cambia el *texto dentro* de tus imágenes",
+  "dato": "Edición de imágenes hasta 4K",
+  "text": "Edita tus anuncios",
+  "voz": "Dos: | FLUX tres punto uno ya edita imágenes hasta cuatro K, | y cambia o traduce el texto que va dentro de la imagen.",
+  "que": "Corrige el texto de un anuncio *sin rehacerlo*",
+  "queTop": 960
+ },
+ {
+  "tipo": "noticia",
+  "dur": 5.5,
+  "ticker": "RESUMEN IA · DICIEMBRE",
+  "fuente": "OpenAI",
+  "fecha": "11 dic 2026",
+  "titular": "Adiós a los GPTs personalizados: ahora son *complementos*",
+  "dato": "Si usabas uno, toca migrarlo",
+  "text": "Revisa tus asistentes",
+  "voz": "Tres: | OpenAI retiró los GPTs personalizados el once de diciembre. Ahora pasan a ser complementos.",
+  "que": "Si usabas un GPT, *revísalo hoy*",
+  "queTop": 960
+ },
+ {
+  "tipo": "noticia",
+  "dur": 5.5,
+  "ticker": "RESUMEN IA · DICIEMBRE",
+  "fuente": "CMA · Reino Unido",
+  "fecha": "15 dic 2026",
+  "titular": "Obligan a Meta a abrir *WhatsApp* a otras IAs",
+  "dato": "Medida cautelar para los números del Reino Unido",
+  "text": "WhatsApp se abre",
+  "voz": "Y cuatro: | el Reino Unido obliga a Meta a abrir WhatsApp a las I As de la competencia.",
+  "que": "Tu cliente vive en WhatsApp: *prepárate*",
+  "queTop": 960
+ },
+ {
+  "tipo": "lista",
+  "dur": 7,
+  "h": "CÓMO LO USAS TÚ",
+  "icons": [
+   "🌍",
+   "🖼️",
+   "💬"
+  ],
+  "items": [
+   "Vende en otro idioma|Atiende por voz a clientes de fuera",
+   "Corrige el texto de tus anuncios|Sin rehacer el diseño",
+   "Revisa tus asistentes de ChatGPT|Y prepara tu WhatsApp"
+  ],
+  "text": "Lo que puedes hacer ya",
+  "voz": "¿Cómo lo usas tú? | Vende a clientes de otro idioma, por voz. | Corrige el texto de tus anuncios sin rehacer el diseño. | Y revisa tus asistentes de ChatGPT, | y tu WhatsApp."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Noticias IA",
+  "text": "Y sígueme para el resumen de enero",
+  "voz": "Guárdalo, | y sígueme para el resumen de enero."
+ }
+]
