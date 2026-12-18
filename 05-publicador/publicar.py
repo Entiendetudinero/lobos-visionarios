@@ -223,18 +223,36 @@ def crear(ig_id, it):
 
 
 def archivar(it):
-    """Mueve lo publicado de 03-contenido/aprobado a 03-contenido/publicado."""
+    """Mueve lo publicado de 03-contenido/aprobado a 03-contenido/publicado.
+    Un carrusel (carpeta propia) se mueve entero; en carpetas compartidas
+    (p. ej. historias-animadas) solo se mueven los archivos de esta pieza."""
+    apr, pub = RAIZ / "03-contenido/aprobado", RAIZ / "03-contenido/publicado"
+    propios = {Path(a).relative_to("03-contenido/aprobado") for a in it["archivos"] if a.startswith("03-contenido/aprobado/")}
     nuevos, movidos = [], set()
     for a in it["archivos"]:
-        origen = RAIZ / a
-        rel = Path(a).relative_to("03-contenido/aprobado") if a.startswith("03-contenido/aprobado/") else None
-        if rel is None:
+        if not a.startswith("03-contenido/aprobado/"):
             nuevos.append(a)
             continue
-        top = rel.parts[0]  # archivo suelto o carpeta del carrusel
-        if top not in movidos and (RAIZ / "03-contenido/aprobado" / top).exists():
-            (RAIZ / "03-contenido/aprobado" / top).rename(RAIZ / "03-contenido/publicado" / top)
-            movidos.add(top)
+        rel = Path(a).relative_to("03-contenido/aprobado")
+        top = rel.parts[0]
+        carpeta = apr / top
+        if len(rel.parts) > 1 and carpeta.is_dir():
+            tallos = {p.with_suffix("").name for p in propios if p.parts[0] == top}
+            ajenos = [f for f in carpeta.rglob("*") if f.is_file() and f.with_suffix("").name not in tallos]
+            if not ajenos and top not in movidos:  # carpeta solo de esta pieza (carrusel)
+                if (pub / top).exists():
+                    for f in carpeta.rglob("*"):
+                        if f.is_file():
+                            d = pub / f.relative_to(apr); d.parent.mkdir(parents=True, exist_ok=True); f.rename(d)
+                else:
+                    carpeta.rename(pub / top)
+                movidos.add(top)
+            elif ajenos:  # carpeta compartida: solo este archivo
+                for f in carpeta.glob(str(Path(*rel.parts[1:]).with_suffix("")) + ".*"):
+                    d = pub / f.relative_to(apr); d.parent.mkdir(parents=True, exist_ok=True); f.rename(d)
+        elif (apr / rel).exists():
+            (pub / rel).parent.mkdir(parents=True, exist_ok=True)
+            (apr / rel).rename(pub / rel)
         nuevos.append(str(Path("03-contenido/publicado") / rel))
     it["archivos"] = nuevos
 
