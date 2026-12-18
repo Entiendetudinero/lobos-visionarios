@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-18",
  "piezas": [
   {
    "id": "LV-001",
@@ -307,8 +307,8 @@
     },
     "tiktok": {
      "estado": "error",
-     "en": "2026-12-17T19:43+01:00",
-     "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261218024352AA8C0124A61D1B762E7F'}"
+     "en": "2026-12-18T01:01+01:00",
+     "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026121808014610114E11926A5E8AA139'}"
     }
    },
    "instagram": "https://www.instagram.com/reel/DhD2MiqJE9w/",
@@ -325,7 +325,7 @@
    "titulo": "Esta semana la IA empezó a hacer tareas por ti",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-18_reel_agentes-ia_pro.mp4"
+    "03-contenido/aprobado/2026-12-18_reel_agentes-ia_v2.mp4"
    ],
    "redes": [
     "instagram",
@@ -476,7 +476,7 @@
    "titulo": "3 errores en tu primera venta",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-19_reel_3-errores-primera-venta_pro.mp4"
+    "03-contenido/aprobado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
    ],
    "redes": [
     "instagram",
@@ -538,7 +538,7 @@
    "titulo": "¿Colombia o España? La manada responde",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-20_reel_colombia-o-espana_pro.mp4"
+    "03-contenido/aprobado/2026-12-20_reel_colombia-o-espana_v2.mp4"
    ],
    "redes": [
     "instagram",

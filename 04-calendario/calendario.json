@@ -545,8 +545,8 @@
         },
         "tiktok": {
           "estado": "error",
-          "en": "2026-12-17T19:43+01:00",
-          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261218024352AA8C0124A61D1B762E7F'}"
+          "en": "2026-12-18T01:01+01:00",
+          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026121808014610114E11926A5E8AA139'}"
         }
       }
     },
