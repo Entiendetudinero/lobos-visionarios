@@ -544,9 +544,10 @@
           "enlace": "https://www.facebook.com/reel/1862656378283251/"
         },
         "tiktok": {
-          "estado": "error",
-          "en": "2026-12-18T01:01+01:00",
-          "error": "TikTok no renovó el token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026121808014610114E11926A5E8AA139'}"
+          "estado": "en-bandeja",
+          "en": "2026-12-18T01:10+01:00",
+          "id": "v_inbox_file~v2.7720429126198036498",
+          "tiktok": "SEND_TO_USER_INBOX"
         }
       }
     },
