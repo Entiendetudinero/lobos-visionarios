@@ -16,7 +16,8 @@
     "estafa inteligencia artificial",
     "empleo inteligencia artificial"
   ],
-  "subreddits": ["ChatGPT", "artificial", "Entrepreneur", "socialmedia", "InstagramMarketing"],
+  "_subreddits_nota": "Reddit bloquea a los robots de GitHub (403); se deja vacío",
+  "subreddits": [],
   "temas": [
     {"nombre": "ChatGPT / OpenAI", "palabras": ["chatgpt", "openai", "gpt-5", "gpt5", "sora", "sam altman"], "peso": 2},
     {"nombre": "Gemini / Google IA", "palabras": ["gemini", "nano banana", "veo 3", "veo 4", "google ai", "notebooklm", "flow"], "peso": 2},

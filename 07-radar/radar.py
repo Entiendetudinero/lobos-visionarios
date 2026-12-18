@@ -119,8 +119,9 @@ def hackernews():
     t = bajar("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=40")
     if not t:
         return []
+    ia = re.compile(r"\b(ai|llm|gpt|model|models|agent|agents|open.?source|launch|show hn|app|tool|voice|video|image)\b", re.I)
     return [item("hackernews", h.get("title") or "", h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}",
-                 f"{h.get('points', 0)} puntos", 1 + (h.get("points") or 0) / 300) for h in json.loads(t).get("hits", [])]
+                 f"{h.get('points', 0)} puntos", 1 + (h.get("points") or 0) / 300) for h in json.loads(t).get("hits", []) if ia.search(h.get("title") or "")]
 
 
 def producthunt():
@@ -212,7 +213,7 @@ STOP = set(norm(w) for w in """a al algo ante antes asi aunque bajo cada como co
 the a an and or of to in on for with by from at is are was be as it its this that how why what new your you we our not can will just more than over into about after vs""".split())
 
 
-def palabras_que_suben(items, historial):
+def palabras_que_suben(items, historial, cfg):
     """Palabras que aparecen hoy en titulares de Colombia/España mucho más que la última semana."""
     cont = Counter()
     for i in items:
@@ -221,6 +222,8 @@ def palabras_que_suben(items, historial):
             for w in set(re.findall(r"[a-z0-9ñ][a-z0-9ñ\-]{3,}", norm(titulo))):
                 if w not in STOP and not w.isdigit():
                     cont[w] += 1
+    for w in norm(" ".join(cfg["busquedas_noticias"])).split():
+        cont.pop(w, None)  # las palabras que nosotros buscamos siempre salen: no cuentan
     previos = [d.get("palabras", {}) for d in historial[-7:]]
     suben = []
     for w, n in cont.most_common(300):
@@ -244,28 +247,28 @@ def tendencia(nombre, puntos, historial):
 # ---------------------------------------------------------------- ideas
 FORMULAS = [
     ("PAS", "Reel 30-45 s",
-     "Problema: «{corto}» está en todas partes y casi nadie sabe qué significa para su bolsillo. Agitación: mientras tú lo ignoras, otro ya lo está usando para vender. Solución: cómo aprovecharlo hoy con el celular, en 3 pasos.",
-     "Comenta IA y te paso los pasos"),
+     "Problema: «{titular}». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.",
+     "Comenta IA y te paso los 3 pasos"),
     ("AIDA", "Carrusel 7 láminas",
-     "Atención: titular de la noticia de hoy. Interés: qué cambia y por qué ahora. Deseo: un caso de alguien de Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.",
+     "Atención: «{titular}» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.",
      "Guárdalo para cuando lo necesites"),
     ("PASTOR", "Reel con historia 45-60 s",
-     "Problema → Amplificar (lo que cuesta no moverse) → Story (Anderson en Valencia, de camarero a vender con el móvil) → Transformación → Oferta (Edición Lobo) → Respuesta (comenta CURSO).",
+     "Problema: «{titular}». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando {corto}. Oferta: Edición Lobo. Respuesta: comenta CURSO.",
      "Comenta CURSO"),
     ("Antes / Después (BAB)", "Reel antes-después 30 s",
-     "Antes: cómo lo hace la mayoría (lento, a mano). Después: cómo lo hace un lobo con {corto}. Puente: la herramienta o el truco exacto.",
+     "Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «{titular}»). Después: cómo lo hace un lobo con {corto}. Puente: la herramienta o el truco exacto, en pantalla del móvil.",
      "Sígueme para el truco de mañana"),
     ("Mito vs realidad", "Reel con sello FALSO 30 s",
-     "Mito sobre {corto} que la gente repite estos días → sello FALSO → la realidad con un dato → qué hacer tú.",
+     "Mito que la gente repite estos días sobre {corto} → sello FALSO → la realidad con el dato de «{titular}» → qué hacer tú esta semana.",
      "Compártelo con quien se lo crea"),
 ]
 
 GANCHOS = [
-    "Lo que pasó hoy con {corto} te puede hacer ganar (o perder) dinero en 2027",
-    "Nadie en Colombia ni en España está hablando de esto todavía: {corto}",
-    "Si vendes por internet, mira esto antes de que se haga viral: {corto}",
+    "Esto que pasó con {corto} te puede hacer ganar (o perder) clientes en 2027",
+    "Casi nadie en Colombia ni en España está hablando de esto: {corto}",
+    "Si vendes por internet, mira esto antes de que se haga viral",
     "El error que todos van a cometer con {corto} esta semana",
-    "{corto}: 3 cosas que puedes hacer HOY desde el celular",
+    "{corto}: lo que puedes hacer HOY desde el celular",
 ]
 
 
@@ -281,10 +284,15 @@ def ideas_plantilla(top):
     for n, (nombre, t) in enumerate(top[:5]):
         corto = nombre.split(" (")[0].split(" / ")[0]
         f, formato, guion, cta = FORMULAS[n % len(FORMULAS)]
+        titular = corto
+        if t["items"]:
+            i0 = t["items"][0]
+            base = i0["extra"].split(" · ", 1)[1] if i0["fuente"].startswith("trends") and " · " in i0["extra"] else i0["titulo"]
+            titular = re.sub(r"\s+-\s+[^-]+$", "", base.split(" · ")[0])[:120]
         ideas.append({
             "tema": nombre, "formula": f, "formato": formato,
             "gancho": GANCHOS[n % len(GANCHOS)].format(corto=corto),
-            "guion": guion.format(corto=corto),
+            "guion": guion.format(corto=corto, titular=titular),
             "cta": cta,
             "por_que_hoy": por_que(t["items"][0]) if t["items"] else "",
             "fuente": t["items"][0]["url"] if t["items"] else "",
@@ -439,12 +447,13 @@ def main():
         i["nicho"] = any(p.search(norm(i["titulo"] + " " + i["extra"])) for p, _ in pats.values())
     for nombre, t in temas.items():
         t["flecha"], t["ratio"] = tendencia(nombre, t["puntos"], historial)
-        t["items"].sort(key=lambda i: PESO_FUENTE.get(i["fuente"], 1) * i["valor"], reverse=True)
+        # primero lo de Colombia/España (sirve para el "por qué hoy"), luego lo global
+        t["items"].sort(key=lambda i: (i["fuente"] in MERCADO, PESO_FUENTE.get(i["fuente"], 1) * i["valor"]), reverse=True)
     # ranking: puntos de hoy, con premio a lo que sube
     bonus = {"🚀": 1.6, "📈": 1.25, "🆕": 1.0, "➡️": 1.0, "📉": 0.8}
     top = sorted(temas.items(), key=lambda kv: kv[1]["puntos"] * bonus[kv[1]["flecha"]], reverse=True)
 
-    conteo, suben = palabras_que_suben(items, historial)
+    conteo, suben = palabras_que_suben(items, historial, cfg)
     herramientas = sorted([i for i in items if i["fuente"] in ("producthunt", "huggingface", "github", "hackernews")],
                           key=lambda i: PESO_FUENTE[i["fuente"]] * i["valor"], reverse=True)
     # que no salgan solo de una fuente
