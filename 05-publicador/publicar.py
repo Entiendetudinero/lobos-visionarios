@@ -506,6 +506,11 @@ def cmd_tiktok_enlace():
 
 
 def cmd_tiktok_conectar(codigo):
+    # Acepta el código solo, el comando entero que copia la página /tiktok/ o la URL de vuelta.
+    codigo = codigo.strip()
+    m = re.search(r'conectar\s+"([^"]+)"', codigo) or re.search(r"[?&]code=([^&\s]+)", codigo)
+    if m:
+        codigo = m.group(1)
     r = tt_json(f"{TT}/oauth/token/", {
         "client_key": os.environ["TIKTOK_CLIENT_KEY"], "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
         "code": urllib.parse.unquote(codigo), "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT}, form=True)
