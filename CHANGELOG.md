@@ -6,7 +6,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 ### Añadido
 - `voz-musica/musica-estilos.py`: músicas propias en 6 estilos (trap, lofi, house, cine, dembow, epico). `hacer.sh` elige con `"musica"` en la 1ª escena, la variable `ESTILO` o, si no, uno fijo según el nombre del guion.
 - `sfx.py`: sonidos gancho `latido` (inicio), `teclas` (ASMR al escribir el prompt), `ding` (respuesta y noticias) y `caja` (precio en €).
-- Fondos con clip real: escena con `clip`/`clipN` (fotogramas en `reels-pro/clips/`, fuera del repo), tinte azul de marca. `clip.sh` prepara un vídeo y `stock.py` busca y baja clips verticales de Pexels.
+- Fondos con clip real: escena con `clip`/`clipN` (fotogramas en `reels-pro/clips/`, fuera del repo), tinte azul de marca. `clip.sh` prepara un vídeo y `stock.py` busca y baja clips de Pixabay (PIXABAY_KEY) o Pexels.
 
 ## [1.17.0] · 2026-12-18 · Cuatro pilares de contenido
 ### Añadido
