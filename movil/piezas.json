@@ -378,22 +378,29 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "Resumen IA de la semana",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/01.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/02.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/03.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/04.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/05.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/06.jpg",
-    "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/07.jpg"
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/01.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/02.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/03.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/04.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/05.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/06.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/07.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-18T19:43+01:00",
+     "id": "1527975407061901_122107277751578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122107277751578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhGbD9QCa2n/",
    "textos": {
     "tiktok": "4 noticias de IA de esta semana que cambian cómo vendes desde el móvil 🧠\nAgentes gratis en Gemini, Skydive de OpenAI, Gemini en Mac sin suscripción y Nano Banana 3 para tus fotos de producto.\nEn la lámina 6 te digo qué significa para tu negocio, en una frase.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "4 noticias de IA de esta semana que cambian cómo vendes desde el móvil 🧠\nAgentes gratis en Gemini, Skydive de OpenAI, Gemini en Mac sin suscripción y Nano Banana 3 para tus fotos de producto.\nEn la lámina 6 te digo qué significa para tu negocio, en una frase.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios"
@@ -405,15 +412,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Tu oferta en una frase",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-18_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-18_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055048071899275397",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -425,15 +432,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "ALGO SE VIENE 👀: Llevo semanas montando esto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-18_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-18_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055048554589796269",
    "textos": {
     "tiktok": "",
     "facebook": ""

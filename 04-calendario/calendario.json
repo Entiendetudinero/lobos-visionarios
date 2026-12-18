@@ -635,27 +635,34 @@
       "gancho": "Lo que pasó en IA y cómo te afecta",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/01.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/02.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/03.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/04.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/05.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/06.jpg",
-        "03-contenido/aprobado/2026-12-18_carrusel_resumen-ia-semana/07.jpg"
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/01.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/02.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/03.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/04.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/05.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/06.jpg",
+        "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/07.jpg"
       ],
       "pie": "4 noticias de IA de esta semana que cambian cómo vendes desde el móvil 🧠\nAgentes gratis en Gemini, Skydive de OpenAI, Gemini en Mac sin suscripción y Nano Banana 3 para tus fotos de producto.\nEn la lámina 6 te digo qué significa para tu negocio, en una frase.\nGuárdalo para no quedarte atrás y comenta IA: te mando mi guía con las IAs gratis 👇",
       "hashtags": "#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhGbD9QCa2n/",
+      "publicado_id": "18113731661257750",
+      "publicado_en": "2026-12-18T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-18T19:43+01:00",
+          "id": "1527975407061901_122107277751578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122107277751578854"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -671,15 +678,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-18_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-18_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4055048071899275397",
+      "publicado_id": "18113544113251301",
+      "publicado_en": "2026-12-18T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -699,15 +706,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-18_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-18_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4055048554589796269",
+      "publicado_id": "18104022932407956",
+      "publicado_en": "2026-12-18T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
