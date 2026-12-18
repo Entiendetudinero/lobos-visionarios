@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.16.0] · 2026-12-18 · Colaborador y métricas
+### Añadido
+- `publicar.py metricas` (workflow publicar con red=metricas): seguidores, publicaciones y estadísticas (las estadísticas necesitan un token con permiso de insights).
+### Cambiado
+- `comprobar.yml` ya no renueva el token de TikTok (lo rotaba sin guardarlo y lo dejaba caducado).
+- Desde el 19 dic, reels, carruseles e imágenes invitan a @andersonjaramillol como colaborador (las historias no lo admiten).
+
 ## [1.15.0] · 2026-12-18 · Neuroventas
 ### Añadido
 - `00-docs/neuroventas.md` y campo `formula` en el calendario (AIDA, PAS, PASTOR, Antes-Después-Puente, Pertenencia).

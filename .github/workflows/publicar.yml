@@ -12,7 +12,7 @@ on:
         description: "Forzar una pieza aprobada (ej. LV-001). Vacío = lo que toque por hora."
         required: false
       red:
-        description: "Solo reintentar una red en una pieza ya publicada (facebook o tiktok). Necesita id."
+        description: "Solo reintentar una red en una pieza ya publicada (facebook o tiktok; necesita id), diagnostico o metricas (solo lee)."
         required: false
 
 permissions:
@@ -43,7 +43,9 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TIKTOK_REFRESH_FILE: ${{ runner.temp }}/tiktok_refresh
         run: |
-          if [ "${{ github.event.inputs.red }}" = "diagnostico" ]; then
+          if [ "${{ github.event.inputs.red }}" = "metricas" ]; then
+            python3 05-publicador/publicar.py metricas
+          elif [ "${{ github.event.inputs.red }}" = "diagnostico" ]; then
             python3 05-publicador/publicar.py redes --diagnostico
           elif [ -n "${{ github.event.inputs.red }}" ]; then
             python3 05-publicador/publicar.py redes --id "${{ github.event.inputs.id }}" --red "${{ github.event.inputs.red }}"
