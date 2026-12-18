@@ -13,6 +13,7 @@ Cuenta de Instagram de negocios digitales de Anderson Jaramillo: vender por inte
 | `04-calendario/` | Calendario editorial (`calendario.json` es la fuente de verdad; `calendario.csv` se abre en Excel/Numbers) |
 | `05-publicador/` | Script propio que publica en Instagram con la API oficial + alternativa para Mac |
 | `.github/workflows/` | Automatización gratis en GitHub Actions (publicar cada 30 min, renovar token cada mes) |
+| `07-radar/` | Radar de tendencias diario (Google CO/ES, noticias, herramientas nuevas) con ideas de contenido |
 | `99-archivo/` | Versiones anteriores (verde v1, vectorial v2, azul vectorial v3). No se borra nada |
 
 ## Identidad (vigente desde 4 dic 2026)
