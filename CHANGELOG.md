@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.16.0] · 2026-12-18 · Cuatro pilares de contenido
+### Añadido
+- `02-motores/reels-pro/apps.js`: escena `app` (móvil con ChatGPT/Gemini/Claude: se abre la app, se teclea el prompt y sale la respuesta), `noticia` (titular con cinta de última hora y fuente), `referente` (persona real con dato y fuente) y `pantalla` (captura real de la app del curso con zoom, desplazamiento y focos).
+- Fondos dinámicos en `engine.html` (aurora, túnel, ondas, datos, prisma) con paletas por pilar; `fondo`/`tono` por escena o `fondoTodo`/`tonoTodo` para todo el vídeo.
+- `capturas/`: pantallas de la app Edición Lobo (diagnóstico, resultado, ruta, misión 0).
+- Pilotos (borrador): `piezas/p1-noticia-whatsapp-ia.json`, `p2-paso-a-paso-bio.json`, `p3-referente-shopify.json`, `p4-curso-por-dentro.json`.
+
 ## [1.15.0] · 2026-12-18 · Neuroventas
 ### Añadido
 - `00-docs/neuroventas.md` y campo `formula` en el calendario (AIDA, PAS, PASTOR, Antes-Después-Puente, Pertenencia).
