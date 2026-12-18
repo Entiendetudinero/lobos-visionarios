@@ -582,9 +582,13 @@ def cmd_redes(forzar_id=None, red=None):
         if fb_listo():
             print(" ", fb("GET", os.environ["FB_PAGE_ID"], fields="id,name,link"))
         print("TikTok:", "configurado" if tt_listo() else "sin configurar (modo manual desde /movil/)")
-        if tt_listo():
+        if tt_listo() and os.environ.get("TIKTOK_REFRESH_FILE"):
             tt_token()
             print("  token renovado: ok")
+        elif tt_listo():
+            # Sin dónde guardar el refresh token nuevo no se renueva: TikTok lo rota y el
+            # secreto se quedaría con uno caducado (pasó el 18 dic con comprobar.yml).
+            print("  no se renueva aquí para no invalidar el refresh token guardado")
         return 0
     cal = cargar()
     it = next((x for x in cal["items"] if x["id"] == forzar_id), None)
@@ -615,6 +619,56 @@ def cmd_revisar():
                     log("  ⚠️ falta archivo:", a)
 
 
+def cmd_metricas(n=30):
+    """Métricas de la cuenta y de las últimas publicaciones (solo lee, no publica nada)."""
+    from datetime import timedelta
+    ig_id = mi_id()
+    def prueba(ruta, **kw):
+        try:
+            return llamar("GET", ruta, **kw)
+        except Exception as e:
+            return {"_error": str(e)[:300]}
+    print("== CUENTA ==")
+    print(json.dumps(prueba(ig_id, fields="username,followers_count,follows_count,media_count"), ensure_ascii=False))
+    hoy = datetime.now(ZoneInfo("Europe/Madrid"))
+    for dias in (7, 28):
+        since = int((hoy - timedelta(days=dias)).timestamp()); until = int(hoy.timestamp())
+        print(f"== CUENTA ultimos {dias} dias ==")
+        for m in ("reach", "views", "accounts_engaged", "total_interactions", "likes", "comments",
+                  "saves", "shares", "follows_and_unfollows", "profile_links_taps"):
+            r = prueba(f"{ig_id}/insights", metric=m, period="day", metric_type="total_value",
+                       since=since, until=until)
+            if "_error" in r:
+                print(f"  {m}: ERROR {r['_error'][:160]}")
+            else:
+                for d in r.get("data", []):
+                    tv = d.get("total_value", {})
+                    print(f"  {m}: {tv.get('value')} {json.dumps(tv.get('breakdowns', ''), ensure_ascii=False)[:300]}")
+    r = prueba(f"{ig_id}/insights", metric="follower_count", period="day",
+               since=int((hoy - timedelta(days=28)).timestamp()), until=int(hoy.timestamp()))
+    print("== SEGUIDORES por dia ==", json.dumps([(v.get("end_time", "")[:10], v.get("value")) for d in r.get("data", []) for v in d.get("values", [])]) if "_error" not in r else r["_error"][:200])
+    for bd in ("age", "gender", "country", "city"):
+        r = prueba(f"{ig_id}/insights", metric="follower_demographics", period="lifetime",
+                   metric_type="total_value", breakdown=bd, timeframe="this_month")
+        print(f"== DEMOGRAFIA {bd} ==", json.dumps(r, ensure_ascii=False)[:600])
+    print("== PUBLICACIONES ==")
+    med = prueba(f"{ig_id}/media", fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=n)
+    if "_error" in med:
+        print(med["_error"]); return
+    for it in med.get("data", []):
+        tipo = it.get("media_product_type", "")
+        mets = ["reach", "views", "saved", "shares", "total_interactions", "follows", "profile_visits"]
+        if tipo == "REELS":
+            mets += ["ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
+        vals = {}
+        for m in mets:
+            r = prueba(f"{it['id']}/insights", metric=m)
+            vals[m] = "x" if "_error" in r else (r.get("data") or [{}])[0].get("values", [{}])[0].get("value")
+        cap = (it.get("caption") or "").replace("\n", " ")[:60]
+        print(f"{it.get('timestamp','')[:16]} {tipo:7} likes={it.get('like_count')} com={it.get('comments_count')} "
+              + " ".join(f"{k}={v}" for k, v in vals.items()) + f" | {cap} | {it.get('permalink')}")
+
+
 def main():
     args = sys.argv[1:] or ["revisar"]
     c = args[0]
@@ -643,6 +697,8 @@ def main():
         fid = args[args.index("--id") + 1] if "--id" in args else None
         red = args[args.index("--red") + 1] if "--red" in args else None
         sys.exit(cmd_redes(fid, red))
+    elif c == "metricas":
+        cmd_metricas()
     elif c == "tiktok-enlace":
         cmd_tiktok_enlace()
     elif c == "tiktok-conectar":
