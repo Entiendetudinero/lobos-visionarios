@@ -244,6 +244,47 @@ def tendencia(nombre, puntos, historial):
     return ("🚀" if r >= 2 else "📈" if r >= 1.25 else "📉" if r <= 0.7 else "➡️"), round(r, 1)
 
 
+def oportunidades(top, trends):
+    """Lo más importante del día: dónde hay más opciones de viralidad (actuar en 24-48 h)."""
+    out = []
+    for nombre, t in top[:12]:
+        fuentes = {i["fuente"].split("-")[0] for i in t["items"]}
+        motivos, mult = [], 1.0
+        if t["flecha"] in ("🚀", "📈"):
+            mult *= 1.6 if t["flecha"] == "🚀" else 1.25
+            motivos.append(f"sube x{t['ratio']} frente a la semana" if t["ratio"] else "está subiendo")
+        if "trends" in fuentes:
+            mult *= 1.5
+            motivos.append("la gente lo está buscando en Google hoy")
+        if {"🇨🇴", "🇪🇸"} <= t["mercados"]:
+            mult *= 1.3
+            motivos.append("pega en Colombia y en España a la vez")
+        if fuentes & {"hackernews", "producthunt", "github", "huggingface"} and fuentes & {"noticias", "trends"}:
+            mult *= 1.2
+            motivos.append("ya se mueve en el mundo tech y empieza en medios hispanos")
+        elif fuentes & {"hackernews", "producthunt", "github", "huggingface"} and not fuentes & {"noticias", "trends"}:
+            mult *= 1.15
+            motivos.append("aún no ha llegado a medios hispanos: llegamos antes")
+        n_med = sum(1 for i in t["items"] if i["fuente"].startswith("noticias"))
+        if n_med >= 8:
+            motivos.append(f"{n_med} noticias en 24 h")
+        out.append({"tema": nombre, "puntos": round(t["puntos"] * mult), "motivos": motivos or ["volumen alto de noticias"],
+                    "titular": re.sub(r"\s+-\s+[^-]+$", "", t["items"][0]["titulo"]), "url": t["items"][0]["url"],
+                    "flecha": t["flecha"]})
+    out.sort(key=lambda o: o["puntos"], reverse=True)
+    ops = out[:3]
+    # búsqueda de Google del país que se puede conectar con el nicho (newsjacking)
+    for i in trends:
+        if i.get("nicho"):
+            ops.append({"tema": f"Newsjacking: «{i['titulo']}»", "puntos": 0, "flecha": "🎯",
+                        "motivos": [f"tendencia en Google {MERCADO[i['fuente']]} ({i['extra'].split(' · ')[0]})", "conéctalo con vender por internet o con IA"],
+                        "titular": i["extra"].split(" · ", 1)[-1][:120], "url": i["url"]})
+            break
+    for n, o in enumerate(ops):
+        o["nivel"] = "🔥🔥🔥" if n == 0 else "🔥🔥" if n < 3 else "🎯"
+    return ops
+
+
 # ---------------------------------------------------------------- ideas
 FORMULAS = [
     ("PAS", "Reel 30-45 s",
@@ -346,11 +387,14 @@ def ico(f):
     return ICONO_FUENTE.get(f.split("-")[0], "•")
 
 
-def escribir_md(top, trends, suben, herramientas, ideas, n_items):
+def escribir_md(top, trends, suben, herramientas, ideas, n_items, ops=()):
     L = [f"# 🐺 Radar Lobo · {HOY.strftime('%d/%m/%Y')}", "",
          f"_{n_items} señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub._",
          "", "🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 primera vez", "",
-         "## 🎯 Ideas para publicar en 48 h", ""]
+         "## ⚡ Lo más importante hoy: oportunidades de viralidad", ""]
+    for o in ops:
+        L += [f"**{o['nivel']} {o['tema']}** · [{o['titular'][:110]}]({o['url']})", "", "Por qué: " + "; ".join(o["motivos"]) + ".", ""]
+    L += ["_Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._", "", "## 🎯 Ideas para publicar en 48 h", ""]
     for n, i in enumerate(ideas, 1):
         L += [f"### {n}. {i.get('gancho', '')}",
               f"**{i.get('formula', '')}** · {i.get('formato', '')} · tema: {i.get('tema', '')}", "",
@@ -380,8 +424,10 @@ def escribir_md(top, trends, suben, herramientas, ideas, n_items):
     return "\n".join(L) + "\n"
 
 
-def escribir_html(md_top, top, trends, suben, herramientas, ideas):
+def escribir_html(md_top, top, trends, suben, herramientas, ideas, ops=()):
     e = html.escape
+    viral = "".join(f"<div class='c v'><div class=k>{o['nivel']} {e(o['tema'])}</div><p><a href='{e(o['url'])}'>{e(o['titular'][:110])}</a></p>"
+                    f"<p class=s>{e('; '.join(o['motivos']))}</p></div>" for o in ops)
     tarjetas = "".join(
         f"<div class=c><div class=k>{e(i.get('formula', ''))} · {e(i.get('formato', ''))}</div><h3>{e(i.get('gancho', ''))}</h3>"
         f"<p>{e(i.get('guion', ''))}</p>"
@@ -402,11 +448,12 @@ def escribir_html(md_top, top, trends, suben, herramientas, ideas):
 <title>Radar Lobo · {HOY.strftime('%d/%m')}</title><style>
 body{{margin:0;background:#0B0E10;color:#e8eef4;font:16px/1.5 -apple-system,Inter,Segoe UI,sans-serif}}main{{max-width:720px;margin:auto;padding:18px}}
 h1{{color:#2EA8FF;margin:.2em 0}}h2{{color:#2EA8FF;border-bottom:1px solid #125F9E;padding-bottom:4px;margin-top:1.6em}}a{{color:#7cc8ff}}
-.c{{background:#121a22;border:1px solid #125F9E;border-radius:14px;padding:14px;margin:12px 0}}.c h3{{margin:.2em 0 .4em}}.k{{color:#2EA8FF;font-size:13px;font-weight:700;text-transform:uppercase}}
+.c{{background:#121a22;border:1px solid #125F9E;border-radius:14px;padding:14px;margin:12px 0}}.v{{border-color:#2EA8FF;background:#0f2a40}}.c h3{{margin:.2em 0 .4em}}.k{{color:#2EA8FF;font-size:13px;font-weight:700;text-transform:uppercase}}
 .s{{color:#9fb0c0;font-size:14px}}table{{width:100%;border-collapse:collapse;font-size:14px}}td{{border-bottom:1px solid #1d2a36;padding:6px 4px;vertical-align:top}}
 .p{{display:inline-block;background:#121a22;border:1px solid #23384a;border-radius:20px;padding:3px 10px;margin:3px;font-size:14px;text-decoration:none;color:#e8eef4}}
 .p.n{{border-color:#2EA8FF;background:#0f2a40}}li{{margin:8px 0}}small{{color:#9fb0c0}}</style></head><body><main>
 <h1>🐺 Radar Lobo</h1><div class=s>{HOY.strftime('%d/%m/%Y')} · 🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 nuevo</div>
+<h2>⚡ Oportunidades de viralidad</h2>{viral}<p class=s>Ventana de 24-48 h.</p>
 <h2>🎯 Ideas para publicar en 48 h</h2>{tarjetas}
 <h2>📊 Temas del nicho</h2><table>{filas}</table>
 <h2>🔎 Lo más buscado hoy en Google</h2>{busq}<p class=s>En azul: se puede conectar con el nicho.</p>
@@ -418,9 +465,12 @@ h1{{color:#2EA8FF;margin:.2em 0}}h2{{color:#2EA8FF;border-bottom:1px solid #125F
 HILO = "https://claude.ai/code/project/chan_01RzESqup9XzYTcx9Ha5pSNm?thread=cmsg_01RzESqup9XzYTcx9Ha5pSNmTD6VKYr8CiM1czuCmaRLrY"
 
 
-def resumen_whatsapp(top, trends):
+def resumen_whatsapp(top, trends, ops=()):
     """Aviso corto para WhatsApp (CallMeBot)."""
-    L = [f"🐺 *Radar Lobo · {HOY.strftime('%d/%m')}*", "", "*Lo que se mueve hoy:*"]
+    L = [f"🐺 *Radar Lobo · {HOY.strftime('%d/%m')}*", "", "⚡ *Oportunidades de viralidad (24-48 h):*"]
+    for o in ops:
+        L.append(f"{o['nivel']} *{o['tema']}*: {o['titular'][:80]} ({o['motivos'][0]})")
+    L += ["", "*Lo que se mueve hoy:*"]
     for nombre, t in top[:5]:
         tit = re.sub(r"\s+-\s+[^-]+$", "", t["items"][0]["titulo"])[:70]
         L.append(f"{t['flecha']} {nombre}: {tit}")
@@ -483,15 +533,16 @@ def main():
 
     ideas = ideas_claude(top, trends, suben) or ideas_plantilla(top)
 
-    md = escribir_md(top, trends, suben, herramientas, ideas, len(items))
+    ops = oportunidades(top, trends)
+    md = escribir_md(top, trends, suben, herramientas, ideas, len(items), ops)
     if "--sin-red" in sys.argv:
         print(md)
         return
     (AQUI / "informes").mkdir(exist_ok=True)
     (AQUI / "informes" / f"{HOY.isoformat()}.md").write_text(md, encoding="utf-8")
     (AQUI / "hoy.md").write_text(md, encoding="utf-8")
-    (AQUI / "whatsapp.txt").write_text(resumen_whatsapp(top, trends), encoding="utf-8")
-    (AQUI / "index.html").write_text(escribir_html(md, top, trends, suben, herramientas, ideas), encoding="utf-8")
+    (AQUI / "whatsapp.txt").write_text(resumen_whatsapp(top, trends, ops), encoding="utf-8")
+    (AQUI / "index.html").write_text(escribir_html(md, top, trends, suben, herramientas, ideas, ops), encoding="utf-8")
     indice = sorted((AQUI / "informes").glob("2*.md"), reverse=True)
     (AQUI / "informes" / "index.html").write_text(
         "<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Informes Radar Lobo</title>"
