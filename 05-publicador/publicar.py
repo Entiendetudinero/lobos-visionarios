@@ -582,9 +582,13 @@ def cmd_redes(forzar_id=None, red=None):
         if fb_listo():
             print(" ", fb("GET", os.environ["FB_PAGE_ID"], fields="id,name,link"))
         print("TikTok:", "configurado" if tt_listo() else "sin configurar (modo manual desde /movil/)")
-        if tt_listo():
+        if tt_listo() and os.environ.get("TIKTOK_REFRESH_FILE"):
             tt_token()
             print("  token renovado: ok")
+        elif tt_listo():
+            # Sin dónde guardar el refresh token nuevo no se renueva: TikTok lo rota y el
+            # secreto se quedaría con uno caducado (pasó el 18 dic con comprobar.yml).
+            print("  no se renueva aquí para no invalidar el refresh token guardado")
         return 0
     cal = cargar()
     it = next((x for x in cal["items"] if x["id"] == forzar_id), None)
