@@ -1,7 +1,7 @@
 [
  {
   "tipo": "ciudades",
-  "dur": 5,
+  "dur": 6.5,
   "cstep": 0.4,
   "cities": [
    [
@@ -40,13 +40,13 @@
  },
  {
   "tipo": "titulo",
-  "dur": 3.5,
+  "dur": 5,
   "tag": "QUIÉN ESTÁ DETRÁS",
   "big": "Valencia",
   "size": 170,
   "sub": "Colombiano, aquí desde *2022*",
   "text": "Así empecé de nuevo",
-  "voz": "Yo soy colombiano, y vivo en Valencia desde 2022."
+  "voz": "Yo soy colombiano, y vivo en Valencia desde dos mil veintidós. | Sé lo que es empezar de cero en otro país."
  },
  {
   "tipo": "lista",
@@ -67,7 +67,7 @@
  },
  {
   "tipo": "phone",
-  "dur": 4.5,
+  "dur": 6,
   "titulo": "Comentarios",
   "subt": "Reel · Lobos Visionarios",
   "ph": "Añade un comentario…",
@@ -83,7 +83,7 @@
   ],
   "label": "Así 👇",
   "text": "Ciudad y a qué te dedicas",
-  "voz": "Cuéntame en comentarios desde qué ciudad nos lees, y a qué te dedicas."
+  "voz": "Cuéntame en comentarios desde qué ciudad nos lees, | y a qué te dedicas. Así, como en el ejemplo."
  },
  {
   "tipo": "outro",

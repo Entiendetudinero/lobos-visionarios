@@ -8,6 +8,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - Guiones v2 (`piezas/*-v2.json`) de los reels del 18 dic al 4 ene: abren con un caso, un mito o un antes y después; el lobo solo al final.
 ### Cambiado
 - LV-035, LV-013 y LV-037 usan la versión v2 (aprobada por Anderson el 18 dic 00:32).
+- LV-014, 039, 017, 043, 045, 022, 046, 047, 049, 050 y 052 usan la versión v2 (aprobada el 18 dic 07:13). LV-017 y LV-022 cambian su CTA a «Comenta CURSO».
 
 ## [1.12.1] · 2026-12-17 · Historias animadas
 ### Cambiado
