@@ -415,6 +415,23 @@ h1{{color:#2EA8FF;margin:.2em 0}}h2{{color:#2EA8FF;border-bottom:1px solid #125F
 <p class=s><a href="informes/">Informes anteriores</a></p></main></body></html>"""
 
 
+HILO = "https://claude.ai/code/project/chan_01RzESqup9XzYTcx9Ha5pSNm?thread=cmsg_01RzESqup9XzYTcx9Ha5pSNmTD6VKYr8CiM1czuCmaRLrY"
+
+
+def resumen_whatsapp(top, trends):
+    """Aviso corto para WhatsApp (CallMeBot)."""
+    L = [f"🐺 *Radar Lobo · {HOY.strftime('%d/%m')}*", "", "*Lo que se mueve hoy:*"]
+    for nombre, t in top[:5]:
+        tit = re.sub(r"\s+-\s+[^-]+$", "", t["items"][0]["titulo"])[:70]
+        L.append(f"{t['flecha']} {nombre}: {tit}")
+    nicho = [i["titulo"] for i in trends if i.get("nicho")][:4]
+    if nicho:
+        L += ["", "🎯 *Búsquedas de Google para aprovechar:* " + ", ".join(nicho)]
+    L += ["", "✍️ A las 06:47 te dejo las 5 ideas con neuroventas y los botones Aprobar / Revisar:", HILO,
+          "", "📊 Informe completo: https://entiendetudinero.github.io/lobos-visionarios/07-radar/"]
+    return "\n".join(L)
+
+
 def datos_ejemplo():
     return [
         item("trends-CO", "chatgpt", "https://example.com/1", "50000+ búsquedas · ChatGPT lanza tienda dentro del chat", 1.5),
@@ -473,6 +490,7 @@ def main():
     (AQUI / "informes").mkdir(exist_ok=True)
     (AQUI / "informes" / f"{HOY.isoformat()}.md").write_text(md, encoding="utf-8")
     (AQUI / "hoy.md").write_text(md, encoding="utf-8")
+    (AQUI / "whatsapp.txt").write_text(resumen_whatsapp(top, trends), encoding="utf-8")
     (AQUI / "index.html").write_text(escribir_html(md, top, trends, suben, herramientas, ideas), encoding="utf-8")
     indice = sorted((AQUI / "informes").glob("2*.md"), reverse=True)
     (AQUI / "informes" / "index.html").write_text(
