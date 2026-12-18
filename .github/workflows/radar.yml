@@ -8,6 +8,7 @@ on:
     - cron: "15 5 * * *"   # 06:15 en España (00:15 en Colombia)
     - cron: "15 17 * * *"  # 18:15 en España (12:15 en Colombia): segundo barrido del día
   push:
+    branches: [main]   # solo main: en otras ramas causaba conflictos
     paths:
       - "07-radar/radar.py"
       - "07-radar/temas.json"
@@ -23,6 +24,7 @@ concurrency:
 
 jobs:
   radar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
