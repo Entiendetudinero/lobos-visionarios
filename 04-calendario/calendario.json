@@ -810,24 +810,37 @@
       "gancho": "En 2020 vendí por internet y cometí estos errores",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
+        "03-contenido/publicado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
       ],
       "pie": "Si aún no has hecho tu primera venta, casi nunca es por el producto 👀\nEs por uno de estos 3 errores, y el tercero lo comete casi todo el mundo.\nCada semana que pasa con ellos es una venta que se lleva otro que lo explica mejor.\nLa salida: una persona con un problema, publicar la versión 1 y vender el después, no el producto.\nGuárdalo y dime en comentarios: ¿cuál te ha pasado a ti? 👇",
       "hashtags": "#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson. https://www.instagram.com/reel/DhI_yCcsEbM/",
+      "publicado_id": "18361854535219216",
+      "publicado_en": "2026-12-19T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-19T19:43+01:00",
+          "id": "1116466578075723",
+          "enlace": "https://www.facebook.com/reel/1116466578075723/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-19T19:43+01:00",
+          "id": "v_inbox_file~v2.7721086902119729172",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -843,15 +856,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-19_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-19_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4055773232832785504",
+      "publicado_id": "17943446955122009",
+      "publicado_en": "2026-12-19T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -871,15 +884,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-19_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-19_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4055773731194293499",
+      "publicado_id": "18086687168357191",
+      "publicado_en": "2026-12-19T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"

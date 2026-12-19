@@ -509,17 +509,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "3 errores en tu primera venta",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
+    "03-contenido/publicado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-19T19:43+01:00",
+     "id": "1116466578075723",
+     "enlace": "https://www.facebook.com/reel/1116466578075723/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-19T19:43+01:00",
+     "id": "v_inbox_file~v2.7721086902119729172",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhI_yCcsEbM/",
    "textos": {
     "tiktok": "Si aún no has hecho tu primera venta, casi nunca es por el producto 👀\nEs por uno de estos 3 errores, y el tercero lo comete casi todo el mundo.\nCada semana que pasa con ellos es una venta que se lleva otro que lo explica mejor.\nLa salida: una persona con un problema, publicar la versión 1 y vender el después, no el producto.\nGuárdalo y dime en comentarios: ¿cuál te ha pasado a ti? 👇\n\n#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios #aprendeentiktok",
     "facebook": "Si aún no has hecho tu primera venta, casi nunca es por el producto 👀\nEs por uno de estos 3 errores, y el tercero lo comete casi todo el mundo.\nCada semana que pasa con ellos es una venta que se lleva otro que lo explica mejor.\nLa salida: una persona con un problema, publicar la versión 1 y vender el después, no el producto.\nGuárdalo y dime en comentarios: ¿cuál te ha pasado a ti? 👇\n\n#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios"
@@ -531,15 +544,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Habla de resultados",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-19_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-19_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055773232832785504",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -551,15 +564,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PREGUNTA A LA MANADA: ¿Qué te frena para vender online?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-19_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-19_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055773731194293499",
    "textos": {
     "tiktok": "",
     "facebook": ""
