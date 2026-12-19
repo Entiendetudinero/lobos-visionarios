@@ -1,0 +1,9 @@
+{
+  "name": "lobos-visionarios-web",
+  "private": true,
+  "type": "module",
+  "description": "Solo para las Netlify Functions de la app (web/app). La web no tiene paso de build.",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Domina la IA PRO: Edición Lobo",
+  "short_name": "Edición Lobo",
+  "description": "7 misiones para vender con el celular y la IA.",
+  "lang": "es",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0E10",
+  "theme_color": "#0B0E10",
+  "icons": [
+    { "src": "img/icon-192.webp", "sizes": "192x192", "type": "image/webp", "purpose": "any" },
+    { "src": "img/icon-512.webp", "sizes": "512x512", "type": "image/webp", "purpose": "any" }
+  ]
+}
