@@ -736,24 +736,37 @@
       "gancho": "¿Te da vergüenza salir en cámara? Yo tampoco salgo",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-19_reel_historia-de-jhon_pro.mp4"
+        "03-contenido/publicado/2026-12-19_reel_historia-de-jhon_pro.mp4"
       ],
       "pie": "Jhon salía de la obra sin energía y con la misma pregunta: ¿esto es todo? 🧱\nCada mes igual: mucho esfuerzo, poco margen y ningún plan B.\nUn día, en el descanso, le habló al móvil. ChatGPT le sacó la idea, Canva le hizo la portada y Hotmart cobró por él.\nDía 12: su primera venta. Lo que sabes con las manos también vale en internet.\nTu día 1 puede ser hoy. Comenta IA y te mando la guía para empezar 👇\n\n(Historia ilustrativa: los resultados dependen de cada persona.)",
       "hashtags": "#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "15 dic: serie Historias de la manada (reels-pro v2, personajes animados). Franja 13:40 cedida por el hilo de 2 al día. Aprobado por Anderson el 16 dic 9:49.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "15 dic: serie Historias de la manada (reels-pro v2, personajes animados). Franja 13:40 cedida por el hilo de 2 al día. Aprobado por Anderson el 16 dic 9:49. https://www.instagram.com/reel/DhIWh75weIX/",
+      "publicado_id": "17922435954264774",
+      "publicado_en": "2026-12-19T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-19T13:43+01:00",
+          "id": "1173176232127459",
+          "enlace": "https://www.facebook.com/reel/1173176232127459/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-19T13:44+01:00",
+          "id": "v_inbox_file~v2.7720994338666465281",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PASTOR"
     },
     {
@@ -769,15 +782,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-19_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-19_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4055592070507980268",
+      "publicado_id": "18130536850905889",
+      "publicado_en": "2026-12-19T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram"

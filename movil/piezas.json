@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "piezas": [
   {
    "id": "LV-001",
@@ -454,17 +454,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La historia de Jhon (obra)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-19_reel_historia-de-jhon_pro.mp4"
+    "03-contenido/publicado/2026-12-19_reel_historia-de-jhon_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-19T13:43+01:00",
+     "id": "1173176232127459",
+     "enlace": "https://www.facebook.com/reel/1173176232127459/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-19T13:44+01:00",
+     "id": "v_inbox_file~v2.7720994338666465281",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhIWh75weIX/",
    "textos": {
     "tiktok": "Jhon salía de la obra sin energía y con la misma pregunta: ¿esto es todo? 🧱\nCada mes igual: mucho esfuerzo, poco margen y ningún plan B.\nUn día, en el descanso, le habló al móvil. ChatGPT le sacó la idea, Canva le hizo la portada y Hotmart cobró por él.\nDía 12: su primera venta. Lo que sabes con las manos también vale en internet.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
     "facebook": "Jhon salía de la obra sin energía y con la misma pregunta: ¿esto es todo? 🧱\nCada mes igual: mucho esfuerzo, poco margen y ningún plan B.\nUn día, en el descanso, le habló al móvil. ChatGPT le sacó la idea, Canva le hizo la portada y Hotmart cobró por él.\nDía 12: su primera venta. Lo que sabes con las manos también vale en internet.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
@@ -476,15 +489,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: La historia de Jhon (obra)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-19_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-19_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055592070507980268",
    "textos": {
     "tiktok": "",
     "facebook": ""
