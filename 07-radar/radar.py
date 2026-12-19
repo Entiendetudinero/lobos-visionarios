@@ -274,8 +274,9 @@ def oportunidades(top, trends):
     out.sort(key=lambda o: o["puntos"], reverse=True)
     ops = out[:3]
     # búsqueda de Google del país que se puede conectar con el nicho (newsjacking)
-    for i in trends:
-        if i.get("nicho"):
+    ruido = re.compile(r"sorteo|resultado|numero ganador|chance|loteria .* (dia|noche)|baloto", re.I)
+    for i in sorted(trends, key=lambda i: i["valor"], reverse=True):  # la búsqueda con más tráfico primero
+        if i.get("nicho") and not ruido.search(norm(i["titulo"] + " " + i["extra"])):
             ops.append({"tema": f"Newsjacking: «{i['titulo']}»", "puntos": 0, "flecha": "🎯",
                         "motivos": [f"tendencia en Google {MERCADO[i['fuente']]} ({i['extra'].split(' · ')[0]})", "conéctalo con vender por internet o con IA"],
                         "titular": i["extra"].split(" · ", 1)[-1][:120], "url": i["url"]})
