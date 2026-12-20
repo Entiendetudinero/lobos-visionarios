@@ -912,24 +912,37 @@
       "gancho": "¿Desde dónde me ves?",
       "cta": "Comenta tu país",
       "archivos": [
-        "03-contenido/aprobado/2026-12-20_reel_colombia-o-espana_v2.mp4"
+        "03-contenido/publicado/2026-12-20_reel_colombia-o-espana_v2.mp4"
       ],
       "pie": "¿Dónde se vende más fácil por internet: en Colombia o en España? 🇨🇴🇪🇸\nTe respondo desde los dos lados: soy colombiano y vivo en Valencia.\nCambian 3 cosas (cómo te pagan, la hora y cómo hablas) y hay un truco para que un mismo anuncio funcione en los dos países.\nLo que no cambia: en los dos se compra desde el móvil.\nComenta tu país y a qué te dedicas. ¿Quién gana? 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 00:32: versión v2 (formato de valor, sin hook de lobo) aprobada por Anderson. https://www.instagram.com/reel/DhK7YIkB_S5/",
+      "publicado_id": "18043659614652143",
+      "publicado_en": "2026-12-20T13:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-20T13:43+01:00",
+          "id": "935347879590192",
+          "enlace": "https://www.facebook.com/reel/935347879590192/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-20T13:44+01:00",
+          "id": "v_inbox_file~v2.7721365733409638421",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -945,15 +958,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-20_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-20_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4056316876731820874",
+      "publicado_id": "17974969059251447",
+      "publicado_en": "2026-12-20T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
