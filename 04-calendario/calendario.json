@@ -1355,6 +1355,39 @@
       "estado_redes": {}
     },
     {
+      "id": "LV-054",
+      "fecha": "2026-12-23",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "El abogado que no existe (estafa con IA)",
+      "gancho": "Ese abogado que te va a arreglar los papeles… no existe",
+      "cta": "Comparte",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-23_reel_abogado-falso-ia.mp4"
+      ],
+      "pie": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺",
+      "hashtags": "#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "notas": "20 dic: idea 1 del radar del 19 dic, aprobada para producir por Anderson (tarjeta del radar). Fuente: Guardia Civil vía InfoMigrante 16 dic 2026. Borrador pendiente de su aprobado y de confirmar el hueco.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "Mito vs realidad"
+    },
+    {
       "id": "LV-040",
       "fecha": "2026-12-23",
       "hora": "13:40",
@@ -2936,17 +2969,19 @@
       "cuenta": "lobosvisionariosia",
       "formato": "reel",
       "pilar": "noticia",
-      "titulo": "Novedades IA de la semana",
-      "gancho": "Lo nuevo en IA para empezar el año",
+      "titulo": "Lo que le cuentas a la IA de Meta, Meta lo usa para venderte",
+      "gancho": "No es casualidad",
       "cta": "Comenta IA",
-      "archivos": [],
-      "pie": "¡Hola familia! ⚡\nLo nuevo en IA esta semana y cómo usarlo para vender.\nComenta IA 👇",
-      "hashtags": "#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-03_reel_ia-meta-anuncios.mp4"
+      ],
+      "pie": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\nComenta IA y te paso 5 frases que conectan con lo que busca tu cliente 🐺",
+      "hashtags": "#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "por-producir",
-      "notas": "",
+      "estado": "borrador",
+      "notas": "20 dic: idea 2 del radar del 19 dic, aprobada para producir por Anderson. Fuente: Meta vía Madridactual 19 dic 2026. Borrador pendiente de su aprobado.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -2955,7 +2990,8 @@
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {},
+      "formula": "PAS"
     },
     {
       "id": "LV-H045",
