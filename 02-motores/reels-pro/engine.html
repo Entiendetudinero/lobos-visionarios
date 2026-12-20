@@ -190,7 +190,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  st.style.transform=`translateX(${out*-220}px) scale(${1+out*.08})`;st.style.filter=`blur(${out*14}px) brightness(${1+out*.8})`;
  document.getElementById('flash').style.opacity=out*.55;const sk=document.getElementById('streak');sk.style.opacity=out;sk.style.transform=`translateX(${(1-out)*-800}px) scaleY(${1+out*3})`;sk.style.top=(700+(i*313)%600)+'px';
  document.getElementById('floor').style.backgroundPosition=`0 ${t*60}px`;
- const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
+ const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
  // clip real de fondo (Pixabay/Pexels): fotogramas en c.clip/00001.jpg…, c.clipN fotogramas a 30 fps
  const cv=document.getElementById('clip'),ct=document.getElementById('clipTint'),cc=document.getElementById('clipCol');let bgp=null;
  if(c.clip){const n=c.clipN||150,f=Math.floor((lt*(c.clipVel||1)+(c.clipIni||0))*30),k=Math.floor(f/n)%2?n-1-(f%n):f%n;const src=c.clip+'/'+String(k+1).padStart(5,'0')+'.jpg';
@@ -201,7 +201,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  const bug=document.getElementById('bug');document.getElementById('serie').style.opacity=c.tipo==='outro'?1-ease(lt/.3):1;bug.style.opacity=c.tipo==='outro'?1-ease(lt/.3):ease((t-.3)/.5);bug.style.transform=`translateX(${(1-ease((t-.3)/.6))*-300}px)`;
  // subtítulos palabra a palabra sincronizados con la voz
  const words=(c.text||'').split(' ').filter(Boolean),v0=c.v0??0.25,vd=c.vd??Math.max(.6,c.dur-0.7),cur=Math.floor(cl((lt-v0)/vd)*words.length);
- const big=(c.tipo==='app'||c.tipo==='pantalla'),cT=c.capTop||(big?1625:1455);const cap=document.getElementById('cap');cap.style.top=cT+'px';cap.style.fontSize=big?'64px':'';
+ const big=(c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'),cT=c.capTop||(big?1625:1455);const cap=document.getElementById('cap');cap.style.top=cT+'px';cap.style.fontSize=big?'64px':'';
  cap.innerHTML=words.map((w,j)=>{const p=ease((lt-v0-j*vd/words.length+0.05)/0.18);return `<span class="${j===Math.min(cur,words.length-1)&&lt>v0?'on':''}" style="opacity:${j<=cur?p:0};transform:translateY(${(1-p)*30}px) scale(${.92+.08*p})">${w}</span>`}).join('');
  const kk=document.getElementById('kick');kk.textContent=c.kicker||'';kk.style.opacity=ease(lt/.4);kk.style.top=(cT-60)+'px';kk.style.display=big?'none':'block';
  document.querySelector('#bar i').style.width=(t/TOT*100)+'%';return bgp;};

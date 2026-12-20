@@ -87,4 +87,17 @@ T.pantalla=(c,lt,t)=>{const fs=c.focos||[];let cur=null;for(const f of fs)if(lt>
   ${cur&&cur.r?`<div class="abs" style="left:${cur.x}%;top:${cur.y}%;width:${cur.r*2}px;height:${cur.r*2}px;margin:-${cur.r}px 0 0 -${cur.r}px;border-radius:50%;box-shadow:0 0 0 3000px rgba(0,0,0,${.55*ease((lt-cur.t)/.4)}),0 0 0 6px #2EA8FF"></div>`:''}
  </div><div class="isl"></div></div></div>
  ${cur&&cur.txt?`<div class="abs glass" style="left:60px;right:60px;top:${cur.ty||1190}px;padding:22px 30px;font-size:38px;font-weight:800;z-index:12;opacity:${ease((lt-cur.t-.2)/.3)}">${hl(cur.txt)}</div>`:''}`};
+// Comparación en pantalla partida: mismo prompt, dos IAs (arriba vs abajo). Cada lado: {n, icono, img | clip+clipN | txt}
+const vsPanel=(d,top,h,lt,t0,lado,gana,tg)=>{const e=ease((lt-t0)/.45),win=gana&&lt>=tg,lose=win&&gana!==lado,isW=win&&gana===lado;
+ let body='';if(d.clip){const n=d.clipN||150,f=Math.floor(Math.max(0,lt-t0)*30)%n;body=`<img src="${d.clip}/${String(f+1).padStart(5,'0')}.jpg" style="width:100%;height:100%;object-fit:cover">`}
+ else if(d.img)body=`<img src="${d.img}" style="width:100%;height:100%;object-fit:cover;transform:scale(${1.02+.05*cl((lt-t0)/6)})">`;
+ else body=`<div style="padding:96px 50px 40px;font-size:${d.fs||40}px;font-weight:600;line-height:1.3;white-space:pre-line;color:#e8f1fb">${hl(d.txt||'')}</div>`;
+ return `<div class="abs" style="left:40px;right:40px;top:${top}px;height:${h}px;border-radius:34px;overflow:hidden;background:#0b1426;border:3px solid ${isW?'#2EA8FF':'rgba(255,255,255,.12)'};box-shadow:${isW?'0 0 60px #2EA8FFaa':'0 20px 50px rgba(0,0,0,.5)'};opacity:${e*(lose?.45:1)};transform:translateX(${(1-e)*(lado==='a'?-120:120)}px) scale(${isW?1+.02*ease((lt-tg)/.4):1})">${body}
+ <div class="abs" style="left:0;right:0;top:0;padding:18px 28px;background:linear-gradient(180deg,rgba(0,0,0,.75),transparent);font-size:40px;font-weight:900;color:#fff">${d.icono||''} ${d.n}</div>
+ ${isW?`<div class="abs" style="right:24px;top:16px;background:#2EA8FF;color:#04070d;font-weight:900;font-size:34px;padding:8px 22px;border-radius:999px;transform:scale(${back((lt-tg)/.5)})">🏆 GANA</div>`:''}</div>`};
+T.versus=(c,lt,t)=>{const tb=c.tb??1.3,tg=c.tg??(c.dur-1.6),H=580,T0=c.prompt?385:290;
+ return `${c.prompt?`<div class="abs glass" style="left:60px;right:60px;top:272px;padding:14px 26px;font-size:30px;font-weight:700;opacity:${ease(lt/.4)};z-index:3"><span style="color:#2EA8FF">MISMO PROMPT ·</span> ${c.prompt}</div>`:''}
+ ${vsPanel(c.a,T0,H,lt,.2,'a',c.gana,tg)}${vsPanel(c.b,T0+H+40,H,lt,tb,'b',c.gana,tg)}
+ <div class="abs" style="left:50%;top:${T0+H+20}px;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:#04070d;border:4px solid #2EA8FF;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:900;color:#2EA8FF;z-index:5;transform:scale(${back((lt-tb)/.5)})">VS</div>`};
+window.EXTRA_EV.versus=(c,a,ev)=>{ev.push({t:a+.2,k:'whoosh'},{t:a+(c.tb??1.3),k:'boom'});if(c.gana)ev.push({t:a+(c.tg??(c.dur-1.6)),k:'ding'})};
 })();
