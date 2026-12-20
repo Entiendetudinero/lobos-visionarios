@@ -478,7 +478,7 @@ def resumen_whatsapp(top, trends, ops=()):
     nicho = [i["titulo"] for i in trends if i.get("nicho")][:4]
     if nicho:
         L += ["", "🎯 *Búsquedas de Google para aprovechar:* " + ", ".join(nicho)]
-    L += ["", "✍️ A las 06:47 te dejo las 5 ideas con neuroventas y los botones Aprobar / Revisar:", HILO,
+    L += ["", "✍️ A las 07:17 te dejo las 5 ideas con neuroventas y los botones Aprobar / Revisar:", HILO,
           "", "📊 Informe completo: https://entiendetudinero.github.io/lobos-visionarios/07-radar/"]
     return "\n".join(L)
 

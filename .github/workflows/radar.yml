@@ -17,6 +17,8 @@ on:
       - "07-radar/temas.json"
       - ".github/workflows/radar.yml"
   workflow_dispatch:
+  repository_dispatch:
+    types: [radar]   # lo lanza Claude a las 07:17 si GitHub retrasa el programado
 
 permissions:
   contents: write
@@ -41,14 +43,14 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 07-radar/radar.py
       - name: Aviso por WhatsApp (solo el barrido de la mañana)
-        if: github.event.schedule == '41 4 * * *' || github.event.schedule == '53 5 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '41 4 * * *' || github.event.schedule == '53 5 * * *' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch'
         env:
           WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
           if [ -z "$WHATSAPP_PHONE" ] || [ -z "$CALLMEBOT_APIKEY" ]; then echo "WhatsApp sin configurar (faltan WHATSAPP_PHONE y CALLMEBOT_APIKEY)"; exit 0; fi
           hoy=$(TZ=Europe/Madrid date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat 07-radar/whatsapp-enviado.txt 2>/dev/null)" = "$hoy" ]; then echo "El WhatsApp de hoy ya salió"; exit 0; fi
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$(cat 07-radar/whatsapp-enviado.txt 2>/dev/null)" = "$hoy" ]; then echo "El WhatsApp de hoy ya salió"; exit 0; fi
           curl -sS -G "https://api.callmebot.com/whatsapp.php" \
             --data-urlencode "phone=$WHATSAPP_PHONE" \
             --data-urlencode "text@07-radar/whatsapp.txt" \
