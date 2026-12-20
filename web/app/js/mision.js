@@ -24,7 +24,7 @@ export function render(vista, { contenido, params, ir }) {
     </header>
 
     <div class="mision-video">
-      <video src="${esc(mision.video)}" playsinline controls preload="none" poster="img/lobo-512.webp"></video>
+      <video playsinline controls preload="metadata" poster="img/lobo-512.webp"><source src="${esc(mision.video)}" type="video/mp4"></video>
       <div class="mision-video-pronto" hidden><img src="img/lobo-512.webp" alt="" width="96" height="99"><p>El vídeo de esta misión llega muy pronto.<br>Mientras, aquí tienes lo que cuenta.</p></div>
     </div>
     ${mision.guion?.length ? `<details class="mision-guion"><summary>Lo que dice el vídeo</summary>${mision.guion.map((l) => `<p>${esc(l)}</p>`).join('')}</details>` : ''}
@@ -40,13 +40,18 @@ export function render(vista, { contenido, params, ir }) {
 
   // Vídeo bajo demanda; si aún no existe, se muestra el aviso y el guion abierto
   const video = vista.querySelector('video');
-  video.addEventListener('error', () => {
+  const fuente = video.querySelector('source');
+  const sinVideo = () => {
     video.hidden = true;
     video.parentElement.classList.add('sin-video');
     vista.querySelector('.mision-video-pronto').hidden = false;
     vista.querySelector('.mision-guion')?.setAttribute('open', '');
-  });
-  fetch(video.src, { method: 'HEAD' }).then((r) => !r.ok && video.dispatchEvent(new Event('error'))).catch(() => {});
+  };
+  // El aviso solo sale si el archivo de verdad no existe (404). Un error suelto de reproducción
+  // (Safari a veces lo lanza al cargar los metadatos) no esconde el vídeo.
+  const comprobar = () => fetch(fuente.src, { method: 'HEAD' }).then((r) => r.status === 404 && sinVideo()).catch(() => {});
+  fuente.addEventListener('error', comprobar);
+  comprobar();
 
   const t = (id) => vista.querySelector(`.tarjeta[data-id="${id}"]`);
 
