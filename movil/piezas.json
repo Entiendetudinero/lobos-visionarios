@@ -639,17 +639,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "¿Desde dónde nos lees?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-20_reel_desde-donde_v2.mp4"
+    "03-contenido/publicado/2026-12-20_reel_desde-donde_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-20T19:43+01:00",
+     "id": "1708652120788985",
+     "enlace": "https://www.facebook.com/reel/1708652120788985/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-20T19:44+01:00",
+     "id": "v_inbox_file~v2.7721458226037835777",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhLknRAq_GE/",
    "textos": {
     "tiktok": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺\nQuiero conocerte de verdad, para hacer ejemplos de tu ciudad y de tu trabajo.\nDime desde dónde nos lees y a qué te dedicas.\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
     "facebook": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺\nQuiero conocerte de verdad, para hacer ejemplos de tu ciudad y de tu trabajo.\nDime desde dónde nos lees y a qué te dedicas.\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
@@ -661,15 +674,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: 30 ideas en 2 minutos",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-20_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-20_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4056497955602410645",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -681,15 +694,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "MAÑANA 🐺: Abro las puertas",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-20_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-20_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4056498399534538504",
    "textos": {
     "tiktok": "",
     "facebook": ""

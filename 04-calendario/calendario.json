@@ -986,24 +986,37 @@
       "gancho": "La manada crece en Colombia y España",
       "cta": "Comenta tu ciudad",
       "archivos": [
-        "03-contenido/aprobado/2026-12-20_reel_desde-donde_v2.mp4"
+        "03-contenido/publicado/2026-12-20_reel_desde-donde_v2.mp4"
       ],
       "pie": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺\nQuiero conocerte de verdad, para hacer ejemplos de tu ciudad y de tu trabajo.\nDime desde dónde nos lees y a qué te dedicas.\nTe respondo a todos 👇",
       "hashtags": "#manada #emprendimientodigital #comunidad #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "14 dic: reel PRO (motor reels-pro). Aprobado por Anderson el 14 dic 12:00. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "14 dic: reel PRO (motor reels-pro). Aprobado por Anderson el 14 dic 12:00. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhLknRAq_GE/",
+      "publicado_id": "17970693533985098",
+      "publicado_en": "2026-12-20T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-20T19:43+01:00",
+          "id": "1708652120788985",
+          "enlace": "https://www.facebook.com/reel/1708652120788985/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-20T19:44+01:00",
+          "id": "v_inbox_file~v2.7721458226037835777",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Pertenencia"
     },
     {
@@ -1019,15 +1032,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-20_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-20_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4056497955602410645",
+      "publicado_id": "18002172273025023",
+      "publicado_en": "2026-12-20T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1047,15 +1060,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-20_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-20_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4056498399534538504",
+      "publicado_id": "18159980392539612",
+      "publicado_en": "2026-12-20T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
