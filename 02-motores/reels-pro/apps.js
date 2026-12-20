@@ -15,8 +15,8 @@ function TL(c){const home=c.home!==false,o=home?1.6:0.2,cps=c.cps||20,wps=c.wps|
  const p=c.prompt||'',tt=o+0.6,td=Math.max(1,p.length/cps),send=tt+td+0.35,r0=send+(c.piensa??1.0),rw=(c.respuesta||'').split(/(\s+)/),rd=rw.filter(w=>w.trim()).length/wps;
  return {home,o,tt,td,send,r0,rd,rw,end:r0+rd}}
 window.EXTRA_EV=Object.assign(window.EXTRA_EV||{},{
- app(c,a,ev){const L=TL(c);if(L.home)ev.push({t:a+1.0,k:'tick'});ev.push({t:a+L.tt-.3,k:'tick'},{t:a+L.send,k:'pop'},{t:a+L.r0,k:'pop'})},
- noticia(c,a,ev){ev.push({t:a+.2,k:'boom'})},
+ app(c,a,ev){const L=TL(c);if(L.home)ev.push({t:a+1.0,k:'tick'});ev.push({t:a+L.tt-.3,k:'tick'},{t:a+L.tt,k:'teclas',d:L.td},{t:a+L.send,k:'pop'},{t:a+L.r0,k:'ding'})},
+ noticia(c,a,ev){ev.push({t:a+.2,k:'boom'},{t:a+.5,k:'ding'})},
  referente(c,a,ev){ev.push({t:a+.3,k:'pop'},{t:a+1.2,k:'tick'})},
  pantalla(c,a,ev){(c.focos||[]).forEach(f=>ev.push({t:a+f.t,k:'tick'}))}
 });
