@@ -1162,24 +1162,37 @@
       "gancho": "Así se ve por dentro",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-21_reel_curso-por-dentro.mp4"
+        "03-contenido/publicado/2026-12-21_reel_curso-por-dentro.mp4"
       ],
       "pie": "Así se ve por dentro el curso que lanzamos hoy 🐺\nNo es un PDF ni 10 horas de vídeo. Es una app en tu móvil: un diagnóstico de 5 preguntas te dice desde dónde sales, y una ruta de 7 misiones de 15 minutos te lleva hasta tu primera venta.\nCada misión trae un ejemplo real, los prompts listos y un reto para hacerlo de verdad.\nDomina la IA PRO: Edición Lobo, 14,99 € pago único.\nComenta CURSO y te paso el acceso 👇",
       "hashtags": "#dominalaiapro #ia #ventasporinternet #cursoonline #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07. https://www.instagram.com/reel/DhOJU1vBcps/",
+      "publicado_id": "18136980190751958",
+      "publicado_en": "2026-12-21T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-21T19:43+01:00",
+          "id": "1486229362980517",
+          "enlace": "https://www.facebook.com/reel/1486229362980517/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-21T19:44+01:00",
+          "id": "v_inbox_file~v2.7721829594499926034",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -1195,15 +1208,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-21_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-21_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4057222718581395514",
+      "publicado_id": "18135553951697512",
+      "publicado_en": "2026-12-21T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1223,15 +1236,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-21_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-21_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4057223273481491023",
+      "publicado_id": "18120678731033858",
+      "publicado_en": "2026-12-21T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"

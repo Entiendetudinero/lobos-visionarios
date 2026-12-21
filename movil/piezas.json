@@ -769,17 +769,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Domina la IA PRO por dentro",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-21_reel_curso-por-dentro.mp4"
+    "03-contenido/publicado/2026-12-21_reel_curso-por-dentro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-21T19:43+01:00",
+     "id": "1486229362980517",
+     "enlace": "https://www.facebook.com/reel/1486229362980517/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-21T19:44+01:00",
+     "id": "v_inbox_file~v2.7721829594499926034",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhOJU1vBcps/",
    "textos": {
     "tiktok": "Así se ve por dentro el curso que lanzamos hoy 🐺\nNo es un PDF ni 10 horas de vídeo. Es una app en tu móvil: un diagnóstico de 5 preguntas te dice desde dónde sales, y una ruta de 7 misiones de 15 minutos te lleva hasta tu primera venta.\nCada misión trae un ejemplo real, los prompts listos y un reto para hacerlo de verdad.\nDomina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #ia #ventasporinternet #cursoonline #lobosvisionarios #aprendeentiktok",
     "facebook": "Así se ve por dentro el curso que lanzamos hoy 🐺\nNo es un PDF ni 10 horas de vídeo. Es una app en tu móvil: un diagnóstico de 5 preguntas te dice desde dónde sales, y una ruta de 7 misiones de 15 minutos te lleva hasta tu primera venta.\nCada misión trae un ejemplo real, los prompts listos y un reto para hacerlo de verdad.\nDomina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #ia #ventasporinternet #cursoonline #lobosvisionarios"
@@ -791,15 +804,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Responde en la primera hora",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-21_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-21_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057222718581395514",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -811,15 +824,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "YA ESTÁ AQUÍ: Domina la IA PRO · Edición Lobo",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-21_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-21_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057223273481491023",
    "textos": {
     "tiktok": "",
     "facebook": ""
