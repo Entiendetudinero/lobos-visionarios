@@ -42,7 +42,37 @@ def latido():
     for t0,g in ((0,1),(.28,.7)):
         i=int(t0*SR); m=int(.25*SR); tm=tt(m); x[i:i+m]+=np.sin(2*np.pi*np.cumsum(55+40*np.exp(-tm*30))/SR)*np.exp(-tm*14)*g
     return np.tanh(x*1.8)
-lib={'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
+def bomba():  # golpe de "última hora": succión inversa + braam grave + boom + cola metálica
+    n=int(2.6*SR); t=tt(n); x=np.zeros(n); pre=int(.45*SR)
+    tp=tt(pre); x[:pre]+=bp(rng.standard_normal(pre),400,5000)*(tp/.45)**3*.7               # succión
+    m=n-pre; tm=tt(m); f=55
+    br=sum(np.sign(np.sin(2*np.pi*f*k*(1+.003*j)*tm))*(.6/k) for k in (1,2,3) for j in (-1,1))
+    lo=lambda y,c: sosfilt(butter(2,c,'low',fs=SR,output='sos'),y); w=np.exp(-tm*3)
+    br=(lo(br,2000)*w+lo(br,260)*(1-w))*np.exp(-tm*1.1)*.5  # braam que se oscurece
+    sub=np.sin(2*np.pi*np.cumsum(38+70*np.exp(-tm*8))/SR)*np.exp(-tm*1.6)
+    met=bp(rng.standard_normal(m),2500,7000)*np.exp(-tm*4)*.25
+    x[pre:]+=np.tanh((br+sub*1.2+met)*1.6); return x
+def noticiero():  # sintonía corta de informativo: 3 golpes de metal + campana
+    n=int(1.6*SR); x=np.zeros(n)
+    for i,(t0,m) in enumerate(((0,64),(.18,71),(.36,76))):
+        k=int(.9*SR); tk=tt(k); fr=440*2**((m-69)/12)
+        st=sum(np.sign(np.sin(2*np.pi*fr*h*tk))/h for h in (1,1.5,2))*np.exp(-tk*(5 if i<2 else 2.5))
+        st=sosfilt(butter(2,3500,'low',fs=SR,output='sos'),st)*.35; j=int(t0*SR); x[j:j+k]+=st[:n-j]
+    k=int(1.2*SR); tk=tt(k); j=int(.36*SR); x[j:j+k]+=(np.sin(2*np.pi*1975*tk)+.5*np.sin(2*np.pi*2960*tk))*np.exp(-tk*3)*.25
+    return x
+def reloj(d=3.0):  # tic-tac de cuenta atrás
+    n=int(d*SR); x=np.zeros(n)
+    for k in range(int(d/.5)):
+        m=int(.05*SR); tm=tt(m); fr=2300 if k%2 else 1700
+        c=(np.sin(2*np.pi*fr*tm)+bp(rng.standard_normal(m),2000,8000)*.6)*np.exp(-tm*90); i=int(k*.5*SR); x[i:i+m]+=c[:n-i]
+    return x
+def glitch():
+    n=int(.35*SR); x=np.zeros(n)
+    for k in range(7):
+        i=int(rng.uniform(0,.3)*SR); m=int(rng.uniform(.01,.04)*SR); tm=tt(m)
+        x[i:i+m]+=np.sign(np.sin(2*np.pi*rng.uniform(200,3000)*tm))*rng.uniform(.3,.8)
+    return bp(x,300,9000)
+lib={'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
 for e in ev['ev']:
     f,off,g=lib[e['k']]; add(f(e['d']) if 'd' in e else f(),e['t']+off,g,rng.uniform(-.2,.2))
 out=np.stack([L,R],1)[:int(SR*ev['tot'])]; out/=max(1,np.abs(out).max()*1.05); sf.write(sys.argv[2],out,SR); print(sys.argv[2])

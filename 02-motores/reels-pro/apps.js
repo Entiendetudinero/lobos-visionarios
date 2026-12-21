@@ -16,6 +16,8 @@ function TL(c){const home=c.home!==false,o=home?1.6:0.2,cps=c.cps||20,wps=c.wps|
  return {home,o,tt,td,send,r0,rd,rw,end:r0+rd}}
 window.EXTRA_EV=Object.assign(window.EXTRA_EV||{},{
  app(c,a,ev){const L=TL(c);if(L.home)ev.push({t:a+1.0,k:'tick'});ev.push({t:a+L.tt-.3,k:'tick'},{t:a+L.tt,k:'teclas',d:L.td},{t:a+L.send,k:'pop'},{t:a+L.r0,k:'ding'})},
+ ultimahora(c,a,ev){ev.push({t:a+.05,k:'bomba'},{t:a+.9,k:'noticiero'},{t:a+1.6,k:'glitch'})},
+ intriga(c,a,ev){ev.push({t:a+.3,k:'reloj',d:Math.max(1,(c.rev??c.dur-1.6)-.3)});if(c.oculto)ev.push({t:a+(c.rev??c.dur-1.6),k:'glitch'},{t:a+(c.rev??c.dur-1.6)+.05,k:'boom'})},
  noticia(c,a,ev){ev.push({t:a+.2,k:'boom'},{t:a+.5,k:'ding'})},
  referente(c,a,ev){ev.push({t:a+.3,k:'pop'},{t:a+1.2,k:'tick'})},
  pantalla(c,a,ev){(c.focos||[]).forEach(f=>ev.push({t:a+f.t,k:'tick'}))}
@@ -62,6 +64,60 @@ T.app=(c,lt,t)=>{const A=APPS[c.app||'chatgpt'],L=TL(c),W=c.w||680,H=c.h||1250,S
  return `${lab}<div class="abs" style="left:${(1080-W)/2}px;top:${c.top||310}px;width:${W}px;height:${H}px;transform:translateY(${(1-e)*400}px) scale(${sc});transform-origin:50% ${oy}">
   <div class="phone" style="width:${W}px;height:${H}px;position:relative"><div class="scr" style="inset:22px;border-radius:64px;background:#000">${scr}
    <div class="abs" style="left:40px;top:22px;font-size:24px;font-weight:700;color:#fff;z-index:6">9:41</div>${finger(fx,fy,pr,fo)}</div><div class="isl"></div></div></div>`};
+
+// ÚLTIMA HORA: entrada de informativo (destello, rótulo que golpea, EN DIRECTO, reloj, titular y faldón)
+T.ultimahora=(c,lt,t)=>{const fl=lt<.5?(Math.floor(lt*16)%2?'#e5243b':'#1a5cff'):'transparent',slam=back((lt-.35)/.45),sh=lt>.35&&lt<.75?Math.sin(lt*90)*14*(1-(lt-.35)/.4):0;
+ const tk=(lt*180)%1600,blink=Math.floor(t*2.2)%2,hora=c.hora||'',words=(c.titular||'').split(' ');let g=0;
+ const tit=words.map(w=>{const i=g++,p=ease((lt-1.1-i*.09)/.25);const m=w.match(/^\*(.+)\*([.,:;!?]*)$/);const ww=m?`<span style="color:#ff3b4f">${m[1]}</span>${m[2]}`:w.replace(/\*/g,'');
+  return `<span style="display:inline-block;margin-right:.24em;opacity:${p};transform:translateY(${(1-p)*40}px)">${ww}</span>`}).join('');
+ return `<div class="abs" style="inset:0;background:${fl};opacity:.55"></div>
+ <div class="abs" style="inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);pointer-events:none"></div>
+ <div class="abs" style="left:60px;top:300px;display:flex;gap:18px;align-items:center;opacity:${ease((lt-.6)/.3)}">
+  <div style="background:#e5243b;padding:10px 22px;border-radius:10px;font-size:30px;font-weight:900;letter-spacing:3px"><span style="opacity:${blink?1:.25}">●</span> EN DIRECTO</div>
+  ${hora?`<div style="font-size:32px;font-weight:800;color:#cfe6ff;font-family:monospace">${hora}</div>`:''}</div>
+ <div class="abs" style="left:40px;right:40px;top:420px;transform:translateX(${sh}px) scale(${lerp(1.7,1,slam)}) rotate(${(1-slam)*-6}deg);opacity:${cl((lt-.35)/.12)}">
+  <div style="background:linear-gradient(90deg,#e5243b,#b3122a);padding:26px 34px;font-size:${c.bigSize||118}px;font-weight:900;letter-spacing:-2px;line-height:1;box-shadow:0 20px 60px rgba(229,36,59,.45);transform:skewX(-6deg)">${c.big||'ÚLTIMA HORA'}</div></div>
+ <div class="abs" style="left:60px;right:60px;top:${c.titTop||640}px;font-size:${c.size||80}px;font-weight:900;line-height:1.1">${tit}</div>
+ <div class="abs" style="left:0;right:0;top:${c.faldonTop||1090}px;opacity:${ease((lt-1.6)/.35)};transform:translateX(${(1-ease((lt-1.6)/.45))*-1080}px)">
+  <div style="display:flex;align-items:stretch;height:96px"><div style="background:#2EA8FF;color:#04101f;font-weight:900;font-size:32px;padding:0 26px;display:flex;align-items:center;letter-spacing:2px">LOBOS NOTICIAS IA</div>
+  <div style="flex:1;background:rgba(8,16,32,.92);font-size:32px;font-weight:700;display:flex;align-items:center;padding:0 26px;color:#e9f3ff;line-height:1.15"><span>${hl(c.faldon||'')}</span></div></div></div>
+ <div class="abs" style="left:0;right:0;top:${(c.faldonTop||1090)+96}px;height:62px;background:#0a0f1c;overflow:hidden;opacity:${ease((lt-1.8)/.3)}"><div style="white-space:nowrap;font-size:30px;font-weight:800;letter-spacing:3px;line-height:62px;color:#ff6b7c;transform:translateX(${-tk}px)">${('◆ '+(c.ticker||'ÚLTIMA HORA')+'   ').repeat(10)}</div></div>`};
+// INTRIGA: arranque en frío. Pregunta tecleada y una frase con palabras tachadas en negro que se revelan.
+T.intriga=(c,lt,t)=>{const rev=c.rev??(c.dur-1.6),q=c.pregunta||'',n=Math.floor(cl((lt-.3)/Math.max(.6,q.length/26))*q.length),cur=Math.floor(t*3)%2&&n<q.length?'▌':'';
+ const r=ease((lt-rev)/.35),gl=lt>rev&&lt<rev+.25?Math.sin(lt*120)*10:0,pulse=.5+.5*Math.sin(t*6);
+ const ocu=(c.oculto||'').split(' ').map(w=>{const m=w.match(/^\*(.+)\*([.,:;!?]*)$/);if(!m)return `<span style="margin-right:.24em">${w}</span>`;
+  return `<span style="position:relative;display:inline-block;margin-right:.24em"><span style="color:#2EA8FF;opacity:${r}">${m[1]}</span>${m[2]}<span style="position:absolute;left:-6px;right:-6px;top:8%;bottom:8%;background:#000;transform:scaleX(${1-r});transform-origin:right;box-shadow:0 0 0 2px rgba(255,255,255,.08)"></span></span>`}).join('');
+ return `<div class="abs" style="inset:0;background:radial-gradient(circle at 50% 45%,rgba(0,0,0,.25),rgba(0,0,0,.85) 75%)"></div>
+ ${c.tag?`<div class="abs tag" style="left:70px;top:330px;background:#e5243b;opacity:${ease(lt/.3)*(.6+.4*pulse)}">${c.tag}</div>`:''}
+ <div class="abs" style="left:70px;right:70px;top:${c.top||470}px;font-size:${c.size||84}px;font-weight:900;line-height:1.12;font-family:inherit">${hl(q.slice(0,n))}${cur}</div>
+ ${c.oculto?`<div class="abs glass" style="left:60px;right:60px;top:${c.ocTop||830}px;padding:40px 44px;font-size:${c.ocSize||58}px;font-weight:800;line-height:1.25;transform:translateX(${gl}px);opacity:${ease((lt-(c.oc0??1.4))/.4)}">
+  <div style="font-size:26px;letter-spacing:4px;color:#ff6b7c;margin-bottom:16px;font-weight:900">${r>.5?'DESCLASIFICADO':'CLASIFICADO'}</div>${ocu}</div>`:''}`};
+
+// PRESENTADOR: el lobo del logo como presentador holográfico en un plató (boca con la voz, parpadeo, cabeceo)
+T.presentador=(c,lt,t)=>{const E=c.env||[],fi=Math.floor((lt-(c.v0||0))*30),en=fi>=0&&fi<E.length?((E[fi]||0)+(E[fi+1]||0)+(E[fi-1]||0))/3:0;
+ const jaw=en<.1?0:Math.min(1,Math.pow(en,.7)*1.1),S=c.esc||.86,HW=865*S,HX=540-HW/2,HY=c.hy||330,on=ease(lt/.6);
+ const bl=((t+.7)%3.6)<.14?Math.sin(((t+.7)%3.6)/.14*Math.PI):0,bob=Math.sin(t*1.7)*6+en*10,tilt=Math.sin(t*.9)*2.2+Math.sin(t*2.3)*en*1.5;
+ const fl=.88+.12*Math.sin(t*37)*Math.sin(t*11),gy=((t*0.6)%1)*900,gl=(Math.floor(t*5)%11===0)?Math.sin(t*90)*14:0;
+ const P=(x,y)=>`${x/865*100}% ${y/894*100}%`,jp=[[322,686],[375,697],[420,700],[470,696],[515,686],[528,722],[495,772],[420,790],[348,772],[312,722]],
+  up=[[0,0],[865,0],[865,894],[528,894],[528,722],[515,686],[470,696],[420,700],[375,697],[322,686],[312,722],[312,894],[0,894]];
+ const head=`<div class="abs" style="left:${HX}px;top:${HY}px;width:${HW}px;height:${894*S}px;transform:translateY(${bob+(1-on)*80}px) rotate(${tilt}deg);transform-origin:50% 80%;opacity:${on*fl}">
+   <div class="abs" style="left:${335*S}px;top:${688*S}px;width:${175*S}px;height:${(14+jaw*34)*S}px;border-radius:30% 30% 50% 50%;background:radial-gradient(ellipse at 50% 35%,#2a0c10,#050307 65%);"></div>
+   <img src="lobo-real.png" class="abs" style="left:0;top:0;width:100%;height:100%;clip-path:polygon(${jp.map(p=>P(...p)).join(',')});transform:translateY(${jaw*28*S}px);transform-origin:${P(420,670)}">
+   <img src="lobo-real.png" class="abs" style="left:0;top:0;width:100%;height:100%;clip-path:polygon(${up.map(p=>P(...p)).join(',')})">
+   ${[[300,412,'#39434f'],[522,405,'#0c2a44']].map(([x,y,col])=>`<div class="abs" style="left:${(x-38)*S}px;top:${(y-26)*S}px;width:${76*S}px;height:${52*S}px;border-radius:50%;background:${col};transform:scaleY(${bl});transform-origin:50% 0"></div>`).join('')}
+   <div class="abs" style="inset:0;-webkit-mask-image:url(lobo-real.png);-webkit-mask-size:100% 100%;mask-image:url(lobo-real.png);mask-size:100% 100%;background:repeating-linear-gradient(0deg,rgba(46,168,255,.16) 0 2px,transparent 2px 5px),linear-gradient(180deg,transparent ${gy-60}px,rgba(140,220,255,.35) ${gy}px,transparent ${gy+40}px);mix-blend-mode:screen"></div>
+   <div class="abs" style="left:0;right:0;top:${(gy/900)*894*S}px;height:14px;background:rgba(0,0,0,0);backdrop-filter:none;transform:translateX(${gl}px)"></div></div>`;
+ const cone=`<div class="abs" style="left:140px;right:140px;top:${HY+300}px;height:${1290-HY-300}px;background:linear-gradient(0deg,rgba(46,168,255,.35),rgba(46,168,255,0));clip-path:polygon(0 0,100% 0,62% 100%,38% 100%);opacity:${on*(.55+.1*Math.sin(t*3))};filter:blur(6px)"></div>`;
+ const wall=`<div class="abs" style="left:-60px;right:-60px;top:250px;height:1100px;border-radius:50% 50% 0 0/12% 12% 0 0;background:linear-gradient(180deg,#0a1a33,#06101f 70%);box-shadow:inset 0 0 120px rgba(46,168,255,.25);overflow:hidden">
+   ${Array.from({length:12},(_,i)=>`<div class="abs" style="left:${i*100}px;top:0;bottom:0;width:2px;background:rgba(46,168,255,${.08+.06*Math.sin(t*2+i)})"></div>`).join('')}
+   <div class="abs" style="left:0;right:0;top:${120+Math.sin(t*.5)*10}px;text-align:center;font-size:150px;font-weight:900;letter-spacing:20px;color:rgba(46,168,255,.07)">NOTICIAS</div></div>`;
+ const desk=`<div class="abs" style="left:40px;right:40px;top:1290px;height:30px;border-radius:14px;background:linear-gradient(90deg,#123a66,#2EA8FF,#123a66);box-shadow:0 0 50px rgba(46,168,255,.7)"></div>
+  <div class="abs" style="left:70px;right:70px;top:1318px;height:200px;background:linear-gradient(180deg,#0d1a2e,#060c18);border-radius:0 0 30px 30px;display:flex;align-items:center;justify-content:center;gap:22px">
+   <img src="lobo-real.png" style="width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 0 16px rgba(46,168,255,.7))"><div style="font-size:52px;font-weight:900;letter-spacing:4px">LOBOS NOTICIAS <span style="color:#2EA8FF">IA</span></div></div>`;
+ const lower=c.titular?`<div class="abs" style="left:0;right:0;top:1530px;opacity:${ease((lt-.8)/.4)};transform:translateX(${(1-ease((lt-.8)/.5))*-1080}px)">
+   <div style="display:flex;height:90px"><div style="background:#e5243b;font-weight:900;font-size:30px;padding:0 22px;display:flex;align-items:center;letter-spacing:2px">${c.etiqueta||'AHORA'}</div>
+   <div style="flex:1;background:rgba(8,16,32,.94);font-size:36px;font-weight:800;display:flex;align-items:center;padding:0 24px"><span>${hl(c.titular)}</span></div></div></div>`:'';
+ return `${wall}${cone}${head}${desk}${lower}`};
 // Titular de noticia
 T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
  return `<div class="abs" style="left:0;right:0;top:300px;height:80px;background:#e5243b;overflow:hidden;opacity:${e}"><div style="white-space:nowrap;font-size:38px;font-weight:900;letter-spacing:4px;line-height:80px;transform:translateX(${-tk}px)">${('● '+(c.ticker||'ÚLTIMA HORA IA')+'  ').repeat(8)}</div></div>
@@ -69,7 +125,7 @@ T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
   <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:800;color:#8fb2d3;letter-spacing:2px"><span>${c.fuente||''}</span><span>${c.fecha||''}</span></div>
   <div style="font-size:${c.size||62}px;font-weight:900;line-height:1.1;margin-top:26px">${hl(c.titular)}</div>
   ${c.dato?`<div style="margin-top:30px;font-size:40px;font-weight:700;color:#cfe6ff;opacity:${ease((lt-1)/.4)}">${hl(c.dato)}</div>`:''}</div>
- ${c.que?`<div class="abs" style="left:60px;right:60px;top:${c.queTop||1080}px;opacity:${ease((lt-1.6)/.4)};transform:translateY(${(1-ease((lt-1.6)/.4))*40}px)"><div class="tag">QUÉ SIGNIFICA PARA TI</div><div style="font-size:46px;font-weight:800;margin-top:20px;line-height:1.2">${hl(c.que)}</div></div>`:''}`};
+ ${c.que?`<div class="abs" style="left:60px;right:60px;top:${c.queTop||1080}px;opacity:${ease((lt-1.6)/.4)};transform:translateY(${(1-ease((lt-1.6)/.4))*40}px)"><div class="tag">${c.queTag||'QUÉ SIGNIFICA PARA TI'}</div><div style="font-size:46px;font-weight:800;margin-top:20px;line-height:1.2">${hl(c.que)}</div></div>`:''}`};
 // Referente del nicho (sin foto: iniciales + dato verificable + fuente)
 T.referente=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.15)/.6),ini=(c.nombre||'').split(' ').map(w=>w[0]).slice(0,2).join('');
  return `<div class="abs" style="left:70px;right:70px;top:330px;text-align:center;opacity:${e}">

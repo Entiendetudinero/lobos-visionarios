@@ -43,18 +43,43 @@ def trozos_frase(t):
     partes = re.findall(r"[^.?!…;:|]+[.?!…;:|]*", t)
     return [p.strip() for p in partes if p.strip(" |")]
 
-def decir(k, texto, voz, vel, SR=24000):
+# Tonos de locutor: {tono} dentro de "voz" cambia la forma de hablar desde ahí (o "tono" en la escena).
+# (velocidad, semitonos, volumen, pausas): intriga = más lento, grave, más bajo y con silencios largos.
+TONOS = {"normal": (1, 0, 1, 1), "intriga": (.86, -1.6, .78, 1.7), "alerta": (1.1, .8, 1, .7),
+         "ilusion": (1.05, 1.3, 1, .9), "calma": (.94, -.7, .88, 1.25), "golpe": (.88, -1.2, 1, 2.1),
+         "cercano": (.98, .4, .92, 1.1)}
+
+def tono_audio(k, txt, voz, v, semi, SR):
+    """Cambia el tono sin cambiar la velocidad final: genera más lento/rápido y remuestrea."""
+    if not semi:
+        return k.create(txt, voice=voz, speed=v, lang="es")
+    from scipy.signal import resample_poly
+    r = 2 ** (semi / 12)
+    a, SR = k.create(txt, voice=voz, speed=v / r, lang="es")
+    p, q = int(round(1000 / r)), 1000
+    return resample_poly(a, p, q).astype(np.float32), SR
+
+def trozos_tono(texto, tono):
+    import re
+    for parte in re.split(r"(\{\w+\})", texto):
+        m = re.fullmatch(r"\{(\w+)\}", parte)
+        if m: tono = m.group(1) if m.group(1) in TONOS else tono; continue
+        for fr in trozos_frase(parte): yield fr, tono
+
+def decir(k, texto, voz, vel, SR=24000, tono="normal"):
     sal = []
-    for fr in trozos_frase(texto):
+    for fr, tn in trozos_tono(texto, tono):
+        sv, semi, vol, pm = TONOS[tn]
         signo = fr[-1] if fr[-1] in PAUSAS else ","
         limpio = fr.rstrip("|").strip()
         if not limpio: continue
-        v = vel * (1.04 if limpio.endswith("?") else 1.0)  # las preguntas, un pelín más vivas
-        a, SR = k.create(fonetica(limpio), voice=voz, speed=v, lang="es")
+        v = vel * sv * (1.04 if limpio.endswith("?") else 1.0)  # las preguntas, un pelín más vivas
+        a, SR = tono_audio(k, fonetica(limpio), voz, v, semi, SR)
+        a = a * vol
         on = np.abs(a) > 0.008
         if on.any(): a = a[np.argmax(on): len(a) - np.argmax(on[::-1])]  # recorta silencios
         f = min(len(a), int(0.012 * SR)); a[-f:] *= np.linspace(1, 0, f)  # sin clics
-        sal += [a, np.zeros(int(PAUSAS[signo] * SR))]
+        sal += [a, np.zeros(int(PAUSAS[signo] * pm * SR))]
     return (np.concatenate(sal[:-1]) if sal else np.zeros(1)), SR
 
 def main():
@@ -65,7 +90,7 @@ def main():
     trozos = []
     for c in escenas:
         if c.get("voz"):
-            a, SR = decir(k, c["voz"], voz, float(c.get("velvoz", vel)))
+            a, SR = decir(k, c["voz"], voz, float(c.get("velvoz", vel)), tono=c.get("tono", "normal"))
         else:
             a = np.zeros(1)
         entrada = 0.25  # la voz entra un poco después del corte, como un editor humano
@@ -74,6 +99,9 @@ def main():
         pista = np.zeros(int(c["dur"] * SR)); i = int(entrada * SR)
         pista[i:i + len(a)] = a[: len(pista) - i]
         trozos.append(pista)
+        # envolvente de la voz a 30 fps (para mover la boca del presentador)
+        h = SR // 30; e = np.sqrt(np.mean(pista[: len(pista) // h * h].reshape(-1, h) ** 2, axis=1))
+        c["env"] = [round(float(x), 3) for x in e / max(1e-6, e.max())]
     voz_wav = np.concatenate(trozos); voz_wav /= max(1e-9, np.abs(voz_wav).max()); voz_wav *= 0.9
     sf.write(salida + "_voz.wav", voz_wav, SR)
     json.dump(escenas, open(salida + ".json", "w"), ensure_ascii=False)
