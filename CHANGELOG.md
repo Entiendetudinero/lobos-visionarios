@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.21.0] · 2026-12-21 · Analítica diaria
+### Añadido
+- `08-analitica/`: robot de solo lectura que mira cada tarde nuestras cuentas de Instagram y Facebook, si @andersonjaramillol aceptó la invitación de colaborador y las cuentas de `referentes.json`. Informe en `hoy.md`.
+- Los referentes y las vistas de Instagram se activan cuando `IG_TOKEN` tenga el permiso `instagram_manage_insights`.
+
 ## [1.20.0] · 2026-12-21 · Siete reels del radar aprobados
 ### Cambiado
 - Aprobados por Anderson (21 dic 23:01): LV-055 (22 dic), LV-054 (23 dic, junto a Kevin), LV-024 (30 dic), LV-048 (31 dic), LV-026 (1 ene), LV-051 y LV-028 (3 ene). MP4 en `03-contenido/aprobado/`.
