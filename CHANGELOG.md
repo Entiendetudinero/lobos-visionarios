@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.21.0] · 2026-12-21 · Formato noticiero y tonos de voz
+### Añadido
+- `reels-pro`: escenas `intriga` (arranque en frío: pregunta tecleada y frase CLASIFICADA que se desclasifica) y `ultimahora` (destello, rótulo ÚLTIMA HORA que golpea, EN DIRECTO, faldón LOBOS NOTICIAS IA y ticker). `noticia` admite `queTag`.
+- `sfx.py`: `bomba` (succión + braam + boom), `noticiero` (sintonía), `reloj` (tic-tac) y `glitch`.
+- `musica-estilos.py`: estilo `noticiero` (tensión de informativo).
+- `voz.py`: tonos de locutor con `{intriga}`, `{alerta}`, `{calma}`, `{golpe}`, `{cercano}`, `{ilusion}` dentro de la voz, o `"tono"` en la escena (velocidad, tono, volumen y silencios).
+- Piloto `piezas/r6-ia-decidio-sola-v2.json`.
+
 ## [1.20.0] · 2026-12-21 · Siete reels del radar aprobados
 ### Cambiado
 - Aprobados por Anderson (21 dic 23:01): LV-055 (22 dic), LV-054 (23 dic, junto a Kevin), LV-024 (30 dic), LV-048 (31 dic), LV-026 (1 ene), LV-051 y LV-028 (3 ene). MP4 en `03-contenido/aprobado/`.

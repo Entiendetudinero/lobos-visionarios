@@ -16,6 +16,8 @@ function TL(c){const home=c.home!==false,o=home?1.6:0.2,cps=c.cps||20,wps=c.wps|
  return {home,o,tt,td,send,r0,rd,rw,end:r0+rd}}
 window.EXTRA_EV=Object.assign(window.EXTRA_EV||{},{
  app(c,a,ev){const L=TL(c);if(L.home)ev.push({t:a+1.0,k:'tick'});ev.push({t:a+L.tt-.3,k:'tick'},{t:a+L.tt,k:'teclas',d:L.td},{t:a+L.send,k:'pop'},{t:a+L.r0,k:'ding'})},
+ ultimahora(c,a,ev){ev.push({t:a+.05,k:'bomba'},{t:a+.9,k:'noticiero'},{t:a+1.6,k:'glitch'})},
+ intriga(c,a,ev){ev.push({t:a+.3,k:'reloj',d:Math.max(1,(c.rev??c.dur-1.6)-.3)});if(c.oculto)ev.push({t:a+(c.rev??c.dur-1.6),k:'glitch'},{t:a+(c.rev??c.dur-1.6)+.05,k:'boom'})},
  noticia(c,a,ev){ev.push({t:a+.2,k:'boom'},{t:a+.5,k:'ding'})},
  referente(c,a,ev){ev.push({t:a+.3,k:'pop'},{t:a+1.2,k:'tick'})},
  pantalla(c,a,ev){(c.focos||[]).forEach(f=>ev.push({t:a+f.t,k:'tick'}))}
@@ -62,6 +64,34 @@ T.app=(c,lt,t)=>{const A=APPS[c.app||'chatgpt'],L=TL(c),W=c.w||680,H=c.h||1250,S
  return `${lab}<div class="abs" style="left:${(1080-W)/2}px;top:${c.top||310}px;width:${W}px;height:${H}px;transform:translateY(${(1-e)*400}px) scale(${sc});transform-origin:50% ${oy}">
   <div class="phone" style="width:${W}px;height:${H}px;position:relative"><div class="scr" style="inset:22px;border-radius:64px;background:#000">${scr}
    <div class="abs" style="left:40px;top:22px;font-size:24px;font-weight:700;color:#fff;z-index:6">9:41</div>${finger(fx,fy,pr,fo)}</div><div class="isl"></div></div></div>`};
+
+// ÚLTIMA HORA: entrada de informativo (destello, rótulo que golpea, EN DIRECTO, reloj, titular y faldón)
+T.ultimahora=(c,lt,t)=>{const fl=lt<.5?(Math.floor(lt*16)%2?'#e5243b':'#1a5cff'):'transparent',slam=back((lt-.35)/.45),sh=lt>.35&&lt<.75?Math.sin(lt*90)*14*(1-(lt-.35)/.4):0;
+ const tk=(lt*180)%1600,blink=Math.floor(t*2.2)%2,hora=c.hora||'',words=(c.titular||'').split(' ');let g=0;
+ const tit=words.map(w=>{const i=g++,p=ease((lt-1.1-i*.09)/.25);const m=w.match(/^\*(.+)\*([.,:;!?]*)$/);const ww=m?`<span style="color:#ff3b4f">${m[1]}</span>${m[2]}`:w.replace(/\*/g,'');
+  return `<span style="display:inline-block;margin-right:.24em;opacity:${p};transform:translateY(${(1-p)*40}px)">${ww}</span>`}).join('');
+ return `<div class="abs" style="inset:0;background:${fl};opacity:.55"></div>
+ <div class="abs" style="inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);pointer-events:none"></div>
+ <div class="abs" style="left:60px;top:300px;display:flex;gap:18px;align-items:center;opacity:${ease((lt-.6)/.3)}">
+  <div style="background:#e5243b;padding:10px 22px;border-radius:10px;font-size:30px;font-weight:900;letter-spacing:3px"><span style="opacity:${blink?1:.25}">●</span> EN DIRECTO</div>
+  ${hora?`<div style="font-size:32px;font-weight:800;color:#cfe6ff;font-family:monospace">${hora}</div>`:''}</div>
+ <div class="abs" style="left:40px;right:40px;top:420px;transform:translateX(${sh}px) scale(${lerp(1.7,1,slam)}) rotate(${(1-slam)*-6}deg);opacity:${cl((lt-.35)/.12)}">
+  <div style="background:linear-gradient(90deg,#e5243b,#b3122a);padding:26px 34px;font-size:${c.bigSize||118}px;font-weight:900;letter-spacing:-2px;line-height:1;box-shadow:0 20px 60px rgba(229,36,59,.45);transform:skewX(-6deg)">${c.big||'ÚLTIMA HORA'}</div></div>
+ <div class="abs" style="left:60px;right:60px;top:${c.titTop||640}px;font-size:${c.size||80}px;font-weight:900;line-height:1.1">${tit}</div>
+ <div class="abs" style="left:0;right:0;top:${c.faldonTop||1090}px;opacity:${ease((lt-1.6)/.35)};transform:translateX(${(1-ease((lt-1.6)/.45))*-1080}px)">
+  <div style="display:flex;align-items:stretch;height:96px"><div style="background:#2EA8FF;color:#04101f;font-weight:900;font-size:32px;padding:0 26px;display:flex;align-items:center;letter-spacing:2px">LOBOS NOTICIAS IA</div>
+  <div style="flex:1;background:rgba(8,16,32,.92);font-size:32px;font-weight:700;display:flex;align-items:center;padding:0 26px;color:#e9f3ff;line-height:1.15"><span>${hl(c.faldon||'')}</span></div></div></div>
+ <div class="abs" style="left:0;right:0;top:${(c.faldonTop||1090)+96}px;height:62px;background:#0a0f1c;overflow:hidden;opacity:${ease((lt-1.8)/.3)}"><div style="white-space:nowrap;font-size:30px;font-weight:800;letter-spacing:3px;line-height:62px;color:#ff6b7c;transform:translateX(${-tk}px)">${('◆ '+(c.ticker||'ÚLTIMA HORA')+'   ').repeat(10)}</div></div>`};
+// INTRIGA: arranque en frío. Pregunta tecleada y una frase con palabras tachadas en negro que se revelan.
+T.intriga=(c,lt,t)=>{const rev=c.rev??(c.dur-1.6),q=c.pregunta||'',n=Math.floor(cl((lt-.3)/Math.max(.6,q.length/26))*q.length),cur=Math.floor(t*3)%2&&n<q.length?'▌':'';
+ const r=ease((lt-rev)/.35),gl=lt>rev&&lt<rev+.25?Math.sin(lt*120)*10:0,pulse=.5+.5*Math.sin(t*6);
+ const ocu=(c.oculto||'').split(' ').map(w=>{const m=w.match(/^\*(.+)\*([.,:;!?]*)$/);if(!m)return `<span style="margin-right:.24em">${w}</span>`;
+  return `<span style="position:relative;display:inline-block;margin-right:.24em"><span style="color:#2EA8FF;opacity:${r}">${m[1]}</span>${m[2]}<span style="position:absolute;left:-6px;right:-6px;top:8%;bottom:8%;background:#000;transform:scaleX(${1-r});transform-origin:right;box-shadow:0 0 0 2px rgba(255,255,255,.08)"></span></span>`}).join('');
+ return `<div class="abs" style="inset:0;background:radial-gradient(circle at 50% 45%,rgba(0,0,0,.25),rgba(0,0,0,.85) 75%)"></div>
+ ${c.tag?`<div class="abs tag" style="left:70px;top:330px;background:#e5243b;opacity:${ease(lt/.3)*(.6+.4*pulse)}">${c.tag}</div>`:''}
+ <div class="abs" style="left:70px;right:70px;top:${c.top||470}px;font-size:${c.size||84}px;font-weight:900;line-height:1.12;font-family:inherit">${hl(q.slice(0,n))}${cur}</div>
+ ${c.oculto?`<div class="abs glass" style="left:60px;right:60px;top:${c.ocTop||830}px;padding:40px 44px;font-size:${c.ocSize||58}px;font-weight:800;line-height:1.25;transform:translateX(${gl}px);opacity:${ease((lt-(c.oc0??1.4))/.4)}">
+  <div style="font-size:26px;letter-spacing:4px;color:#ff6b7c;margin-bottom:16px;font-weight:900">${r>.5?'DESCLASIFICADO':'CLASIFICADO'}</div>${ocu}</div>`:''}`};
 // Titular de noticia
 T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
  return `<div class="abs" style="left:0;right:0;top:300px;height:80px;background:#e5243b;overflow:hidden;opacity:${e}"><div style="white-space:nowrap;font-size:38px;font-weight:900;letter-spacing:4px;line-height:80px;transform:translateX(${-tk}px)">${('● '+(c.ticker||'ÚLTIMA HORA IA')+'  ').repeat(8)}</div></div>
@@ -69,7 +99,7 @@ T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
   <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:800;color:#8fb2d3;letter-spacing:2px"><span>${c.fuente||''}</span><span>${c.fecha||''}</span></div>
   <div style="font-size:${c.size||62}px;font-weight:900;line-height:1.1;margin-top:26px">${hl(c.titular)}</div>
   ${c.dato?`<div style="margin-top:30px;font-size:40px;font-weight:700;color:#cfe6ff;opacity:${ease((lt-1)/.4)}">${hl(c.dato)}</div>`:''}</div>
- ${c.que?`<div class="abs" style="left:60px;right:60px;top:${c.queTop||1080}px;opacity:${ease((lt-1.6)/.4)};transform:translateY(${(1-ease((lt-1.6)/.4))*40}px)"><div class="tag">QUÉ SIGNIFICA PARA TI</div><div style="font-size:46px;font-weight:800;margin-top:20px;line-height:1.2">${hl(c.que)}</div></div>`:''}`};
+ ${c.que?`<div class="abs" style="left:60px;right:60px;top:${c.queTop||1080}px;opacity:${ease((lt-1.6)/.4)};transform:translateY(${(1-ease((lt-1.6)/.4))*40}px)"><div class="tag">${c.queTag||'QUÉ SIGNIFICA PARA TI'}</div><div style="font-size:46px;font-weight:800;margin-top:20px;line-height:1.2">${hl(c.que)}</div></div>`:''}`};
 // Referente del nicho (sin foto: iniciales + dato verificable + fuente)
 T.referente=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.15)/.6),ini=(c.nombre||'').split(' ').map(w=>w[0]).slice(0,2).join('');
  return `<div class="abs" style="left:70px;right:70px;top:330px;text-align:center;opacity:${e}">

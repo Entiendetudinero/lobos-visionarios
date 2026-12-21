@@ -190,7 +190,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  st.style.transform=`translateX(${out*-220}px) scale(${1+out*.08})`;st.style.filter=`blur(${out*14}px) brightness(${1+out*.8})`;
  document.getElementById('flash').style.opacity=out*.55;const sk=document.getElementById('streak');sk.style.opacity=out;sk.style.transform=`translateX(${(1-out)*-800}px) scaleY(${1+out*3})`;sk.style.top=(700+(i*313)%600)+'px';
  document.getElementById('floor').style.backgroundPosition=`0 ${t*60}px`;
- const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
+ const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
  // clip real de fondo (Pixabay/Pexels): fotogramas en c.clip/00001.jpg…, c.clipN fotogramas a 30 fps
  const cv=document.getElementById('clip'),ct=document.getElementById('clipTint'),cc=document.getElementById('clipCol');let bgp=null;
  if(c.clip){const n=c.clipN||150,f=Math.floor((lt*(c.clipVel||1)+(c.clipIni||0))*30),k=Math.floor(f/n)%2?n-1-(f%n):f%n;const src=c.clip+'/'+String(k+1).padStart(5,'0')+'.jpg';

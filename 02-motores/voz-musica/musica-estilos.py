@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pistas propias en varios estilos, 100% generadas por código (sin derechos de terceros).
 Uso: python3 musica-estilos.py <segundos> salida.wav <estilo> [semilla]
-Estilos: trap (el de siempre), lofi, house, cine, dembow, epico.
+Estilos: trap (el de siempre), lofi, house, cine, dembow, epico, noticiero.
 Cada estilo usa una progresión y una semilla distintas, así dos reels no suenan igual."""
 import numpy as np, soundfile as sf, sys, subprocess, os
 from scipy.signal import butter, sosfilt
@@ -124,7 +124,24 @@ def epico():
     for b in range(int(DUR / bar) + 2):
         for k in range(8): add(kick(45, .4, 3), b * bar + k * B / 2, 0, .3 if k % 2 else .5)
 
-{'lofi': lofi, 'house': house, 'cine': cine, 'dembow': dembow, 'epico': epico}[EST]()
+def noticiero():  # tensión de informativo: reloj, ostinato en semicorcheas, pulso grave y golpes de timbal
+    B = 60 / 118; bar = 4 * B
+    prog = [[52, 59, 64, 67], [52, 59, 64, 67], [48, 55, 60, 64], [50, 57, 62, 66]]  # Em Em C D
+    for b in range(int(DUR / bar) + 2):
+        s = b * bar; ch = prog[b % 4]
+        add(pad([ch[0] - 12, ch[0] - 5], bar + .3, 500), s, 0, .22)              # dron grave
+        for k in range(16):                                                         # ostinato nervioso
+            m = ch[0] + (12 if k % 4 == 2 else 0) + (7 if k % 8 == 7 else 0)
+            add(pluck(m, .16), s + k * B / 4, -.35 if k % 2 else .35, .09 if k % 4 else .13)
+        for k in range(8): add(bass(ch[0] - 24, B / 2 - .04, 'saw'), s + k * B / 2, 0, .22)  # pulso
+        for k in range(4): add(rim(), s + k * B, .5 if k % 2 else -.5, .06)        # reloj
+        for k in range(16): add(hat(.02, 9000), s + k * B / 4, .2, .05 if k % 2 else .09)
+        add(taiko(), s, 0, .4)
+        if b % 2 == 1: add(taiko(), s + 2.5 * B, 0, .25)
+        if b % 4 == 0: add(strings(ch, bar * .9), s, 0, .22)                       # golpe de cuerdas
+        if b % 4 == 3: add(riser(bar), s, 0, .22)
+
+{'noticiero': noticiero, 'lofi': lofi, 'house': house, 'cine': cine, 'dembow': dembow, 'epico': epico}[EST]()
 out = np.stack([L, R], 1)[:int(SR * DUR)]
 fi = int(SR * .4); out[:fi] *= np.linspace(0, 1, fi)[:, None]
 fo = int(SR * 1.2); out[-fo:] *= np.linspace(1, 0, fo)[:, None]
