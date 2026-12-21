@@ -20,7 +20,7 @@ API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v27.0") 
 PROPIA, PRINCIPAL = "lobosvisionariosia", "andersonjaramillol"
 CAMPOS = "timestamp,caption,media_type,media_product_type,like_count,comments_count,view_count,permalink"
 # "comenta IA", "comment CODES": palabra clave en los comentarios para recibir algo
-CLAVE = re.compile(r"\b(?:comenta|coment[aá]|escribe|comment)\b[^\n]{0,25}?[\"“'«]?\b([A-ZÁÉÍÓÚÑ]{2,}\d*)\b")
+CLAVE = re.compile(r"\b(?i:coment[aá]|escribe|comment)\b[^\n]{0,25}?[\"“'«]?\b([A-ZÁÉÍÓÚÑ]{2,}\d*)\b")
 ENVIO = re.compile(r"env[ií]a(?:le|lo|selo)|m[aá]nda(?:le|lo|selo)|comp[aá]rte|reenv[ií]a|p[aá]sale|send this|share this", re.I)
 
 
