@@ -1,0 +1,51 @@
+[
+ {
+  "tipo": "versus",
+  "dur": 14,
+  "musica": "house",
+  "fondoTodo": "prisma",
+  "tonoTodo": "valor",
+  "tb": 3.2,
+  "tg": 11.5,
+  "gana": "b",
+  "a": {
+   "n": "Prompt flojo",
+   "icono": "😴",
+   "fs": 42,
+   "txt": "«Escribe un post para vender tortas»\n\n→ ¡Deliciosas tortas para todos! 🎂 Hechas con amor y los mejores ingredientes. ¡Pide la tuya ya!"
+  },
+  "b": {
+   "n": "Prompt Lobo",
+   "icono": "🐺",
+   "fs": 36,
+   "txt": "«Eres experto en ventas. Escribe un post para madres de Valencia con hijos diabéticos que no encuentran tartas sin azúcar. Termina con una pregunta.»\n\n→ ¿Tu hijo nunca ha soplado las velas en una tarta que pueda comer? 🎂 Tartas *sin azúcar*, hechas en Valencia, encargo con 48 h. ¿Para qué fecha la quieres?"
+  },
+  "text": "Mismo negocio, 2 prompts",
+  "voz": "Mismo negocio, dos prompts. | Arriba, el prompt flojo: sale un post que podría ser de cualquiera. | Abajo, el prompt Lobo: le habla a una persona concreta, con su problema, | y termina con una pregunta. | ¿Cuál te haría comprar?"
+ },
+ {
+  "tipo": "lista",
+  "dur": 8,
+  "h": "LA FÓRMULA DEL PROMPT LOBO",
+  "icons": [
+   "🎭",
+   "👤",
+   "🎯"
+  ],
+  "items": [
+   "Dale un rol|«Eres experto en ventas»",
+   "Di a quién y su problema|Madres de Valencia con hijos diabéticos",
+   "Di qué quieres que pase|Que te escriban: termina con una pregunta"
+  ],
+  "text": "Tres piezas, siempre",
+  "voz": "La fórmula tiene tres piezas. | Dale un rol. | Dile a quién le hablas y qué problema tiene. | Y dile qué quieres que pase: que te escriban."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Prompt Lobo",
+  "text": "Y pruébalo con tu negocio",
+  "voz": "Guárdalo, | y pruébalo hoy con tu negocio."
+ }
+]
