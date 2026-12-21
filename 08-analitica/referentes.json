@@ -1,0 +1,17 @@
+{
+  "_ayuda": "Cuentas que vigila la analítica diaria. Para añadir una: usuario de Instagram sin @, mercado y por qué la miramos. La cuenta debe ser profesional (creador o empresa).",
+  "referentes": [
+    {"usuario": "maxmaxdata", "mercado": "ES", "porque": "IA explicada a cámara, en español, la más grande que hemos encontrado"},
+    {"usuario": "jonhernandezia", "mercado": "ES", "porque": "Noticias de IA con opinión"},
+    {"usuario": "dotcsv", "mercado": "ES", "porque": "Divulgación de IA"},
+    {"usuario": "danielmarote", "mercado": "ES", "porque": "IA aplicada a ventas"},
+    {"usuario": "jeremyjamesco", "mercado": "CO", "porque": "Tecnología desde Colombia, mucha interacción"},
+    {"usuario": "davidg.o", "mercado": "CO", "porque": "IA para negocios en Colombia"},
+    {"usuario": "jurgenklaric", "mercado": "LATAM", "porque": "Neuroventas: ganchos y emoción"},
+    {"usuario": "sabrina_ramonov", "mercado": "EE. UU.", "porque": "Enseña IA gratis y capta con palabra clave en comentarios"},
+    {"usuario": "handlytech", "mercado": "EE. UU.", "porque": "Tutoriales de IA en 30 segundos"},
+    {"usuario": "danmartell", "mercado": "EE. UU.", "porque": "IA y negocio"},
+    {"usuario": "mavgpt", "mercado": "EE. UU.", "porque": "Prompts y herramientas a diario"},
+    {"usuario": "awakpenn", "mercado": "EE. UU.", "porque": "Enseña IA a principiantes"}
+  ]
+}
