@@ -37,7 +37,8 @@ def leer(ruta, token, **p):
         cuerpo = e.read().decode(errors="replace")
         try:
             err = json.loads(cuerpo)["error"]
-            raise ErrorAPI(f"(#{err.get('code')}) {err.get('message')}"[:250]) from None
+            msj = err.get("message", "")
+            raise ErrorAPI((msj if msj.startswith("(#") else f"(#{err.get('code')}) {msj}")[:250]) from None
         except (ValueError, KeyError):
             raise ErrorAPI(f"HTTP {e.code}") from None
     except OSError as e:
@@ -104,6 +105,13 @@ def nuestra_ig(ig_id, token):
             "posts": [post(x) for x in m.get("data", [])]}
 
 
+def colaborador(ig_id, token, n=6):
+    """¿Aceptó @andersonjaramillol la invitación de colaborador en lo último publicado?"""
+    m = leer(f"{ig_id}/media", token, fields="timestamp,media_product_type", limit=n).get("data", [])
+    return {x["timestamp"][:16]: [f"{c.get('username')}: {c.get('invite_status')}" for c in
+            leer(f"{x['id']}/collaborators", token, fields="username,invite_status").get("data", [])] for x in m}
+
+
 def nuestra_fb(pagina, token):
     p = leer(pagina, token, fields="name,followers_count,access_token")
     r = leer(f"{pagina}/video_reels", p.get("access_token") or token, limit=30,
@@ -151,6 +159,8 @@ def informe(datos, historial):
         s += ["", f"### Últimas piezas · {red}", "| Fecha | Vistas | Likes | Com. | Pieza |", "|---|---|---|---|---|"]
         s += [f"| {p['fecha'][:10]} | {num(p['vistas'])} | {num(p['likes'])} | {num(p['comentarios'])} | [{p['gancho'][:60]}]({p['enlace']}) |"
               for p in c["posts"][:14]]
+    s += ["", "## Colaborador en las últimas piezas"]
+    s += [f"- {f}: {', '.join(v) if isinstance(v, list) and v else v or 'sin invitación'}" for f, v in datos["colaborador"].items()]
     refs = [r for r in datos["referentes"] if "error" not in r]
     fallos = [r for r in datos["referentes"] if "error" in r]
     if refs:
@@ -180,6 +190,7 @@ def main():
         ig = ex.submit(intentar, descubrir, PROPIA, ig_id, ig_tok, 30)   # así salen también las vistas
         pr = ex.submit(intentar, descubrir, PRINCIPAL, ig_id, ig_tok)
         fbk = ex.submit(intentar, nuestra_fb, pagina, fb_tok) if pagina and fb_tok else None
+        col = ex.submit(intentar, colaborador, ig_id, ig_tok)
         refs = list(ex.map(lambda r: {**r, **intentar(descubrir, r["usuario"], ig_id, ig_tok)}, lista))
         ig = ig.result()
         if "error" in ig:                                                # sin permiso: al menos likes y comentarios
@@ -188,7 +199,7 @@ def main():
     for c in [*nuestras.values(), *refs]:
         if "error" not in c:
             resumen(c, ahora)
-    datos = {"fecha": hoy, "hora": ahora.isoformat(timespec="minutes"), "nuestras": nuestras, "referentes": refs}
+    datos = {"fecha": hoy, "hora": ahora.isoformat(timespec="minutes"), "nuestras": nuestras, "colaborador": col.result(), "referentes": refs}
 
     fh = AQUI / "historial.json"
     historial = json.loads(fh.read_text(encoding="utf-8")) if fh.exists() else {}
