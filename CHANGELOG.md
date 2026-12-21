@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.19.0] · 2026-12-21 · Radar 21 dic en borrador
+### Añadido
+- LV-055 «La IA que decidió sola» (OpenAI apaga sus agentes EIM1), pieza extra mar 22 dic 13:40, y LV-024 pasa a «Le pedí a la IA cómo será vender en 2027» (30 dic 19:40). Guiones `reels-pro/piezas/r6-*.json` y `r7-*.json`. Borradores pendientes del aprobado de Anderson.
+
 ## [1.18.0] · 2026-12-18 · Sonido variado y clips de stock
 ### Añadido
 - `voz-musica/musica-estilos.py`: músicas propias en 6 estilos (trap, lofi, house, cine, dembow, epico). `hacer.sh` elige con `"musica"` en la 1ª escena, la variable `ESTILO` o, si no, uno fijo según el nombre del guion.
