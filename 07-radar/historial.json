@@ -1727,5 +1727,58 @@
    "huggingface": 15,
    "github": 15
   }
+ },
+ {
+  "fecha": "2026-12-22",
+  "temas": {
+   "Fechas de consumo (Navidad, Reyes, rebajas)": 5.2,
+   "Agentes de IA": 9.0,
+   "Claude / Anthropic": 13.7,
+   "ChatGPT / OpenAI": 6.5,
+   "Gemini / Google IA": 3.0
+  },
+  "palabras": {
+   "posiciones": 3,
+   "liga": 3,
+   "porto": 2,
+   "famalicao": 2,
+   "diciembre": 2,
+   "novena": 1,
+   "betplay": 1,
+   "rosero": 1,
+   "dany": 1,
+   "suprema": 1,
+   "corte": 1,
+   "indice": 1,
+   "russell": 1,
+   "medico": 1,
+   "conflicto": 1,
+   "armado": 1,
+   "militar": 1,
+   "casa": 1,
+   "chiringuito": 1,
+   "once": 1,
+   "sorteo": 1,
+   "manuel": 1,
+   "alonso": 1,
+   "atleta": 1,
+   "aston": 1,
+   "villa": 1,
+   "chelsea": 1,
+   "eldense": 1,
+   "celta": 1,
+   "santander": 1,
+   "hospital": 1,
+   "popular": 1,
+   "partido": 1
+  },
+  "fuentes": {
+   "trends-CO": 10,
+   "trends-ES": 10,
+   "hackernews": 10,
+   "producthunt": 25,
+   "huggingface": 15,
+   "github": 15
+  }
  }
 ]

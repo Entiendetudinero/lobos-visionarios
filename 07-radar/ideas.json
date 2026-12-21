@@ -218,5 +218,60 @@
   "cta": "Compártelo con quien se lo crea",
   "por_que_hoy": "Google divide el trabajo de su IA: Neon diseña el plan y el nuevo Gemini Helium ejecuta las tareas (📰 noticias-CO)",
   "fuente": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGJITXZOdElYQW50OFp1U0hHWkppeks5MHNzenBNQTZYR0lOLUtyVjJsQ21fTV94U2NEYTZ5QWFfV3lNbGV1Y3JRZEFRcjZsejJxUEdEMHpGQVZMSkVvZTdoUHEtSmNFcjZnMlItZWw4SHI0ZFVXNVVLVkNPWGlSWkpqMUhtVnNiMzR2QlhqQVVrNmh1QmxUeEdfd05uVjg0Z0xLSkI5Zl9GOE1BWGRQVmhIQkV4YjVlT29BYklETjMxZVFRd0REVTBfTnR1VzR0NkZBRjR30gHwAUFVX3lxTE9uWVBSMGk3QkgwYkJGT0NWS1RNcEhVeUJBXzBRcDZIVW4tamcybGpqdHZ6NHpEb09sNFZrdnZGQUpFM3JXQWpLdG05enV3V014RFl5MEdxNHBPMkVyVzR4VXpzenIzWXZNV25pSXI3RzJWdlNScWw5WDZ5RW90NmJGNy1mMnlWRno1S2haSFN3M2FXUFdjME1idVNzeFl6RGZhMVRQVkhaVWkyUWtpVmJWSnVra0NTZFhQVlpmSGFCdzAzYm8zUW9Sd0hfT1EyLTVOb1J3eTVVeXZ2TXlZbVZMellrMnBqc3otMGpYTldEZA?oc=5"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "Claude / Anthropic",
+  "formula": "PAS",
+  "formato": "Reel 30-45 s",
+  "gancho": "Esto que pasó con Claude te puede hacer ganar (o perder) clientes en 2027",
+  "guion": "Problema: «the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.",
+  "cta": "Comenta IA y te paso los 3 pasos",
+  "por_que_hoy": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (⭐ github)",
+  "fuente": "https://github.com/the-shop/mitnc"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "Agentes de IA",
+  "formula": "AIDA",
+  "formato": "Carrusel 7 láminas",
+  "gancho": "Casi nadie en Colombia ni en España está hablando de esto: Agentes de IA",
+  "guion": "Atención: «Elyx» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.",
+  "cta": "Guárdalo para cuando lo necesites",
+  "por_que_hoy": "Elyx (🚀 producthunt)",
+  "fuente": "https://www.producthunt.com/products/elyx-2"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "ChatGPT / OpenAI",
+  "formula": "PASTOR",
+  "formato": "Reel con historia 45-60 s",
+  "gancho": "Si vendes por internet, mira esto antes de que se haga viral",
+  "guion": "Problema: «51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENT». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando ChatGPT. Oferta: Edición Lobo. Respuesta: comenta CURSO.",
+  "cta": "Comenta CURSO",
+  "por_que_hoy": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install (⭐ github)",
+  "fuente": "https://github.com/51bodila/101-percent-of-astra-6.3"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "Fechas de consumo (Navidad, Reyes, rebajas)",
+  "formula": "Antes / Después (BAB)",
+  "formato": "Reel antes-después 30 s",
+  "gancho": "El error que todos van a cometer con Fechas de consumo esta semana",
+  "guion": "Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «Día 6 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 21 de diciembre»). Después: cómo lo hace un lobo con Fechas de consumo. Puente: la herramienta o el truco exacto, en pantalla del móvil.",
+  "cta": "Sígueme para el truco de mañana",
+  "por_que_hoy": "«novena dia 6» es tendencia en Google 🇨🇴 (5000+ búsquedas · Día 6 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 21 de diciembre · 🔴Novena de Navidad día 5: orden completo, consideraciones quinto día y oración al Niño Jesús)",
+  "fuente": "https://www.eltiempo.com/vida/religion/dia-6-de-la-novena-de-aguinaldos-2026-guia-de-oraciones-consideracion-gozos-y-villancicos-para-el-21-de-diciembre-3610966"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "Gemini / Google IA",
+  "formula": "Mito vs realidad",
+  "formato": "Reel con sello FALSO 30 s",
+  "gancho": "Gemini: lo que puedes hacer HOY desde el celular",
+  "guion": "Mito que la gente repite estos días sobre Gemini → sello FALSO → la realidad con el dato de «Gemini Helium» → qué hacer tú esta semana.",
+  "cta": "Compártelo con quien se lo crea",
+  "por_que_hoy": "Gemini Helium (🚀 producthunt)",
+  "fuente": "https://www.producthunt.com/products/google"
  }
 ]
