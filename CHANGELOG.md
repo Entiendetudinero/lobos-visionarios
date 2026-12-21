@@ -2,13 +2,19 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.21.0] · 2026-12-21 · Formato noticiero y tonos de voz
+## [1.22.0] · 2026-12-21 · Formato noticiero y tonos de voz
 ### Añadido
 - `reels-pro`: escenas `intriga` (arranque en frío: pregunta tecleada y frase CLASIFICADA que se desclasifica) y `ultimahora` (destello, rótulo ÚLTIMA HORA que golpea, EN DIRECTO, faldón LOBOS NOTICIAS IA y ticker). `noticia` admite `queTag`.
 - `sfx.py`: `bomba` (succión + braam + boom), `noticiero` (sintonía), `reloj` (tic-tac) y `glitch`.
 - `musica-estilos.py`: estilo `noticiero` (tensión de informativo).
 - `voz.py`: tonos de locutor con `{intriga}`, `{alerta}`, `{calma}`, `{golpe}`, `{cercano}`, `{ilusion}` dentro de la voz, o `"tono"` en la escena (velocidad, tono, volumen y silencios).
-- Piloto `piezas/r6-ia-decidio-sola-v2.json`.
+- `presentador`: el lobo del logo como presentador holográfico en plató (boca con la envolvente `env` de `voz.py`, parpadeo, cabeceo).
+- Pilotos `piezas/r6-ia-decidio-sola-v2.json` y `piezas/n1-lobo-presentador-piloto.json`.
+
+## [1.21.0] · 2026-12-21 · Analítica diaria
+### Añadido
+- `08-analitica/`: robot de solo lectura que mira cada tarde nuestras cuentas de Instagram y Facebook, si @andersonjaramillol aceptó la invitación de colaborador y las cuentas de `referentes.json`. Informe en `hoy.md`.
+- Los referentes y las vistas de Instagram se activan cuando `IG_TOKEN` tenga el permiso `instagram_manage_insights`.
 
 ## [1.20.0] · 2026-12-21 · Siete reels del radar aprobados
 ### Cambiado
