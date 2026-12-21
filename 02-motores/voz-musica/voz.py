@@ -99,6 +99,9 @@ def main():
         pista = np.zeros(int(c["dur"] * SR)); i = int(entrada * SR)
         pista[i:i + len(a)] = a[: len(pista) - i]
         trozos.append(pista)
+        # envolvente de la voz a 30 fps (para mover la boca del presentador)
+        h = SR // 30; e = np.sqrt(np.mean(pista[: len(pista) // h * h].reshape(-1, h) ** 2, axis=1))
+        c["env"] = [round(float(x), 3) for x in e / max(1e-6, e.max())]
     voz_wav = np.concatenate(trozos); voz_wav /= max(1e-9, np.abs(voz_wav).max()); voz_wav *= 0.9
     sf.write(salida + "_voz.wav", voz_wav, SR)
     json.dump(escenas, open(salida + ".json", "w"), ensure_ascii=False)

@@ -92,6 +92,32 @@ T.intriga=(c,lt,t)=>{const rev=c.rev??(c.dur-1.6),q=c.pregunta||'',n=Math.floor(
  <div class="abs" style="left:70px;right:70px;top:${c.top||470}px;font-size:${c.size||84}px;font-weight:900;line-height:1.12;font-family:inherit">${hl(q.slice(0,n))}${cur}</div>
  ${c.oculto?`<div class="abs glass" style="left:60px;right:60px;top:${c.ocTop||830}px;padding:40px 44px;font-size:${c.ocSize||58}px;font-weight:800;line-height:1.25;transform:translateX(${gl}px);opacity:${ease((lt-(c.oc0??1.4))/.4)}">
   <div style="font-size:26px;letter-spacing:4px;color:#ff6b7c;margin-bottom:16px;font-weight:900">${r>.5?'DESCLASIFICADO':'CLASIFICADO'}</div>${ocu}</div>`:''}`};
+
+// PRESENTADOR: el lobo del logo como presentador holográfico en un plató (boca con la voz, parpadeo, cabeceo)
+T.presentador=(c,lt,t)=>{const E=c.env||[],fi=Math.floor((lt-(c.v0||0))*30),en=fi>=0&&fi<E.length?((E[fi]||0)+(E[fi+1]||0)+(E[fi-1]||0))/3:0;
+ const jaw=en<.1?0:Math.min(1,Math.pow(en,.7)*1.1),S=c.esc||.86,HW=865*S,HX=540-HW/2,HY=c.hy||330,on=ease(lt/.6);
+ const bl=((t+.7)%3.6)<.14?Math.sin(((t+.7)%3.6)/.14*Math.PI):0,bob=Math.sin(t*1.7)*6+en*10,tilt=Math.sin(t*.9)*2.2+Math.sin(t*2.3)*en*1.5;
+ const fl=.88+.12*Math.sin(t*37)*Math.sin(t*11),gy=((t*0.6)%1)*900,gl=(Math.floor(t*5)%11===0)?Math.sin(t*90)*14:0;
+ const P=(x,y)=>`${x/865*100}% ${y/894*100}%`,jp=[[322,686],[375,697],[420,700],[470,696],[515,686],[528,722],[495,772],[420,790],[348,772],[312,722]],
+  up=[[0,0],[865,0],[865,894],[528,894],[528,722],[515,686],[470,696],[420,700],[375,697],[322,686],[312,722],[312,894],[0,894]];
+ const head=`<div class="abs" style="left:${HX}px;top:${HY}px;width:${HW}px;height:${894*S}px;transform:translateY(${bob+(1-on)*80}px) rotate(${tilt}deg);transform-origin:50% 80%;opacity:${on*fl}">
+   <div class="abs" style="left:${335*S}px;top:${688*S}px;width:${175*S}px;height:${(14+jaw*34)*S}px;border-radius:30% 30% 50% 50%;background:radial-gradient(ellipse at 50% 35%,#2a0c10,#050307 65%);"></div>
+   <img src="lobo-real.png" class="abs" style="left:0;top:0;width:100%;height:100%;clip-path:polygon(${jp.map(p=>P(...p)).join(',')});transform:translateY(${jaw*28*S}px);transform-origin:${P(420,670)}">
+   <img src="lobo-real.png" class="abs" style="left:0;top:0;width:100%;height:100%;clip-path:polygon(${up.map(p=>P(...p)).join(',')})">
+   ${[[300,412,'#39434f'],[522,405,'#0c2a44']].map(([x,y,col])=>`<div class="abs" style="left:${(x-38)*S}px;top:${(y-26)*S}px;width:${76*S}px;height:${52*S}px;border-radius:50%;background:${col};transform:scaleY(${bl});transform-origin:50% 0"></div>`).join('')}
+   <div class="abs" style="inset:0;-webkit-mask-image:url(lobo-real.png);-webkit-mask-size:100% 100%;mask-image:url(lobo-real.png);mask-size:100% 100%;background:repeating-linear-gradient(0deg,rgba(46,168,255,.16) 0 2px,transparent 2px 5px),linear-gradient(180deg,transparent ${gy-60}px,rgba(140,220,255,.35) ${gy}px,transparent ${gy+40}px);mix-blend-mode:screen"></div>
+   <div class="abs" style="left:0;right:0;top:${(gy/900)*894*S}px;height:14px;background:rgba(0,0,0,0);backdrop-filter:none;transform:translateX(${gl}px)"></div></div>`;
+ const cone=`<div class="abs" style="left:140px;right:140px;top:${HY+300}px;height:${1290-HY-300}px;background:linear-gradient(0deg,rgba(46,168,255,.35),rgba(46,168,255,0));clip-path:polygon(0 0,100% 0,62% 100%,38% 100%);opacity:${on*(.55+.1*Math.sin(t*3))};filter:blur(6px)"></div>`;
+ const wall=`<div class="abs" style="left:-60px;right:-60px;top:250px;height:1100px;border-radius:50% 50% 0 0/12% 12% 0 0;background:linear-gradient(180deg,#0a1a33,#06101f 70%);box-shadow:inset 0 0 120px rgba(46,168,255,.25);overflow:hidden">
+   ${Array.from({length:12},(_,i)=>`<div class="abs" style="left:${i*100}px;top:0;bottom:0;width:2px;background:rgba(46,168,255,${.08+.06*Math.sin(t*2+i)})"></div>`).join('')}
+   <div class="abs" style="left:0;right:0;top:${120+Math.sin(t*.5)*10}px;text-align:center;font-size:150px;font-weight:900;letter-spacing:20px;color:rgba(46,168,255,.07)">NOTICIAS</div></div>`;
+ const desk=`<div class="abs" style="left:40px;right:40px;top:1290px;height:30px;border-radius:14px;background:linear-gradient(90deg,#123a66,#2EA8FF,#123a66);box-shadow:0 0 50px rgba(46,168,255,.7)"></div>
+  <div class="abs" style="left:70px;right:70px;top:1318px;height:200px;background:linear-gradient(180deg,#0d1a2e,#060c18);border-radius:0 0 30px 30px;display:flex;align-items:center;justify-content:center;gap:22px">
+   <img src="lobo-real.png" style="width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 0 16px rgba(46,168,255,.7))"><div style="font-size:52px;font-weight:900;letter-spacing:4px">LOBOS NOTICIAS <span style="color:#2EA8FF">IA</span></div></div>`;
+ const lower=c.titular?`<div class="abs" style="left:0;right:0;top:1530px;opacity:${ease((lt-.8)/.4)};transform:translateX(${(1-ease((lt-.8)/.5))*-1080}px)">
+   <div style="display:flex;height:90px"><div style="background:#e5243b;font-weight:900;font-size:30px;padding:0 22px;display:flex;align-items:center;letter-spacing:2px">${c.etiqueta||'AHORA'}</div>
+   <div style="flex:1;background:rgba(8,16,32,.94);font-size:36px;font-weight:800;display:flex;align-items:center;padding:0 24px"><span>${hl(c.titular)}</span></div></div></div>`:'';
+ return `${wall}${cone}${head}${desk}${lower}`};
 // Titular de noticia
 T.noticia=(c,lt,t)=>{const e=ease(lt/.4),k=back((lt-.2)/.6),tk=((lt*160)%1400);
  return `<div class="abs" style="left:0;right:0;top:300px;height:80px;background:#e5243b;overflow:hidden;opacity:${e}"><div style="white-space:nowrap;font-size:38px;font-weight:900;letter-spacing:4px;line-height:80px;transform:translateX(${-tk}px)">${('● '+(c.ticker||'ÚLTIMA HORA IA')+'  ').repeat(8)}</div></div>
