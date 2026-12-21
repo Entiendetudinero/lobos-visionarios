@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.20.0] · 2026-12-21 · Siete reels del radar aprobados
+### Cambiado
+- Aprobados por Anderson (21 dic 23:01): LV-055 (22 dic), LV-054 (23 dic, junto a Kevin), LV-024 (30 dic), LV-048 (31 dic), LV-026 (1 ene), LV-051 y LV-028 (3 ene). MP4 en `03-contenido/aprobado/`.
+
 ## [1.19.0] · 2026-12-21 · Radar 21 dic en borrador
 ### Añadido
 - LV-055 «La IA que decidió sola» (OpenAI apaga sus agentes EIM1), pieza extra mar 22 dic 13:40, y LV-024 pasa a «Le pedí a la IA cómo será vender en 2027» (30 dic 19:40). Guiones `reels-pro/piezas/r6-*.json` y `r7-*.json`. Borradores pendientes del aprobado de Anderson.
