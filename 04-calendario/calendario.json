@@ -1735,6 +1735,39 @@
       "formula": "PAS"
     },
     {
+      "id": "LV-058",
+      "fecha": "2026-12-24",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "El lobo llega a la novena",
+      "gancho": "¿Y este quién lo invitó?",
+      "cta": "Mándaselo a ese primo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-24_reel_lobo-novena.mp4"
+      ],
+      "pie": "¿Y este quién lo invitó? 🐺🎄\nNochebuena en Valencia: buñuelos, natilla, la novena desde el móvil del tío y villancicos desafinados.\nY el primo de siempre: “este año sí vendo por internet”. Esta vez, con una foto, un texto claro y un mensaje para encargar, el primer pedido llegó.\nLejos de casa… pero en manada 🇨🇴🇪🇸\nMándaselo a ese primo que está lejos esta Navidad 🎄🐺\n(Historia ilustrativa)",
+      "hashtags": "#novena #navidadcolombiana #colombianosenespaña #valencia #lobosvisionarios",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "notas": "22 dic: pieza extra elegida por Anderson en la tarjeta ('Sí, para el 24 a mediodía'). Idea por referencia de @davidg.o (principio: cultura colombiana + fecha + animación IA), sin copiar personajes ni escenas. Lobo = render 3D del modelo de Tripo. Música propia 'novena'. Sale a la misma hora que LV-041. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "BAB"
+    },
+    {
       "id": "LV-018",
       "fecha": "2026-12-24",
       "hora": "19:40",

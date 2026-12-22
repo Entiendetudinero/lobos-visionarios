@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pistas propias en varios estilos, 100% generadas por código (sin derechos de terceros).
 Uso: python3 musica-estilos.py <segundos> salida.wav <estilo> [semilla]
-Estilos: trap (el de siempre), lofi, house, cine, dembow, epico, noticiero.
+Estilos: trap (el de siempre), lofi, house, cine, dembow, epico, noticiero, novena.
 Cada estilo usa una progresión y una semilla distintas, así dos reels no suenan igual."""
 import numpy as np, soundfile as sf, sys, subprocess, os
 from scipy.signal import butter, sosfilt
@@ -141,7 +141,38 @@ def noticiero():  # tensión de informativo: reloj, ostinato en semicorcheas, pu
         if b % 4 == 0: add(strings(ch, bar * .9), s, 0, .22)                       # golpe de cuerdas
         if b % 4 == 3: add(riser(bar), s, 0, .22)
 
-{'noticiero': noticiero, 'lofi': lofi, 'house': house, 'cine': cine, 'dembow': dembow, 'epico': epico}[EST]()
+def cascabel():
+    n = int(.18 * SR); t = tt(n); x = np.zeros(n)
+    for f in (5200, 6300, 7400, 8800): x += np.sin(2 * np.pi * f * t + rng.random() * 6)
+    return (x / 4 + .5 * hp(rng.standard_normal(n), 6000)) * np.exp(-t * 22)
+def guacharaca(d):  # raspado: ruido con dientes rápidos
+    n = int(d * SR); t = tt(n); return bp(rng.standard_normal(n), 2500, 7000) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 38 * t))) * np.minimum(1, t / .01) * np.exp(-t * 6)
+def celesta(m, d=.9):
+    n = int(d * SR); t = tt(n); f = mtof(m)
+    return (np.sin(2 * np.pi * f * t) + .35 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 9)) * env(n, .003, d * .35)
+def tiple(ms):  # rasgueo de cuerdas brillantes (tipo tiple), notas escalonadas
+    return [(pluck(m, .45) * .8 + epiano(m, .45) * .3, i * .012) for i, m in enumerate(ms)]
+
+def novena():  # aguinaldo propio: tiple rasgueado, guacharaca, maracas, tambora, cascabeles y celesta
+    B = 60 / 116; bar = 4 * B
+    prog = [[55, 59, 62, 67], [50, 54, 57, 62], [52, 55, 59, 64], [48, 52, 55, 60]]  # G D Em C
+    mel = [[74, 0, 71, 72, 74, 0, 79, 0], [78, 76, 74, 0, 74, 72, 71, 0], [71, 72, 74, 76, 79, 0, 76, 74], [72, 0, 71, 69, 67, 0, 0, 0]]
+    for b in range(int(DUR / bar) + 2):
+        s = b * bar; ch = prog[b % 4]
+        for k in range(4):
+            add(kick(62, .22, 2), s + k * B, 0, .38 if k % 2 == 0 else .22)           # tambora
+            add(guacharaca(B * .45), s + k * B + B / 2, .35, .10)
+        for k in range(8): add(shaker(), s + k * B / 2, -.35, .07 if k % 2 else .1)  # maracas
+        for k in (0, 1.5, 2, 3, 3.5):                                                  # rasgueo
+            for x, dt in tiple([c + 12 for c in ch]): add(x, s + k * B + dt, rng.uniform(-.25, .25), .05)
+        for k in range(4): add(bass(ch[0] - 12 if k % 2 == 0 else ch[2] - 12, B * .8), s + k * B, 0, .3)
+        if b >= 1:
+            for k, m in enumerate(mel[b % 4]):
+                if m: add(celesta(m), s + k * B / 2, .1, .13)
+        for k in range(4): add(cascabel(), s + k * B + B * .75, .5, .05)
+        add(pad(ch, bar + .3, 1400), s, 0, .12)
+
+{'novena': novena, 'noticiero': noticiero, 'lofi': lofi, 'house': house, 'cine': cine, 'dembow': dembow, 'epico': epico}[EST]()
 out = np.stack([L, R], 1)[:int(SR * DUR)]
 fi = int(SR * .4); out[:fi] *= np.linspace(0, 1, fi)[:, None]
 fo = int(SR * 1.2); out[-fo:] *= np.linspace(1, 0, fo)[:, None]
