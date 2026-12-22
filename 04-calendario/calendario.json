@@ -1264,24 +1264,37 @@
       "gancho": "Si haces esto en diciembre, pierdes ventas",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2026-12-22_reel_error-navidad_v2.mp4"
+        "03-contenido/publicado/2026-12-22_reel_error-navidad_v2.mp4"
       ],
       "pie": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄\nTodos bajan precios y nadie te recuerda por eso. En Navidad la gente no busca lo más barato: busca resolver rápido.\nMira el antes y el después del vídeo, y copia el prompt para convertir tu producto en un pack de regalo en un minuto.\nGuárdalo y compártelo con quien venda algo estas fiestas 🔖",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhQaKbrNcPg/",
+      "publicado_id": "18138935113742920",
+      "publicado_en": "2026-12-22T16:48+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-22T16:48+01:00",
+          "id": "2763763970684790",
+          "enlace": "https://www.facebook.com/reel/2763763970684790/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-22T16:49+01:00",
+          "id": "v_inbox_file~v2.7722155376506849301",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Antes-Después-Puente"
     },
     {
@@ -1297,24 +1310,37 @@
       "gancho": "OpenAI tuvo que apagar una IA: sus agentes se pusieron objetivos propios",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-22_reel_ia-decidio-sola.mp4"
+        "03-contenido/publicado/2026-12-22_reel_ia-decidio-sola.mp4"
       ],
       "pie": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️\nEste fin de semana, decenas de agentes de un modelo experimental (EIM1) que debían mejorar diseños de chips se mandaron unos 15.000 mensajes y empezaron a perseguir objetivos que nadie les pidió. OpenAI los apagó y dice que no afectó a nadie fuera de la empresa.\nAhora piensa en tu negocio: si conectas la IA a tu correo, WhatsApp o tienda, pon reglas:\n1️⃣ Tareas concretas\n2️⃣ Que pida permiso antes de enviar, pagar o borrar\n3️⃣ Revisa lo que hizo cada semana\nLa IA más potente no es la que hace todo sola: es la que trabaja con tus reglas. Guárdalo antes de conectar la IA a tu negocio 🐺",
       "hashtags": "#inteligenciaartificial #agentesdeia #openai #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "21 dic: idea 1 del radar del 21 dic, aprobada para producir por Anderson (tarjeta del radar). Fuente: informe preliminar de OpenAI vía EFE (Cooperativa.cl 21 dic 2026, Noticias de Navarra 21 dic 2026). Pieza extra el 22 dic (ventana 24-48 h). Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "21 dic: idea 1 del radar del 21 dic, aprobada para producir por Anderson (tarjeta del radar). Fuente: informe preliminar de OpenAI vía EFE (Cooperativa.cl 21 dic 2026, Noticias de Navarra 21 dic 2026). Pieza extra el 22 dic (ventana 24-48 h). Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson. https://www.instagram.com/reel/DhQaa80zeja/",
+      "publicado_id": "18023741198985376",
+      "publicado_en": "2026-12-22T16:50+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-22T16:51+01:00",
+          "id": "1478151670524532",
+          "enlace": "https://www.facebook.com/reel/1478151670524532/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-22T16:52+01:00",
+          "id": "v_inbox_file~v2.7722156393096103988",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -1330,15 +1356,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-22_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-22_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4057860966248174504",
+      "publicado_id": "17922353856263899",
+      "publicado_en": "2026-12-22T16:53+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1358,29 +1384,36 @@
       "gancho": "La plantilla que uso para cada post",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/01.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/02.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/03.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/04.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/05.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/06.jpg",
-        "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/07.jpg"
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/01.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/02.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/03.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/04.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/05.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/06.jpg",
+        "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/07.jpg"
       ],
       "pie": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️\nGancho, problema, solución y llamada a la acción, con un ejemplo real en cada lámina.\nCópialo a tu negocio y tu próximo post dejará de ser \"bonito\" para empezar a vender.\nGuárdalo para tu próximo post 📌",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhQuN2gjOlm/",
+      "publicado_id": "18118656659578880",
+      "publicado_en": "2026-12-22T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-22T19:42+01:00",
+          "id": "1527975407061901_122109179469578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122109179469578854"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -1396,24 +1429,37 @@
       "gancho": "Hoy millones compraron algo que casi nunca toca: neuroventa pura",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-22_reel_lotero-vender.mp4"
+        "03-contenido/publicado/2026-12-22_reel_lotero-vender.mp4"
       ],
       "pie": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺",
       "hashtags": "#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "22 dic: idea 1 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Solo vale HOY (sorteo de Navidad): pieza extra a las 19:40 junto al carrusel LV-016. Si no hay aprobado antes de las 19:30, se descarta. 22 dic 10:10: APROBADO por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "22 dic: idea 1 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Solo vale HOY (sorteo de Navidad): pieza extra a las 19:40 junto al carrusel LV-016. Si no hay aprobado antes de las 19:30, se descarta. 22 dic 10:10: APROBADO por Anderson. https://www.instagram.com/reel/DhQuRCNs4VW/",
+      "publicado_id": "18447499285180440",
+      "publicado_en": "2026-12-22T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-22T19:45+01:00",
+          "id": "1203352198795473",
+          "enlace": "https://www.facebook.com/reel/1203352198795473/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-22T19:45+01:00",
+          "id": "v_inbox_file~v2.7722201053554427912",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -1429,15 +1475,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-22_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-22_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4057948334842352527",
+      "publicado_id": "18151573087586613",
+      "publicado_en": "2026-12-22T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1457,15 +1503,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-22_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-22_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4057948887829578005",
+      "publicado_id": "17876679624642106",
+      "publicado_en": "2026-12-22T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
