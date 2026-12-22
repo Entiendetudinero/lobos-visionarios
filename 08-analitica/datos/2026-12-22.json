@@ -1,12 +1,60 @@
 {
  "fecha": "2026-12-22",
- "hora": "2026-12-22T07:10+00:00",
+ "hora": "2026-12-22T20:52+00:00",
  "nuestras": {
   "instagram": {
    "usuario": "lobosvisionariosia",
    "seguidores": 4,
-   "publicaciones": 18,
+   "publicaciones": 24,
    "posts": [
+    {
+     "fecha": "2026-12-22T18:44:01+0000",
+     "tipo": "REELS",
+     "vistas": null,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca t",
+     "clave": null,
+     "pide_envio": true,
+     "enlace": "https://www.instagram.com/reel/DhQuRCNs4VW/",
+     "veces": null
+    },
+    {
+     "fecha": "2026-12-22T18:42:29+0000",
+     "tipo": "FEED",
+     "vistas": null,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️ Gancho, problema, solución ",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.instagram.com/p/DhQuN2gjOlm/",
+     "veces": null
+    },
+    {
+     "fecha": "2026-12-22T15:50:32+0000",
+     "tipo": "REELS",
+     "vistas": null,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️ Este f",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.instagram.com/reel/DhQaa80zeja/",
+     "veces": null
+    },
+    {
+     "fecha": "2026-12-22T15:47:52+0000",
+     "tipo": "REELS",
+     "vistas": null,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄 Todos bajan precios y n",
+     "clave": null,
+     "pide_envio": true,
+     "enlace": "https://www.instagram.com/reel/DhQaKbrNcPg/",
+     "veces": null
+    },
     {
      "fecha": "2026-12-21T18:42:43+0000",
      "tipo": "REELS",
@@ -226,61 +274,97 @@
    ],
    "mediana_vistas": null,
    "interaccion": 25.0,
-   "posts_semana": 7.7,
-   "pct_clave": 72,
-   "pct_envio": 0
+   "posts_semana": 9.1,
+   "pct_clave": 59,
+   "pct_envio": 9
   },
   "facebook": {
    "usuario": "Lobosvisionariosia",
    "seguidores": 0,
    "posts": [
     {
+     "fecha": "2026-12-22T18:44:10+0000",
+     "tipo": "REELS",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca t",
+     "clave": null,
+     "pide_envio": true,
+     "enlace": "https://www.facebook.com/reel/1203352198795473/",
+     "veces": null
+    },
+    {
+     "fecha": "2026-12-22T15:50:41+0000",
+     "tipo": "REELS",
+     "vistas": 1,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️ Este f",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.facebook.com/reel/1478151670524532/",
+     "veces": 0.5
+    },
+    {
+     "fecha": "2026-12-22T15:48:03+0000",
+     "tipo": "REELS",
+     "vistas": 14,
+     "likes": 0,
+     "comentarios": 0,
+     "gancho": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄 Todos bajan precios y n",
+     "clave": null,
+     "pide_envio": true,
+     "enlace": "https://www.facebook.com/reel/2763763970684790/",
+     "veces": 7.0
+    },
+    {
      "fecha": "2026-12-21T18:42:54+0000",
      "tipo": "REELS",
-     "vistas": 2,
+     "vistas": 3,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Así se ve por dentro el curso que lanzamos hoy 🐺 No es un PDF ni 10 horas de vídeo. Es una",
      "clave": "CURSO",
      "pide_envio": false,
      "enlace": "https://www.facebook.com/reel/1486229362980517/",
-     "veces": 1.0
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-21T12:43:02+0000",
      "tipo": "REELS",
-     "vistas": 0,
+     "vistas": 2,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Laura servía mesas en Valencia y veía lo mismo cada día: bares llenos de gente y vacíos en",
      "clave": "IA",
      "pide_envio": false,
      "enlace": "https://www.facebook.com/reel/2352020848917695/",
-     "veces": null
+     "veces": 1.0
     },
     {
      "fecha": "2026-12-20T18:43:04+0000",
      "tipo": "REELS",
-     "vistas": 0,
+     "vistas": 1,
      "likes": 0,
      "comentarios": 0,
      "gancho": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺 Quiero conocerte de ver",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.facebook.com/reel/1708652120788985/",
-     "veces": null
+     "veces": 0.5
     },
     {
      "fecha": "2026-12-20T12:43:02+0000",
      "tipo": "REELS",
-     "vistas": 0,
+     "vistas": 1,
      "likes": 0,
      "comentarios": 0,
      "gancho": "¿Dónde se vende más fácil por internet: en Colombia o en España? 🇨🇴🇪🇸 Te respondo desde lo",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.facebook.com/reel/935347879590192/",
-     "veces": null
+     "veces": 0.5
     },
     {
      "fecha": "2026-12-19T18:42:52+0000",
@@ -427,33 +511,33 @@
      "veces": 1.5
     }
    ],
-   "mediana_vistas": 2,
+   "mediana_vistas": 2.0,
    "interaccion": null,
-   "posts_semana": 16.2,
-   "pct_clave": 69,
-   "pct_envio": 0
+   "posts_semana": 17.8,
+   "pct_clave": 58,
+   "pct_envio": 11
   },
   "principal": {
    "error": "(#10) Application does not have permission for this action"
   }
  },
  "colaborador": {
+  "2026-12-22T18:44": [
+   "andersonjaramillol: Pending"
+  ],
+  "2026-12-22T18:42": [
+   "andersonjaramillol: Pending"
+  ],
+  "2026-12-22T15:50": [
+   "andersonjaramillol: Accepted"
+  ],
+  "2026-12-22T15:47": [
+   "andersonjaramillol: Pending"
+  ],
   "2026-12-21T18:42": [
    "andersonjaramillol: Accepted"
   ],
   "2026-12-21T12:42": [
-   "andersonjaramillol: Accepted"
-  ],
-  "2026-12-20T18:42": [
-   "andersonjaramillol: Accepted"
-  ],
-  "2026-12-20T12:42": [
-   "andersonjaramillol: Accepted"
-  ],
-  "2026-12-19T18:42": [
-   "andersonjaramillol: Pending"
-  ],
-  "2026-12-19T12:42": [
    "andersonjaramillol: Accepted"
   ]
  },
