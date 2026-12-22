@@ -934,22 +934,29 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "Tu post de venta en 4 partes",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/01.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/02.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/03.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/04.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/05.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/06.jpg",
-    "03-contenido/aprobado/2026-12-22_carrusel_post-de-venta-4-partes/07.jpg"
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/01.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/02.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/03.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/04.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/05.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/06.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/07.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T19:42+01:00",
+     "id": "1527975407061901_122109179469578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122109179469578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhQuN2gjOlm/",
    "textos": {
     "tiktok": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️\nGancho, problema, solución y llamada a la acción, con un ejemplo real en cada lámina.\nCópialo a tu negocio y tu próximo post dejará de ser \"bonito\" para empezar a vender.\nGuárdalo para tu próximo post 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️\nGancho, problema, solución y llamada a la acción, con un ejemplo real en cada lámina.\nCópialo a tu negocio y tu próximo post dejará de ser \"bonito\" para empezar a vender.\nGuárdalo para tu próximo post 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -961,17 +968,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Lo que un lotero sabe de vender y tú no",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-22_reel_lotero-vender.mp4"
+    "03-contenido/publicado/2026-12-22_reel_lotero-vender.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T19:45+01:00",
+     "id": "1203352198795473",
+     "enlace": "https://www.facebook.com/reel/1203352198795473/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T19:45+01:00",
+     "id": "v_inbox_file~v2.7722201053554427912",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQuRCNs4VW/",
    "textos": {
     "tiktok": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺\n\n#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺\n\n#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios"
@@ -983,15 +1003,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Tu bio en 3 líneas",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-22_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-22_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057948334842352527",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1003,15 +1023,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "QUÉ HAY DENTRO: Tus 7 misiones",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-22_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-22_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057948887829578005",
    "textos": {
     "tiktok": "",
     "facebook": ""
