@@ -1,10 +1,10 @@
-# 📊 Analítica Lobo · 2026-12-21
+# 📊 Analítica Lobo · 2026-12-22
 
 ## Nuestras cuentas
 | Cuenta | Seguidores | Desde ayer | 7 días | Mediana vistas | Posts/sem |
 |---|---|---|---|---|---|
-| instagram | 5 | – | – | – | 7,9 |
-| facebook | 0 | – | – | 2 | 17,1 |
+| instagram | 4 | -1 | – | – | 7,7 |
+| facebook | 0 | 0 | – | 2 | 16,2 |
 | principal | sin datos: (#10) Application does not have permission for this action | | | | |
 
 ### Últimas piezas · instagram
@@ -28,7 +28,7 @@
 ### Últimas piezas · facebook
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
-| 2026-12-21 | 1 | 0 | 0 | [Así se ve por dentro el curso que lanzamos hoy 🐺 No es un PD](https://www.facebook.com/reel/1486229362980517/) |
+| 2026-12-21 | 2 | 0 | 0 | [Así se ve por dentro el curso que lanzamos hoy 🐺 No es un PD](https://www.facebook.com/reel/1486229362980517/) |
 | 2026-12-21 | 0 | 0 | 0 | [Laura servía mesas en Valencia y veía lo mismo cada día: bar](https://www.facebook.com/reel/2352020848917695/) |
 | 2026-12-20 | 0 | 0 | 0 | [De Medellín a Valencia, cada día entran lobos nuevos a la ma](https://www.facebook.com/reel/1708652120788985/) |
 | 2026-12-20 | 0 | 0 | 0 | [¿Dónde se vende más fácil por internet: en Colombia o en Esp](https://www.facebook.com/reel/935347879590192/) |
