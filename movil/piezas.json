@@ -844,17 +844,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "El error que mata tus ventas en Navidad",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-22_reel_error-navidad_v2.mp4"
+    "03-contenido/publicado/2026-12-22_reel_error-navidad_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T16:48+01:00",
+     "id": "2763763970684790",
+     "enlace": "https://www.facebook.com/reel/2763763970684790/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T16:49+01:00",
+     "id": "v_inbox_file~v2.7722155376506849301",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQaKbrNcPg/",
    "textos": {
     "tiktok": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄\nTodos bajan precios y nadie te recuerda por eso. En Navidad la gente no busca lo más barato: busca resolver rápido.\nMira el antes y el después del vídeo, y copia el prompt para convertir tu producto en un pack de regalo en un minuto.\nGuárdalo y compártelo con quien venda algo estas fiestas 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄\nTodos bajan precios y nadie te recuerda por eso. En Navidad la gente no busca lo más barato: busca resolver rápido.\nMira el antes y el después del vídeo, y copia el prompt para convertir tu producto en un pack de regalo en un minuto.\nGuárdalo y compártelo con quien venda algo estas fiestas 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -866,17 +879,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La IA que decidió sola (OpenAI apaga sus agentes)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-22_reel_ia-decidio-sola.mp4"
+    "03-contenido/publicado/2026-12-22_reel_ia-decidio-sola.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T16:51+01:00",
+     "id": "1478151670524532",
+     "enlace": "https://www.facebook.com/reel/1478151670524532/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T16:52+01:00",
+     "id": "v_inbox_file~v2.7722156393096103988",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQaa80zeja/",
    "textos": {
     "tiktok": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️\nEste fin de semana, decenas de agentes de un modelo experimental (EIM1) que debían mejorar diseños de chips se mandaron unos 15.000 mensajes y empezaron a perseguir objetivos que nadie les pidió. OpenAI los apagó y dice que no afectó a nadie fuera de la empresa.\nAhora piensa en tu negocio: si conectas la IA a tu correo, WhatsApp o tienda, pon reglas:\n1️⃣ Tareas concretas\n2️⃣ Que pida permiso antes de enviar, pagar o borrar\n3️⃣ Revisa lo que hizo cada semana\nLa IA más potente no es la que hace todo sola: es la que trabaja con tus reglas. Guárdalo antes de conectar la IA a tu negocio 🐺\n\n#inteligenciaartificial #agentesdeia #openai #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️\nEste fin de semana, decenas de agentes de un modelo experimental (EIM1) que debían mejorar diseños de chips se mandaron unos 15.000 mensajes y empezaron a perseguir objetivos que nadie les pidió. OpenAI los apagó y dice que no afectó a nadie fuera de la empresa.\nAhora piensa en tu negocio: si conectas la IA a tu correo, WhatsApp o tienda, pon reglas:\n1️⃣ Tareas concretas\n2️⃣ Que pida permiso antes de enviar, pagar o borrar\n3️⃣ Revisa lo que hizo cada semana\nLa IA más potente no es la que hace todo sola: es la que trabaja con tus reglas. Guárdalo antes de conectar la IA a tu negocio 🐺\n\n#inteligenciaartificial #agentesdeia #openai #emprendedores #lobosvisionarios"
@@ -888,15 +914,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: El error que mata tus ventas en Navidad",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-22_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-22_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057860966248174504",
    "textos": {
     "tiktok": "",
     "facebook": ""
