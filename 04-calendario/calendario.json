@@ -1384,6 +1384,39 @@
       "formula": "AIDA"
     },
     {
+      "id": "LV-056",
+      "fecha": "2026-12-22",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Lo que un lotero sabe de vender y tú no",
+      "gancho": "Hoy millones compraron algo que casi nunca toca: neuroventa pura",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-22_reel_lotero-vender.mp4"
+      ],
+      "pie": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺",
+      "hashtags": "#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "aprobado",
+      "notas": "22 dic: idea 1 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Solo vale HOY (sorteo de Navidad): pieza extra a las 19:40 junto al carrusel LV-016. Si no hay aprobado antes de las 19:30, se descarta. 22 dic 10:10: APROBADO por Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
+    },
+    {
       "id": "LV-H014",
       "fecha": "2026-12-22",
       "hora": "19:40",
@@ -2176,6 +2209,39 @@
       ],
       "estado_redes": {},
       "formula": "PAS"
+    },
+    {
+      "id": "LV-057",
+      "fecha": "2026-12-28",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "La IA de Meta ya hace gestiones dentro de WhatsApp (Muse)",
+      "gancho": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-28_reel_muse-whatsapp.mp4"
+      ],
+      "pie": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\nComenta IA y mándaselo a quien lleva su negocio desde WhatsApp 🐺",
+      "hashtags": "#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "aprobado",
+      "notas": "22 dic: idea 3 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Formato noticiero. Fuentes: nolapeles.com 11 dic 2026 (llegada a España 7 dic, permiso antes de pagos/correos, gratis con opciones de pago, +18) y mercadonegro.pe 17 dic 2026 (desconectar en ajustes del agente). Distinto de LV-041 (CMA abre WhatsApp a otras IAs, 24 dic) y de LV-028 (datos de Muse para anuncios, 3 ene). Pieza extra el lun 28 a las 13:40. Borrador pendiente de su aprobado. 22 dic 10:10: APROBADO por Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "BAB"
     },
     {
       "id": "LV-H028",
