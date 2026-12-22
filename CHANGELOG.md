@@ -2,9 +2,9 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.23.0] · 2026-12-22 · Radar 22 dic en borrador
+## [1.23.0] · 2026-12-22 · Radar 22 dic aprobado
 ### Añadido
-- LV-056 «Lo que un lotero sabe de vender y tú no» (extra hoy 22 dic 19:40, solo vale hoy) y LV-057 «Muse, la IA de Meta, en WhatsApp» (formato noticiero, extra lun 28 dic 13:40). Guiones `reels-pro/piezas/r8-*.json` y `r9-*.json`. Borradores pendientes del aprobado de Anderson.
+- LV-056 «Lo que un lotero sabe de vender y tú no» (extra hoy 22 dic 19:40, solo vale hoy) y LV-057 «Muse, la IA de Meta, en WhatsApp» (formato noticiero, extra lun 28 dic 13:40). Guiones `reels-pro/piezas/r8-*.json` y `r9-*.json`. Aprobados por Anderson el 22 dic a las 10:10.
 
 ## [1.22.0] · 2026-12-21 · Formato noticiero y tonos de voz
 ### Añadido
