@@ -114,6 +114,38 @@ T.novena=(c,lt,t)=>{const m=c.modo||'sala',z=1+(c.zoom??.05)*eio(lt/c.dur);let b
   for(let i=0;i<6;i++){const s=(c.tv??.6)+.8+i*.5;if(lt>s){const q=(lt-s)/2.5;if(q<1)ov+=`<div class="abs" style="left:${300+((i*97)%480)}px;top:${600-q*300}px;font-size:${44+i*3}px;opacity:${1-q}">${i%2?'🧡':'💙'}</div>`}}
   if(c.frase)ov+=`<div class="abs" style="left:60px;right:60px;top:572px;text-align:center;font-size:54px;font-weight:900;letter-spacing:-1px;text-shadow:0 6px 30px #000;opacity:${ease((lt-(c.tf??3))/.5)}">${c.frase}</div>`;
  }
+ if(m==='cena'){bg=sala(t,{pesX:560});
+  fr=mesa(540,1110,t)+P('tio',{x:250,y:1330,s:1.12,accion:'idle',mood:'',t})+P('primo',{x:820,y:1330,s:1.08,accion:'phone',mood:lt>(c.tf??99)?'feliz':'',look:'down',t});
+  ov=burbuja(c.burbuja||'¿Y tú de qué vives?',60,260,lt,c.tb??.3,{cola:'izq',size:44,w:620});
+  if(c.respuesta)ov+=burbuja(c.respuesta,560,620,lt,c.tr??3,{cola:'der',size:40,w:440});
+  if(c.tag)ov+=etiqueta(c.tag,640,470,lt,.15,'#f2f2f2');
+ }
+ if(m==='pedido'){bg=sala(t,{pesX:880,arbX:950})+`<rect width="1080" height="1400" fill="#000" opacity=".3"/>`;
+  fr=P('tio',{x:200,y:1330,s:1.08,accion:'idle',mood:lt>(c.tf??99)?'feliz':'',t});
+  const L=c.pedidos||[];
+  ov=`<div class="abs" style="left:450px;top:240px;width:540px;height:960px;border-radius:64px;background:#0b0f16;border:3px solid #33465e;box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 10px #111823,0 0 60px rgba(46,168,255,.35);transform:translateY(${(1-back(lt/.5))*200}px);opacity:${ease(lt/.3)}">
+   <div style="position:absolute;inset:18px;border-radius:48px;overflow:hidden;background:#08111d;padding:76px 24px 20px">
+   <div style="font-size:26px;font-weight:900;color:#8fb2d3;letter-spacing:2px">${c.titulo||'MIS PEDIDOS'}</div>
+   ${L.map((q,i)=>{const st=q[2];if(lt<st)return '';const k=back((lt-st)/.4);return `<div style="margin-top:16px;padding:20px;border-radius:24px;background:#13243a;border:1px solid #2EA8FF55;transform:translateX(${(1-k)*90}px);opacity:${cl((lt-st)/.15)}"><div style="font-size:24px;color:#7fffb0;font-weight:900">${q[0]}</div><div style="font-size:28px;font-weight:800;color:#fff;margin-top:6px">${q[1]}</div></div>`}).join('')}
+   </div></div>`;
+ }
+ if(m==='llamada'){
+  bg=`<rect width="1080" height="1400" fill="#140d09"/><rect width="1080" height="1400" fill="url(#nvW)"/>
+   <g transform="translate(120,180)"><rect width="840" height="560" rx="10" fill="#0a1830"/>${[...Array(40)].map((_,i)=>`<rect x="${(i*53)%820}" y="${300+((i*37)%240)}" width="${8+(i%4)*4}" height="${8+(i%3)*5}" fill="#ffcf7a" opacity="${.3+.4*Math.abs(Math.sin(t*.7+i))}"/>`).join('')}
+   ${[...Array(20)].map((_,i)=>`<circle cx="${(i*97)%820}" cy="${(i*23)%220+20}" r="2" fill="#fff" opacity=".6"/>`).join('')}
+   <rect x="0" y="0" width="14" height="560" fill="#3a2414"/><rect x="413" y="0" width="14" height="560" fill="#3a2414"/><rect x="826" y="0" width="14" height="560" fill="#3a2414"/><rect y="273" width="840" height="14" fill="#3a2414"/></g>
+   ${guirnalda(t,150)}
+   <rect y="1080" width="1080" height="320" fill="url(#nvF)"/>
+   <rect x="80" y="900" width="560" height="22" rx="8" fill="#5a3620"/><rect x="110" y="922" width="20" height="160" fill="#3a2414"/><rect x="590" y="922" width="20" height="160" fill="#3a2414"/>
+   <rect x="140" y="860" width="80" height="40" rx="6" fill="#e9e2d4"/><circle cx="460" cy="880" r="22" fill="#ffd27a" opacity="${.6+.3*Math.sin(t*3)}"/><circle cx="460" cy="880" r="60" fill="#ffd27a" opacity=".15"/>`;
+  fr=P('tio',{...FAM.tio,id:'yo',jacket:'#1f4f82',x:300,y:1250,s:1.3,accion:'sitphone',mood:'',t});
+  const g=c.grid||['Mamá','Papá','Primo','Abuela'],k=back((lt-.3)/.5);
+  ov=`<div class="abs" style="left:520px;top:600px;width:470px;height:720px;border-radius:56px;background:#0b0f16;border:3px solid #33465e;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 50px rgba(255,210,122,.35);transform:scale(${k});opacity:${cl((lt-.3)/.2)}">
+   <div style="position:absolute;inset:16px;border-radius:42px;overflow:hidden;background:#111;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px">
+   ${g.map((n,i)=>`<div style="position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,${['#3a2a1a','#2a3a2a','#2a2a3a','#3a2a33'][i%4]},#111)"><svg width="210" height="330" viewBox="0 0 210 330">${person({...Object.values(FAM)[i%5],id:'v'+i,x:105,y:560,s:1.1,mood:'feliz',t:t+i})}</svg><div style="position:absolute;left:10px;bottom:10px;font-size:20px;font-weight:900;background:#000a;padding:4px 10px;border-radius:8px">${n}</div></div>`).join('')}
+   </div><div style="position:absolute;left:0;right:0;top:-50px;left:-60px;right:-60px;white-space:nowrap;text-align:center;font-size:22px;font-weight:900;color:#ffd24d">● ${c.llamada||'Feliz Navidad desde Valencia 🎄'}</div></div>`;
+  (c.burbujas||[]).forEach(b=>{ov+=burbuja(b[0],b[1],b[2],lt,b[3],{cola:b[4]||'izq',size:b[5]||40,w:b[6]||480,fin:b[7]})});
+ }
  return `<div class="abs" style="left:0;top:0;width:1080px;height:1400px;overflow:hidden;transform-origin:540px 900px;transform:scale(${z})">${svgN(bg)}${lb}${svgN(fr)}</div>${fadeB}${ov}`};
 function svgMini(){let s='<svg width="426" height="220" viewBox="0 30 426 260"><ellipse cx="213" cy="230" rx="170" ry="40" fill="#f4f4f4"/>';
  [[150,200],[213,195],[276,200],[180,150],[246,150],[213,105]].forEach(([a,b])=>{s+=`<circle cx="${a}" cy="${b}" r="42" fill="url(#nvB)"/><circle cx="${a-12}" cy="${b-14}" r="9" fill="#fff4c8" opacity=".6"/>`});

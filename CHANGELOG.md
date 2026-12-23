@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.25.0] · 2026-12-23 · Radar 23 dic: el tío de la cena y la videollamada
+### Añadido
+- LV-059 «¿Y tú de qué vives?» (mito vs realidad, extra 24 dic 19:40) y LV-060 «La videollamada de Nochebuena» (PASTOR, CTA CURSO, extra 25 dic 13:40), en borrador. Guiones `reels-pro/piezas/r11-*.json` y `r12-*.json`.
+- Escena `novena`: modos nuevos `cena`, `pedido` y `llamada`.
+
 ## [1.24.0] · 2026-12-22 · El lobo llega a la novena
 ### Añadido
 - LV-058 «El lobo llega a la novena» (reel extra jue 24 dic 13:40, borrador pendiente del aprobado de Anderson). Guion `reels-pro/piezas/r10-lobo-novena.json`.
