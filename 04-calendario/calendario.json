@@ -1651,24 +1651,37 @@
       "gancho": "Todavía estás a tiempo de vender en Navidad",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-23_reel_venta-flash_v2.mp4"
+        "03-contenido/publicado/2026-12-23_reel_venta-flash_v2.mp4"
       ],
       "pie": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n¿Quieres el paso a paso de tu primera venta? Comenta CURSO y te lo mando 👇 (Domina la IA PRO · Edición Lobo)",
       "hashtags": "#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhTTD6ph1ut/",
+      "publicado_id": "18461814796134200",
+      "publicado_en": "2026-12-23T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-23T19:44+01:00",
+          "id": "1181883398060474",
+          "enlace": "https://www.facebook.com/reel/1181883398060474/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-23T19:44+01:00",
+          "id": "v_inbox_file~v2.7722571642068600853",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -1684,15 +1697,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-23_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-23_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4058672877287744014",
+      "publicado_id": "17936388309428280",
+      "publicado_en": "2026-12-23T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1712,15 +1725,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-23_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-23_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4058673659724735275",
+      "publicado_id": "17987651444907762",
+      "publicado_en": "2026-12-23T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"

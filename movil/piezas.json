@@ -1133,17 +1133,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Venta flash de Navidad con IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-23_reel_venta-flash_v2.mp4"
+    "03-contenido/publicado/2026-12-23_reel_venta-flash_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "1181883398060474",
+     "enlace": "https://www.facebook.com/reel/1181883398060474/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "v_inbox_file~v2.7722571642068600853",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhTTD6ph1ut/",
    "textos": {
     "tiktok": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios"
@@ -1155,15 +1168,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Un solo enlace",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-23_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-23_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058672877287744014",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1175,15 +1188,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "¿ES PARA TI?: Sí, si…",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-23_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-23_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058673659724735275",
    "textos": {
     "tiktok": "",
     "facebook": ""
