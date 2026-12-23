@@ -1,113 +1,113 @@
 # 🐺 Radar Lobo · 23/12/2026
 
-_269 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub._
+_273 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub._
 
 🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 primera vez
 
 ## ⚡ Lo más importante hoy: oportunidades de viralidad
 
-**🔥🔥🔥 Agentes de IA** · [Así están usando las empresas los agentes de IA para responder llamadas](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzJ0MXh0dWNuZ3NTRWptdHFsSk1namxtV1N2Q2JtQW14bVZsQkszNk1IZFZmbklodWw3Qlo5eW9tWG1iNVdhN3NIVFo0dWc2QjBNeU84WXZlVE1BMUdWdXJISG92V0FldHVFdjEwZjMzTXJMZlo2VTNyUHFSTzRpMFAyQjJEdmJiRmlXbkNjcUYyTWpOU21DcVpLNndNZWlLQ3JYcXpldEtJSkZlSzZVcEMyaUo2UQ?oc=5)
+**🔥🔥🔥 ChatGPT / OpenAI** · [Romper récords mundiales con ChatGPT](https://news.google.com/rss/articles/CBMib0FVX3lxTFBaMVNQRGQzTi0xMVVXM0xmbUY1UGNPeDZQdHBFTFdUU0pTRXQ3MUdtR3RMcFB6OVFhekltMU4tYTVDejJjOXFOal9KNzhZWU1xZG96bDU5clNIem5LSy16UHFQT3pvNHRYM2c0di1NZw?oc=5)
 
 Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 21 noticias en 24 h.
 
-**🔥🔥 ChatGPT / OpenAI** · [La financiación de OpenAI preocupa a Oracle](https://news.google.com/rss/articles/CBMingFBVV95cUxPbU5fM1RKeTcxdXltNlZmT1NIaG8yMDNlZ2FVd1JpR19BWmFZX2dsYXcyRjZ4VnFfeE80Q3lGbks0LXZ0UGhMTGJjQkR5bFl3a0ZUZUd2UlBHZGxxb1JLYUpvb1BUR2pXdXY1a0pXcnZSSWxEY1hFZ3VoNkFyTGVINlVFWmdVUkhVMjVILVhwVWwzWXpXNGdkdFpwU2t6Zw?oc=5)
+**🔥🔥 Agentes de IA** · ["Las empresas tendrán que prepararse para atender a los agentes de IA de sus clientes"](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOW1ONnVsaGhCdl9GQTNhWUpBQTVRMl9PS3hfTUROaG1VVlBLQ1JYa0ZGLUJhbU11bXlBZUs3akFxTzhlcHR6OVdaRUFwZW9zc3ZoVFNmWU03QmtwOEYtUG9lOVhtdEh0WFdGbHFQUUdxa3o2eC1UZ3dPOUE2LTRwU29TaGxFVzVjQXR1TGNjNjJxSDZWeXBuMmxvbVd4TU1EQk1XLV9aLXpJeXFlTGItOWt5QkVFaHJ5eTFfWnZ0TGx6Zw?oc=5)
 
-Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 18 noticias en 24 h.
+Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 21 noticias en 24 h.
 
-**🔥🔥 Fechas de consumo (Navidad, Reyes, rebajas)** · [pico y placa medellin hoy](https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195)
+**🔥🔥 Estafas y fraudes digitales** · [ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE ESTAFA MEDIANTE EL ROBO DE CUENTA](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWFhHbkpkWG5xU0VPQWk0UWJJOEt6RlFWSmsxYmU4MXptN01ma1VnWm13bDUySlA4NHdfbHktV0x3YnJXejEzZW1JUTIyVzNuZFU1RGY4RDFIY014VUhOMFYyQWlIdlREU0JGX0ZPWG9xYzAwT3EwQlh5ajVpZFhxT2w1dm5IbGxXZTNDYTNha0JQd29pYnprSng2aWhGZVJQTllvQURXMVVSZ05lOFUycVZ5OUZkQktMVWg1U0RqVlItZXI4elBZazZqY0k1Um1sTzQzZTR3TU9WYlE1X3I5RlN3RGN3V1BENkd5VDJZclgwQ3Nn?oc=5)
 
-Por qué: sube x2.1 frente a la semana; la gente lo está buscando en Google hoy; pega en Colombia y en España a la vez.
+Por qué: sube x1.4 frente a la semana; pega en Colombia y en España a la vez; 19 noticias en 24 h.
 
-**🎯 Newsjacking: «pico y placa medellin hoy»** · [Medidas de movilidad en Navidad y Año Nuevo 2026: así funcionará pico y placa en Bogotá, Medellín, Cali y otra](https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195)
+**🎯 Newsjacking: «dabiz muñoz»** · [Se gasta 70 euros en los cuatro turrones de Dabiz Muñoz y su reacción enciende las redes · Probamos y puntuamo](https://www.lasprovincias.es/sociedad/mundo-viral/gasta-euros-cuatro-turrones-dabiz-munoz-reaccion-20261221151345-nt.html)
 
-Por qué: tendencia en Google 🇨🇴 (1000+ búsquedas); conéctalo con vender por internet o con IA.
+Por qué: tendencia en Google 🇪🇸 (200+ búsquedas); conéctalo con vender por internet o con IA.
 
 _Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._
 
 ## 🎯 Ideas para publicar en 48 h
 
-### 1. Esto que pasó con Agentes de IA te puede hacer ganar (o perder) clientes en 2027
-**PAS** · Reel 30-45 s · tema: Agentes de IA
+### 1. Esto que pasó con ChatGPT te puede hacer ganar (o perder) clientes en 2027
+**PAS** · Reel 30-45 s · tema: ChatGPT / OpenAI
 
-Problema: «Así están usando las empresas los agentes de IA para responder llamadas». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
+Problema: «Romper récords mundiales con ChatGPT». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
 
 👉 CTA: Comenta IA y te paso los 3 pasos
-📌 Por qué hoy: Así están usando las empresas los agentes de IA para responder llamadas (📰 noticias-CO)
+📌 Por qué hoy: Romper récords mundiales con ChatGPT (📰 noticias-CO)
 
-### 2. Casi nadie en Colombia ni en España está hablando de esto: TikTok
-**AIDA** · Carrusel 7 láminas · tema: TikTok (Shop y algoritmo)
+### 2. Casi nadie en Colombia ni en España está hablando de esto: Agentes de IA
+**AIDA** · Carrusel 7 láminas · tema: Agentes de IA
 
-Atención: «Un policía de Florida fue arrestado por vender péptidos por Discord y lavar dinero en TikTok Shop» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
+Atención: «"Las empresas tendrán que prepararse para atender a los agentes de IA de sus clientes"» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
 
 👉 CTA: Guárdalo para cuando lo necesites
-📌 Por qué hoy: Un policía de Florida fue arrestado por vender péptidos por Discord y lavar dinero en TikTok Shop (📰 noticias-CO)
+📌 Por qué hoy: "Las empresas tendrán que prepararse para atender a los agentes de IA de sus clientes" (📰 noticias-CO)
 
 ### 3. Si vendes por internet, mira esto antes de que se haga viral
-**PASTOR** · Reel con historia 45-60 s · tema: Instagram (algoritmo y novedades)
+**PASTOR** · Reel con historia 45-60 s · tema: Estafas y fraudes digitales
 
-Problema: «Bucaramanga celebró sus 404 años con la renovación del parque San Pío». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Instagram. Oferta: Edición Lobo. Respuesta: comenta CURSO.
+Problema: «ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE ESTAFA MEDIANTE EL ROBO DE CUENTAS DE WHATS». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Estafas y fraudes digitales. Oferta: Edición Lobo. Respuesta: comenta CURSO.
 
 👉 CTA: Comenta CURSO
-📌 Por qué hoy: Bucaramanga celebró sus 404 años con la renovación del parque San Pío (📰 noticias-CO)
-
-### 4. El error que todos van a cometer con Estafas y fraudes digitales esta semana
-**Antes / Después (BAB)** · Reel antes-después 30 s · tema: Estafas y fraudes digitales
-
-Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE ESTAFA MEDIANTE EL ROBO DE CUENTAS DE WHATS»). Después: cómo lo hace un lobo con Estafas y fraudes digitales. Puente: la herramienta o el truco exacto, en pantalla del móvil.
-
-👉 CTA: Sígueme para el truco de mañana
 📌 Por qué hoy: ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE ESTAFA MEDIANTE EL ROBO DE CUENTAS DE WHATSAPP (📰 noticias-CO)
 
-### 5. Claude: lo que puedes hacer HOY desde el celular
-**Mito vs realidad** · Reel con sello FALSO 30 s · tema: Claude / Anthropic
+### 4. El error que todos van a cometer con Claude esta semana
+**Antes / Después (BAB)** · Reel antes-después 30 s · tema: Claude / Anthropic
 
-Mito que la gente repite estos días sobre Claude → sello FALSO → la realidad con el dato de «Anthropic supera a SpaceX en la bolsa y convierte a la inteligencia artificial en un negocio millonario» → qué hacer tú esta semana.
+Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «¿Qué estudiaron los creadores de ChatGPT y Claude? Sus títulos y universidades»). Después: cómo lo hace un lobo con Claude. Puente: la herramienta o el truco exacto, en pantalla del móvil.
+
+👉 CTA: Sígueme para el truco de mañana
+📌 Por qué hoy: ¿Qué estudiaron los creadores de ChatGPT y Claude? Sus títulos y universidades (📰 noticias-CO)
+
+### 5. Instagram: lo que puedes hacer HOY desde el celular
+**Mito vs realidad** · Reel con sello FALSO 30 s · tema: Instagram (algoritmo y novedades)
+
+Mito que la gente repite estos días sobre Instagram → sello FALSO → la realidad con el dato de «Noticiero 90 Minutos . . #Deportes90 El Deportivo Cali presentó un balance contable, administrativo y deportivo de la ge» → qué hacer tú esta semana.
 
 👉 CTA: Compártelo con quien se lo crea
-📌 Por qué hoy: Anthropic supera a SpaceX en la bolsa y convierte a la inteligencia artificial en un negocio millonario (📰 noticias-CO)
+📌 Por qué hoy: Noticiero 90 Minutos . . #Deportes90 El Deportivo Cali presentó un balance contable, administrativo y deportivo de la gestión realizada durante 2026. Asimismo, dio a conocer los objetivos y proyectos que tiene trazados para el próximo año. (📰 noticias-CO)
 
 ## 📊 Temas del nicho, de más a menos caliente
 
 | | Tema | Puntos | Dónde | Titular top |
 |---|---|---|---|---|
-| ➡️ | Agentes de IA | 90 (x1.0) | 🇨🇴🇪🇸🌍 | [Así están usando las empresas los agentes de IA para responder llamadas - Forbes](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzJ0MXh0dWNuZ3NTRWptdHFsSk1namxtV1N2Q2JtQW14bVZsQkszNk1IZFZmbklodWw3Qlo5eW9tWG1iNVdhN3NIVFo0dWc2QjBNeU84WXZlVE1BMUdWdXJISG92V0FldHVFdjEwZjMzTXJMZlo2VTNyUHFSTzRpMFAyQjJEdmJiRmlXbkNjcUYyTWpOU21DcVpLNndNZWlLQ3JYcXpldEtJSkZlSzZVcEMyaUo2UQ?oc=5) |
-| 📈 | TikTok (Shop y algoritmo) | 68 (x1.3) | 🇨🇴🇪🇸 | [Un policía de Florida fue arrestado por vender péptidos por Discord y lavar dine](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX0g0TTJuSUp0cTJfcnVEZ1hZdzFTaWc5eUl5cmNDUFE1aE40NkFzT0pwcGgzYjd6bUx2N1RvYVROVVNNdnFFcklnQUVHVDFWendndktjeGJsOG5SR0hrWmJGRDdSSldHRFY0UFA5UVF3RGx6QTd4d2R6enVfTVd2U1pKdzh3eEJOSHVRSERPeWtSeXp0elprMXF4N1RNR2JsMnpsaWRkOXpkbm4zVmo5SjdJTE5qM1VJNmdpWTVkVmtPeHNDZ3hXaDRuS3lBRFpyQ3d4WGZMZXlWVDZ6aWZETkxB0gH8AUFVX3lxTE5uVlAxa3VUSnowSmRXYnBmbFlKY0wtWGFLLUdQRXZKclhqVkJ4eHBQSHRja1pkUHNRek1SMEpRTVNueVZPS2Q3WG96Zlk1Z2pXbUxlUTl1bkdQb2FpUnVBWDBIel90NnFOWExmM0dPR3R5TGNyWnViekdRWFlHdGhHNHRqVEdiVW5HMGRnOVhrUWVvOWxhQnhuSG9IQ3NfeVd5WXBJZHVMbDQ1WFRidmxfbzVMV0FCRlk2V1VHbTdFRXBwNm1jOGZlWmUzNjVBeUFBZ3R6SjZ1TkxHMDQxVkx3REthMnQ1VnJqejI5ZWI3NkF3SFFhdl80ODlvNg?oc=5) |
-| ➡️ | Instagram (algoritmo y novedades) | 76 (x1.1) | 🇨🇴🇪🇸 | [Bucaramanga celebró sus 404 años con la renovación del parque San Pío - Caracol ](https://news.google.com/rss/articles/CBMipwFBVV95cUxONU5UMFB3V2FSQzEtRzFmVlVBVUhUd1VNZjlIZUNneWlUY2FjUmpUSVhUUVl3VEIwc0pGeHFxVUFkUmtsSXViS0VjMlNTNTUzbmFPX3EwcWItNFNRNUszV2Vtc0g1OTB2UDRCR3FPRHFvbUhHbXhka2E0eUdJa1k5Y0czMUhOaHZVY1RYbV84S01zNEFJTjNqYmRuR0pWSk9lTE9QLXZvMNIBuwFBVV95cUxQSjhfVjE0WEsxZUU2RmlhM2dRU2Y2VnB2bkpVNHRCR3pxd1JDZUFGTFBFYkJLeDMzSUZCLU9sMWFEV1pJSVJ0TFZLNmNNQkxBaGNxU21zemdpRGdVQkFTR3BDUU00ZFJhVHMzZk9PREZsYVVTWHdmZkN0QzYwUl9FLVVpS21pR1gwbzU2OWFTZDlabldWVkRDd1Z0dlF4c2pRRDl0aktDa0hmNXBoa0N6YVRDaF9vUjYtWk9j?oc=5) |
-| ➡️ | Estafas y fraudes digitales | 68 (x1.2) | 🇨🇴🇪🇸 | [ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE EST](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWFhHbkpkWG5xU0VPQWk0UWJJOEt6RlFWSmsxYmU4MXptN01ma1VnWm13bDUySlA4NHdfbHktV0x3YnJXejEzZW1JUTIyVzNuZFU1RGY4RDFIY014VUhOMFYyQWlIdlREU0JGX0ZPWG9xYzAwT3EwQlh5ajVpZFhxT2w1dm5IbGxXZTNDYTNha0JQd29pYnprSng2aWhGZVJQTllvQURXMVVSZ05lOFUycVZ5OUZkQktMVWg1U0RqVlItZXI4elBZazZqY0k1Um1sTzQzZTR3TU9WYlE1X3I5RlN3RGN3V1BENkd5VDJZclgwQ3Nn?oc=5) |
-| 🚀 | Claude / Anthropic | 40 (x2.8) | 🇨🇴🇪🇸🌍 | [Anthropic supera a SpaceX en la bolsa y convierte a la inteligencia artificial e](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTBJMnBWMWxaeWU5N1pCQ3hxMkxCZG9DbzJUSFdMZGhmZVpwWDBjVk1IVktnLW93QTJVSzZXN0gxamphc2VzTG1YNFN3d1FCeG42OEwxaUp3QUIxUGNXcTdXX1RmMFB1V0pQRE5uTTNqLVEyd2I4aklzaHItZ2lVMHdjWjlUT0dTcDlCMktRNkwxV3BrTE5KZFNkN1VlN3k5RU5RX2dmZEtnaG0zc00wN0RjS1RKTVR0VzVUY2lKVEcwNzRPeUhJ?oc=5) |
-| ➡️ | Vender por internet / e-commerce | 64 (x0.9) | 🇨🇴🇪🇸 | [Walmart ya solo crece en EE. UU. gracias a las ventas por internet - Martin Cid ](https://news.google.com/rss/articles/CBMirwFBVV95cUxNcDM1bmE4aTZLTEJreXhoNUdCRGxKTHVrRGZYbmhmbWFTeXNlam5vSldMV1l2dm81aWUzbUZuWk9YeHh1SDF5VElWRDBudWl3eU4zaF9aWnJFNThFWnJQYWxZSlZaTGdkREJLSUJ5MURvV3pVVk5mVzJTLVdRSVFrQkVlMjhUZWZDYnFoelVQc1o1SnVmRndvZ0JZdF9qaXRjb1JwN1lBbWxrWTB2ZVBF?oc=5) |
-| 📉 | ChatGPT / OpenAI | 79 (x0.6) | 🇨🇴🇪🇸🌍 | [La financiación de OpenAI preocupa a Oracle - La Ecuación Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxPbU5fM1RKeTcxdXltNlZmT1NIaG8yMDNlZ2FVd1JpR19BWmFZX2dsYXcyRjZ4VnFfeE80Q3lGbks0LXZ0UGhMTGJjQkR5bFl3a0ZUZUd2UlBHZGxxb1JLYUpvb1BUR2pXdXY1a0pXcnZSSWxEY1hFZ3VoNkFyTGVINlVFWmdVUkhVMjVILVhwVWwzWXpXNGdkdFpwU2t6Zw?oc=5) |
-| ➡️ | Meta IA (WhatsApp, Instagram) | 60 (x1.1) | 🇨🇴🇪🇸 | [La IA dispara un riesgo para las marcas: anuncios vistos por bots en lugar de pe](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNF8yRUxmS3R5QnR4Q2JMMmNGOEUyd01nTmpxckM5R0pONWtaYTc1UDU5WWpNREN3VC05UGJEMlVRSWhRZTF0bHh5R3JLU1JWbUtKTnQ5STVlQUFTcl83NFpQYmlhdi1QNm81TzFyYVYzTGM4WndVY0NKOVg4S3hFWVpPX3JZcFh5NUp5eVBDTVFmWERIdGVvVnJPUkJDQWlRU29nQzBKRHh3cWtvZ0F4RnJvMlRMMDlPM0ZxRGhTRDRiY1hlTVE?oc=5) |
-| 📈 | Automatización (n8n, Make, Zapier) | 48 (x1.4) | 🇨🇴🇪🇸 | [Cuando los prompts ya no alcanzan: la nueva demanda de las empresas peruanas par](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWtLeEtSa3h6WmpVemlIaFFxSTJ3OEUxeHFkaGhoalltYzBfdHliZXlPTUYzRG5oSGdicUhTQy1jVUpYd0RuZmF5ZlptQzZsVDFmb2lpV3VyZW5tRWlCNUtRd1d5NnpscVlaNFlkYjV5cnBPMmMyRXZyZm9tdUk0QXdpMGotMVhUOWstY3U5QlpnTHo0N1prai1sa2RQaWlYd0wtWHl3WUtMRkZoMWxKSWVrNllZd1p1NHhVWUpMY2pmU3c0SFQwd19JOE56N1U3UVdYVEo3MUF3TlZlMlFKNHpMWlRpS3p6LW1yS9IBhwJBVV95cUxPNnE1OGpBVHpBOVhyVTUzOXhyTjAtcmdfTHY0RzdXYk0tbFNhWF9uNFNmSGl5ZUM4YUxJRE5WSUNsOFlqX2ZaSmFBN2g5ZkxWVUhUNndEbEppcllqbXV1U3oxTVZLZGpnUmVKWGw4UUxQWEZVajMtUGVwWnVlTm9PVVRpOEQxQkE3WXZWQmkzZzYxa0hsaGlBTEY3ejEyT1ZkYndQdlByZFhyNzh4RUxFRUpUQUxGSUJHWW9EeTdNZTQ3bDl4ZVIwRVNfdHltdDFKZXN6VndaV1BRc1dwWlVEY0JYQVM1RGZZM2JNclRVVmpyMnZ2NXRISGVEZi12UzJCUUg4Mm40QQ?oc=5) |
-| ➡️ | Empleo e IA (miedo a perder el trabajo) | 60 (x1.0) | 🇨🇴🇪🇸 | [Inteligencia artificial: el futuro del empleo, el poder y la responsabilidad hum](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaTRtdUtDODJib1NJOFpRbWxreFhpQ0lSZkhQR2V5dzFiOVd4UnlMMXVMY1NOZTEtRGM0MW9GNGlpN0JFVU1ZTl9LQ1kzRmIwV2xkdk1tSEdQV3c4ak5Z?oc=5) |
-| 🚀 | Fechas de consumo (Navidad, Reyes, rebajas) | 37 (x2.1) | 🇨🇴🇪🇸 | [pico y placa medellin hoy](https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195) |
-| ➡️ | Gemini / Google IA | 56 (x0.7) | 🇨🇴🇪🇸 | [Cómo pasar la memoria y el historial de ChatGPT o Claude a Gemini paso a paso - ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTNkWXh1b25paVNnWkVaVXk5eVUtYUVIQUNIeXB1R0FCUlRuN0dNRTg1UDRuRlpLUmZHVWhKZGlQYmhqZnpqVDNRSjVzbVZhbVpsaGdYblBLRmwwWi1NaGczRHdxVXVhdUxnbzVHY0tRSWlmQ0NXQWVaeGVFVmwyQVNGZUowTXEwdHVoRDFpU09aWnFqX1B3TFM5dHItM29QeTQ5WjMzQUE4ekF2R3VRUlZmUE9IYzRFVHY40gHWAUFVX3lxTE1mY1FfM0JJbVhTYTJDX3VWVEVxVHFteVdock5rVm9PRGZIa2EwNTJtMm9NV0FUZ2lwTWltdWJOSk1PTXJLelVSNVBjcmQ0OUltcHBMZ18zd2NFXzBUR0w1emlQNENsLVBzWTRMSDQwRTZUNTExellrSWZ3Wnoya1ZqZWlZdTNYVmFKMzlrVDJIb09DbUlhR3ZvWWlYYjBpZ3V3TVpKaF9kckJ2R2I5czdzUkF5UVJBcHNwX08tMzgwV3dOTkRzcmNxVDVzTVAwSnByeW1MQnc?oc=5) |
+| ➡️ | ChatGPT / OpenAI | 98 (x0.7) | 🇨🇴🇪🇸🌍 | [Romper récords mundiales con ChatGPT - OpenAI](https://news.google.com/rss/articles/CBMib0FVX3lxTFBaMVNQRGQzTi0xMVVXM0xmbUY1UGNPeDZQdHBFTFdUU0pTRXQ3MUdtR3RMcFB6OVFhekltMU4tYTVDejJjOXFOal9KNzhZWU1xZG96bDU5clNIem5LSy16UHFQT3pvNHRYM2c0di1NZw?oc=5) |
+| ➡️ | Agentes de IA | 97 (x1.1) | 🇨🇴🇪🇸🌍 | ["Las empresas tendrán que prepararse para atender a los agentes de IA de sus cli](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOW1ONnVsaGhCdl9GQTNhWUpBQTVRMl9PS3hfTUROaG1VVlBLQ1JYa0ZGLUJhbU11bXlBZUs3akFxTzhlcHR6OVdaRUFwZW9zc3ZoVFNmWU03QmtwOEYtUG9lOVhtdEh0WFdGbHFQUUdxa3o2eC1UZ3dPOUE2LTRwU29TaGxFVzVjQXR1TGNjNjJxSDZWeXBuMmxvbVd4TU1EQk1XLV9aLXpJeXFlTGItOWt5QkVFaHJ5eTFfWnZ0TGx6Zw?oc=5) |
+| 📈 | Estafas y fraudes digitales | 76 (x1.4) | 🇨🇴🇪🇸 | [ALERTA PREVENTIVA POR DELITOS INFORMÁTICOS: ADVIERTEN SOBRE UNA MODALIDAD DE EST](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWFhHbkpkWG5xU0VPQWk0UWJJOEt6RlFWSmsxYmU4MXptN01ma1VnWm13bDUySlA4NHdfbHktV0x3YnJXejEzZW1JUTIyVzNuZFU1RGY4RDFIY014VUhOMFYyQWlIdlREU0JGX0ZPWG9xYzAwT3EwQlh5ajVpZFhxT2w1dm5IbGxXZTNDYTNha0JQd29pYnprSng2aWhGZVJQTllvQURXMVVSZ05lOFUycVZ5OUZkQktMVWg1U0RqVlItZXI4elBZazZqY0k1Um1sTzQzZTR3TU9WYlE1X3I5RlN3RGN3V1BENkd5VDJZclgwQ3Nn?oc=5) |
+| 🚀 | Claude / Anthropic | 45 (x3.2) | 🇨🇴🇪🇸🌍 | [¿Qué estudiaron los creadores de ChatGPT y Claude? Sus títulos y universidades -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkNkZkFkeE5JOXJvSmd6YVNZWWhteU5DbF9rSEZzZld3bUdNUGZySWxHRXUzb2ltY2JWLXdRRUdMNkthXzhsN0FjYnlwaFlncG9pMmgzaUZ3eXlVd0VFT011azA4OFYyakJ3djJ3WkxjaGtSWEg1TDd4N01RZEZEMnhTakk2Y21DLVZ3ZXBvTXc1c1hOVS1VOGJtUHVPT3Ewa1BsbjViTUw4NGk3RmN2RTRtdkNiSzdIOWpVZtIBwgFBVV95cUxQVG1YbHhxcXdhTS1GNW43eGl2cEhXTS1JeE9hNVFMN2hablhTeUZfZEJvLXVsQ3o4SUVVa1lfV3F2OEVxODd4VUlRLTZaQTdkQ0V4cFA4T2xxSXVvUkpFWlNqQlZqTHpuWTg3S0I0N001THNpOE5JOFpwbjJvLU1RdVc3NWt0ZzB5bDBBYXo4c0tITldIUGtiQ1RjVV93UnFBdHQySUhNUUlQakZWOFMwQWNRR2U3Z29fdEVQaC11ZXJWUQ?oc=5) |
+| ➡️ | Instagram (algoritmo y novedades) | 72 (x1.0) | 🇨🇴🇪🇸 | [Noticiero 90 Minutos . . #Deportes90 El Deportivo Cali presentó un balance conta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUnJrbGs4Ym5hWGtWNzhjTUdGQTk3MDBpYmpqcFMwdTRHeHJyNzFJdTRnQy1lYVUwWUVwZFpSbkp3MmgxZXBucUpYNzFUMVdFaXVOUUU4VHpselg1a3lzLWt6UkNOMGp4SDFob01zRXc4SGpWX1hMdHJnM0QzbndjSldXSkt5OEx4MGZ4My1ETi1Ob3p2cEdqbE04TW5VczRMclF4OGRCblV5REJ4S2FodlA1UEtWZ1FUMjdaQ2N1ekFlQjNqRlc1VVZFZzRRcGY1dDJidjdEZXZ1SnV4S2tUQy1HaktfZVhvTUE?oc=5) |
+| ➡️ | Vender por internet / e-commerce | 68 (x1.0) | 🇨🇴🇪🇸 | [Walmart ya solo crece en EE. UU. gracias a las ventas por internet - Martin Cid ](https://news.google.com/rss/articles/CBMirwFBVV95cUxNcDM1bmE4aTZLTEJreXhoNUdCRGxKTHVrRGZYbmhmbWFTeXNlam5vSldMV1l2dm81aWUzbUZuWk9YeHh1SDF5VElWRDBudWl3eU4zaF9aWnJFNThFWnJQYWxZSlZaTGdkREJLSUJ5MURvV3pVVk5mVzJTLVdRSVFrQkVlMjhUZWZDYnFoelVQc1o1SnVmRndvZ0JZdF9qaXRjb1JwN1lBbWxrWTB2ZVBF?oc=5) |
+| ➡️ | Gemini / Google IA | 68 (x0.9) | 🇨🇴🇪🇸 | [Cómo pasar la memoria y el historial de ChatGPT o Claude a Gemini paso a paso - ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTNkWXh1b25paVNnWkVaVXk5eVUtYUVIQUNIeXB1R0FCUlRuN0dNRTg1UDRuRlpLUmZHVWhKZGlQYmhqZnpqVDNRSjVzbVZhbVpsaGdYblBLRmwwWi1NaGczRHdxVXVhdUxnbzVHY0tRSWlmQ0NXQWVaeGVFVmwyQVNGZUowTXEwdHVoRDFpU09aWnFqX1B3TFM5dHItM29QeTQ5WjMzQUE4ekF2R3VRUlZmUE9IYzRFVHY40gHWAUFVX3lxTE1mY1FfM0JJbVhTYTJDX3VWVEVxVHFteVdock5rVm9PRGZIa2EwNTJtMm9NV0FUZ2lwTWltdWJOSk1PTXJLelVSNVBjcmQ0OUltcHBMZ18zd2NFXzBUR0w1emlQNENsLVBzWTRMSDQwRTZUNTExellrSWZ3Wnoya1ZqZWlZdTNYVmFKMzlrVDJIb09DbUlhR3ZvWWlYYjBpZ3V3TVpKaF9kckJ2R2I5czdzUkF5UVJBcHNwX08tMzgwV3dOTkRzcmNxVDVzTVAwSnByeW1MQnc?oc=5) |
+| ➡️ | Empleo e IA (miedo a perder el trabajo) | 68 (x1.1) | 🇨🇴🇪🇸 | [Inteligencia artificial: el futuro del empleo, el poder y la responsabilidad hum](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaTRtdUtDODJib1NJOFpRbWxreFhpQ0lSZkhQR2V5dzFiOVd4UnlMMXVMY1NOZTEtRGM0MW9GNGlpN0JFVU1ZTl9LQ1kzRmIwV2xkdk1tSEdQV3c4ak5Z?oc=5) |
+| ➡️ | TikTok (Shop y algoritmo) | 64 (x1.2) | 🇨🇴🇪🇸 | [Casa del Libro se suma a TikTok Shop reforzando su apuesta por la innovación y l](https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0dLdjNQd201dlhTX0FEbWhhdTdfeTZHTzgzb25HOUNaNzZoQ2xVbWdrcjdGU3NWUFpSZXdYWHduWk1yN2pEemZSN2tLTmU4aXFtWC1IYnZuVmpSdnJBamtuUXZqV25IaElvRHItN2Q3OHJWeHB1X3E2QzJUVEV0LWlTQk4wNVl2UkkwWHlCM1BFYUJwYklMeEZZUzM5UWY0Umpwc2ZtQ1BrMTEwZzhENzVTWXBBOHBFLWF3SDNLYW84YW5MWnc?oc=5) |
+| 📈 | Automatización (n8n, Make, Zapier) | 44 (x1.3) | 🇨🇴 | [Cómo conectar ChatGPT o Claude a datos SEO reales con MCP: 5 tareas que ya se pu](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmJQMTdBMGlGVDJ3Yjd6VW9udjZGTDI1Mi1UWkdISGt6Z1RNSzZTTUhzMk5pVjFxNlpYTTZ6d0Q1Zm9zZVRHNVJmeDZEemJWNTYxbVAxaDEycnVMQUxWMkpzX0M5LTFQMGxTN1lZVWJsY2tsM0c3c2hiaXJMa3NGWFlB?oc=5) |
+| ➡️ | WhatsApp para vender | 52 (x1.0) | 🇨🇴🇪🇸 | [Stickers con audio en WhatsApp: cómo los ciberdelincuentes aprovechan su popular](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeUxBeTlybV9pX3pyWFdVZ1kzTTNPZUxyd3dxa2haSlFqZVNvXzJBMmQ2NlJJcHJJYVZYNEJCOC1vNzlORmNGWF9PX1M1X0dxc2FMREp6dWdTX29FU0dxSmI5cDRXamJtM0RQZS1faUFCc3ZWVkhOYWkwWTdXY2o1Vl9Qci1janRaQ0dTZ2V0WFlsbDJwZkZhYk5vUHYtUzU0U2M1dkw4eGpCcFBNbGg5Zl9uX0FCaGVWb3VjOGpjeFdZSzVnaEhEY2Z2Ul96RzNUNlhxN0NHeXBzMGPSAfYBQVVfeXFMUGpfOFVFb2VvMUtnNHJoTGlpNmRsYnFJN1p1Mm51cHJkNHI5UVRyWWZOY21ScS1sWWhmUEFxNmdCYmViWHlDcWVCR0x2NkREWHJlVkQ1bWxGLWR1Wi1BN1ZMcVdZaGpQOUxYLWZzcGRtM2hLTUdGaXd5cENzX2F3b0xwYnZPZW1JRUg0QVJBazN4RGRDQW5IOHd2dDU0b1FxUHA4UktISkdxa0lsWEhTZzdrTmY3anhnTTQtWk5oV3RZamVVakdIbWo0ZDVQQUV2b0Q4Uy1ZR2R3Ym5TRWlGb1BydWtLSkJ3TTh1Y2VoYUJVcEpVbjRB?oc=5) |
+| ➡️ | Meta IA (WhatsApp, Instagram) | 52 (x1.0) | 🇨🇴🇪🇸 | [La IA dispara un riesgo para las marcas: anuncios vistos por bots en lugar de pe](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNF8yRUxmS3R5QnR4Q2JMMmNGOEUyd01nTmpxckM5R0pONWtaYTc1UDU5WWpNREN3VC05UGJEMlVRSWhRZTF0bHh5R3JLU1JWbUtKTnQ5STVlQUFTcl83NFpQYmlhdi1QNm81TzFyYVYzTGM4WndVY0NKOVg4S3hFWVpPX3JZcFh5NUp5eVBDTVFmWERIdGVvVnJPUkJDQWlRU29nQzBKRHh3cWtvZ0F4RnJvMlRMMDlPM0ZxRGhTRDRiY1hlTVHSAeABQVVfeXFMTnpyblhzMjY3MHdaekNQVmVYaXBCci1IX1lRYVNjMTV2a2hvSklWMHFHVVpDelFlSUVHaDhVaWw2aXotTGE5Z20yNktPSHJmY1VfdkxaZy1fVHZubEpMTVZpeldnVkhfaWx1Um8ySDd5bHJtOVFpbW9zUmlWcUNxQmppSU9vVG9JUVd0VjdIeGtFMzFXZVNSYm1qVkpIR19kMXpZTndGOVBfMmhNdV8ycHJxOVRleHlGT09KUWZnczFFSjkzWHB1dDJoUlVzTEdpMmpNOTVwYVlIZ0VwaEU0Mk8?oc=5) |
 
 ## 🔎 Lo más buscado hoy en Google
 
-**🇨🇴 Colombia:** [resultado astro luna](https://www.noticiascaracol.com/economia/super-astro-luna-hoy-22-de-diciembre-resultado-del-sorteo-y-signo-ganador-so35), [superintendencia nacional de salud - supersalud](https://www.elespectador.com/salud/imponen-multas-por-cop-6-945-millones-a-varias-eps-por-incumplir-pagos-y-ordenes-judiciales/), [clint eastwood edad](https://www.bbc.com/mundo/articles/ckyvvylyzn4lo), [wuilker faríñez](https://www.semana.com/deportes/articulo/horas-tensas-en-junior-de-barranquilla-se-iria-al-piso-fichaje-de-peso-que-estaba-listo/202631/), [pico y placa bogota](https://www.elespectador.com/bogota/movilidad-hoy-23-de-diciembre-asi-esta-el-trafico-en-las-principales-vias-de-bogota/), [caribeña noche](https://www.noticiascaracol.com/economia/caribena-noche-hoy-martes-22-de-diciembre-resultado-del-sorteo-y-quinta-balota-so35), [angie rodríguez](https://www.semana.com/politica/articulo/que-mentirota-petro-respondio-a-angie-rodriguez-y-dijo-que-hacia-el-dia-de-la-muerte-de-miguel-uribe-turbay/202650/), [pico y placa medellin hoy](https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195) 🎯, [kick](https://www.espn.com/football/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro), [adidas bucaramanga](https://www.winsports.co/futbol-colombiano/noticias/bucaramanga-sacude-el-mercado-se-viene-un-cambio-para-2027-487469)
+**🇨🇴 Colombia:** [astro sol](https://www.noticiascaracol.com/economia/super-astro-luna-hoy-22-de-diciembre-resultado-del-sorteo-y-signo-ganador-so35), [jaime peralta](https://www.elheraldo.co/deportes/rincon-juniorista/2026/12/23/fuad-char-confirma-la-llegada-de-jaime-peralta-a-junior-un-volante-argentino-esta-cerca/), [superluna](https://www.amalfinews.it/it/notizie-47/fotografia-82/atrani-la-superluna-di-natale-incorona-il-campanile-di-santa-maria-maddalena-184628/article), [hugo rodallega](https://www.semana.com/deportes/articulo/hugo-rodallega-no-se-callo-le-respondio-al-tecnico-que-lo-llamo-sacerdote-del-futbol/202625/), [comentarista](https://www.las2orillas.co/los-3-rostros-que-no-volveran-a-verse-en-win-sports-tras-el-cierre-del-negocio-con-la-dimayor-habra-mas/), [fabián sambueza](https://www.semana.com/deportes/articulo/definido-el-futuro-de-fabian-sambueza-en-bucaramanga-el-club-emitio-comunicado-oficial/202633/), [el espectador](https://www.dnp.gov.co/Prensa_/Noticias/Paginas/ley-de-rescate-economico-clave-para-blindar-el-pnd-y-transformar-la-planeacion-en-resultados-reales-para-colombia.aspx), [corte suprema](https://www.eltiempo.com/justicia/cortes/corte-suprema-abre-indagacion-contra-veronica-estrada-claudia-romero-y-andrea-vargas-congresistas-del-pacto-historico-por-presuntos-titulos-falsos-3611518), [tondela - sport lisboa e benfica "b"](https://trends.google.com/trends/explore?geo=CO&q=tondela%20-%20sport%20lisboa%20e%20benfica%20%22b%22), [caribeña día hoy](https://www.noticiascaracol.com/economia/resultados-de-la-caribena-dia-de-hoy-viernes-23-de-diciembre-cual-fue-el-numero-ganador-so35)
 
-**🇪🇸 España:** [blanca romero](https://as.com/tikitakas/famosos/blanca-romero-lanza-un-ordago-a-quique-sanchez-flores-o-hay-boda-o-no-le-veo-en-mi-vida-f202612-n/), [marisco](https://www.elcorreo.com/alava/araba/temporal-dispara-precio-marisco-navidad-vitoriana-20261223001434-nt.html) 🎯, [inversión térmica](https://www.elmundo.es/espana/2026/12/23/6b2b7a4d21efa08c198b456d.html) 🎯, [prisión](https://www.lavanguardia.com/politica/20261223/11715432/psoe-pide-ingreso-prision-exministrp-fernandez-diaz-condenado-kitchen.html), [andrés millán](https://www.cope.es/actualidad/economia/noticias/andres-millan-abogado-paga-extra-navidad-parece-regalo-realidad-te-perder-dinero-inflacion-1-000-euros-hoy-valen-6-meses-20261223_3499084.html) 🎯, [jorge buxadé villalba](https://theobjective.com/gente/2026-12-22/jorge-buxade-vox-afronta-sus-navidades-mas-amargadas-a-sus-51-anos-mi-mujer-esta-sufriendo-con-todo-esto-he-hablado-con-mis-cuatro-hijos-para-que-esten-tranquilos/), [audiencias tv](https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/23/6b2b8e0de9cf4af65a8b459f.html) 🎯, [weihnachten](https://www.ndr.de/nachrichten/hamburg/hunderte-gottesdienste-an-weihnachten-in-hamburg,weihnachts-gottesdienste-100.html), [sociedad estatal de participaciones industriales](https://www.elconfidencial.com/empresas/2026-12-23/sepi-cartera-maximo-historico-1hms_4493082/), [valencia](https://www.ideal.es/granada/granada-estrena-vuelo-fugaz-valencia-hora-cinco-20261223114200-nt.html)
+**🇪🇸 España:** [perfectos conocidos](https://www.sensacine.com/noticias/cine/noticia-1000238602/), [wojciech szczęsny](https://sportowefakty.wp.pl/pilka-nozna/1290759/to-koniec-szczesny-przemowil-ws-przyszlosci-w-barcelonie), [vincent cassel](https://www.elmundo.es/loc/famosos/2026/12/22/6b2a6463e4d4d80a608b458d.html), [alba flores](https://www.vanitatis.elconfidencial.com/famosos/2026-12-23/alba-flores-recuerda-navidades-abuela-lola-flores_4493579/), [fuerza aérea finlandesa](https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html), [julia otero](https://www.vanitatis.elconfidencial.com/famosos/2026-12-23/refugio-julia-otero-galicia-raices-familiares-aldea-casa-rehabilitada-familar-1qrt_4458978/), [dabiz muñoz](https://www.lasprovincias.es/sociedad/mundo-viral/gasta-euros-cuatro-turrones-dabiz-munoz-reaccion-20261221151345-nt.html) 🎯, [javier ruiz](https://www.elperiodico.com/es/tele/yotele/20261223/la-septima-cambios-2027-javier-ruiz-menos-deporte-entretenimiento-137801057), [rodrygo goes](https://as.com/futbol/primera/la-renovacion-de-rodrygo-no-corre-prisa-f202612-n/), [ap-9](https://diariodeferrol.elidealgallego.com/eume/cabanas/2026-12-23/calcinado-por-completo-un-vehiculo-que-comenzo-a-arder-en-plena-marcha-en-cabanas-898485.html)
 
 🎯 = se puede conectar con nuestro nicho (newsjacking).
 
 ## 📈 Palabras que suben en titulares (vs. la última semana)
 
-**cuentas** (7 hoy / 2.2 media), **anthropic** (6 hoy / 1.8 media), **gratis** (6 hoy / 1.6 media), **denuncia** (5 hoy / 0.0 media), **ciberseguridad** (4 hoy / 1.0 media), **seguridad** (4 hoy / 1.0 media), **sociedad** (3 hoy / 0.0 media), **transformaran** (3 hoy / 0.2 media), **organizar** (3 hoy / 0.6 media), **spacex** (3 hoy / 0.4 media), **cursos** (3 hoy / 0.4 media), **pasar** (3 hoy / 0.6 media)
+**anthropic** (9 hoy / 1.8 media), **personas** (8 hoy / 2.0 media), **casa** (7 hoy / 1.8 media), **claude** (5 hoy / 1.2 media), **conectar** (4 hoy / 0.2 media), **ciberseguridad** (4 hoy / 1.0 media), **enero** (4 hoy / 0.0 media), **financiero** (4 hoy / 0.0 media), **riesgos** (4 hoy / 0.2 media), **riesgo** (4 hoy / 0.6 media), **detecta** (3 hoy / 0.2 media), **clientes** (3 hoy / 0.0 media)
 
 ## 🛠️ Herramientas nuevas que despegan (llegar antes)
 
-- ⭐ [anthropics/rattle:](https://github.com/anthropics/rattle) · ⭐ 32021 en 7 días
-- ⭐ [the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic,](https://github.com/the-shop/mitnc) · ⭐ 23001 en 7 días
-- 🧑‍💻 [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · 1520 puntos
-- ⭐ [jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-d](https://github.com/jonathanmuller/NoModem) · ⭐ 10839 en 7 días
-- 🧑‍💻 [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · 611 puntos
-- ⭐ [Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.](https://github.com/Bndrwe/bob) · ⭐ 3331 en 7 días
-- 🧑‍💻 [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) · 172 puntos
-- 🧑‍💻 [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention) · 70 puntos
-- 🚀 [Devin for iPhone and iPad](https://www.producthunt.com/products/devin-bots) · Start, steer and merge coding agent work from your phone Discussion | Link
-- 🚀 [Claude 3D Builds](https://www.producthunt.com/products/claude) · Describe an object and get a 3D model you can print Discussion | Link
+- ⭐ [anthropics/rattle:](https://github.com/anthropics/rattle) · ⭐ 32361 en 7 días
+- ⭐ [the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic,](https://github.com/the-shop/mitnc) · ⭐ 23396 en 7 días
+- ⭐ [jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-d](https://github.com/jonathanmuller/NoModem) · ⭐ 11007 en 7 días
+- 🧑‍💻 [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · 284 puntos
+- ⭐ [21ar/open-ui: A curated collection of real-world UI interactions, motion patterns, and design guides for desig](https://github.com/21ar/open-ui) · ⭐ 3543 en 7 días
+- 🧑‍💻 [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) · 251 puntos
+- 🧑‍💻 [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) · 143 puntos
+- 🧑‍💻 [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/) · 87 puntos
+- 🚀 [TraceX](https://www.producthunt.com/products/tracex) · Record a bug, get the root cause and the fix Discussion | Link
+- 🚀 [Ideogram 4.6 Layerize](https://www.producthunt.com/products/ideogram) · Turn any flat image into editable layers, text included Discussion | Link
+- 🚀 [Playyy](https://www.producthunt.com/products/playyy) · Create editable designs, decks & sites on one AI canvas Discussion | Link
 - 🚀 [RunEvr Collaborative Boards](https://www.producthunt.com/products/runevr) · Interactive Boards for calls, review and collaboration Discussion | Link
-- 🚀 [YoLearn Live Tutor](https://www.producthunt.com/products/yolearn-voice-tutor) · Live AI tutors who talk, sketch & teach from your textbooks Discussion | Link
-- 🤗 [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) · 2462 likes · image-text-to-text
-- 🤗 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 1577 likes · image-text-to-text
+- 🤗 [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) · 2524 likes · image-text-to-text
+- 🤗 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 1633 likes · image-text-to-text
