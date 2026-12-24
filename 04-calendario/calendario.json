@@ -1807,6 +1807,39 @@
       "formula": "BAB"
     },
     {
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "id": "LV-061",
+      "fecha": "2026-12-24",
+      "hora": "13:40",
+      "pilar": "paso-a-paso",
+      "titulo": "Se te olvidó un regalo: hazlo en 10 minutos con IA",
+      "gancho": "¿Se te olvidó un regalo?",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-24_reel_regalo-ia.mp4"
+      ],
+      "pie": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺",
+      "hashtags": "#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios",
+      "formula": "AIDA",
+      "notas": "24 dic: idea 4 del radar del 24 dic, elegida por Anderson en la tarjeta del radar para producir. Solo vale hoy: extra 24 dic 13:40 junto a la novena. La carta de ejemplo la escribió Claude (se muestra en Claude). Borrador pendiente de su aprobado."
+    },
+    {
       "id": "LV-018",
       "fecha": "2026-12-24",
       "hora": "19:40",
@@ -1992,6 +2025,39 @@
       "hashtags": "#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios",
       "formula": "PASTOR",
       "notas": "23 dic: idea 4 del radar del 23 dic, aprobada para producir por Anderson. Sin el detalle no confirmado de 'primera Navidad en Valencia con turnos de cocina'; solo datos confirmados (primera venta 2020 con equipo, Valencia desde 2022, trabajos). Extra el 25 a las 13:40 junto a LV-042. CTA CURSO: requiere flujo ManyChat CURSO activo. Borrador pendiente de su aprobado."
+    },
+    {
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "id": "LV-062",
+      "fecha": "2026-12-25",
+      "hora": "13:40",
+      "pilar": "noticia",
+      "titulo": "Ese sticker navideño con audio puede ser una trampa",
+      "gancho": "¿Te acaban de mandar stickers con audio?",
+      "cta": "Compártelo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-25_reel_stickers-audio.mp4"
+      ],
+      "pie": "Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ser una trampa.\nAutoridades y medios lo alertan esta semana: ofrecen packs de stickers con audio fuera de WhatsApp, los instalas y te roban la cuenta. Luego piden dinero a tus contactos haciéndose pasar por ti.\n3 reglas:\n🚫 Ni packs ni apps de fuera: los stickers, solo desde WhatsApp\n🔢 Tu código de 6 dígitos no se comparte, nunca\n🔐 Activa la verificación en dos pasos (Ajustes → Cuenta)\nSi un familiar te pide dinero por WhatsApp, llámalo antes.\nMándaselo a esa persona de tu familia que abre todo lo que le llega 🐺",
+      "hashtags": "#whatsapp #estafas #navidad #seguridaddigital #lobosvisionarios",
+      "formula": "PAS",
+      "notas": "24 dic: idea 1 del radar del 24 dic, elegida por Anderson para producir. Fuente: Infobae 23 dic 2026 (alerta de Andina y la ANPD de Perú: packs y apps no oficiales, robo de cuenta, piden dinero a contactos); también T13 y BioBioChile 12 dic. Formato noticiero. Propuesta 25 dic 13:40 (o 24 si Anderson lo quiere hoy). Borrador pendiente de su aprobado."
     },
     {
       "id": "LV-019",
