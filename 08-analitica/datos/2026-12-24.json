@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-24",
- "hora": "2026-12-24T20:49+00:00",
+ "hora": "2026-12-24T22:46+00:00",
  "nuestras": {
   "instagram": {
    "usuario": "lobosvisionariosia",
@@ -347,7 +347,7 @@
    ],
    "mediana_vistas": 20.5,
    "interaccion": 25.0,
-   "posts_semana": 10.4,
+   "posts_semana": 10.3,
    "pct_clave": 54,
    "pct_envio": 21
   },
@@ -358,26 +358,26 @@
     {
      "fecha": "2026-12-24T18:43:17+0000",
      "tipo": "REELS",
-     "vistas": 0,
+     "vistas": 2,
      "likes": 0,
      "comentarios": 0,
      "gancho": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱 Mito: vender por internet no es un trabajo ",
      "clave": null,
      "pide_envio": true,
      "enlace": "https://www.facebook.com/reel/1189733353441815/",
-     "veces": null
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-24T12:43:15+0000",
      "tipo": "REELS",
-     "vistas": 0,
+     "vistas": 1,
      "likes": 0,
      "comentarios": 0,
      "gancho": "¿Y este quién lo invitó? 🐺🎄 Nochebuena en Valencia: buñuelos, natilla, la novena desde el ",
      "clave": null,
      "pide_envio": true,
      "enlace": "https://www.facebook.com/reel/1888950849120016/",
-     "veces": null
+     "veces": 0.3
     },
     {
      "fecha": "2026-12-23T18:43:33+0000",
@@ -406,14 +406,14 @@
     {
      "fecha": "2026-12-23T12:43:31+0000",
      "tipo": "REELS",
-     "vistas": 212,
+     "vistas": 216,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️ La Guardia Civil acab",
      "clave": null,
      "pide_envio": true,
      "enlace": "https://www.facebook.com/reel/2075573636445760/",
-     "veces": 70.7
+     "veces": 72.0
     },
     {
      "fecha": "2026-12-22T18:44:10+0000",
@@ -646,7 +646,7 @@
    ],
    "mediana_vistas": 3,
    "interaccion": null,
-   "posts_semana": 17.7,
+   "posts_semana": 17.6,
    "pct_clave": 54,
    "pct_envio": 21
   },
@@ -990,15 +990,15 @@
    "mercado": "ES",
    "porque": "IA explicada a cámara, en español, la más grande que hemos encontrado",
    "nombre": "Pablo Álvarez Azcúnaga | Maxmaxdata, SL",
-   "seguidores": 2621998,
+   "seguidores": 2622044,
    "publicaciones": 587,
    "posts": [
     {
      "fecha": "2026-12-24T06:07:10+0000",
      "tipo": "REELS",
-     "vistas": 515074,
-     "likes": 29700,
-     "comentarios": 593,
+     "vistas": 540377,
+     "likes": 30692,
+     "comentarios": 617,
      "gancho": "🎄 Sígueme y te enseño a crear con IA una felicitación de Navidad con tu foto o el logo de ",
      "clave": null,
      "pide_envio": true,
@@ -1008,9 +1008,9 @@
     {
      "fecha": "2026-12-21T05:35:58+0000",
      "tipo": "REELS",
-     "vistas": 775690,
-     "likes": 25975,
-     "comentarios": 3415,
+     "vistas": 777713,
+     "likes": 26007,
+     "comentarios": 3420,
      "gancho": "🔎 Sígueme y te enseño a usar la IA para buscar empleo y adaptar tu CV a cada oferta. 📩 ¿Co",
      "clave": null,
      "pide_envio": true,
@@ -1020,8 +1020,8 @@
     {
      "fecha": "2026-12-16T05:32:05+0000",
      "tipo": "REELS",
-     "vistas": 998256,
-     "likes": 42269,
+     "vistas": 998984,
+     "likes": 42299,
      "comentarios": 776,
      "gancho": "🍌 Sígueme para aprender a editar fotos por capas con Nano Banana 3, la nueva IA de Google.",
      "clave": null,
@@ -1032,8 +1032,8 @@
     {
      "fecha": "2026-12-01T08:26:56+0000",
      "tipo": "REELS",
-     "vistas": 3338486,
-     "likes": 83306,
+     "vistas": 3339156,
+     "likes": 83313,
      "comentarios": 1636,
      "gancho": "💡 Sígueme para ver cómo aplico la IA y el Big Data a situaciones reales. 📩 Si alguien tien",
      "clave": null,
@@ -1044,8 +1044,8 @@
     {
      "fecha": "2026-11-17T06:08:21+0000",
      "tipo": "REELS",
-     "vistas": 745403,
-     "likes": 35844,
+     "vistas": 745534,
+     "likes": 35847,
      "comentarios": 241,
      "gancho": "🤖 Sígueme para aprender IA y Big Data. 🤜🏻🤛🏻 Truco CHATGPT para mejores precios. 🔁 ¿Conoces",
      "clave": null,
@@ -1056,8 +1056,8 @@
     {
      "fecha": "2026-11-12T05:18:13+0000",
      "tipo": "REELS",
-     "vistas": 1436349,
-     "likes": 51101,
+     "vistas": 1436909,
+     "likes": 51123,
      "comentarios": 3029,
      "gancho": "📲 Sígueme para aprender Inteligencia Artificial y Big Data, ¡que para eso está Instagram! ",
      "clave": null,
@@ -1068,9 +1068,9 @@
     {
      "fecha": "2026-10-29T06:21:01+0000",
      "tipo": "REELS",
-     "vistas": 2173025,
-     "likes": 83928,
-     "comentarios": 2653,
+     "vistas": 2173236,
+     "likes": 83940,
+     "comentarios": 2654,
      "gancho": "🎃 Sígueme para aprender IA y Big Data, ¡que para eso está Instagram! 🔁 ¿Quién ama el terro",
      "clave": null,
      "pide_envio": true,
@@ -1080,8 +1080,8 @@
     {
      "fecha": "2026-10-27T05:31:00+0000",
      "tipo": "REELS",
-     "vistas": 3082478,
-     "likes": 51230,
+     "vistas": 3082798,
+     "likes": 51235,
      "comentarios": 1749,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, ¡que para eso está Instagram! 📲 ¿Conoces a alguien ",
      "clave": null,
@@ -1092,8 +1092,8 @@
     {
      "fecha": "2026-10-14T04:31:49+0000",
      "tipo": "REELS",
-     "vistas": 2920889,
-     "likes": 60034,
+     "vistas": 2921242,
+     "likes": 60046,
      "comentarios": 1426,
      "gancho": "🤖 Sígueme para aprender Inteligencia Artificial y Big Data. 📩 ¿Conoces a alguien que quier",
      "clave": null,
@@ -1104,7 +1104,7 @@
     {
      "fecha": "2026-09-22T04:35:54+0000",
      "tipo": "REELS",
-     "vistas": 713851,
+     "vistas": 713887,
      "likes": 18727,
      "comentarios": 1932,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, que para eso está Instagram! 📤 ¿Conoces a alguien q",
@@ -1116,8 +1116,8 @@
     {
      "fecha": "2026-09-17T04:28:56+0000",
      "tipo": "REELS",
-     "vistas": 2823565,
-     "likes": 78476,
+     "vistas": 2823919,
+     "likes": 78479,
      "comentarios": 10578,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, ¡que para eso está Instagram! 📲 ¿Conoces a alguien ",
      "clave": null,
@@ -1128,8 +1128,8 @@
     {
      "fecha": "2026-09-07T04:56:41+0000",
      "tipo": "REELS",
-     "vistas": 754892,
-     "likes": 22202,
+     "vistas": 754947,
+     "likes": 22204,
      "comentarios": 3376,
      "gancho": "🤖 Sígueme para aprender de Inteligencia Artificial y Big Data, que para eso está Instagram",
      "clave": "MASTER",
@@ -1140,8 +1140,8 @@
     {
      "fecha": "2026-09-03T05:02:41+0000",
      "tipo": "REELS",
-     "vistas": 1592844,
-     "likes": 76456,
+     "vistas": 1592886,
+     "likes": 76455,
      "comentarios": 3112,
      "gancho": "🤖 Sígueme para aprender IA y Big Data aplicada al trabajo. 📲 ¿Conoces a alguien que pierda",
      "clave": null,
@@ -1152,8 +1152,8 @@
     {
      "fecha": "2026-08-31T04:33:46+0000",
      "tipo": "REELS",
-     "vistas": 2345220,
-     "likes": 39402,
+     "vistas": 2345281,
+     "likes": 39405,
      "comentarios": 3837,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, que para eso está Instagram! 📤 ¿Alguien sigue hacie",
      "clave": null,
@@ -1164,8 +1164,8 @@
     {
      "fecha": "2026-08-27T03:55:01+0000",
      "tipo": "REELS",
-     "vistas": 913948,
-     "likes": 37467,
+     "vistas": 913986,
+     "likes": 37468,
      "comentarios": 823,
      "gancho": "📱 Sígueme para aprender IA y Big Data, que para eso está Instagram! 📤 ¿Conoces a alguien q",
      "clave": null,
@@ -1176,7 +1176,7 @@
     {
      "fecha": "2026-08-24T06:40:27+0000",
      "tipo": "REELS",
-     "vistas": 2163202,
+     "vistas": 2163252,
      "likes": 41456,
      "comentarios": 6406,
      "gancho": "🔔 Sígueme para aprender Inteligencia Artificial y Big Data, que para eso está Instagram! 👉",
@@ -1188,8 +1188,8 @@
     {
      "fecha": "2026-08-20T05:34:48+0000",
      "tipo": "REELS",
-     "vistas": 3530262,
-     "likes": 113496,
+     "vistas": 3530327,
+     "likes": 113497,
      "comentarios": 18940,
      "gancho": "🤖 Sígueme para aprender de Inteligencia Artificial y Big Data, que para eso está Instagram",
      "clave": "MASTER",
@@ -1200,8 +1200,8 @@
     {
      "fecha": "2026-08-17T04:40:27+0000",
      "tipo": "REELS",
-     "vistas": 1504902,
-     "likes": 43272,
+     "vistas": 1505059,
+     "likes": 43274,
      "comentarios": 1014,
      "gancho": "🤖 Sígueme para aprender de IA y Big Data, ¡que para eso está Instagram! 📤 VISUALIZE ya est",
      "clave": null,
@@ -1212,7 +1212,7 @@
     {
      "fecha": "2026-08-12T04:34:33+0000",
      "tipo": "REELS",
-     "vistas": 903990,
+     "vistas": 904049,
      "likes": 30229,
      "comentarios": 2126,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, que para eso está Instagram! 📤 ¿Conoces a alguien q",
@@ -1224,7 +1224,7 @@
     {
      "fecha": "2026-08-07T05:25:18+0000",
      "tipo": "REELS",
-     "vistas": 1419713,
+     "vistas": 1419798,
      "likes": 41706,
      "comentarios": 1600,
      "gancho": "🤖 Sígueme para aprender IA y Big Data, que para eso está Instagram! 📤 ¿Conoces a alguien q",
@@ -1236,7 +1236,7 @@
     {
      "fecha": "2026-08-03T04:38:37+0000",
      "tipo": "REELS",
-     "vistas": 2556991,
+     "vistas": 2557038,
      "likes": 71653,
      "comentarios": 2850,
      "gancho": "🤖 Sígueme para aprender Inteligencia Artificial y Big Data, ¡que para eso está Instagram! ",
@@ -1248,8 +1248,8 @@
     {
      "fecha": "2026-07-31T04:39:28+0000",
      "tipo": "REELS",
-     "vistas": 1578261,
-     "likes": 57984,
+     "vistas": 1578338,
+     "likes": 57985,
      "comentarios": 1987,
      "gancho": "🤖 Sígueme para aprender Inteligencia Artificial y Big Data, que para eso está Instagram! 📤",
      "clave": null,
@@ -1260,7 +1260,7 @@
     {
      "fecha": "2026-07-29T04:50:59+0000",
      "tipo": "REELS",
-     "vistas": 1155302,
+     "vistas": 1155318,
      "likes": 26676,
      "comentarios": 374,
      "gancho": "🤖 Sígueme para aprender a automatizar tareas con IA, que para eso está Instagram. 📤 ¿Conoc",
@@ -1272,8 +1272,8 @@
     {
      "fecha": "2026-07-27T05:04:19+0000",
      "tipo": "REELS",
-     "vistas": 3569676,
-     "likes": 143420,
+     "vistas": 3569710,
+     "likes": 143422,
      "comentarios": 14386,
      "gancho": "🤖 Sígueme para aprender Inteligencia Artificial y Big Data, ¡que para eso está Instagram! ",
      "clave": "MASTER",
@@ -1284,7 +1284,7 @@
     {
      "fecha": "2026-07-24T04:42:15+0000",
      "tipo": "REELS",
-     "vistas": 3641681,
+     "vistas": 3641754,
      "likes": 81739,
      "comentarios": 7139,
      "gancho": "🧠 Sígueme para aprender sobre Inteligencia Artificial y Big Data, ¡que para eso está Insta",
@@ -1294,7 +1294,7 @@
      "veces": 2.3
     }
    ],
-   "mediana_vistas": 1578261,
+   "mediana_vistas": 1578338,
    "interaccion": 1.83,
    "posts_semana": 1.1,
    "pct_clave": 16,
@@ -1305,50 +1305,50 @@
    "mercado": "ES",
    "porque": "Noticias de IA con opinión",
    "nombre": "Jon Hernández",
-   "seguidores": 266931,
+   "seguidores": 266938,
    "publicaciones": 603,
    "posts": [
     {
      "fecha": "2026-12-24T15:05:07+0000",
      "tipo": "REELS",
-     "vistas": 8073,
-     "likes": 142,
-     "comentarios": 33,
+     "vistas": 8601,
+     "likes": 148,
+     "comentarios": 37,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos la Guía Pro de ChatGPT 🤖 Meta presenta Muse 2 Vi",
      "clave": "IA",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhVd1S3plRv/",
-     "veces": 1.4
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-24T12:52:05+0000",
      "tipo": "REELS",
-     "vistas": 2346,
+     "vistas": 2698,
      "likes": 8,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Las amenazas ya no son las de antes",
      "clave": "IA",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhVPYqHp3wS/",
-     "veces": 0.4
+     "veces": 0.5
     },
     {
      "fecha": "2026-12-24T10:24:27+0000",
      "tipo": "REELS",
-     "vistas": 1936,
-     "likes": 5,
+     "vistas": 2124,
+     "likes": 6,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 ¿Un robot o una persona cuidándote?",
      "clave": "IA",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhU-DIfpkKF/",
-     "veces": 0.3
+     "veces": 0.4
     },
     {
      "fecha": "2026-12-23T14:05:43+0000",
      "tipo": "REELS",
-     "vistas": 4960,
-     "likes": 30,
+     "vistas": 5030,
+     "likes": 32,
      "comentarios": 5,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 El espacio, cosa de robots 🤖 #ia #e",
      "clave": "IA",
@@ -1359,8 +1359,8 @@
     {
      "fecha": "2026-12-23T11:54:40+0000",
      "tipo": "REELS",
-     "vistas": 7291,
-     "likes": 106,
+     "vistas": 7344,
+     "likes": 107,
      "comentarios": 16,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos la Guía Pro de ChatGPT 🤖 Gemini Agent, el agente",
      "clave": "IA",
@@ -1371,7 +1371,7 @@
     {
      "fecha": "2026-12-23T09:45:58+0000",
      "tipo": "REELS",
-     "vistas": 8493,
+     "vistas": 8635,
      "likes": 92,
      "comentarios": 12,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Calcular no es entender el mundo 🤖 ",
@@ -1383,7 +1383,7 @@
     {
      "fecha": "2026-12-22T19:05:11+0000",
      "tipo": "REELS",
-     "vistas": 6846,
+     "vistas": 6875,
      "likes": 55,
      "comentarios": 8,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast Completo NUEVO PODCAST 🎙️ Un programa",
@@ -1395,7 +1395,7 @@
     {
      "fecha": "2026-12-22T16:26:16+0000",
      "tipo": "REELS",
-     "vistas": 7667,
+     "vistas": 7712,
      "likes": 105,
      "comentarios": 6,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos la Guía Pro de ChatGPT 🤖 Google presenta Titaniu",
@@ -1407,7 +1407,7 @@
     {
      "fecha": "2026-12-22T15:07:58+0000",
      "tipo": "REELS",
-     "vistas": 5769,
+     "vistas": 5795,
      "likes": 22,
      "comentarios": 1,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 ¿Y si cae todo a la vez? 🤖 #ia #cib",
@@ -1419,7 +1419,7 @@
     {
      "fecha": "2026-12-22T11:52:59+0000",
      "tipo": "REELS",
-     "vistas": 6749,
+     "vistas": 6783,
      "likes": 30,
      "comentarios": 2,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Sin aprendices hoy, ¿quién será mae",
@@ -1431,7 +1431,7 @@
     {
      "fecha": "2026-12-22T10:03:31+0000",
      "tipo": "REELS",
-     "vistas": 5603,
+     "vistas": 5632,
      "likes": 40,
      "comentarios": 3,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Código y mates: la IA brilla donde ",
@@ -1443,7 +1443,7 @@
     {
      "fecha": "2026-12-21T16:02:54+0000",
      "tipo": "REELS",
-     "vistas": 4576,
+     "vistas": 4595,
      "likes": 31,
      "comentarios": 6,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Un apagón coordinado lo pararía tod",
@@ -1455,7 +1455,7 @@
     {
      "fecha": "2026-12-21T14:48:29+0000",
      "tipo": "REELS",
-     "vistas": 4137,
+     "vistas": 4152,
      "likes": 12,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Más conectados, más vulnerables 🤖 #",
@@ -1467,7 +1467,7 @@
     {
      "fecha": "2026-12-21T11:52:56+0000",
      "tipo": "REELS",
-     "vistas": 9024,
+     "vistas": 9035,
      "likes": 70,
      "comentarios": 17,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Curar con IA, la prisa que sí vale ",
@@ -1479,7 +1479,7 @@
     {
      "fecha": "2026-12-21T10:22:19+0000",
      "tipo": "REELS",
-     "vistas": 2020,
+     "vistas": 2033,
      "likes": 12,
      "comentarios": 5,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast Completo 🤖 La IA que vale la pena def",
@@ -1491,7 +1491,7 @@
     {
      "fecha": "2026-12-18T15:05:28+0000",
      "tipo": "REELS",
-     "vistas": 7275,
+     "vistas": 7292,
      "likes": 32,
      "comentarios": 12,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 En esta carrera nadie ha visto la m",
@@ -1503,7 +1503,7 @@
     {
      "fecha": "2026-12-18T12:31:29+0000",
      "tipo": "REELS",
-     "vistas": 15305,
+     "vistas": 15316,
      "likes": 205,
      "comentarios": 31,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos la Guía Pro de ChatGPT 🤖 ChatGPT incorpora el mo",
@@ -1515,7 +1515,7 @@
     {
      "fecha": "2026-12-18T11:53:35+0000",
      "tipo": "REELS",
-     "vistas": 2965,
+     "vistas": 2975,
      "likes": 12,
      "comentarios": 3,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Lo humano gana valor con la IA 🤖 #i",
@@ -1527,7 +1527,7 @@
     {
      "fecha": "2026-12-18T10:53:45+0000",
      "tipo": "REELS",
-     "vistas": 2908,
+     "vistas": 2916,
      "likes": 20,
      "comentarios": 4,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Tu atención tiene dueño y no eres t",
@@ -1539,7 +1539,7 @@
     {
      "fecha": "2026-12-18T10:06:21+0000",
      "tipo": "REELS",
-     "vistas": 2642,
+     "vistas": 2648,
      "likes": 7,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Llega a tu abogado con las pregunta",
@@ -1551,7 +1551,7 @@
     {
      "fecha": "2026-12-17T19:06:13+0000",
      "tipo": "REELS",
-     "vistas": 6675,
+     "vistas": 6685,
      "likes": 60,
      "comentarios": 18,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast Completo NUEVO PODCAST 🎙️ El hombre q",
@@ -1563,7 +1563,7 @@
     {
      "fecha": "2026-12-17T16:26:21+0000",
      "tipo": "REELS",
-     "vistas": 7900,
+     "vistas": 7902,
      "likes": 60,
      "comentarios": 3,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos la Guía Pro de ChatGPT 🤖 Neuralese el lenguaje s",
@@ -1575,7 +1575,7 @@
     {
      "fecha": "2026-12-17T14:59:36+0000",
      "tipo": "REELS",
-     "vistas": 2747,
+     "vistas": 2753,
      "likes": 12,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 El reto es comprobar si acierta 🤖 #",
@@ -1587,7 +1587,7 @@
     {
      "fecha": "2026-12-17T13:38:56+0000",
      "tipo": "REELS",
-     "vistas": 5190,
+     "vistas": 5195,
      "likes": 18,
      "comentarios": 4,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Los jóvenes miran su futuro laboral",
@@ -1599,7 +1599,7 @@
     {
      "fecha": "2026-12-17T12:14:53+0000",
      "tipo": "REELS",
-     "vistas": 4670,
+     "vistas": 4674,
      "likes": 14,
      "comentarios": 0,
      "gancho": "👉🏻 Pon like, comenta “IA” y te enviaremos el Podcast 🤖 Para conducir la IA también hará fa",
@@ -1609,9 +1609,9 @@
      "veces": 0.8
     }
    ],
-   "mediana_vistas": 5603,
+   "mediana_vistas": 5632,
    "interaccion": 0.01,
-   "posts_semana": 23.8,
+   "posts_semana": 23.5,
    "pct_clave": 100,
    "pct_envio": 0
   },
@@ -1626,20 +1626,20 @@
     {
      "fecha": "2026-12-22T17:09:50+0000",
      "tipo": "REELS",
-     "vistas": 78715,
-     "likes": 2685,
+     "vistas": 78972,
+     "likes": 2691,
      "comentarios": 23,
      "gancho": "Jugando con GPT 6.3 Astra #dotcsv #chatgpt #openai #inteligenciaartificial #lego",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQjgENkx1c/",
-     "veces": 2.0
+     "veces": 2.1
     },
     {
      "fecha": "2026-12-18T15:07:36+0000",
      "tipo": "REELS",
-     "vistas": 35003,
-     "likes": 911,
+     "vistas": 35017,
+     "likes": 910,
      "comentarios": 29,
      "gancho": "Update de mi GTA Las Palmas #dotcsv #openai #chatgpt #gpt63astra #inteligenciaartificial",
      "clave": null,
@@ -1651,7 +1651,7 @@
      "fecha": "2026-10-14T16:14:38+0000",
      "tipo": "REELS",
      "vistas": 31913,
-     "likes": 911,
+     "likes": 910,
      "comentarios": 24,
      "gancho": "El mayor hito de la IA aplicada a las matemáticas #dotcsv #IA #openai #chatgpt #matematica",
      "clave": null,
@@ -1662,8 +1662,8 @@
     {
      "fecha": "2026-10-05T12:31:29+0000",
      "tipo": "REELS",
-     "vistas": 26993,
-     "likes": 906,
+     "vistas": 26996,
+     "likes": 905,
      "comentarios": 18,
      "gancho": "Opus 5.5 es una locura haciedo animaciones. #dotcsv #IA #inteligenciaartificial #Claude #A",
      "clave": null,
@@ -1698,7 +1698,7 @@
     {
      "fecha": "2026-09-10T16:28:57+0000",
      "tipo": "REELS",
-     "vistas": 35555,
+     "vistas": 35556,
      "likes": 992,
      "comentarios": 38,
      "gancho": "La IA ha resuelto su primer Problema del Milenio #dotcsv #IA #inteligenciaartificial #open",
@@ -1902,7 +1902,7 @@
     {
      "fecha": "2025-12-09T15:04:37+0000",
      "tipo": "REELS",
-     "vistas": 56861,
+     "vistas": 56864,
      "likes": 1524,
      "comentarios": 27,
      "gancho": "Ejecuta ComfyUI, la mejor herramienta de IA generativa, en local. . . . #dotcsv #IA #nvidi",
@@ -1935,15 +1935,15 @@
    "mercado": "ES",
    "porque": "IA aplicada a ventas",
    "nombre": "Daniel Marote | Experto en Inteligencia Artificial y Ventas",
-   "seguidores": 175960,
+   "seguidores": 175979,
    "publicaciones": 1831,
    "posts": [
     {
      "fecha": "2026-12-24T17:00:04+0000",
      "tipo": "REELS",
-     "vistas": 1107,
-     "likes": 18,
-     "comentarios": 16,
+     "vistas": 1407,
+     "likes": 24,
+     "comentarios": 29,
      "gancho": "Comenta la palabra EDITAR y te envío la configuración exacta para que lo pruebes, querido ",
      "clave": "EDITAR",
      "pide_envio": false,
@@ -1953,9 +1953,9 @@
     {
      "fecha": "2026-12-24T13:48:48+0000",
      "tipo": "REELS",
-     "vistas": 4330,
-     "likes": 91,
-     "comentarios": 98,
+     "vistas": 4577,
+     "likes": 101,
+     "comentarios": 110,
      "gancho": "👉 Comenta PELEA y te envío mi plantilla del prompt y mi enlace exclusivo de OiiOii con 100",
      "clave": "PELEA",
      "pide_envio": false,
@@ -1965,32 +1965,32 @@
     {
      "fecha": "2026-12-23T18:40:18+0000",
      "tipo": "REELS",
-     "vistas": 9065,
+     "vistas": 11588,
      "likes": 33,
      "comentarios": 6,
      "gancho": "Guárdalo y comenta GAME: te envío los dos prompts y el enlace para conectarlo. Claude acab",
      "clave": "GAME",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTSbd7K_KA/",
-     "veces": 0.8
+     "veces": 1.0
     },
     {
      "fecha": "2026-12-23T16:00:40+0000",
      "tipo": "REELS",
-     "vistas": 5641,
+     "vistas": 7354,
      "likes": 12,
      "comentarios": 9,
      "gancho": "👉 Comenta NAVIDAD y te los mando por privado, con el enlace y cómo canjear el código. 🎁 Có",
      "clave": "NAVIDAD",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTAJ7xqOIA/",
-     "veces": 0.5
+     "veces": 0.6
     },
     {
      "fecha": "2026-12-22T22:01:24+0000",
      "tipo": "REELS",
-     "vistas": 24260,
-     "likes": 265,
+     "vistas": 25060,
+     "likes": 266,
      "comentarios": 443,
      "gancho": "👉 Comenta SERIE y te envío los prompts exactos de este capítulo y el enlace con 50 crédito",
      "clave": "SERIE",
@@ -2001,139 +2001,139 @@
     {
      "fecha": "2026-12-22T20:43:12+0000",
      "tipo": "REELS",
-     "vistas": 8401,
+     "vistas": 10335,
      "likes": 46,
      "comentarios": 23,
      "gancho": "Guárdalo y comenta WORKFLOW: te envío el prompt exacto y el enlace para probar Higgsfield ",
      "clave": "WORKFLOW",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQ7wnCKJI2/",
-     "veces": 0.8
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-21T17:00:05+0000",
      "tipo": "REELS",
-     "vistas": 40895,
+     "vistas": 41168,
      "likes": 406,
-     "comentarios": 341,
+     "comentarios": 345,
      "gancho": "Comenta la palabra CHATGPT y te envío una guía completa gratis para que los pruebes, queri",
      "clave": "CHATGPT",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhN9yUwBNMY/",
-     "veces": 3.8
+     "veces": 3.6
     },
     {
      "fecha": "2026-12-20T17:40:46+0000",
      "tipo": "REELS",
-     "vistas": 14546,
+     "vistas": 16247,
      "likes": 147,
      "comentarios": 161,
      "gancho": "Guárdalo y comenta MUSE: te envío el enlace. Claude acaba de matar a Instagram 🤯 Y el arma",
      "clave": "MUSE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhLdQ0YKgfK/",
-     "veces": 1.3
+     "veces": 1.4
     },
     {
      "fecha": "2026-12-20T17:00:04+0000",
      "tipo": "REELS",
-     "vistas": 11719,
-     "likes": 152,
-     "comentarios": 287,
+     "vistas": 11761,
+     "likes": 154,
+     "comentarios": 289,
      "gancho": "Comenta la palabra NOTEBOOK y te envio los pasos exactos, querido superhumano. 💪",
      "clave": "NOTEBOOK",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhLY_OZhelH/",
-     "veces": 1.1
+     "veces": 1.0
     },
     {
      "fecha": "2026-12-18T17:00:04+0000",
      "tipo": "REELS",
-     "vistas": 36221,
-     "likes": 863,
-     "comentarios": 1657,
+     "vistas": 36350,
+     "likes": 866,
+     "comentarios": 1659,
      "gancho": "Comenta la palabra AGENT y te envío la guía completa para que la pruebes, querido Superhum",
      "clave": "AGENT",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhGPWC6BgV_/",
-     "veces": 3.4
+     "veces": 3.1
     },
     {
      "fecha": "2026-12-17T20:59:02+0000",
      "tipo": "REELS",
-     "vistas": 5094,
+     "vistas": 5105,
      "likes": 96,
      "comentarios": 109,
      "gancho": "Comenta CapCut y te envío el enlace. GPT-6.3 Astra ya puede ver todos tus vídeos. Tienes c",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhEFjGHqi60/",
-     "veces": 0.5
+     "veces": 0.4
     },
     {
      "fecha": "2026-12-17T18:20:16+0000",
      "tipo": "REELS",
-     "vistas": 124943,
-     "likes": 2646,
-     "comentarios": 2958,
+     "vistas": 125054,
+     "likes": 2649,
+     "comentarios": 2965,
      "gancho": "Guárdalo y comenta MUSE y te envío el enlace para probar Muse Video 2 on Higgsfield. 7 día",
      "clave": "MUSE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhDzA6aqGZf/",
-     "veces": 11.6
+     "veces": 10.8
     },
     {
      "fecha": "2026-12-16T17:00:04+0000",
      "tipo": "REELS",
-     "vistas": 7045,
+     "vistas": 7050,
      "likes": 104,
      "comentarios": 100,
      "gancho": "Comenta la palabra HUMAN y te envío la skill para que la pruebes, querido Superhumano. 🦾",
      "clave": "HUMAN",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhBFwIyBvyu/",
-     "veces": 0.7
+     "veces": 0.6
     },
     {
      "fecha": "2026-12-15T21:23:58+0000",
      "tipo": "REELS",
-     "vistas": 26249,
+     "vistas": 26254,
      "likes": 47,
      "comentarios": 27,
      "gancho": "Guárdalo y comenta GAME: te envío los prompts, el juego y el enlace para probar Higgsfield",
      "clave": "GAME",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg--8j0NZ3y/",
-     "veces": 2.4
+     "veces": 2.3
     },
     {
      "fecha": "2026-12-15T19:21:32+0000",
      "tipo": "REELS",
-     "vistas": 10790,
+     "vistas": 10791,
      "likes": 27,
      "comentarios": 24,
      "gancho": "💬 Comenta ORDENADOR y te envío el enlace, querido superhumano. STOP 🛑 Si vas a cambiar de ",
      "clave": "ORDENADOR",
      "pide_envio": true,
      "enlace": "https://www.instagram.com/reel/Dg-w_YUqVD-/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-14T20:26:25+0000",
      "tipo": "REELS",
-     "vistas": 36990,
+     "vistas": 36993,
      "likes": 29,
      "comentarios": 11,
      "gancho": "Guárdalo y comenta GAME: te envío mis prompts y el enlace para configurar Higgsfield. ¿Que",
      "clave": "GAME",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg8TohYKnWT/",
-     "veces": 3.4
+     "veces": 3.2
     },
     {
      "fecha": "2026-12-14T17:11:07+0000",
      "tipo": "REELS",
-     "vistas": 2932,
+     "vistas": 2933,
      "likes": 73,
      "comentarios": 54,
      "gancho": "Comenta la palabra CONECTORES y te envío una guía gratuita para que los pruebes, querido S",
@@ -2145,31 +2145,31 @@
     {
      "fecha": "2026-12-13T17:20:11+0000",
      "tipo": "REELS",
-     "vistas": 29135,
+     "vistas": 29141,
      "likes": 63,
      "comentarios": 41,
      "gancho": "Comenta SUNO y te envío el enlace y una guía para crear tu propia música, querido superhum",
      "clave": "SUNO",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg5ZRVtNsOd/",
-     "veces": 2.7
+     "veces": 2.5
     },
     {
      "fecha": "2026-12-13T17:00:05+0000",
      "tipo": "REELS",
-     "vistas": 309779,
-     "likes": 1273,
+     "vistas": 310623,
+     "likes": 1277,
      "comentarios": 1729,
      "gancho": "Comenta la palabra PROMPT y te envío una guía gratuita para que los pruebes, querido Super",
      "clave": "PROMPT",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg5XYsCBQun/",
-     "veces": 28.7
+     "veces": 26.8
     },
     {
      "fecha": "2026-12-12T11:38:17+0000",
      "tipo": "REELS",
-     "vistas": 7752,
+     "vistas": 7754,
      "likes": 154,
      "comentarios": 219,
      "gancho": "Comenta CINE y te envío el proyecto del ganador y el link 👇 Esta película está hecha con I",
@@ -2181,26 +2181,26 @@
     {
      "fecha": "2026-12-11T17:00:11+0000",
      "tipo": "REELS",
-     "vistas": 173395,
-     "likes": 4201,
-     "comentarios": 7844,
+     "vistas": 173575,
+     "likes": 4206,
+     "comentarios": 7853,
      "gancho": "Comenta la palabra VOICE y te envío el enlace para que lo pruebes, querido Superhumano. 💪",
      "clave": "VOICE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg0N0taBi9k/",
-     "veces": 16.1
+     "veces": 15.0
     },
     {
      "fecha": "2026-12-10T17:04:14+0000",
      "tipo": "REELS",
-     "vistas": 8575,
+     "vistas": 8576,
      "likes": 140,
      "comentarios": 307,
      "gancho": "Comenta la palabra CLON y te envío una guía completa para que tu también puedas hacerlo, q",
      "clave": "CLON",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DgxpRLIKHCd/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-09T17:00:14+0000",
@@ -2224,22 +2224,22 @@
      "clave": "WORKFLOW",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dgs6fcGtXP5/",
-     "veces": 2.7
+     "veces": 2.5
     },
     {
      "fecha": "2026-12-08T17:00:01+0000",
      "tipo": "REELS",
-     "vistas": 8614,
+     "vistas": 8615,
      "likes": 91,
      "comentarios": 173,
      "gancho": "Comenta la palabra CARRUSEL y te envío una guía completa, querido superhumano. 💪",
      "clave": "CARRUSEL",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DgsfbdaB631/",
-     "veces": 0.8
+     "veces": 0.7
     }
    ],
-   "mediana_vistas": 10790,
+   "mediana_vistas": 11588,
    "interaccion": 0.12,
    "posts_semana": 10.8,
    "pct_clave": 96,
@@ -2250,13 +2250,13 @@
    "mercado": "CO",
    "porque": "Tecnología desde Colombia, mucha interacción",
    "nombre": "Jeremy James",
-   "seguidores": 645534,
+   "seguidores": 645533,
    "publicaciones": 323,
    "posts": [
     {
      "fecha": "2026-12-20T19:00:31+0000",
      "tipo": "REELS",
-     "vistas": 22884,
+     "vistas": 22904,
      "likes": null,
      "comentarios": 19,
      "gancho": "La IA puede te puede avisar cuando alguien te está mintiendo 🤥 #Tecnologia #IA",
@@ -2268,7 +2268,7 @@
     {
      "fecha": "2026-12-17T02:08:46+0000",
      "tipo": "REELS",
-     "vistas": 3425,
+     "vistas": 3427,
      "likes": 7,
      "comentarios": 0,
      "gancho": "Lo material es necesario pero nunca me impactará tanto como la naturaleza #Travel #Turismo",
@@ -2280,8 +2280,8 @@
     {
      "fecha": "2026-12-16T23:52:14+0000",
      "tipo": "REELS",
-     "vistas": 94018,
-     "likes": 432,
+     "vistas": 94113,
+     "likes": 433,
      "comentarios": 42,
      "gancho": "Antes de que te roben las cuentas, desactiva el buzón de voz de tu celular #Tecnologia #Sm",
      "clave": null,
@@ -2292,7 +2292,7 @@
     {
      "fecha": "2026-12-07T15:35:26+0000",
      "tipo": "REELS",
-     "vistas": 47753,
+     "vistas": 47755,
      "likes": null,
      "comentarios": 2,
      "gancho": "Así consigues hoteles siempre con descuentos 😍 getdirectoextension getdirecto_es #Hoteles ",
@@ -2304,7 +2304,7 @@
     {
      "fecha": "2026-11-26T02:38:05+0000",
      "tipo": "REELS",
-     "vistas": 23475,
+     "vistas": 23480,
      "likes": null,
      "comentarios": 2,
      "gancho": "De esta manera cualquier cosa puede cobrar vida #tecnologia",
@@ -2316,7 +2316,7 @@
     {
      "fecha": "2026-11-21T02:49:05+0000",
      "tipo": "REELS",
-     "vistas": 61269,
+     "vistas": 61271,
      "likes": null,
      "comentarios": 3,
      "gancho": "Tu propia IA LOCAL sin depender de la nube. No es un equipo que solo espera tus órdenes; e",
@@ -2328,7 +2328,7 @@
     {
      "fecha": "2026-11-18T19:49:04+0000",
      "tipo": "REELS",
-     "vistas": 39705,
+     "vistas": 39707,
      "likes": null,
      "comentarios": 0,
      "gancho": "Así puedes crear contenido más rápido y dinámicos #tecnologia #IA #OpusClip4.0 #Creador #E",
@@ -2340,7 +2340,7 @@
     {
      "fecha": "2026-11-18T18:06:18+0000",
      "tipo": "REELS",
-     "vistas": 66990,
+     "vistas": 66991,
      "likes": 231,
      "comentarios": 4,
      "gancho": "Este celular esta listo para todo! batería de 8100 mAh, resistencia extrema y herramientas",
@@ -2352,7 +2352,7 @@
     {
      "fecha": "2026-11-12T17:22:14+0000",
      "tipo": "REELS",
-     "vistas": 47256,
+     "vistas": 47259,
      "likes": null,
      "comentarios": 19,
      "gancho": "Imagínate tener tu propio servidor de IA trabajando en tu escritorio todo el día y gratis ",
@@ -2364,7 +2364,7 @@
     {
      "fecha": "2026-11-11T18:50:47+0000",
      "tipo": "REELS",
-     "vistas": 39672,
+     "vistas": 39674,
      "likes": null,
      "comentarios": 0,
      "gancho": "Así se ahorra más al reservar hoteles con la extensión Directo getdirectoextension getdire",
@@ -2376,7 +2376,7 @@
     {
      "fecha": "2026-11-11T13:29:20+0000",
      "tipo": "REELS",
-     "vistas": 5717,
+     "vistas": 5719,
      "likes": null,
      "comentarios": 2,
      "gancho": "Así puedes generar videos profesionales con IA de la forma más economica con Dreamina Cons",
@@ -2388,7 +2388,7 @@
     {
      "fecha": "2026-11-09T22:34:35+0000",
      "tipo": "REELS",
-     "vistas": 16970,
+     "vistas": 16972,
      "likes": null,
      "comentarios": 5,
      "gancho": "Esta es la evolución de los candados tradicionales #Innovacion #Tecnologia #Ciencia",
@@ -2400,7 +2400,7 @@
     {
      "fecha": "2026-10-30T23:11:18+0000",
      "tipo": "REELS",
-     "vistas": 25060,
+     "vistas": 25062,
      "likes": null,
      "comentarios": 0,
      "gancho": "De Iron man a la vida real con las AR Specs #Tecnologia #Innovacion #AR #Specs",
@@ -2412,7 +2412,7 @@
     {
      "fecha": "2026-10-20T23:39:43+0000",
      "tipo": "REELS",
-     "vistas": 76666,
+     "vistas": 76668,
      "likes": null,
      "comentarios": 13,
      "gancho": "Este reloj inteligente dura 35 DÍAS sin tener que buscar un cargador 😳 y eso no es todo… #",
@@ -2424,7 +2424,7 @@
     {
      "fecha": "2026-10-15T17:24:12+0000",
      "tipo": "REELS",
-     "vistas": 128198,
+     "vistas": 128202,
      "likes": null,
      "comentarios": 8,
      "gancho": "Puse a prueba el nuevo HONOR X7e y esto fue lo que pasó #HONORX7e honorcolombia",
@@ -2436,7 +2436,7 @@
     {
      "fecha": "2026-10-10T22:17:47+0000",
      "tipo": "REELS",
-     "vistas": 22411,
+     "vistas": 22412,
      "likes": null,
      "comentarios": 2,
      "gancho": "Esta impresora 3D puede fabricar objetos en menos de 1 segundo #tecnologia #ciencia",
@@ -2448,7 +2448,7 @@
     {
      "fecha": "2026-10-03T03:21:06+0000",
      "tipo": "REELS",
-     "vistas": 48875,
+     "vistas": 48876,
      "likes": 583,
      "comentarios": 20,
      "gancho": "Estos son los gastos fantasmas más comunes en todos los hogares #tecnologia #tipsparaelhog",
@@ -2460,7 +2460,7 @@
     {
      "fecha": "2026-10-01T00:50:23+0000",
      "tipo": "REELS",
-     "vistas": 69457,
+     "vistas": 69458,
      "likes": 878,
      "comentarios": 48,
      "gancho": "Así funciona MUSE CHARM, diseñado por Mark Zuckerberg #MuseCharm #Meta #Tecnologia",
@@ -2496,7 +2496,7 @@
     {
      "fecha": "2026-09-23T01:54:22+0000",
      "tipo": "REELS",
-     "vistas": 149942,
+     "vistas": 149944,
      "likes": 4271,
      "comentarios": 1235,
      "gancho": "Estudiar medicina será perder el tiempo según Elon Musk #tecnologia #medicina #robots",
@@ -2508,7 +2508,7 @@
     {
      "fecha": "2026-09-19T02:31:11+0000",
      "tipo": "REELS",
-     "vistas": 44779,
+     "vistas": 44780,
      "likes": 999,
      "comentarios": 46,
      "gancho": "La máquina de apoyo que todos necesitan para subir y bajar por las escaleras #tecnologia",
@@ -2554,9 +2554,9 @@
      "veces": 0.8
     }
    ],
-   "mediana_vistas": 39705,
+   "mediana_vistas": 39707,
    "interaccion": 0.0,
-   "posts_semana": 1.8,
+   "posts_semana": 1.7,
    "pct_clave": 4,
    "pct_envio": 0
   },
@@ -2565,13 +2565,13 @@
    "mercado": "CO",
    "porque": "IA para negocios en Colombia",
    "nombre": "David Gomez",
-   "seguidores": 38761,
+   "seguidores": 38774,
    "publicaciones": 1404,
    "posts": [
     {
      "fecha": "2026-12-24T14:55:04+0000",
      "tipo": "REELS",
-     "vistas": 1197,
+     "vistas": 1286,
      "likes": null,
      "comentarios": 3,
      "gancho": "17 sería mucho pedir .",
@@ -2583,19 +2583,19 @@
     {
      "fecha": "2026-12-23T23:54:26+0000",
      "tipo": "REELS",
-     "vistas": 3460,
-     "likes": 44,
+     "vistas": 3617,
+     "likes": 46,
      "comentarios": 0,
      "gancho": "Una marca pequeña nunca te va a pagar USD 2.000 por un video. Una constructora sí. 🏔️ Esta",
      "clave": "LIVE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhT2orAuZOb/",
-     "veces": 1.0
+     "veces": 1.1
     },
     {
      "fecha": "2026-12-23T20:13:29+0000",
      "tipo": "REELS",
-     "vistas": 1073,
+     "vistas": 1075,
      "likes": 1,
      "comentarios": 0,
      "gancho": "Una marca pequeña nunca te va a pagar USD 2.000 por un video. Una constructora sí. 🏔️ Esta",
@@ -2607,8 +2607,8 @@
     {
      "fecha": "2026-12-23T00:07:16+0000",
      "tipo": "REELS",
-     "vistas": 2624,
-     "likes": 68,
+     "vistas": 2651,
+     "likes": 69,
      "comentarios": 18,
      "gancho": "Sorprendí al Grinch armando un porro y fumándose la Navidad 🟢💨 La única manera posible de ",
      "clave": "GRINCH",
@@ -2631,7 +2631,7 @@
     {
      "fecha": "2026-12-21T23:07:24+0000",
      "tipo": "REELS",
-     "vistas": 8854,
+     "vistas": 8874,
      "likes": 450,
      "comentarios": 23,
      "gancho": "El Grinch llegó a Medellín a prender la Navidad 🟢💨 Motos en El Poblado, cervezita con sapo",
@@ -2643,19 +2643,19 @@
     {
      "fecha": "2026-12-21T20:21:56+0000",
      "tipo": "REELS",
-     "vistas": 26369,
-     "likes": 2316,
+     "vistas": 26552,
+     "likes": 2327,
      "comentarios": 11,
      "gancho": "El grinch llegó a Colombia a prender la Navidad 🟢 💨… y se le estaba pegando la aguja. Moto",
      "clave": "GRINCH",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhOURiARWHH/",
-     "veces": 7.8
+     "veces": 7.9
     },
     {
      "fecha": "2026-12-21T13:58:23+0000",
      "tipo": "REELS",
-     "vistas": 3360,
+     "vistas": 3363,
      "likes": null,
      "comentarios": 1,
      "gancho": "Una hora de 24 no es nada . Deja las excusas en 2027.",
@@ -2667,31 +2667,31 @@
     {
      "fecha": "2026-12-20T14:49:22+0000",
      "tipo": "REELS",
-     "vistas": 54900,
-     "likes": 3292,
-     "comentarios": 1337,
+     "vistas": 55061,
+     "likes": 3305,
+     "comentarios": 1342,
      "gancho": "300.000 vistas en menos de 24 horas. 🤯 💀🇨🇴✅Y ni una sola escena se grabó. Eso es el efecto",
      "clave": "DOOM",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhLJkZjuMmA/",
-     "veces": 16.3
+     "veces": 16.4
     },
     {
      "fecha": "2026-12-19T18:37:45+0000",
      "tipo": "REELS",
-     "vistas": 726676,
-     "likes": 59506,
-     "comentarios": 645,
+     "vistas": 730230,
+     "likes": 59821,
+     "comentarios": 647,
      "gancho": "Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,",
      "clave": "DOOM",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhI_GnuOzsh/",
-     "veces": 216.3
+     "veces": 217.1
     },
     {
      "fecha": "2026-12-19T14:42:01+0000",
      "tipo": "REELS",
-     "vistas": 3486,
+     "vistas": 3491,
      "likes": 43,
      "comentarios": 1,
      "gancho": "Fracasar es ganar .",
@@ -2703,8 +2703,8 @@
     {
      "fecha": "2026-12-19T00:25:48+0000",
      "tipo": "REELS",
-     "vistas": 32849,
-     "likes": 2495,
+     "vistas": 32884,
+     "likes": 2497,
      "comentarios": 53,
      "gancho": "El villano más temido de los cómics vino a pasar diciembre en Colombia… y terminó en la ch",
      "clave": "DOOM",
@@ -2715,7 +2715,7 @@
     {
      "fecha": "2026-12-17T02:23:28+0000",
      "tipo": "REELS",
-     "vistas": 3508,
+     "vistas": 3518,
      "likes": 54,
      "comentarios": 16,
      "gancho": "Hay 5 caminos para ganar dinero con IA en 2027. ¿Cuál es el tuyo? Capítulo final de La bor",
@@ -2727,7 +2727,7 @@
     {
      "fecha": "2026-12-16T02:23:19+0000",
      "tipo": "REELS",
-     "vistas": 4291,
+     "vistas": 4295,
      "likes": 74,
      "comentarios": 31,
      "gancho": "Mil pestañas, mil herramientas… y se me desarmó en cubos. Tercera parte de La borrosa. Est",
@@ -2739,7 +2739,7 @@
     {
      "fecha": "2026-12-15T00:49:07+0000",
      "tipo": "REELS",
-     "vistas": 1286,
+     "vistas": 1287,
      "likes": 30,
      "comentarios": 10,
      "gancho": "Le enseñé a hacer borradores en 480… y ya no para. Me volvió plástico, viejo, bebé y princ",
@@ -2751,8 +2751,8 @@
     {
      "fecha": "2026-12-15T00:00:40+0000",
      "tipo": "REELS",
-     "vistas": 8109,
-     "likes": 215,
+     "vistas": 8118,
+     "likes": 216,
      "comentarios": 125,
      "gancho": "Le enseñé a hacer borradores en 480… y ya no para. Me volvió plástico, viejo, bebé y princ",
      "clave": "CLASE",
@@ -2763,19 +2763,19 @@
     {
      "fecha": "2026-12-13T14:58:40+0000",
      "tipo": "REELS",
-     "vistas": 106339,
-     "likes": 3526,
+     "vistas": 106453,
+     "likes": 3530,
      "comentarios": 1525,
      "gancho": "Nada de este video se grabó. Ni ella, ni el glaciar, ni yo. Todo salió de una sola IA. En ",
      "clave": "CLASE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg5JJdiRQSS/",
-     "veces": 31.6
+     "veces": 31.7
     },
     {
      "fecha": "2026-12-13T04:04:03+0000",
      "tipo": "REELS",
-     "vistas": 8964,
+     "vistas": 8966,
      "likes": 273,
      "comentarios": 163,
      "gancho": "Nada de este video se grabó. Ni ella, ni el glaciar, ni yo. Todo salió de una sola IA. En ",
@@ -2787,7 +2787,7 @@
     {
      "fecha": "2026-12-12T15:53:11+0000",
      "tipo": "REELS",
-     "vistas": 2487,
+     "vistas": 2492,
      "likes": 31,
      "comentarios": 0,
      "gancho": "Con o sin ganas da igual .",
@@ -2799,7 +2799,7 @@
     {
      "fecha": "2026-12-11T00:58:49+0000",
      "tipo": "REELS",
-     "vistas": 2131,
+     "vistas": 2134,
      "likes": null,
      "comentarios": 5,
      "gancho": "Solo el 0,1 % de la humanidad usa agentes de IA. Casi todos la usan para chatear. Muy poco",
@@ -2811,7 +2811,7 @@
     {
      "fecha": "2026-12-10T21:55:51+0000",
      "tipo": "REELS",
-     "vistas": 1303,
+     "vistas": 1304,
      "likes": 20,
      "comentarios": 0,
      "gancho": "Así convertí a mi perra Kira en un demonio de fuego con IA. 🔥🐺 Escultura en arcilla, textu",
@@ -2823,7 +2823,7 @@
     {
      "fecha": "2026-12-10T21:54:51+0000",
      "tipo": "REELS",
-     "vistas": 2102,
+     "vistas": 2103,
      "likes": 18,
      "comentarios": 0,
      "gancho": "¿Quieres tu propio video de GTA 6? Así lo hice, todo con IA. 🎮 El paso a paso completo lo ",
@@ -2835,7 +2835,7 @@
     {
      "fecha": "2026-12-10T21:53:38+0000",
      "tipo": "REELS",
-     "vistas": 337,
+     "vistas": 338,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Así entrena la IA que te va a hacer facturar. ⚾ Masterclass gratuita Build A.I. · jueves 1",
@@ -2847,7 +2847,7 @@
     {
      "fecha": "2026-12-10T21:52:25+0000",
      "tipo": "REELS",
-     "vistas": 1893,
+     "vistas": 1894,
      "likes": 1,
      "comentarios": 0,
      "gancho": "Estos tres personajes trabajan para marcas reales. Y ninguno existía hace unos meses. 🐆🐀🍪 ",
@@ -2859,7 +2859,7 @@
     {
      "fecha": "2026-12-10T21:50:58+0000",
      "tipo": "REELS",
-     "vistas": 1157,
+     "vistas": 1158,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Deja de gastar en luces para tus videos. 💡 Este video lo grabé una sola vez. Las 30 luces ",
@@ -2869,7 +2869,7 @@
      "veces": 0.3
     }
    ],
-   "mediana_vistas": 3360,
+   "mediana_vistas": 3363,
    "interaccion": 0.11,
    "posts_semana": 12.5,
    "pct_clave": 84,
@@ -2880,14 +2880,14 @@
    "mercado": "LATAM",
    "porque": "Neuroventas: ganchos y emoción",
    "nombre": "Jürgen Klarić",
-   "seguidores": 2209067,
+   "seguidores": 2209057,
    "publicaciones": 2538,
    "posts": [
     {
      "fecha": "2026-12-22T18:54:27+0000",
      "tipo": "REELS",
-     "vistas": 179454,
-     "likes": 2305,
+     "vistas": 180133,
+     "likes": 2309,
      "comentarios": 20,
      "gancho": "Cambié una casa de 400k USD por un casco, y aquí nace mi carrera como conferencista y crea",
      "clave": null,
@@ -2898,7 +2898,7 @@
     {
      "fecha": "2026-12-21T01:00:21+0000",
      "tipo": "REELS",
-     "vistas": 16471,
+     "vistas": 16512,
      "likes": 402,
      "comentarios": 35,
      "gancho": "La suerte sí existe. 🍀 Yo no elegí nacer en Cochabamba ni ser criado por dos padres maravi",
@@ -2910,8 +2910,8 @@
     {
      "fecha": "2026-12-20T00:53:05+0000",
      "tipo": "REELS",
-     "vistas": 21462,
-     "likes": 952,
+     "vistas": 21505,
+     "likes": 955,
      "comentarios": 88,
      "gancho": "Un cigarro se convirtió en símbolo de libertad. Y no fue casualidad. 🧠 En 1929, Edward Ber",
      "clave": null,
@@ -2922,8 +2922,8 @@
     {
      "fecha": "2026-12-12T14:19:09+0000",
      "tipo": "REELS",
-     "vistas": 97715,
-     "likes": 3611,
+     "vistas": 97781,
+     "likes": 3612,
      "comentarios": 443,
      "gancho": "Lo más lindo que he logrado en mi vida es BiiA Lab y no ha sido fácil re lanzar esto pero ",
      "clave": null,
@@ -2934,7 +2934,7 @@
     {
      "fecha": "2026-12-06T01:57:46+0000",
      "tipo": "REELS",
-     "vistas": 46302,
+     "vistas": 46307,
      "likes": 1788,
      "comentarios": 34,
      "gancho": "Gracias Lima y pariscorp.holding Gracias por recibirme con esta energía, por llenar la sal",
@@ -2946,8 +2946,8 @@
     {
      "fecha": "2026-11-09T23:17:47+0000",
      "tipo": "REELS",
-     "vistas": 1005092,
-     "likes": 32038,
+     "vistas": 1005172,
+     "likes": 32040,
      "comentarios": 2742,
      "gancho": "Estados Unidos es un país lleno de oportunidades pero también un escenario de soledad brut",
      "clave": null,
@@ -2970,7 +2970,7 @@
     {
      "fecha": "2026-11-01T14:26:28+0000",
      "tipo": "REELS",
-     "vistas": 1066391,
+     "vistas": 1066402,
      "likes": 8534,
      "comentarios": 877,
      "gancho": "Durante años me llamaron mamón, creído y arrogante. ¿Y saben qué? Me vale madre. Así soy y",
@@ -2982,7 +2982,7 @@
     {
      "fecha": "2026-10-22T21:22:17+0000",
      "tipo": "REELS",
-     "vistas": 481640,
+     "vistas": 481644,
      "likes": 15278,
      "comentarios": 223,
      "gancho": "Hoy más que nunca es importante que los padres y madres entiendan la relevancia de buscar ",
@@ -2994,7 +2994,7 @@
     {
      "fecha": "2026-10-15T01:44:02+0000",
      "tipo": "REELS",
-     "vistas": 100409,
+     "vistas": 100415,
      "likes": 4489,
      "comentarios": 52,
      "gancho": "Usa la Regla del 8+8+8🔥 En Tu Vida...",
@@ -3006,7 +3006,7 @@
     {
      "fecha": "2026-10-07T00:09:05+0000",
      "tipo": "REELS",
-     "vistas": 128409,
+     "vistas": 128413,
      "likes": 5555,
      "comentarios": 39,
      "gancho": "Si a los 35 aún crees que el mundo te debe algo, no has entendido cómo funciona la vida. N",
@@ -3018,7 +3018,7 @@
     {
      "fecha": "2026-10-03T22:16:43+0000",
      "tipo": "REELS",
-     "vistas": 244961,
+     "vistas": 244968,
      "likes": 7873,
      "comentarios": 130,
      "gancho": "Tu plato de comida es el espejo de tu autodisciplina. La forma en que comes revela tu capa",
@@ -3030,7 +3030,7 @@
     {
      "fecha": "2026-09-07T00:25:54+0000",
      "tipo": "REELS",
-     "vistas": 117497,
+     "vistas": 117499,
      "likes": 5838,
      "comentarios": 67,
      "gancho": "Tu cerebro no se debilita de golpe. Se debilita de a poquito. Hay una zona en tu cabeza, l",
@@ -3042,7 +3042,7 @@
     {
      "fecha": "2026-08-17T00:29:23+0000",
      "tipo": "REELS",
-     "vistas": 150557,
+     "vistas": 150559,
      "likes": 2405,
      "comentarios": 107,
      "gancho": "Mi editorial calcula que en el Perú se han vendido más de un millón de copias piratas mías",
@@ -3054,7 +3054,7 @@
     {
      "fecha": "2026-08-16T21:21:35+0000",
      "tipo": "REELS",
-     "vistas": 1070389,
+     "vistas": 1070391,
      "likes": 11283,
      "comentarios": 880,
      "gancho": "Con esta gráfica van a entender claramente por qué me vine a invertir a República Dominica",
@@ -3066,7 +3066,7 @@
     {
      "fecha": "2026-08-14T22:50:31+0000",
      "tipo": "REELS",
-     "vistas": 318459,
+     "vistas": 318460,
      "likes": 6809,
      "comentarios": 321,
      "gancho": "\"No está caro, está fuera de tu presupuesto.\" Esta señora acaba de dar una clase magistral",
@@ -3090,7 +3090,7 @@
     {
      "fecha": "2026-04-14T02:07:11+0000",
      "tipo": "REELS",
-     "vistas": 75914,
+     "vistas": 75915,
      "likes": 1040,
      "comentarios": 145,
      "gancho": "Tienes la oportunidad de vender al mundo en dólares, pero tu mentalidad sigue atrapada en ",
@@ -3126,7 +3126,7 @@
     {
      "fecha": "2026-03-26T23:14:45+0000",
      "tipo": "REELS",
-     "vistas": 48594,
+     "vistas": 48596,
      "likes": 410,
      "comentarios": 88,
      "gancho": "¿Sientes agotamiento de escuchar que la inteligencia artificial lo soluciona todo? Yo tamb",
@@ -3138,7 +3138,7 @@
     {
      "fecha": "2026-03-25T01:37:00+0000",
      "tipo": "REELS",
-     "vistas": 90532,
+     "vistas": 90534,
      "likes": 1411,
      "comentarios": 1007,
      "gancho": "¿Crees que usar ChatGPT te hace una empresa de IA? Eso es apenas la superficie. Con la met",
@@ -3162,7 +3162,7 @@
     {
      "fecha": "2026-02-19T11:45:23+0000",
      "tipo": "REELS",
-     "vistas": 149733,
+     "vistas": 149734,
      "likes": 5462,
      "comentarios": 335,
      "gancho": "Probablemente este es el problema más serio que tiene la humanidad: Vivimos en “la era del",
@@ -3184,7 +3184,7 @@
      "veces": null
     }
    ],
-   "mediana_vistas": 128409,
+   "mediana_vistas": 128413,
    "interaccion": 0.21,
    "posts_semana": 0.5,
    "pct_clave": 20,
@@ -3195,32 +3195,32 @@
    "mercado": "EE. UU.",
    "porque": "Enseña IA gratis y capta con palabra clave en comentarios",
    "nombre": "Sabrina Ramonov 🍄",
-   "seguidores": 1227394,
+   "seguidores": 1227420,
    "publicaciones": 2443,
    "posts": [
     {
      "fecha": "2026-12-24T20:46:23+0000",
      "tipo": "REELS",
-     "vistas": 109,
-     "likes": 4,
-     "comentarios": 2,
+     "vistas": 6395,
+     "likes": 164,
+     "comentarios": 221,
      "gancho": "send this to a friend who needs it Comment “EDIT” and I’ll send you everything 👇 Put your ",
      "clave": "EDIT",
      "pide_envio": true,
      "enlace": "https://www.instagram.com/reel/DhWF6kxPCj1/",
-     "veces": 0.1
+     "veces": 4.0
     },
     {
      "fecha": "2026-12-24T20:30:43+0000",
      "tipo": "REELS",
-     "vistas": 12,
-     "likes": 0,
+     "vistas": 1222,
+     "likes": 3,
      "comentarios": 0,
      "gancho": "Comment \"DIRECTOR\" and I'll send you the link, FREE 👇 This hook is RAW!! 🔥 Chef Claude cho",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhWEInQttZm/",
-     "veces": 0.0
+     "veces": 0.8
     },
     {
      "fecha": "2026-12-24T18:31:46+0000",
@@ -3237,8 +3237,8 @@
     {
      "fecha": "2026-12-24T16:46:02+0000",
      "tipo": "REELS",
-     "vistas": 5188,
-     "likes": 96,
+     "vistas": 5982,
+     "likes": 107,
      "comentarios": 8,
      "gancho": "AI can cancel your hotel by phone. Here are 21 ways to use AI agents, from helping your gr",
      "clave": null,
@@ -3249,74 +3249,74 @@
     {
      "fecha": "2026-12-24T16:30:49+0000",
      "tipo": "REELS",
-     "vistas": 1087,
+     "vistas": 1109,
      "likes": 1,
      "comentarios": 1,
      "gancho": "Comment \"DIRECTOR\" and I'll send you the link, FREE 👇 I didn't make a single cut. One mess",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhVorgvO4od/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-24T02:01:57+0000",
      "tipo": "REELS",
-     "vistas": 1405,
-     "likes": 15,
+     "vistas": 1414,
+     "likes": 16,
      "comentarios": 14,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 5 video effects Claude can add for you: ",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUFRg4Bgg5/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-24T00:02:12+0000",
      "tipo": "REELS",
-     "vistas": 2839,
+     "vistas": 2887,
      "likes": 23,
-     "comentarios": 43,
+     "comentarios": 47,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 Everybody's editing videos with Claude, ",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhT3ji6CMbE/",
-     "veces": 2.0
+     "veces": 1.8
     },
     {
      "fecha": "2026-12-23T22:31:23+0000",
      "tipo": "REELS",
-     "vistas": 1120,
+     "vistas": 1127,
      "likes": 2,
      "comentarios": 2,
      "gancho": "Comment \"DIRECTOR\" and I'll send you the link, FREE 👇 I said \"make it moody\" and Claude re",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTtKS4voeY/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-23T21:30:42+0000",
      "tipo": "REELS",
-     "vistas": 5485,
+     "vistas": 5594,
      "likes": 78,
-     "comentarios": 55,
+     "comentarios": 57,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 My millionaire cheat code for 2027 has 3",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTmNw5gbpA/",
-     "veces": 3.9
+     "veces": 3.5
     },
     {
      "fecha": "2026-12-23T20:45:42+0000",
      "tipo": "REELS",
-     "vistas": 19915,
-     "likes": 404,
+     "vistas": 20268,
+     "likes": 416,
      "comentarios": 12,
      "gancho": "Why did ChatGPT cross out $10K? It wrote “$30K MONTHS” over it on a 2027 vision board. Sen",
      "clave": null,
      "pide_envio": true,
      "enlace": "https://www.instagram.com/reel/DhThDtYqBsv/",
-     "veces": 14.2
+     "veces": 12.6
     },
     {
      "fecha": "2026-12-23T20:30:43+0000",
@@ -3328,7 +3328,7 @@
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTfWCqTU4s/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-23T17:50:45+0000",
@@ -3340,31 +3340,31 @@
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTNCZtR-ho/",
-     "veces": 1.1
+     "veces": 1.0
     },
     {
      "fecha": "2026-12-23T16:46:02+0000",
      "tipo": "REELS",
-     "vistas": 62998,
-     "likes": 1088,
+     "vistas": 63560,
+     "likes": 1095,
      "comentarios": 141,
      "gancho": "Comment “HIRING” and send this to new grads👇 LinkedIn CEO called the job market FROZEN. So",
      "clave": "HIRING",
      "pide_envio": true,
      "enlace": "https://www.instagram.com/reel/DhTFl-YyKwo/",
-     "veces": 44.8
+     "veces": 39.6
     },
     {
      "fecha": "2026-12-23T02:01:12+0000",
      "tipo": "REELS",
-     "vistas": 1713,
+     "vistas": 1714,
      "likes": 22,
      "comentarios": 25,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 Never post a video without these 5 effec",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRgXrCIAX5/",
-     "veces": 1.2
+     "veces": 1.1
     },
     {
      "fecha": "2026-12-23T00:02:06+0000",
@@ -3381,26 +3381,26 @@
     {
      "fecha": "2026-12-22T21:30:42+0000",
      "tipo": "REELS",
-     "vistas": 3232,
+     "vistas": 3247,
      "likes": 52,
      "comentarios": 95,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 I leaked my own cheat code. This is the ",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRBaxnBBo7/",
-     "veces": 2.3
+     "veces": 2.0
     },
     {
      "fecha": "2026-12-22T20:45:43+0000",
      "tipo": "REELS",
-     "vistas": 8284,
+     "vistas": 8345,
      "likes": 82,
-     "comentarios": 171,
+     "comentarios": 173,
      "gancho": "Comment “MARKETING” and I’ll send you everything 👇 Claude pulled my video apart in 3D. Her",
      "clave": "MARKETING",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQ8QjyQOhf/",
-     "veces": 5.9
+     "veces": 5.2
     },
     {
      "fecha": "2026-12-22T20:30:42+0000",
@@ -3412,7 +3412,7 @@
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQ6ipMguCE/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-22T18:30:50+0000",
@@ -3424,19 +3424,19 @@
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQs1ClS93N/",
-     "veces": 0.8
+     "veces": 0.7
     },
     {
      "fecha": "2026-12-22T16:46:02+0000",
      "tipo": "REELS",
-     "vistas": 29676,
+     "vistas": 29859,
      "likes": 477,
-     "comentarios": 127,
+     "comentarios": 129,
      "gancho": "Your thumb can leak your PIN. Don't fall for fake viral AI clips. People say ChatGPT just ",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQgy0Wp2rG/",
-     "veces": 21.1
+     "veces": 18.6
     },
     {
      "fecha": "2026-12-22T16:43:36+0000",
@@ -3448,31 +3448,31 @@
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQgjPYPErq/",
-     "veces": 0.9
+     "veces": 0.8
     },
     {
      "fecha": "2026-12-22T00:30:46+0000",
      "tipo": "REELS",
-     "vistas": 1377,
-     "likes": 23,
-     "comentarios": 27,
+     "vistas": 1380,
+     "likes": 24,
+     "comentarios": 29,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 5 high craft video effects AI won't do u",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhOxOo9KolF/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-21T23:30:42+0000",
      "tipo": "REELS",
-     "vistas": 5470,
+     "vistas": 5474,
      "likes": 89,
-     "comentarios": 133,
+     "comentarios": 135,
      "gancho": "Comment \"DIRECTOR\" and I'll send you everything 👇 My millionaire cheat code for 2027 🤫 1. ",
      "clave": "DIRECTOR",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhOqXNCinkc/",
-     "veces": 3.9
+     "veces": 3.4
     },
     {
      "fecha": "2026-12-21T22:31:23+0000",
@@ -3489,19 +3489,19 @@
     {
      "fecha": "2026-12-21T20:46:42+0000",
      "tipo": "REELS",
-     "vistas": 63187,
-     "likes": 1777,
-     "comentarios": 1093,
+     "vistas": 63452,
+     "likes": 1784,
+     "comentarios": 1095,
      "gancho": "Comment “HIRING” and send this to new grads👇 Let ChatGPT interview you before recruiters d",
      "clave": "HIRING",
      "pide_envio": true,
      "enlace": "https://www.instagram.com/reel/DhOXk5OMgHI/",
-     "veces": 45.0
+     "veces": 39.5
     }
    ],
-   "mediana_vistas": 1405,
+   "mediana_vistas": 1605,
    "interaccion": 0.0,
-   "posts_semana": 58.3,
+   "posts_semana": 56.8,
    "pct_clave": 88,
    "pct_envio": 16
   },
@@ -3510,14 +3510,14 @@
    "mercado": "EE. UU.",
    "porque": "Tutoriales de IA en 30 segundos",
    "nombre": "Ayham Joukhadar",
-   "seguidores": 991930,
+   "seguidores": 991925,
    "publicaciones": 938,
    "posts": [
     {
      "fecha": "2026-12-24T15:30:59+0000",
      "tipo": "REELS",
-     "vistas": 4568,
-     "likes": 46,
+     "vistas": 4940,
+     "likes": 47,
      "comentarios": 5,
      "gancho": "Want to try this workflow? Check the link in my bio 🚀 I used Claude to plan every shot of ",
      "clave": null,
@@ -3528,8 +3528,8 @@
     {
      "fecha": "2026-12-24T12:02:35+0000",
      "tipo": "REELS",
-     "vistas": 1863,
-     "likes": 39,
+     "vistas": 1898,
+     "likes": 40,
      "comentarios": 6,
      "gancho": "Comment \"FREE\" and I'll send you all 3 👇 Make any photo talk, edit images and videos, and ",
      "clave": "FREE",
@@ -3540,9 +3540,9 @@
     {
      "fecha": "2026-12-23T12:02:57+0000",
      "tipo": "REELS",
-     "vistas": 11222,
-     "likes": 359,
-     "comentarios": 124,
+     "vistas": 11370,
+     "likes": 368,
+     "comentarios": 133,
      "gancho": "Comment \"FREE\" and I'll send you all 3 👇 Make AI videos with Flux, Kling and Veo, design p",
      "clave": "FREE",
      "pide_envio": false,
@@ -3553,7 +3553,7 @@
      "fecha": "2026-12-22T14:47:56+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 427,
+     "likes": 436,
      "comentarios": 199,
      "gancho": "Comment “AI” and I’ll send you every clip 👇 OpenAI’s new GPT-6.3 Astra can now watch and l",
      "clave": "AI",
@@ -3588,14 +3588,14 @@
     {
      "fecha": "2026-12-21T15:30:54+0000",
      "tipo": "REELS",
-     "vistas": 8123,
+     "vistas": 8150,
      "likes": 133,
      "comentarios": 262,
      "gancho": "Comment \"FREE\" and I'll send you the link 👇 Cinematic AI videos with zero subscriptions 🎬 ",
      "clave": "FREE",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhNzd_DOtt1/",
-     "veces": 1.8
+     "veces": 1.7
     },
     {
      "fecha": "2026-12-21T12:03:11+0000",
@@ -3624,14 +3624,14 @@
     {
      "fecha": "2026-12-20T15:25:23+0000",
      "tipo": "REELS",
-     "vistas": 11477,
-     "likes": 194,
+     "vistas": 11509,
+     "likes": 195,
      "comentarios": 30,
      "gancho": "Comment \"SEA\" to see how I made this 🌊 Based on a True Story! He left for a 2-day fishing ",
      "clave": "SEA",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhLOCBuxzon/",
-     "veces": 2.5
+     "veces": 2.4
     },
     {
      "fecha": "2026-12-20T12:02:40+0000",
@@ -3648,8 +3648,8 @@
     {
      "fecha": "2026-12-18T15:31:07+0000",
      "tipo": "REELS",
-     "vistas": 4703,
-     "likes": 81,
+     "vistas": 4716,
+     "likes": 82,
      "comentarios": 155,
      "gancho": "Comment “FREE” and I’ll send you all 12 links 🎁 AI videos, images, voices and music. All f",
      "clave": "FREE",
@@ -3661,7 +3661,7 @@
      "fecha": "2026-12-18T10:00:13+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 1248,
+     "likes": 1253,
      "comentarios": 774,
      "gancho": "Comment \"FREE\" for all 15 links 👇 Everyone knows ChatGPT. Almost nobody uses these. Save t",
      "clave": "FREE",
@@ -3673,7 +3673,7 @@
      "fecha": "2026-12-17T15:40:35+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 146,
+     "likes": 147,
      "comentarios": 203,
      "gancho": "Comment “AI” and I’ll send you all 6 prompts 🎬 One selfie. Six movies. You’re the star of ",
      "clave": "AI",
@@ -3684,19 +3684,19 @@
     {
      "fecha": "2026-12-16T15:31:21+0000",
      "tipo": "REELS",
-     "vistas": 38338,
-     "likes": 103,
-     "comentarios": 57,
+     "vistas": 38396,
+     "likes": 104,
+     "comentarios": 59,
      "gancho": "Comment \"HAPPY\" and I'll send you the link 👇 Seedance 2.5 quality at a third of the price ",
      "clave": "HAPPY",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhA7jBehV2a/",
-     "veces": 8.3
+     "veces": 8.1
     },
     {
      "fecha": "2026-12-15T15:31:29+0000",
      "tipo": "REELS",
-     "vistas": 20627,
+     "vistas": 20643,
      "likes": 216,
      "comentarios": 117,
      "gancho": "Comment “GAME” and I’ll send you the prompts 🎮 I drew a soldier with a pen. Astra 6.3 and ",
@@ -3720,7 +3720,7 @@
     {
      "fecha": "2026-12-14T15:31:18+0000",
      "tipo": "REELS",
-     "vistas": 6670,
+     "vistas": 6678,
      "likes": 125,
      "comentarios": 30,
      "gancho": "Not gonna lie, I cried making this one 🤍 Comment \"FILM\" to see how I made it 🎬 No one came",
@@ -3756,7 +3756,7 @@
     {
      "fecha": "2026-12-13T09:31:20+0000",
      "tipo": "REELS",
-     "vistas": 6024,
+     "vistas": 6034,
      "likes": 79,
      "comentarios": 195,
      "gancho": "Comment \"CapCut\" and I'll send you the workflow 👇 ChatGPT just became a video editor. Cut ",
@@ -3768,7 +3768,7 @@
     {
      "fecha": "2026-12-12T15:30:33+0000",
      "tipo": "REELS",
-     "vistas": 7383,
+     "vistas": 7393,
      "likes": 88,
      "comentarios": 150,
      "gancho": "Comment \"ANIMATE\" for all 6 skills 👇 Claude just became my whole animation team. A bee sti",
@@ -3780,7 +3780,7 @@
     {
      "fecha": "2026-12-11T15:30:56+0000",
      "tipo": "REELS",
-     "vistas": 6489,
+     "vistas": 6500,
      "likes": 81,
      "comentarios": 113,
      "gancho": "Comment \"AI\" and I'll send you the link 👇 A group chat where your team and AI agents work ",
@@ -3792,7 +3792,7 @@
     {
      "fecha": "2026-12-10T15:31:07+0000",
      "tipo": "REELS",
-     "vistas": 4639,
+     "vistas": 4641,
      "likes": 24,
      "comentarios": 7,
      "gancho": "Wizstar AI: Your creative studio for AI avatars. wizstar.ai link in bio, 55% Off All Membe",
@@ -3805,8 +3805,8 @@
      "fecha": "2026-12-09T15:44:36+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 1117,
-     "comentarios": 1001,
+     "likes": 1118,
+     "comentarios": 1003,
      "gancho": "Comment “FREE” and I’ll send all 15 👇 Every AI tool on earth in one place. A social networ",
      "clave": "FREE",
      "pide_envio": false,
@@ -3814,9 +3814,9 @@
      "veces": null
     }
    ],
-   "mediana_vistas": 4639,
+   "mediana_vistas": 4716,
    "interaccion": 0.02,
-   "posts_semana": 11.5,
+   "posts_semana": 11.4,
    "pct_clave": 88,
    "pct_envio": 0
   },
@@ -3825,14 +3825,50 @@
    "mercado": "EE. UU.",
    "porque": "IA y negocio",
    "nombre": "Dan Martell",
-   "seguidores": 3319189,
-   "publicaciones": 4194,
+   "seguidores": 3319339,
+   "publicaciones": 4195,
    "posts": [
+    {
+     "fecha": "2026-12-24T22:01:43+0000",
+     "tipo": "REELS",
+     "vistas": 1269,
+     "likes": 11,
+     "comentarios": 0,
+     "gancho": "When to quit your 9-5🧪",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.instagram.com/reel/DhWOh6Rhs2L/",
+     "veces": 0.2
+    },
+    {
+     "fecha": "2026-12-24T21:55:26+0000",
+     "tipo": "REELS",
+     "vistas": 1009,
+     "likes": 8,
+     "comentarios": 0,
+     "gancho": "AI is changing the game 🧪",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.instagram.com/reel/DhWNzs1BkZz/",
+     "veces": 0.1
+    },
+    {
+     "fecha": "2026-12-24T21:00:59+0000",
+     "tipo": "REELS",
+     "vistas": 19885,
+     "likes": 243,
+     "comentarios": 13,
+     "gancho": "How to improve your life (this is what I tell my kids)",
+     "clave": null,
+     "pide_envio": false,
+     "enlace": "https://www.instagram.com/reel/DhWHm_Ihc7i/",
+     "veces": 2.4
+    },
     {
      "fecha": "2026-12-24T19:05:45+0000",
      "tipo": "REELS",
-     "vistas": 1500,
-     "likes": 16,
+     "vistas": 1926,
+     "likes": 19,
      "comentarios": 0,
      "gancho": "The new SKYDIVE is literally Jarvis🧪",
      "clave": null,
@@ -3843,20 +3879,20 @@
     {
      "fecha": "2026-12-24T19:05:45+0000",
      "tipo": "REELS",
-     "vistas": 1710,
-     "likes": 42,
-     "comentarios": 0,
+     "vistas": 2842,
+     "likes": 69,
+     "comentarios": 1,
      "gancho": "ADHD is a superpower🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhV6YtbBsis/",
-     "veces": 0.2
+     "veces": 0.3
     },
     {
      "fecha": "2026-12-24T19:02:13+0000",
      "tipo": "REELS",
-     "vistas": 1262,
-     "likes": 12,
+     "vistas": 1565,
+     "likes": 18,
      "comentarios": 0,
      "gancho": "They stopped trying🧪",
      "clave": null,
@@ -3867,21 +3903,21 @@
     {
      "fecha": "2026-12-24T19:01:07+0000",
      "tipo": "REELS",
-     "vistas": 2637,
-     "likes": 28,
-     "comentarios": 0,
+     "vistas": 10495,
+     "likes": 97,
+     "comentarios": 7,
      "gancho": "Comment “AI” to register for my free AI Freedom Workshop!🧪",
      "clave": "AI",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhV51WmBPLK/",
-     "veces": 0.3
+     "veces": 1.2
     },
     {
      "fecha": "2026-12-24T15:05:30+0000",
      "tipo": "REELS",
-     "vistas": 82236,
-     "likes": 1602,
-     "comentarios": 803,
+     "vistas": 91962,
+     "likes": 1825,
+     "comentarios": 940,
      "gancho": "Comment \"AI\" to register for my AI FREEDOM WORKSHOP on Jan 16",
      "clave": "AI",
      "pide_envio": false,
@@ -3891,19 +3927,19 @@
     {
      "fecha": "2026-12-24T06:29:50+0000",
      "tipo": "REELS",
-     "vistas": 11530,
-     "likes": 133,
+     "vistas": 13210,
+     "likes": 150,
      "comentarios": 2,
      "gancho": "I gave my brother everything I had🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUjzEDh6u4/",
-     "veces": 1.5
+     "veces": 1.6
     },
     {
      "fecha": "2026-12-24T06:28:35+0000",
      "tipo": "REELS",
-     "vistas": 435,
+     "vistas": 437,
      "likes": 5,
      "comentarios": 0,
      "gancho": "He gave me everything he could……….🧪",
@@ -3915,103 +3951,103 @@
     {
      "fecha": "2026-12-24T01:01:54+0000",
      "tipo": "REELS",
-     "vistas": 34400,
-     "likes": 340,
+     "vistas": 35052,
+     "likes": 346,
      "comentarios": 16,
      "gancho": "Year End King's Club 💪 (free youth event in Kelowna)",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhT-ZvdBeqE/",
-     "veces": 4.5
+     "veces": 4.2
     },
     {
      "fecha": "2026-12-23T21:01:20+0000",
      "tipo": "REELS",
-     "vistas": 208798,
-     "likes": 4376,
-     "comentarios": 88,
+     "vistas": 213872,
+     "likes": 4467,
+     "comentarios": 92,
      "gancho": "$20 or a Mystery Box? (he sent us a video later)",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTi2nJB44W/",
-     "veces": 27.6
+     "veces": 25.4
     },
     {
      "fecha": "2026-12-23T18:12:59+0000",
      "tipo": "REELS",
-     "vistas": 8423,
+     "vistas": 8430,
      "likes": 69,
      "comentarios": 0,
      "gancho": "Chet is a stud🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTPgX-hSAL/",
-     "veces": 1.1
+     "veces": 1.0
     },
     {
      "fecha": "2026-12-23T18:10:43+0000",
      "tipo": "REELS",
-     "vistas": 12864,
+     "vistas": 12919,
      "likes": 267,
      "comentarios": 1,
      "gancho": "He got to because he thought he deserved it🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTPRYch6ku/",
-     "veces": 1.7
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-23T18:08:06+0000",
      "tipo": "REELS",
-     "vistas": 11235,
+     "vistas": 11259,
      "likes": 108,
      "comentarios": 1,
      "gancho": "4 Habits from a $100M CEO🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTO89SheuW/",
-     "veces": 1.5
+     "veces": 1.3
     },
     {
      "fecha": "2026-12-23T18:02:33+0000",
      "tipo": "REELS",
-     "vistas": 3651,
+     "vistas": 3657,
      "likes": 68,
      "comentarios": 0,
      "gancho": "No one has to change 🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTOVUpBXvg/",
-     "veces": 0.5
+     "veces": 0.4
     },
     {
      "fecha": "2026-12-23T18:01:17+0000",
      "tipo": "REELS",
-     "vistas": 193252,
-     "likes": 7081,
+     "vistas": 201670,
+     "likes": 7464,
      "comentarios": 20,
      "gancho": "just pick one…🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTOKiaBRLt/",
-     "veces": 25.5
+     "veces": 23.9
     },
     {
      "fecha": "2026-12-23T15:02:33+0000",
      "tipo": "REELS",
-     "vistas": 55581,
-     "likes": 825,
-     "comentarios": 176,
+     "vistas": 56142,
+     "likes": 827,
+     "comentarios": 178,
      "gancho": "Comment \"AI\" to register for my FREE AI Freedom Workshop on Jan 16.",
      "clave": "AI",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhS5w41BWNV/",
-     "veces": 7.3
+     "veces": 6.7
     },
     {
      "fecha": "2026-12-23T02:19:26+0000",
      "tipo": "REELS",
-     "vistas": 4885,
+     "vistas": 4889,
      "likes": 75,
      "comentarios": 1,
      "gancho": "Don’t get good at something you hate 🧪",
@@ -4023,7 +4059,7 @@
     {
      "fecha": "2026-12-23T02:16:56+0000",
      "tipo": "REELS",
-     "vistas": 2965,
+     "vistas": 2968,
      "likes": 41,
      "comentarios": 0,
      "gancho": "ADHD is a superpower🧪",
@@ -4035,31 +4071,31 @@
     {
      "fecha": "2026-12-23T02:16:41+0000",
      "tipo": "REELS",
-     "vistas": 12821,
+     "vistas": 12830,
      "likes": 104,
      "comentarios": 3,
      "gancho": "Cutting out distractions 🧪",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRiE0oByBl/",
-     "veces": 1.7
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-22T21:01:11+0000",
      "tipo": "REELS",
-     "vistas": 50018,
-     "likes": 690,
-     "comentarios": 33,
+     "vistas": 50517,
+     "likes": 718,
+     "comentarios": 34,
      "gancho": "3 gifts to make more money (people always forget #3)",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQ-AqYS2q4/",
-     "veces": 6.6
+     "veces": 6.0
     },
     {
      "fecha": "2026-12-22T17:14:58+0000",
      "tipo": "REELS",
-     "vistas": 1640,
+     "vistas": 1641,
      "likes": 18,
      "comentarios": 0,
      "gancho": "Ranking Business on Emotional Damage 🧪",
@@ -4071,7 +4107,7 @@
     {
      "fecha": "2026-12-22T17:13:02+0000",
      "tipo": "REELS",
-     "vistas": 4841,
+     "vistas": 4843,
      "likes": 85,
      "comentarios": 2,
      "gancho": "Become that person 🧪",
@@ -4083,7 +4119,7 @@
     {
      "fecha": "2026-12-22T17:10:58+0000",
      "tipo": "REELS",
-     "vistas": 2501,
+     "vistas": 2502,
      "likes": 27,
      "comentarios": 0,
      "gancho": "We are here for 2 things 🧪",
@@ -4091,48 +4127,12 @@
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhQjsZWhf3Y/",
      "veces": 0.3
-    },
-    {
-     "fecha": "2026-12-22T17:08:54+0000",
-     "tipo": "REELS",
-     "vistas": 5591,
-     "likes": 79,
-     "comentarios": 2,
-     "gancho": "LET THEM COOK NOW🧪",
-     "clave": null,
-     "pide_envio": false,
-     "enlace": "https://www.instagram.com/reel/DhQjdV-B1dF/",
-     "veces": 0.7
-    },
-    {
-     "fecha": "2026-12-22T17:08:26+0000",
-     "tipo": "REELS",
-     "vistas": 7576,
-     "likes": 102,
-     "comentarios": 44,
-     "gancho": "Ranking AI Tools🧪",
-     "clave": null,
-     "pide_envio": false,
-     "enlace": "https://www.instagram.com/reel/DhQjXTChkCc/",
-     "veces": 1.0
-    },
-    {
-     "fecha": "2026-12-22T15:03:34+0000",
-     "tipo": "REELS",
-     "vistas": 56026,
-     "likes": 697,
-     "comentarios": 83,
-     "gancho": "Comment \"AI\" to register for my free AI Freedom Workshop on Jan 16.",
-     "clave": "AI",
-     "pide_envio": false,
-     "enlace": "https://www.instagram.com/reel/DhQVGKwhxT-/",
-     "veces": 7.4
     }
    ],
-   "mediana_vistas": 7576,
+   "mediana_vistas": 8430,
    "interaccion": 0.0,
-   "posts_semana": 78.1,
-   "pct_clave": 16,
+   "posts_semana": 78.4,
+   "pct_clave": 12,
    "pct_envio": 0
   },
   {
@@ -4140,13 +4140,13 @@
    "mercado": "EE. UU.",
    "porque": "Prompts y herramientas a diario",
    "nombre": "Maverick Maltin | AI & ChatGPT",
-   "seguidores": 1673951,
+   "seguidores": 1674301,
    "publicaciones": 875,
    "posts": [
     {
      "fecha": "2026-12-24T13:11:00+0000",
      "tipo": "REELS",
-     "vistas": 133,
+     "vistas": 135,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Comment “Job” and I’ll send you all of them 👇 #ai #google #openai #anthropic #higgsfieldpa",
@@ -4158,19 +4158,19 @@
     {
      "fecha": "2026-12-24T13:08:41+0000",
      "tipo": "REELS",
-     "vistas": 12444,
-     "likes": 125,
-     "comentarios": 78,
+     "vistas": 13692,
+     "likes": 133,
+     "comentarios": 85,
      "gancho": "Comment “Job” and I’ll send you all the links 👇 #ai #jobsearch #aicertifications #higgsfie",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhVQ0H8B1dm/",
-     "veces": 1.9
+     "veces": 2.0
     },
     {
      "fecha": "2026-12-24T13:04:04+0000",
      "tipo": "REELS",
-     "vistas": 1323,
+     "vistas": 1329,
      "likes": 7,
      "comentarios": 0,
      "gancho": "Comment “Opus” and I’ll send you the prompt 👇 #ai #claude #higgsfield #claudemodes",
@@ -4182,9 +4182,9 @@
     {
      "fecha": "2026-12-24T13:02:11+0000",
      "tipo": "REELS",
-     "vistas": 2018,
-     "likes": 21,
-     "comentarios": 8,
+     "vistas": 2213,
+     "likes": 23,
+     "comentarios": 10,
      "gancho": "Comment “Job” and I’ll send you the links 👇 #ai #jobsearch #chatgpt #claude #higgsfieldpar",
      "clave": null,
      "pide_envio": false,
@@ -4194,7 +4194,7 @@
     {
      "fecha": "2026-12-24T13:00:10+0000",
      "tipo": "REELS",
-     "vistas": 1213,
+     "vistas": 1216,
      "likes": 14,
      "comentarios": 2,
      "gancho": "Comment “Opus” and I’ll send you the link + prompt 👇 #ai #claude #opus #higgsfieldpartner",
@@ -4206,31 +4206,31 @@
     {
      "fecha": "2026-12-24T12:44:48+0000",
      "tipo": "REELS",
-     "vistas": 57866,
-     "likes": 757,
-     "comentarios": 264,
+     "vistas": 63320,
+     "likes": 808,
+     "comentarios": 295,
      "gancho": "Comment “Opus” and I’ll send you the prompt + link 👇 Claude just dropped the most powerful",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhVOCEdharq/",
-     "veces": 8.7
+     "veces": 9.4
     },
     {
      "fecha": "2026-12-24T06:09:47+0000",
      "tipo": "REELS",
-     "vistas": 77668,
-     "likes": 651,
-     "comentarios": 357,
+     "vistas": 91400,
+     "likes": 877,
+     "comentarios": 432,
      "gancho": "Comment “Erase” and I’ll send you the prompts 👇 #ai #claude #privacy #digitalidentity",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUhHK0h-h_/",
-     "veces": 11.7
+     "veces": 13.5
     },
     {
      "fecha": "2026-12-24T06:05:16+0000",
      "tipo": "REELS",
-     "vistas": 24,
+     "vistas": 25,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Comment “House” and I’ll send you the full setup 👇 #ai #claude #arcitects",
@@ -4242,19 +4242,19 @@
     {
      "fecha": "2026-12-24T06:00:04+0000",
      "tipo": "REELS",
-     "vistas": 55695,
-     "likes": 347,
+     "vistas": 61149,
+     "likes": 393,
      "comentarios": 31,
      "gancho": "Comment “Tricks” and I’ll send you many more codes 👇 #ai #chatgpt #secretcodes",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUgTL0hOsq/",
-     "veces": 8.4
+     "veces": 9.1
     },
     {
      "fecha": "2026-12-24T05:57:47+0000",
      "tipo": "REELS",
-     "vistas": 9,
+     "vistas": 10,
      "likes": 0,
      "comentarios": 0,
      "gancho": "Comment “Effects” and I’ll send you 200 more 👇 #ai #claude #videocodes",
@@ -4266,7 +4266,7 @@
     {
      "fecha": "2026-12-24T05:48:23+0000",
      "tipo": "REELS",
-     "vistas": 1390,
+     "vistas": 1405,
      "likes": 3,
      "comentarios": 0,
      "gancho": "Comment “Detective” and I’ll send you the prompt 👇 #ai #chatgpt",
@@ -4278,8 +4278,8 @@
     {
      "fecha": "2026-12-24T05:46:06+0000",
      "tipo": "REELS",
-     "vistas": 6659,
-     "likes": 68,
+     "vistas": 6754,
+     "likes": 71,
      "comentarios": 6,
      "gancho": "Comment “Phone” and I’ll send you the full setup 👇 #ai #privacy #chatgpt #iphone",
      "clave": null,
@@ -4290,69 +4290,69 @@
     {
      "fecha": "2026-12-24T05:45:31+0000",
      "tipo": "REELS",
-     "vistas": 19592,
-     "likes": 278,
-     "comentarios": 119,
+     "vistas": 20469,
+     "likes": 294,
+     "comentarios": 120,
      "gancho": "Comment “Family” and I’ll send you the prompts 👇 #ai #chatgpt #family",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUV3MZhyLF/",
-     "veces": 2.9
+     "veces": 3.0
     },
     {
      "fecha": "2026-12-24T05:35:18+0000",
      "tipo": "REELS",
-     "vistas": 5193,
-     "likes": 53,
-     "comentarios": 12,
+     "vistas": 5933,
+     "likes": 61,
+     "comentarios": 16,
      "gancho": "Comment “Christmas” and I’ll send you more codes 👇 #ai #chatgpt #christmas",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUWOuCBERN/",
-     "veces": 0.8
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-24T04:29:56+0000",
      "tipo": "REELS",
-     "vistas": 71240,
-     "likes": 947,
-     "comentarios": 287,
+     "vistas": 74295,
+     "likes": 990,
+     "comentarios": 303,
      "gancho": "Comment “Effects” and I’ll send you 200 codes 👇 #ai #claude #effects #videocodes",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhUVdTchIpr/",
-     "veces": 10.7
+     "veces": 11.0
     },
     {
      "fecha": "2026-12-23T22:13:34+0000",
      "tipo": "REELS",
-     "vistas": 140260,
-     "likes": 1858,
-     "comentarios": 1180,
+     "vistas": 147064,
+     "likes": 1947,
+     "comentarios": 1258,
      "gancho": "Comment “AI” and I’ll send you my full AI stack 👇 The best AI tool for every task right no",
      "clave": "AI",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTqlUIThO3/",
-     "veces": 21.1
+     "veces": 21.8
     },
     {
      "fecha": "2026-12-23T16:35:25+0000",
      "tipo": "REELS",
-     "vistas": 78396,
-     "likes": 517,
-     "comentarios": 437,
+     "vistas": 78928,
+     "likes": 527,
+     "comentarios": 443,
      "gancho": "Comment “Agent” and I’ll send you the link 👇 #SponsoredByBluehost Here are 3 AI agents you",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhTEMcDhs8r/",
-     "veces": 11.8
+     "veces": 11.7
     },
     {
      "fecha": "2026-12-23T04:48:09+0000",
      "tipo": "REELS",
-     "vistas": 2440,
+     "vistas": 2446,
      "likes": 17,
-     "comentarios": 6,
+     "comentarios": 8,
      "gancho": "Comment “Design” and I’ll send you the setup 👇 #ai #claude #webdesign #claudeskills",
      "clave": null,
      "pide_envio": false,
@@ -4362,50 +4362,50 @@
     {
      "fecha": "2026-12-23T04:44:16+0000",
      "tipo": "REELS",
-     "vistas": 4347,
+     "vistas": 4353,
      "likes": 42,
      "comentarios": 0,
      "gancho": "Comment “Privacy” and I’ll send you the prompts 👇 #ai #chatgpt #privacy",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRxweVhc_a/",
-     "veces": 0.7
+     "veces": 0.6
     },
     {
      "fecha": "2026-12-23T04:38:11+0000",
      "tipo": "REELS",
-     "vistas": 18443,
+     "vistas": 18453,
      "likes": 152,
      "comentarios": 20,
      "gancho": "Comment “Human” and I’ll send you 100 more codes 👇 #ai #chatgpt #human #codes #secretcode",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRxjFjBlP-/",
-     "veces": 2.8
+     "veces": 2.7
     },
     {
      "fecha": "2026-12-23T04:33:12+0000",
      "tipo": "REELS",
-     "vistas": 10458,
+     "vistas": 10468,
      "likes": 84,
      "comentarios": 8,
      "gancho": "Comment “Human” and I’ll send you 200 more codes 👇 #ai #chatgpt #secretcodes #human",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRxV90BJNR/",
-     "veces": 1.6
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-23T04:26:43+0000",
      "tipo": "REELS",
-     "vistas": 32972,
+     "vistas": 33205,
      "likes": 298,
      "comentarios": 203,
      "gancho": "Comment “Design” and I’ll send you the full setup 👇 #ai #claude #design #webdesign #aitool",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRwQtjBgfx/",
-     "veces": 5.0
+     "veces": 4.9
     },
     {
      "fecha": "2026-12-23T04:25:32+0000",
@@ -4434,19 +4434,19 @@
     {
      "fecha": "2026-12-23T03:53:00+0000",
      "tipo": "REELS",
-     "vistas": 385514,
-     "likes": 6430,
-     "comentarios": 5174,
+     "vistas": 387699,
+     "likes": 6465,
+     "comentarios": 5232,
      "gancho": "Comment “Christmas” and I’ll send you 200 more codes 👇 Upload a photo to ChatGPT, type one",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhRs5fHBQ_5/",
-     "veces": 57.9
+     "veces": 57.4
     }
    ],
-   "mediana_vistas": 6659,
+   "mediana_vistas": 6754,
    "interaccion": 0.0,
-   "posts_semana": 102.6,
+   "posts_semana": 97.9,
    "pct_clave": 4,
    "pct_envio": 0
   },
@@ -4455,15 +4455,15 @@
    "mercado": "EE. UU.",
    "porque": "Enseña IA a principiantes",
    "nombre": "Awa K. Penn",
-   "seguidores": 251590,
+   "seguidores": 251598,
    "publicaciones": 529,
    "posts": [
     {
      "fecha": "2026-12-24T14:52:11+0000",
      "tipo": "REELS",
-     "vistas": 5707,
-     "likes": 51,
-     "comentarios": 43,
+     "vistas": 6288,
+     "likes": 58,
+     "comentarios": 44,
      "gancho": "Comment VFX for the full Prompts and Guide #Marvel #avengersdoomsday",
      "clave": "VFX",
      "pide_envio": false,
@@ -4474,8 +4474,8 @@
      "fecha": "2026-12-23T16:03:14+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 309,
-     "comentarios": 176,
+     "likes": 321,
+     "comentarios": 184,
      "gancho": "Comment ‘Guide’ for the links to all courses. Skills you must have in 2027",
      "clave": null,
      "pide_envio": false,
@@ -4485,7 +4485,7 @@
     {
      "fecha": "2026-12-22T21:08:49+0000",
      "tipo": "REELS",
-     "vistas": 10060,
+     "vistas": 10116,
      "likes": 85,
      "comentarios": 9,
      "gancho": "ChatGPT just cooked me lol😭 Inspired by Ihafix on IG",
@@ -4521,7 +4521,7 @@
     {
      "fecha": "2026-12-21T19:04:09+0000",
      "tipo": "REELS",
-     "vistas": 9340,
+     "vistas": 9358,
      "likes": 13,
      "comentarios": 0,
      "gancho": "Comment ‘Costume’ for the guide and prompts",
@@ -4533,7 +4533,7 @@
     {
      "fecha": "2026-12-20T20:03:57+0000",
      "tipo": "REELS",
-     "vistas": 6816,
+     "vistas": 6825,
      "likes": 53,
      "comentarios": 0,
      "gancho": "Comment AI for the full guide and prompts",
@@ -4557,7 +4557,7 @@
     {
      "fecha": "2026-12-19T19:55:08+0000",
      "tipo": "REELS",
-     "vistas": 18844,
+     "vistas": 18886,
      "likes": 104,
      "comentarios": 41,
      "gancho": "Comment AI for the full Guide and Prompts. Seedance 2.6 is insane.",
@@ -4569,7 +4569,7 @@
     {
      "fecha": "2026-12-18T20:51:41+0000",
      "tipo": "REELS",
-     "vistas": 16697,
+     "vistas": 16723,
      "likes": 55,
      "comentarios": 61,
      "gancho": "Comment ‘AI’ for the full step by step guide",
@@ -4593,7 +4593,7 @@
     {
      "fecha": "2026-12-17T18:59:30+0000",
      "tipo": "REELS",
-     "vistas": 32510,
+     "vistas": 32521,
      "likes": 29,
      "comentarios": 0,
      "gancho": "Comment ‘AI’ and I will send you the full guide and prompts. Keep doing good no matter wha",
@@ -4605,7 +4605,7 @@
     {
      "fecha": "2026-12-16T20:03:54+0000",
      "tipo": "REELS",
-     "vistas": 99960,
+     "vistas": 100004,
      "likes": 180,
      "comentarios": 181,
      "gancho": "Comment ‘AI’ for the full guide and prompts",
@@ -4617,14 +4617,14 @@
     {
      "fecha": "2026-12-15T17:33:46+0000",
      "tipo": "REELS",
-     "vistas": 271269,
-     "likes": 96,
+     "vistas": 272301,
+     "likes": 97,
      "comentarios": 280,
      "gancho": "Comment ‘light’ for the full Guide and Prompts",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg-kttBI6uO/",
-     "veces": 27.0
+     "veces": 26.9
     },
     {
      "fecha": "2026-12-15T14:32:49+0000",
@@ -4641,7 +4641,7 @@
     {
      "fecha": "2026-12-14T20:03:59+0000",
      "tipo": "REELS",
-     "vistas": 19451,
+     "vistas": 19458,
      "likes": 53,
      "comentarios": 45,
      "gancho": "Comment AI for the full guide and prompt.",
@@ -4653,7 +4653,7 @@
     {
      "fecha": "2026-12-14T15:00:35+0000",
      "tipo": "REELS",
-     "vistas": 21528,
+     "vistas": 21556,
      "likes": null,
      "comentarios": 32,
      "gancho": "Comment FOTOR and I’ll send you the link. Instead of using five different AI tools to crea",
@@ -4665,20 +4665,20 @@
     {
      "fecha": "2026-12-13T15:22:28+0000",
      "tipo": "REELS",
-     "vistas": 1671939,
-     "likes": 47,
+     "vistas": 1671947,
+     "likes": 48,
      "comentarios": 104,
      "gancho": "Comment ‘AI’ and I’ll send you all 12 cinematic AI video prompts and the complete setup gu",
      "clave": "AI",
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg5MFyUIaCm/",
-     "veces": 166.2
+     "veces": 165.3
     },
     {
      "fecha": "2026-12-12T14:43:54+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 148,
+     "likes": 149,
      "comentarios": 85,
      "gancho": "Comment ASTRA and I’ll DM you all 11 prompts, ready to paste, plus the link to the game. G",
      "clave": "ASTRA",
@@ -4689,7 +4689,7 @@
     {
      "fecha": "2026-12-11T13:58:33+0000",
      "tipo": "REELS",
-     "vistas": 7042,
+     "vistas": 7046,
      "likes": 64,
      "comentarios": 65,
      "gancho": "Comment MCP and I’ll send you the link. You can now connect your social media accounts to ",
@@ -4713,7 +4713,7 @@
     {
      "fecha": "2026-12-10T13:36:52+0000",
      "tipo": "REELS",
-     "vistas": 3606,
+     "vistas": 3608,
      "likes": 37,
      "comentarios": 52,
      "gancho": "Comment “Accio” and I’ll send you the link directly. Accio accio_b2b just made its AI sour",
@@ -4725,7 +4725,7 @@
     {
      "fecha": "2026-12-08T14:34:14+0000",
      "tipo": "REELS",
-     "vistas": 5115,
+     "vistas": 5119,
      "likes": 36,
      "comentarios": 30,
      "gancho": "Comment ZAP and I’ll send you the link directly. Netflix handled over 100,000 job applicat",
@@ -4738,8 +4738,8 @@
      "fecha": "2026-12-07T13:48:37+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 9441,
-     "comentarios": 3921,
+     "likes": 9450,
+     "comentarios": 3926,
      "gancho": "Comment ‘Guide’ for the links to all courses. Skills you must have in 2027",
      "clave": null,
      "pide_envio": false,
@@ -4749,7 +4749,7 @@
     {
      "fecha": "2026-12-06T20:10:49+0000",
      "tipo": "REELS",
-     "vistas": 9233,
+     "vistas": 9235,
      "likes": 35,
      "comentarios": 3,
      "gancho": "Comment ‘AI’ for the prompts",
@@ -4759,7 +4759,7 @@
      "veces": 0.9
     }
    ],
-   "mediana_vistas": 10060,
+   "mediana_vistas": 10116,
    "interaccion": 0.04,
    "posts_semana": 9.7,
    "pct_clave": 72,
@@ -4770,15 +4770,15 @@
    "mercado": "EE. UU.",
    "porque": "Animaciones de marca: referencia visual de Anderson (21 dic)",
    "nombre": "Claude by Anthropic",
-   "seguidores": 3019979,
+   "seguidores": 3021744,
    "publicaciones": 487,
    "posts": [
     {
      "fecha": "2026-12-24T17:30:01+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 4657,
-     "comentarios": 44,
+     "likes": 5841,
+     "comentarios": 56,
      "gancho": "With Claude 3D Builds, you can describe an object, try it out in a simulation, then print ",
      "clave": null,
      "pide_envio": false,
@@ -4788,9 +4788,9 @@
     {
      "fecha": "2026-12-24T14:30:05+0000",
      "tipo": "REELS",
-     "vistas": 219545,
-     "likes": 2365,
-     "comentarios": 52,
+     "vistas": 252703,
+     "likes": 2537,
+     "comentarios": 56,
      "gancho": "Plenty of robots are built to take care of people. At a community café in Japan, the peopl",
      "clave": null,
      "pide_envio": false,
@@ -4801,8 +4801,8 @@
      "fecha": "2026-12-23T15:14:27+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 3578,
-     "comentarios": 96,
+     "likes": 3609,
+     "comentarios": 97,
      "gancho": "Kyle Lee left banking to buy a fishing boat, and now runs Outerseas from the middle of the",
      "clave": null,
      "pide_envio": false,
@@ -4813,7 +4813,7 @@
      "fecha": "2026-12-22T21:21:07+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 3469,
+     "likes": 3486,
      "comentarios": 89,
      "gancho": "That idea you've always wanted to try can start as a Claude artifact: a plan, a web page, ",
      "clave": null,
@@ -4825,8 +4825,8 @@
      "fecha": "2026-12-22T17:30:00+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 39934,
-     "comentarios": 767,
+     "likes": 40197,
+     "comentarios": 770,
      "gancho": "For the idea you couldn’t stop thinking about this year. Usage now goes twice as far on el",
      "clave": null,
      "pide_envio": false,
@@ -4837,7 +4837,7 @@
      "fecha": "2026-12-21T22:15:54+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 33257,
+     "likes": 33312,
      "comentarios": 355,
      "gancho": "26 letters, one dinosaur, and a fictional neighborhood bakery. What will you make with Opu",
      "clave": null,
@@ -4848,20 +4848,20 @@
     {
      "fecha": "2026-12-21T19:37:32+0000",
      "tipo": "REELS",
-     "vistas": 2257872,
-     "likes": 68137,
+     "vistas": 2259513,
+     "likes": 68182,
      "comentarios": 1357,
      "gancho": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for co",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhOO6vlhRK-/",
-     "veces": 9.8
+     "veces": 8.9
     },
     {
      "fecha": "2026-12-20T15:15:02+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 10259,
+     "likes": 10277,
      "comentarios": 236,
      "gancho": "The first prototype was an egg box, rusty bolts, and a lot of hot glue. It broke after 20 ",
      "clave": null,
@@ -4872,32 +4872,32 @@
     {
      "fecha": "2026-12-20T15:00:05+0000",
      "tipo": "REELS",
-     "vistas": 385719,
-     "likes": 10370,
+     "vistas": 386596,
+     "likes": 10385,
      "comentarios": 274,
      "gancho": "Marta and Sebastião, the two 20-year-olds behind trovador.eu, are working with Claude to b",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhLLPvOhL4R/",
-     "veces": 1.7
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-19T20:00:05+0000",
      "tipo": "REELS",
-     "vistas": 220919,
-     "likes": 2588,
+     "vistas": 221545,
+     "likes": 2593,
      "comentarios": 90,
      "gancho": "Claude Duet out of research preview, Claude on your wrist, widgets for your Home Screen, a",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhJIyzahARj/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-19T17:30:01+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 16557,
+     "likes": 16608,
      "comentarios": 207,
      "gancho": "You can do even more with Claude now. Swipe to explore the latest releases, from Claude Du",
      "clave": null,
@@ -4908,33 +4908,33 @@
     {
      "fecha": "2026-12-19T14:30:04+0000",
      "tipo": "REELS",
-     "vistas": 159308,
-     "likes": 2137,
+     "vistas": 159803,
+     "likes": 2140,
      "comentarios": 98,
      "gancho": "Sometimes the hardest part of science is knowing where to look. Claude Conjectures holds m",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhIjCpMhQHy/",
-     "veces": 0.7
+     "veces": 0.6
     },
     {
      "fecha": "2026-12-18T20:39:31+0000",
      "tipo": "REELS",
-     "vistas": 206677,
-     "likes": 3852,
+     "vistas": 207208,
+     "likes": 3856,
      "comentarios": 136,
      "gancho": "If you could get an extra day every week, what would you do with it?",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhGoYFuB--L/",
-     "veces": 0.9
+     "veces": 0.8
     },
     {
      "fecha": "2026-12-17T17:34:40+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 22946,
-     "comentarios": 236,
+     "likes": 22992,
+     "comentarios": 237,
      "gancho": "Today we’re sharing Claude Conjectures, an open catalog of biology conjectures, and awardi",
      "clave": null,
      "pide_envio": false,
@@ -4944,21 +4944,21 @@
     {
      "fecha": "2026-12-17T17:30:15+0000",
      "tipo": "REELS",
-     "vistas": 223758,
-     "likes": 4382,
+     "vistas": 224197,
+     "likes": 4385,
      "comentarios": 196,
      "gancho": "Our molecular biology team has worked with Claude to produce tens of thousands of candidat",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/DhDt776h6Sh/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-16T20:00:01+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 4533,
-     "comentarios": 107,
+     "likes": 4544,
+     "comentarios": 108,
      "gancho": "We looked at how people in the US used Claude around the 2026 midterms. Of those who used ",
      "clave": null,
      "pide_envio": false,
@@ -4969,7 +4969,7 @@
      "fecha": "2026-12-16T17:34:57+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 4008,
+     "likes": 4022,
      "comentarios": 111,
      "gancho": "Werner Herzog has spent decades making films about what people are like. Amanda Askell, a ",
      "clave": null,
@@ -4981,8 +4981,8 @@
      "fecha": "2026-12-15T17:42:53+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 10948,
-     "comentarios": 244,
+     "likes": 10972,
+     "comentarios": 245,
      "gancho": "Start every morning knowing what needs you. Claude Duet keeps track of your to-do list, an",
      "clave": null,
      "pide_envio": false,
@@ -4992,32 +4992,32 @@
     {
      "fecha": "2026-12-15T15:00:05+0000",
      "tipo": "REELS",
-     "vistas": 371668,
-     "likes": 9193,
+     "vistas": 372200,
+     "likes": 9212,
      "comentarios": 135,
      "gancho": "EINDER is Boris’s ongoing series about the pull between control and surrender. Two vast sh",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg-T23yh5K_/",
-     "veces": 1.6
+     "veces": 1.5
     },
     {
      "fecha": "2026-12-14T17:03:17+0000",
      "tipo": "REELS",
-     "vistas": 468124,
-     "likes": 7450,
+     "vistas": 468551,
+     "likes": 7462,
      "comentarios": 111,
      "gancho": "Kyle Lee fishes for a living. It’s also what he does for fun on his days off. He’s a first",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg78cPvhzmU/",
-     "veces": 2.0
+     "veces": 1.9
     },
     {
      "fecha": "2026-12-14T14:46:22+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 4847,
+     "likes": 4860,
      "comentarios": 75,
      "gancho": "Addy Osmani, an engineer on Claude Code, runs much of his work through agents. Here are th",
      "clave": null,
@@ -5029,7 +5029,7 @@
      "fecha": "2026-12-13T17:30:04+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 11513,
+     "likes": 11527,
      "comentarios": 156,
      "gancho": "Most good weekend projects start with an oddly specific idea. What are you building this w",
      "clave": null,
@@ -5040,32 +5040,32 @@
     {
      "fecha": "2026-12-13T15:00:06+0000",
      "tipo": "REELS",
-     "vistas": 230444,
-     "likes": 4425,
+     "vistas": 230943,
+     "likes": 4439,
      "comentarios": 143,
      "gancho": "Scorpion stings kill more than 3,250 people a year, most of them children, and today’s ant",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg5Jn6eBwkc/",
-     "veces": 1.0
+     "veces": 0.9
     },
     {
      "fecha": "2026-12-12T17:00:08+0000",
      "tipo": "REELS",
-     "vistas": 412247,
-     "likes": 4695,
+     "vistas": 412747,
+     "likes": 4697,
      "comentarios": 169,
      "gancho": "Claude Duet, a proactive agent for work, is out of research preview. Here’s one workday wi",
      "clave": null,
      "pide_envio": false,
      "enlace": "https://www.instagram.com/reel/Dg2ylYdBglp/",
-     "veces": 1.8
+     "veces": 1.6
     },
     {
      "fecha": "2026-12-12T15:00:01+0000",
      "tipo": "FEED",
      "vistas": null,
-     "likes": 11959,
+     "likes": 11977,
      "comentarios": 152,
      "gancho": "Introducing Explore, a new place to find inspiration for your next project with Claude. Fi",
      "clave": null,
@@ -5074,9 +5074,9 @@
      "veces": null
     }
    ],
-   "mediana_vistas": 230444,
-   "interaccion": 0.16,
-   "posts_semana": 14.3,
+   "mediana_vistas": 252703,
+   "interaccion": 0.2,
+   "posts_semana": 14.2,
    "pct_clave": 0,
    "pct_envio": 0
   }

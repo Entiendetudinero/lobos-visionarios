@@ -3,8 +3,8 @@
 ## Nuestras cuentas
 | Cuenta | Seguidores | Desde ayer | 7 días | Mediana vistas | Posts/sem |
 |---|---|---|---|---|---|
-| instagram | 4 | 0 | – | 20,5 | 10,4 |
-| facebook | 0 | 0 | – | 3 | 17,7 |
+| instagram | 4 | 0 | – | 20,5 | 10,3 |
+| facebook | 0 | 0 | – | 3 | 17,6 |
 | principal | 4.785 | 0 | – | 657 | 0,1 |
 
 ### Últimas piezas · instagram
@@ -28,11 +28,11 @@
 ### Últimas piezas · facebook
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
-| 2026-12-24 | 0 | 0 | 0 | [«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱 Mito: vender ](https://www.facebook.com/reel/1189733353441815/) |
-| 2026-12-24 | 0 | 0 | 0 | [¿Y este quién lo invitó? 🐺🎄 Nochebuena en Valencia: buñuelos](https://www.facebook.com/reel/1888950849120016/) |
+| 2026-12-24 | 2 | 0 | 0 | [«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱 Mito: vender ](https://www.facebook.com/reel/1189733353441815/) |
+| 2026-12-24 | 1 | 0 | 0 | [¿Y este quién lo invitó? 🐺🎄 Nochebuena en Valencia: buñuelos](https://www.facebook.com/reel/1888950849120016/) |
 | 2026-12-23 | 69 | 0 | 0 | [¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄 Cad](https://www.facebook.com/reel/1181883398060474/) |
 | 2026-12-23 | 202 | 0 | 0 | [Kevin reparte 120 paquetes al día y llegaba a casa sin tiemp](https://www.facebook.com/reel/1175854585174260/) |
-| 2026-12-23 | 212 | 0 | 0 | [Ese abogado que te va a arreglar los papeles… puede que no e](https://www.facebook.com/reel/2075573636445760/) |
+| 2026-12-23 | 216 | 0 | 0 | [Ese abogado que te va a arreglar los papeles… puede que no e](https://www.facebook.com/reel/2075573636445760/) |
 | 2026-12-22 | 7 | 0 | 0 | [Hoy no te vendo lotería. Te enseño por qué la gente la compr](https://www.facebook.com/reel/1203352198795473/) |
 | 2026-12-22 | 3 | 0 | 0 | [OpenAI tuvo que apagar una IA. Sus agentes empezaron a poner](https://www.facebook.com/reel/1478151670524532/) |
 | 2026-12-22 | 19 | 0 | 0 | [¿Tu post de Navidad dice "-20 % en todo"? Estás perdiendo ve](https://www.facebook.com/reel/2763763970684790/) |
@@ -54,30 +54,30 @@
 ## Referentes
 | Cuenta | Seguidores | 7 días | Mediana vistas | Interacción | Posts/sem | Palabra clave | Pide enviar |
 |---|---|---|---|---|---|---|---|
-| @maxmaxdata | 2.621.998 | – | 1.578.261 | 1,83 % | 1,1 | 16 % | 96 % |
+| @maxmaxdata | 2.622.044 | – | 1.578.338 | 1,83 % | 1,1 | 16 % | 96 % |
 | @dotcsv | 107.950 | – | 38.457 | 0,96 % | 0,5 | 0 % | 0 % |
-| @jurgenklaric | 2.209.067 | – | 128.409 | 0,21 % | 0,5 | 20 % | 0 % |
-| @claudeai | 3.019.979 | – | 230.444 | 0,16 % | 14,3 | 0 % | 0 % |
-| @danielmarote | 175.960 | – | 10.790 | 0,12 % | 10,8 | 96 % | 4 % |
-| @davidg.o | 38.761 | – | 3.360 | 0,11 % | 12,5 | 84 % | 0 % |
-| @awakpenn | 251.590 | – | 10.060 | 0,04 % | 9,7 | 72 % | 0 % |
-| @handlytech | 991.930 | – | 4.639 | 0,02 % | 11,5 | 88 % | 0 % |
-| @jonhernandezia | 266.931 | – | 5.603 | 0,01 % | 23,8 | 100 % | 0 % |
-| @jeremyjamesco | 645.534 | – | 39.705 | 0 % | 1,8 | 4 % | 0 % |
-| @sabrina_ramonov | 1.227.394 | – | 1.405 | 0 % | 58,3 | 88 % | 16 % |
-| @danmartell | 3.319.189 | – | 7.576 | 0 % | 78,1 | 16 % | 0 % |
-| @mavgpt | 1.673.951 | – | 6.659 | 0 % | 103 | 4 % | 0 % |
+| @jurgenklaric | 2.209.057 | – | 128.413 | 0,21 % | 0,5 | 20 % | 0 % |
+| @claudeai | 3.021.744 | – | 252.703 | 0,2 % | 14,2 | 0 % | 0 % |
+| @danielmarote | 175.979 | – | 11.588 | 0,12 % | 10,8 | 96 % | 4 % |
+| @davidg.o | 38.774 | – | 3.363 | 0,11 % | 12,5 | 84 % | 0 % |
+| @awakpenn | 251.598 | – | 10.116 | 0,04 % | 9,7 | 72 % | 0 % |
+| @handlytech | 991.925 | – | 4.716 | 0,02 % | 11,4 | 88 % | 0 % |
+| @jonhernandezia | 266.938 | – | 5.632 | 0,01 % | 23,5 | 100 % | 0 % |
+| @jeremyjamesco | 645.533 | – | 39.707 | 0 % | 1,7 | 4 % | 0 % |
+| @sabrina_ramonov | 1.227.420 | – | 1.605 | 0 % | 56,8 | 88 % | 16 % |
+| @danmartell | 3.319.339 | – | 8.430 | 0 % | 78,4 | 12 % | 0 % |
+| @mavgpt | 1.674.301 | – | 6.754 | 0 % | 97,9 | 4 % | 0 % |
 
 ## Piezas que se salen (≥2 veces la mediana de su cuenta, últimos 14 días)
-- **216x** · @davidg.o · 726.676 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
-- **166x** · @awakpenn · 1.671.939 vistas · 2026-12-13 · [Comment ‘AI’ and I’ll send you all 12 cinematic AI video prompts and the complete setup gu](https://www.instagram.com/reel/Dg5MFyUIaCm/)
-- **57,9x** · @mavgpt · 385.514 vistas · 2026-12-23 · [Comment “Christmas” and I’ll send you 200 more codes 👇 Upload a photo to ChatGPT, type one](https://www.instagram.com/reel/DhRs5fHBQ_5/)
-- **45x** · @sabrina_ramonov · 63.187 vistas · 2026-12-21 · [Comment “HIRING” and send this to new grads👇 Let ChatGPT interview you before recruiters d](https://www.instagram.com/reel/DhOXk5OMgHI/)
-- **44,8x** · @sabrina_ramonov · 62.998 vistas · 2026-12-23 · [Comment “HIRING” and send this to new grads👇 LinkedIn CEO called the job market FROZEN. So](https://www.instagram.com/reel/DhTFl-YyKwo/)
-- **31,6x** · @davidg.o · 106.339 vistas · 2026-12-13 · [Nada de este video se grabó. Ni ella, ni el glaciar, ni yo. Todo salió de una sola IA. En ](https://www.instagram.com/reel/Dg5JJdiRQSS/)
-- **28,7x** · @danielmarote · 309.779 vistas · 2026-12-13 · [Comenta la palabra PROMPT y te envío una guía gratuita para que los pruebes, querido Super](https://www.instagram.com/reel/Dg5XYsCBQun/)
-- **27,6x** · @danmartell · 208.798 vistas · 2026-12-23 · [$20 or a Mystery Box? (he sent us a video later)](https://www.instagram.com/reel/DhTi2nJB44W/)
-- **27x** · @awakpenn · 271.269 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
-- **25,5x** · @danmartell · 193.252 vistas · 2026-12-23 · [just pick one…🧪](https://www.instagram.com/reel/DhTOKiaBRLt/)
-- **21,1x** · @sabrina_ramonov · 29.676 vistas · 2026-12-22 · [Your thumb can leak your PIN. Don't fall for fake viral AI clips. People say ChatGPT just ](https://www.instagram.com/reel/DhQgy0Wp2rG/)
-- **21,1x** · @mavgpt · 140.260 vistas · 2026-12-23 · [Comment “AI” and I’ll send you my full AI stack 👇 The best AI tool for every task right no](https://www.instagram.com/reel/DhTqlUIThO3/)
+- **217x** · @davidg.o · 730.230 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
+- **165x** · @awakpenn · 1.671.947 vistas · 2026-12-13 · [Comment ‘AI’ and I’ll send you all 12 cinematic AI video prompts and the complete setup gu](https://www.instagram.com/reel/Dg5MFyUIaCm/)
+- **57,4x** · @mavgpt · 387.699 vistas · 2026-12-23 · [Comment “Christmas” and I’ll send you 200 more codes 👇 Upload a photo to ChatGPT, type one](https://www.instagram.com/reel/DhRs5fHBQ_5/)
+- **39,6x** · @sabrina_ramonov · 63.560 vistas · 2026-12-23 · [Comment “HIRING” and send this to new grads👇 LinkedIn CEO called the job market FROZEN. So](https://www.instagram.com/reel/DhTFl-YyKwo/)
+- **39,5x** · @sabrina_ramonov · 63.452 vistas · 2026-12-21 · [Comment “HIRING” and send this to new grads👇 Let ChatGPT interview you before recruiters d](https://www.instagram.com/reel/DhOXk5OMgHI/)
+- **31,7x** · @davidg.o · 106.453 vistas · 2026-12-13 · [Nada de este video se grabó. Ni ella, ni el glaciar, ni yo. Todo salió de una sola IA. En ](https://www.instagram.com/reel/Dg5JJdiRQSS/)
+- **26,9x** · @awakpenn · 272.301 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
+- **26,8x** · @danielmarote · 310.623 vistas · 2026-12-13 · [Comenta la palabra PROMPT y te envío una guía gratuita para que los pruebes, querido Super](https://www.instagram.com/reel/Dg5XYsCBQun/)
+- **25,4x** · @danmartell · 213.872 vistas · 2026-12-23 · [$20 or a Mystery Box? (he sent us a video later)](https://www.instagram.com/reel/DhTi2nJB44W/)
+- **23,9x** · @danmartell · 201.670 vistas · 2026-12-23 · [just pick one…🧪](https://www.instagram.com/reel/DhTOKiaBRLt/)
+- **21,8x** · @mavgpt · 147.064 vistas · 2026-12-23 · [Comment “AI” and I’ll send you my full AI stack 👇 The best AI tool for every task right no](https://www.instagram.com/reel/DhTqlUIThO3/)
+- **18,6x** · @sabrina_ramonov · 29.859 vistas · 2026-12-22 · [Your thumb can leak your PIN. Don't fall for fake viral AI clips. People say ChatGPT just ](https://www.instagram.com/reel/DhQgy0Wp2rG/)
