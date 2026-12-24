@@ -1531,24 +1531,37 @@
       "gancho": "Ese abogado que te va a arreglar los papeles… no existe",
       "cta": "Comparte",
       "archivos": [
-        "03-contenido/aprobado/2026-12-23_reel_abogado-falso-ia.mp4"
+        "03-contenido/publicado/2026-12-23_reel_abogado-falso-ia.mp4"
       ],
       "pie": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺",
       "hashtags": "#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "20 dic: idea 1 del radar del 19 dic, aprobada para producir por Anderson (tarjeta del radar). Fuente: Guardia Civil vía InfoMigrante 16 dic 2026. Borrador pendiente de su aprobado y de confirmar el hueco. 21 dic 23:01: APROBADO por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "20 dic: idea 1 del radar del 19 dic, aprobada para producir por Anderson (tarjeta del radar). Fuente: Guardia Civil vía InfoMigrante 16 dic 2026. Borrador pendiente de su aprobado y de confirmar el hueco. 21 dic 23:01: APROBADO por Anderson. https://www.instagram.com/reel/DhSpygZIsVd/",
+      "publicado_id": "17944668702404997",
+      "publicado_en": "2026-12-23T13:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-23T13:44+01:00",
+          "id": "2075573636445760",
+          "enlace": "https://www.facebook.com/reel/2075573636445760/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-23T13:45+01:00",
+          "id": "v_inbox_file~v2.7722479200974014516",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Mito vs realidad"
     },
     {
@@ -1564,24 +1577,37 @@
       "gancho": "Mañana es tarde",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-23_reel_historia-de-kevin_pro.mp4"
+        "03-contenido/publicado/2026-12-23_reel_historia-de-kevin_pro.mp4"
       ],
       "pie": "Kevin reparte 120 paquetes al día y llegaba a casa sin tiempo para nada 📦\nPensaba que para vender por internet necesitaba su propio producto.\nSe hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\nTu día 1 puede ser hoy. Comenta IA y te mando la guía para empezar 👇\n\n(Historia ilustrativa: los resultados dependen de cada persona.)",
       "hashtags": "#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "15 dic: serie Historias de la manada (reels-pro v2, personajes animados). Franja 13:40 cedida por el hilo de 2 al día. Aprobado por Anderson el 16 dic 9:49.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "15 dic: serie Historias de la manada (reels-pro v2, personajes animados). Franja 13:40 cedida por el hilo de 2 al día. Aprobado por Anderson el 16 dic 9:49. https://www.instagram.com/reel/DhSqJ04Ceez/",
+      "publicado_id": "17943288327122461",
+      "publicado_en": "2026-12-23T13:46+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-23T13:47+01:00",
+          "id": "1175854585174260",
+          "enlace": "https://www.facebook.com/reel/1175854585174260/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-23T13:48+01:00",
+          "id": "v_inbox_file~v2.7722480136737540148",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PASTOR"
     },
     {
@@ -1597,15 +1623,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-23_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-23_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4058493130998420524",
+      "publicado_id": "18147871114617694",
+      "publicado_en": "2026-12-23T13:49+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1625,24 +1651,37 @@
       "gancho": "Todavía estás a tiempo de vender en Navidad",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-23_reel_venta-flash_v2.mp4"
+        "03-contenido/publicado/2026-12-23_reel_venta-flash_v2.mp4"
       ],
       "pie": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n¿Quieres el paso a paso de tu primera venta? Comenta CURSO y te lo mando 👇 (Domina la IA PRO · Edición Lobo)",
       "hashtags": "#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhTTD6ph1ut/",
+      "publicado_id": "18461814796134200",
+      "publicado_en": "2026-12-23T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-23T19:44+01:00",
+          "id": "1181883398060474",
+          "enlace": "https://www.facebook.com/reel/1181883398060474/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-23T19:44+01:00",
+          "id": "v_inbox_file~v2.7722571642068600853",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -1658,15 +1697,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-23_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-23_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4058672877287744014",
+      "publicado_id": "17936388309428280",
+      "publicado_en": "2026-12-23T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1686,15 +1725,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-23_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-23_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4058673659724735275",
+      "publicado_id": "17987651444907762",
+      "publicado_en": "2026-12-23T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"

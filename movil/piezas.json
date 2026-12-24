@@ -1043,17 +1043,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "El abogado que no existe (estafa con IA)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-23_reel_abogado-falso-ia.mp4"
+    "03-contenido/publicado/2026-12-23_reel_abogado-falso-ia.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T13:44+01:00",
+     "id": "2075573636445760",
+     "enlace": "https://www.facebook.com/reel/2075573636445760/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T13:45+01:00",
+     "id": "v_inbox_file~v2.7722479200974014516",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhSpygZIsVd/",
    "textos": {
     "tiktok": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺\n\n#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios #aprendeentiktok",
     "facebook": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺\n\n#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios"
@@ -1065,17 +1078,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La historia de Kevin (repartidor)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-23_reel_historia-de-kevin_pro.mp4"
+    "03-contenido/publicado/2026-12-23_reel_historia-de-kevin_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T13:47+01:00",
+     "id": "1175854585174260",
+     "enlace": "https://www.facebook.com/reel/1175854585174260/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T13:48+01:00",
+     "id": "v_inbox_file~v2.7722480136737540148",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhSqJ04Ceez/",
    "textos": {
     "tiktok": "Kevin reparte 120 paquetes al día y llegaba a casa sin tiempo para nada 📦\nPensaba que para vender por internet necesitaba su propio producto.\nSe hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
     "facebook": "Kevin reparte 120 paquetes al día y llegaba a casa sin tiempo para nada 📦\nPensaba que para vender por internet necesitaba su propio producto.\nSe hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
@@ -1087,15 +1113,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: La historia de Kevin (repartidor)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-23_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-23_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058493130998420524",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1107,17 +1133,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Venta flash de Navidad con IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-23_reel_venta-flash_v2.mp4"
+    "03-contenido/publicado/2026-12-23_reel_venta-flash_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "1181883398060474",
+     "enlace": "https://www.facebook.com/reel/1181883398060474/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "v_inbox_file~v2.7722571642068600853",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhTTD6ph1ut/",
    "textos": {
     "tiktok": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios"
@@ -1129,15 +1168,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Un solo enlace",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-23_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-23_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058672877287744014",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1149,15 +1188,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "¿ES PARA TI?: Sí, si…",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-23_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-23_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058673659724735275",
    "textos": {
     "tiktok": "",
     "facebook": ""
