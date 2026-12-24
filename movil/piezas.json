@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23",
+ "generado": "2026-12-24",
  "piezas": [
   {
    "id": "LV-001",
@@ -1203,14 +1203,14 @@
    }
   },
   {
-   "id": "LV-041",
+   "id": "LV-058",
    "fecha": "2026-12-24",
    "hora": "13:40",
    "formato": "reel",
-   "titulo": "Obligan a Meta a abrir WhatsApp a otras IAs",
+   "titulo": "El lobo llega a la novena",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-24_reel_noticia-whatsapp-ia.mp4"
+    "03-contenido/aprobado/2026-12-24_reel_lobo-novena.mp4"
    ],
    "redes": [
     "instagram",
@@ -1220,8 +1220,8 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
-    "facebook": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios"
+    "tiktok": "¿Y este quién lo invitó? 🐺🎄\nNochebuena en Valencia: buñuelos, natilla, la novena desde el móvil del tío y villancicos desafinados.\nY el primo de siempre: “este año sí vendo por internet”. Esta vez, con una foto, un texto claro y un mensaje para encargar, el primer pedido llegó.\nLejos de casa… pero en manada 🇨🇴🇪🇸\nMándaselo a ese primo que está lejos esta Navidad 🎄🐺\n(Historia ilustrativa)\n\n#novena #navidadcolombiana #colombianosenespaña #valencia #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Y este quién lo invitó? 🐺🎄\nNochebuena en Valencia: buñuelos, natilla, la novena desde el móvil del tío y villancicos desafinados.\nY el primo de siempre: “este año sí vendo por internet”. Esta vez, con una foto, un texto claro y un mensaje para encargar, el primer pedido llegó.\nLejos de casa… pero en manada 🇨🇴🇪🇸\nMándaselo a ese primo que está lejos esta Navidad 🎄🐺\n(Historia ilustrativa)\n\n#novena #navidadcolombiana #colombianosenespaña #valencia #lobosvisionarios"
    }
   },
   {
@@ -1243,6 +1243,28 @@
    "textos": {
     "tiktok": "Esta noche, estés en Colombia, en España o en cualquier rincón, no estás solo 🎄🐺\nLa manada también es familia.\nGracias por estar aquí. Feliz Nochebuena.\nComparte con quien está lejos de casa ❤️\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
     "facebook": "Esta noche, estés en Colombia, en España o en cualquier rincón, no estás solo 🎄🐺\nLa manada también es familia.\nGracias por estar aquí. Feliz Nochebuena.\nComparte con quien está lejos de casa ❤️\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-059",
+   "fecha": "2026-12-24",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "«¿Y tú de qué vives? ¿De mirar el celular?»",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-24_reel_tio-cena.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱\nMito: vender por internet no es un trabajo de verdad.\nVerdad: detrás de cada venta hay clientes reales, horas y constancia. Cambia la herramienta, no el esfuerzo.\nEsta Nochebuena no discutas: enséñale tu primera venta, tu primer cliente o lo que aprendiste este año.\nEtiqueta a ese tío 😂 y mándaselo antes de la cena 🐺\n(Historia ilustrativa)\n\n#nochebuena #emprendedores #ventasonline #colombianosenespaña #lobosvisionarios #aprendeentiktok",
+    "facebook": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱\nMito: vender por internet no es un trabajo de verdad.\nVerdad: detrás de cada venta hay clientes reales, horas y constancia. Cambia la herramienta, no el esfuerzo.\nEsta Nochebuena no discutas: enséñale tu primera venta, tu primer cliente o lo que aprendiste este año.\nEtiqueta a ese tío 😂 y mándaselo antes de la cena 🐺\n(Historia ilustrativa)\n\n#nochebuena #emprendedores #ventasonline #colombianosenespaña #lobosvisionarios"
    }
   },
   {
@@ -2402,6 +2424,28 @@
    "textos": {
     "tiktok": "",
     "facebook": ""
+   }
+  },
+  {
+   "id": "LV-041",
+   "fecha": "2027-01-06",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Obligan a Meta a abrir WhatsApp a otras IAs",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-24_reel_noticia-whatsapp-ia.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
+    "facebook": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios"
    }
   }
  ]

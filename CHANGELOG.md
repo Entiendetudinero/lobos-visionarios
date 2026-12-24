@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.26.0] · 2026-12-24 · Novena y tío de la cena aprobados
+### Cambiado
+- LV-058 «El lobo llega a la novena» (24 dic 13:40) y LV-059 «¿Y tú de qué vives?» (24 dic 19:40) aprobados por Anderson el 24 dic a las 10:37; MP4 en `03-contenido/aprobado/`.
+- LV-041 (noticia de WhatsApp) pasa del 24 dic al 6 ene 13:40.
+
 ## [1.25.0] · 2026-12-23 · Radar 23 dic: el tío de la cena y la videollamada
 ### Añadido
 - LV-059 «¿Y tú de qué vives?» (mito vs realidad, extra 24 dic 19:40) y LV-060 «La videollamada de Nochebuena» (PASTOR, CTA CURSO, extra 25 dic 13:40), en borrador. Guiones `reels-pro/piezas/r11-*.json` y `r12-*.json`.
