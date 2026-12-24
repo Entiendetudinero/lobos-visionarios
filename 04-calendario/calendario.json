@@ -1832,23 +1832,30 @@
       "gancho": "Feliz Nochebuena",
       "cta": "Comparte",
       "archivos": [
-        "03-contenido/aprobado/2026-12-24_imagen_feliz-nochebuena.jpg"
+        "03-contenido/publicado/2026-12-24_imagen_feliz-nochebuena.jpg"
       ],
       "pie": "Esta noche, estés en Colombia, en España o en cualquier rincón, no estás solo 🎄🐺\nLa manada también es familia.\nGracias por estar aquí. Feliz Nochebuena.\nComparte con quien está lejos de casa ❤️",
       "hashtags": "#manada #emprendimientodigital #comunidad #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhV3tkXGhez/",
+      "publicado_id": "18099849818172405",
+      "publicado_en": "2026-12-24T19:41+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-24T19:41+01:00",
+          "id": "1527975407061901_122109941385578854",
+          "enlace": ""
+        }
+      },
       "formula": "Pertenencia"
     },
     {
@@ -1859,16 +1866,29 @@
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "18143612005635466",
+      "publicado_en": "2026-12-24T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-24T19:43+01:00",
+          "id": "1189733353441815",
+          "enlace": "https://www.facebook.com/reel/1189733353441815/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-24T19:44+01:00",
+          "id": "v_inbox_file~v2.7722942685052930056",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-059",
       "fecha": "2026-12-24",
       "hora": "19:40",
@@ -1877,12 +1897,12 @@
       "gancho": "¿Y tú de qué vives? ¿De mirar el celular?",
       "cta": "Etiqueta a ese tío",
       "archivos": [
-        "03-contenido/aprobado/2026-12-24_reel_tio-cena.mp4"
+        "03-contenido/publicado/2026-12-24_reel_tio-cena.mp4"
       ],
       "pie": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱\nMito: vender por internet no es un trabajo de verdad.\nVerdad: detrás de cada venta hay clientes reales, horas y constancia. Cambia la herramienta, no el esfuerzo.\nEsta Nochebuena no discutas: enséñale tu primera venta, tu primer cliente o lo que aprendiste este año.\nEtiqueta a ese tío 😂 y mándaselo antes de la cena 🐺\n(Historia ilustrativa)",
       "hashtags": "#nochebuena #emprendedores #ventasonline #colombianosenespaña #lobosvisionarios",
       "formula": "Mito vs realidad",
-      "notas": "23 dic: idea 3 del radar del 23 dic, aprobada para producir por Anderson (tarjeta del radar 'Aprobar solo la 3 y la 4'). Extra el 24 a las 19:40 junto a LV-018 (antes de la cena). Borrador pendiente de su aprobado. 24 dic 10:37: APROBADO por Anderson (\"Aprobados\")."
+      "notas": "23 dic: idea 3 del radar del 23 dic, aprobada para producir por Anderson (tarjeta del radar 'Aprobar solo la 3 y la 4'). Extra el 24 a las 19:40 junto a LV-018 (antes de la cena). Borrador pendiente de su aprobado. 24 dic 10:37: APROBADO por Anderson (\"Aprobados\"). https://www.instagram.com/reel/DhV3wGMNWHt/"
     },
     {
       "id": "LV-H019",
@@ -1897,15 +1917,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-24_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-24_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4059397606357526624",
+      "publicado_id": "17964613635012433",
+      "publicado_en": "2026-12-24T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -1925,15 +1945,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-24_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-24_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4059398655218777973",
+      "publicado_id": "18084202577400406",
+      "publicado_en": "2026-12-24T19:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
