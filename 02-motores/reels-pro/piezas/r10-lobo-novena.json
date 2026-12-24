@@ -1,0 +1,97 @@
+[
+{
+"tipo": "novena",
+"modo": "puerta",
+"dur": 5,
+"musica": "novena",
+"tb": 0.35,
+"text": "¿Y este quién lo invitó?",
+"voz": "{intriga} Nochebuena en Valencia. | {golpe} Y en la puerta de los colombianos… hay un lobo."
+},
+{
+"tipo": "novena",
+"modo": "sala",
+"dur": 7,
+"tono": "cercano",
+"lista": [
+"Buñuelos",
+"Natilla",
+"Novena en el móvil",
+"Villancicos desafinados"
+],
+"ts": [
+1.9,
+2.6,
+3.3,
+5.4
+],
+"text": "Buñuelos. Natilla. Novena.",
+"voz": "Lo dejan pasar. | Buñuelos, natilla, la novena desde el móvil del tío… | y villancicos desafinados."
+},
+{
+"tipo": "novena",
+"modo": "primo",
+"dur": 7,
+"tono": "ilusion",
+"anos": [
+"2023",
+"2024",
+"2025"
+],
+"remate": "Este año, con un lobo al lado 🐺",
+"tr": 9.5,
+"text": "El primo de siempre",
+"voz": "{ilusion} Y el primo de siempre: “este año sí vendo por internet”. | {golpe} Lo dijo en el veintitrés. Y en el veinticuatro. Y en el veinticinco.",
+"tb": 1.6,
+"tas": [
+3.9,
+6.4,
+8.7
+]
+},
+{
+"tipo": "novena",
+"modo": "movil",
+"dur": 11,
+"tono": "cercano",
+"tt": 2.3,
+"tp": 6.3,
+"caption": "Buñuelos caseros como en Colombia 🇨🇴 Recién hechos en Valencia. Encarga tu docena por mensaje 👇",
+"mensajes": [
+[
+"¿Me guardas una docena? 🙏",
+7.6
+],
+[
+"¿Tienes natilla también?",
+8.7
+],
+[
+"Para el 31 quiero dos 😍",
+9.7
+]
+],
+"m1": 7.6,
+"text": "Su primer post de venta",
+"voz": "El lobo le pide el móvil. | Foto de los buñuelos, un texto claro hecho con I A, y cómo encargar. | {ilusion} Publicar… | y llega el primer mensaje."
+},
+{
+"tipo": "novena",
+"modo": "cierre",
+"dur": 7,
+"tv": 0.6,
+"frase": "Lejos de casa… pero en manada",
+"tf": 5.9,
+"text": "Lejos, pero en manada",
+"voz": "{calma} Lejos de casa, la Navidad duele. | Pero esta noche la familia se junta… aunque sea por videollamada."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Mándaselo 🎄",
+"kicker": "🐺 Feliz Navidad, manada",
+"text": "Mándaselo a ese primo",
+"voz": "Feliz Navidad, manada. | Mándaselo a ese primo que está lejos esta Navidad."
+}
+]

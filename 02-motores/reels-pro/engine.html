@@ -61,7 +61,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--b
 <div id="bg" class="abs"></div>
 <img id="clip" class="abs" style="inset:0;width:1080px;height:1920px;object-fit:cover;display:none;filter:saturate(.7) brightness(.85) contrast(1.05)"><div id="clipTint" class="abs" style="inset:0;display:none;background:linear-gradient(180deg,rgba(4,10,24,.55),rgba(6,26,60,.35) 45%,rgba(4,8,20,.85));"></div><div id="clipCol" class="abs" style="inset:0;display:none;background:#0b3a80;mix-blend-mode:color;opacity:.45"></div>
 <div id="floor" class="abs"></div>
-<img id="ghost" class="abs" src="lobo-real.png">
+<img id="ghost" class="abs" src="lobo-real.png"><div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:.01"><img src="lobo3d-frente.png"><img src="lobo3d-izq.png"><img src="lobo3d-der.png"></div>
 <canvas id="fx" class="abs" width="1080" height="1920"></canvas>
 <div id="stage" class="abs"></div>
 <div id="vig" class="abs"></div>
@@ -190,7 +190,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  st.style.transform=`translateX(${out*-220}px) scale(${1+out*.08})`;st.style.filter=`blur(${out*14}px) brightness(${1+out*.8})`;
  document.getElementById('flash').style.opacity=out*.55;const sk=document.getElementById('streak');sk.style.opacity=out;sk.style.transform=`translateX(${(1-out)*-800}px) scaleY(${1+out*3})`;sk.style.top=(700+(i*313)%600)+'px';
  document.getElementById('floor').style.backgroundPosition=`0 ${t*60}px`;
- const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='presentador'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
+ const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='novena'||c.tipo==='presentador'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
  // clip real de fondo (Pixabay/Pexels): fotogramas en c.clip/00001.jpg…, c.clipN fotogramas a 30 fps
  const cv=document.getElementById('clip'),ct=document.getElementById('clipTint'),cc=document.getElementById('clipCol');let bgp=null;
  if(c.clip){const n=c.clipN||150,f=Math.floor((lt*(c.clipVel||1)+(c.clipIni||0))*30),k=Math.floor(f/n)%2?n-1-(f%n):f%n;const src=c.clip+'/'+String(k+1).padStart(5,'0')+'.jpg';
@@ -206,4 +206,4 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  const kk=document.getElementById('kick');kk.textContent=c.kicker||'';kk.style.opacity=ease(lt/.4);kk.style.top=(cT-60)+'px';kk.style.display=big?'none':'block';
  document.querySelector('#bar i').style.width=(t/TOT*100)+'%';return bgp;};
 </script>
-<script src="personas.js"></script><script src="historia.js"></script><script src="apps.js"></script></body></html>
+<script src="personas.js"></script><script src="historia.js"></script><script src="apps.js"></script><script src="novena.js"></script></body></html>

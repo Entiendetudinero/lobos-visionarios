@@ -2,6 +2,22 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.26.0] · 2026-12-24 · Novena y tío de la cena aprobados
+### Cambiado
+- LV-058 «El lobo llega a la novena» (24 dic 13:40) y LV-059 «¿Y tú de qué vives?» (24 dic 19:40) aprobados por Anderson el 24 dic a las 10:37; MP4 en `03-contenido/aprobado/`.
+- LV-041 (noticia de WhatsApp) pasa del 24 dic al 6 ene 13:40.
+
+## [1.25.0] · 2026-12-23 · Radar 23 dic: el tío de la cena y la videollamada
+### Añadido
+- LV-059 «¿Y tú de qué vives?» (mito vs realidad, extra 24 dic 19:40) y LV-060 «La videollamada de Nochebuena» (PASTOR, CTA CURSO, extra 25 dic 13:40), en borrador. Guiones `reels-pro/piezas/r11-*.json` y `r12-*.json`.
+- Escena `novena`: modos nuevos `cena`, `pedido` y `llamada`.
+
+## [1.24.0] · 2026-12-22 · El lobo llega a la novena
+### Añadido
+- LV-058 «El lobo llega a la novena» (reel extra jue 24 dic 13:40, borrador pendiente del aprobado de Anderson). Guion `reels-pro/piezas/r10-lobo-novena.json`.
+- `reels-pro/novena.js`: escena `novena` (modos puerta, sala, primo, movil, cierre) con el lobo azul oficial en 3D (`lobo3d-frente/izq/der.png`, renders del modelo de Tripo) y la familia de `personas.js`.
+- Música propia `novena` (aguinaldo: tiple, guacharaca, maracas, tambora, cascabeles) en `musica-estilos.py` y efecto `timbre` en `sfx.py`.
+
 ## [1.23.0] · 2026-12-22 · Radar 22 dic aprobado
 ### Añadido
 - LV-056 «Lo que un lotero sabe de vender y tú no» (extra hoy 22 dic 19:40, solo vale hoy) y LV-057 «Muse, la IA de Meta, en WhatsApp» (formato noticiero, extra lun 28 dic 13:40). Guiones `reels-pro/piezas/r8-*.json` y `r9-*.json`. Aprobados por Anderson el 22 dic a las 10:10.
