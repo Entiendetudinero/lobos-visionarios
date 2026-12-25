@@ -2019,24 +2019,37 @@
       "gancho": "Tu bio tiene 3 segundos",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2026-12-25_reel_paso-a-paso-bio.mp4"
+        "03-contenido/publicado/2026-12-25_reel_paso-a-paso-bio.mp4"
       ],
       "pie": "\"Me gusta viajar ✈️ | Amante del café ☕\" no vende nada 😅\nTu bio tiene 3 segundos para convencer. En el vídeo la cambiamos en vivo dentro de ChatGPT: el prompt exacto, cómo pedirle que suene a ti y dónde pegarla.\nMáximo 150 caracteres y un solo enlace debajo.\nGuárdalo y hazlo hoy, que es Navidad y la gente está mirando el móvil 🔖",
       "hashtags": "#chatgpt #biodeinstagram #ia #emprendedores #lobosvisionarios",
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07. https://www.instagram.com/reel/DhXzbK5OD88/",
+      "publicado_id": "18025937669730887",
+      "publicado_en": "2026-12-25T13:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-25T13:45+01:00",
+          "id": "3120540411611538",
+          "enlace": "https://www.facebook.com/reel/3120540411611538/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-25T13:45+01:00",
+          "id": "v_inbox_file~v2.7723221532692432917",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Antes-Después-Puente"
     },
     {
@@ -2093,16 +2106,29 @@
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "18094092158313618",
+      "publicado_en": "2026-12-25T13:47+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-25T13:48+01:00",
+          "id": "1761872262022006",
+          "enlace": "https://www.facebook.com/reel/1761872262022006/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-25T13:48+01:00",
+          "id": "v_inbox_file~v2.7723222306046363649",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-062",
       "fecha": "2026-12-25",
       "hora": "13:40",
@@ -2111,12 +2137,12 @@
       "gancho": "¿Te acaban de mandar stickers con audio?",
       "cta": "Compártelo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-25_reel_stickers-audio.mp4"
+        "03-contenido/publicado/2026-12-25_reel_stickers-audio.mp4"
       ],
       "pie": "Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ser una trampa.\nAutoridades y medios lo alertan esta semana: ofrecen packs de stickers con audio fuera de WhatsApp, los instalas y te roban la cuenta. Luego piden dinero a tus contactos haciéndose pasar por ti.\n3 reglas:\n🚫 Ni packs ni apps de fuera: los stickers, solo desde WhatsApp\n🔢 Tu código de 6 dígitos no se comparte, nunca\n🔐 Activa la verificación en dos pasos (Ajustes → Cuenta)\nSi un familiar te pide dinero por WhatsApp, llámalo antes.\nMándaselo a esa persona de tu familia que abre todo lo que le llega 🐺",
       "hashtags": "#whatsapp #estafas #navidad #seguridaddigital #lobosvisionarios",
       "formula": "PAS",
-      "notas": "24 dic: idea 1 del radar del 24 dic, elegida por Anderson para producir. Fuente: Infobae 23 dic 2026 (alerta de Andina y la ANPD de Perú: packs y apps no oficiales, robo de cuenta, piden dinero a contactos); también T13 y BioBioChile 12 dic. Formato noticiero. Propuesta 25 dic 13:40 (o 24 si Anderson lo quiere hoy). Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia)."
+      "notas": "24 dic: idea 1 del radar del 24 dic, elegida por Anderson para producir. Fuente: Infobae 23 dic 2026 (alerta de Andina y la ANPD de Perú: packs y apps no oficiales, robo de cuenta, piden dinero a contactos); también T13 y BioBioChile 12 dic. Formato noticiero. Propuesta 25 dic 13:40 (o 24 si Anderson lo quiere hoy). Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia). https://www.instagram.com/reel/DhXzyXks-Jr/"
     },
     {
       "id": "LV-019",
