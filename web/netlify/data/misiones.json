@@ -1,0 +1,336 @@
+{
+  "curso": "Domina la IA PRO: Edición Lobo",
+  "precio": "14,99 €",
+  "version": "2026-12-17 (misiones 0 a 7)",
+  "diagnostico": {
+    "titulo": "¿Qué lobo eres hoy?",
+    "intro": "¡Hola familia! Antes de arrancar, 5 preguntas rápidas. No hay respuestas malas: solo queremos saber desde dónde sales.",
+    "preguntas": [
+      { "id": "p1", "texto": "¿Ya vendes algo por internet?",
+        "opciones": [ { "texto": "Todavía no", "puntos": 0 }, { "texto": "He vendido alguna vez", "puntos": 1 }, { "texto": "Sí, vendo cada mes", "puntos": 2 } ] },
+      { "id": "p2", "texto": "¿Tienes claro qué quieres vender?",
+        "opciones": [ { "texto": "No tengo ni idea", "puntos": 0 }, { "texto": "Tengo varias ideas", "puntos": 1 }, { "texto": "Sí, lo tengo claro", "puntos": 2 } ] },
+      { "id": "p3", "texto": "¿Cuántas veces publicas a la semana?",
+        "opciones": [ { "texto": "Casi nunca", "puntos": 0 }, { "texto": "1 a 3 veces", "puntos": 1 }, { "texto": "4 o más", "puntos": 2 } ] },
+      { "id": "p4", "texto": "¿Usas ya ChatGPT, Gemini o Claude?",
+        "opciones": [ { "texto": "Nunca", "puntos": 0 }, { "texto": "Para cosas sueltas", "puntos": 1 }, { "texto": "Todos los días", "puntos": 2 } ] },
+      { "id": "p5", "texto": "¿Cuánto tiempo le puedes dar al día?",
+        "opciones": [ { "texto": "15 minutos", "puntos": 0 }, { "texto": "30 a 60 minutos", "puntos": 1 }, { "texto": "Más de una hora", "puntos": 2 } ] }
+    ],
+    "resultados": [
+      { "min": 0, "max": 3, "nivel": "Lobo Cachorro",
+        "texto": "Empiezas desde cero y eso es una ventaja: no tienes vicios que quitar. Tu misión clave es la 1 (tu oferta en una frase). Sin eso, todo lo demás va a ciegas.",
+        "mision_clave": 1 },
+      { "min": 4, "max": 7, "nivel": "Lobo Explorador",
+        "texto": "Ya has dado pasos, pero sin sistema. Tu misión clave es la 3 (fábrica de contenido): cuando tengas 30 días listos, dejas de improvisar.",
+        "mision_clave": 3 },
+      { "min": 8, "max": 10, "nivel": "Lobo Cazador",
+        "texto": "Ya te mueves. Lo que te falta es tiempo. Tu misión clave es la 5 (publicar en automático): que el contenido salga solo mientras tú vendes.",
+        "mision_clave": 5 }
+    ]
+  },
+  "misiones": [
+    {
+      "dia": 0,
+      "titulo": "Bienvenida a la manada",
+      "minutos": 10,
+      "video": "videos/dia0.mp4",
+      "guion": [
+        "¡Hola familia! Bienvenido a la manada.",
+        "Soy Anderson. Colombiano, vivo en Valencia, y en 2020 hice mi primera venta por internet.",
+        "En diciembre de 2026 arranqué una cuenta desde cero, @lobosvisionariosia. Hoy publica dos veces al día en Instagram, Facebook y TikTok, y lo hace un robot que montamos con IA.",
+        "En los próximos 7 días vas a montar tu versión: tu oferta, tu perfil, tu contenido, tus publicaciones en automático y tu primera venta.",
+        "Cada día es una misión de unos 15 minutos, desde el celular. No hace falta salir a cámara.",
+        "Una regla: no pases a la siguiente misión sin hacer el reto. Aquí aprendemos haciendo.",
+        "Haz el diagnóstico y nos vemos en la misión 1."
+      ],
+      "ejemplo": {
+        "texto": "La cuenta @lobosvisionariosia empezó el 3 de diciembre de 2026 con 0 seguidores. El 6 de diciembre el robot publicó su primer reel solo. Todo lo que ves en este curso es lo que hicimos ahí, paso a paso, sin atajos inventados.",
+        "imagen": "img/dia0-perfil-lobos.jpg"
+      },
+      "prompts": [],
+      "pasos": [
+        "Haz el diagnóstico de 5 preguntas.",
+        "Instala la app en la pantalla de inicio (Compartir → Añadir a pantalla de inicio).",
+        "Crea una nota en el celular llamada «Mi manada». Ahí guardarás todo lo que saques del curso.",
+        "Sigue a @lobosvisionariosia para ver cada misión aplicada en vivo."
+      ],
+      "reto": "Escribe en tu nota «Mi manada» por qué quieres vender por internet, en una sola frase. Esa frase es tu motor para los próximos 7 días."
+    },
+    {
+      "dia": 1,
+      "titulo": "Tu oferta en una frase",
+      "minutos": 15,
+      "video": "videos/dia1.mp4",
+      "guion": [
+        "La mayoría empieza al revés: abre una cuenta, publica cosas bonitas y espera vender. Y no vende.",
+        "Primero va la oferta. Una frase que diga qué vendes, a quién y qué consigue.",
+        "Por ejemplo, la nuestra: «Te enseño a vender con el celular y la IA, aunque empieces de cero».",
+        "Hoy la vas a sacar con la IA usando el método CRAFT: Contexto, Rol, Acción, Formato y Tono.",
+        "Con CRAFT la IA deja de darte respuestas genéricas y empieza a pensar como un estratega.",
+        "Copia el prompt, rellena los huecos y elige la frase que te haga decir «eso soy yo».",
+        "Si dudas entre dos, quédate con la más simple. La que entendería tu madre a la primera."
+      ],
+      "ejemplo": {
+        "texto": "Antes de publicar nada en Lobos escribimos esta frase: «Te enseño a vender con el celular y la IA, aunque empieces de cero». De ahí salieron la bio, el nombre de la manada y los temas de los reels. Cuando dudamos de un contenido, lo comparamos con esta frase.",
+        "imagen": "img/dia1-oferta-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "CRAFT: tu oferta en una frase",
+          "texto": "Contexto: vivo en [tu país] y quiero vender por internet. Sé de [lo que sabes hacer o te apasiona] y tengo [tiempo al día] al día.\nRol: actúa como un estratega de negocios digitales con 10 años de experiencia en Latinoamérica y España.\nAcción: propónme 5 ofertas posibles. Cada una en una frase con la forma «Ayudo a [quién] a [resultado] sin [miedo o problema]».\nFormato: una tabla con la frase, el público, un precio de entrada entre 5 y 30 € y por qué se vendería.\nTono: claro, directo, como si me hablara un amigo que sabe del tema."
+        },
+        {
+          "titulo": "Afina la ganadora",
+          "texto": "De estas ofertas me quedo con: [pega la frase]. Hazme 3 preguntas que un cliente se haría antes de comprar, y reescribe la frase para que responda la más importante. Máximo 15 palabras."
+        }
+      ],
+      "pasos": [
+        "Copia el prompt CRAFT y rellena los huecos.",
+        "Pégalo en ChatGPT, Gemini o Claude (la versión gratis vale).",
+        "Elige una de las 5 ofertas. Solo una.",
+        "Usa el segundo prompt para afinarla.",
+        "Guarda la frase final en tu nota «Mi manada»."
+      ],
+      "reto": "Comparte tu frase en una historia o mándasela a un amigo y pregúntale: «¿Me comprarías esto?». Apunta lo que te diga."
+    },
+    {
+      "dia": 2,
+      "titulo": "Un perfil que vende",
+      "minutos": 15,
+      "video": "videos/dia2.mp4",
+      "guion": [
+        "Cuando alguien entra a tu perfil, decide en 3 segundos si te sigue o se va.",
+        "En esos 3 segundos mira cuatro cosas: la foto, el nombre, la bio y las historias destacadas.",
+        "La foto: que se reconozca en pequeño. Tu cara o un logo con un solo elemento.",
+        "El nombre: Instagram busca por el nombre, así que pon tu nombre más tu tema. Por ejemplo, «Lobos Visionarios IA».",
+        "La bio: tu frase de la misión 1, una prueba de que sabes de esto y una llamada a la acción con tu enlace.",
+        "Las destacadas: Empieza aquí, Herramientas, Mi historia y Comunidad. Con eso basta.",
+        "Y el mismo perfil en Facebook y TikTok, para que te reconozcan en las tres redes."
+      ],
+      "ejemplo": {
+        "texto": "En Lobos usamos el lobo realista azul como foto en las tres redes, el nombre con «IA» para salir en las búsquedas y 4 destacadas: Empieza aquí, Herramientas IA, Mi historia y Manada. El enlace de la bio es distinto en cada red (/ig, /fb, /tt) para saber de dónde viene cada visita.",
+        "imagen": "img/dia2-perfil-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Tu bio en 150 caracteres",
+          "texto": "Mi oferta es: [tu frase de la misión 1]. Mi público es [quién]. Escríbeme 5 bios para Instagram de máximo 150 caracteres. Cada una con 3 líneas: qué hago, una prueba o dato real sobre mí ([tu dato real]) y una llamada a la acción hacia el enlace. Usa como mucho 2 emojis por bio. No inventes cifras."
+        },
+        {
+          "titulo": "Nombre que sale en las búsquedas",
+          "texto": "Dame 10 opciones de nombre para el campo «Nombre» de Instagram (máximo 30 caracteres) que combinen [tu nombre o marca] con palabras que mi público buscaría, como [tema principal]."
+        },
+        {
+          "titulo": "Portadas de destacadas",
+          "texto": "Diseña el texto de 4 historias destacadas para mi perfil de [tema]: Empieza aquí, Herramientas, Mi historia y Comunidad. Para cada una dame el título corto (máximo 12 caracteres) y 3 historias que debería contener, con el texto de cada una en una línea."
+        }
+      ],
+      "pasos": [
+        "Pasa la cuenta a profesional o creador (Configuración → Tipo de cuenta).",
+        "Cambia la foto y el nombre.",
+        "Pega la bio que más te guste.",
+        "Crea las 4 destacadas (pueden empezar con una sola historia cada una).",
+        "Copia foto, nombre y bio en Facebook y TikTok."
+      ],
+      "reto": "Haz una captura de tu perfil antes y otra después, y súbela a tu historia con el texto «Día 2 en la manada»."
+    },
+    {
+      "dia": 3,
+      "titulo": "Tu fábrica de contenido",
+      "minutos": 20,
+      "video": "videos/dia3.mp4",
+      "guion": [
+        "El problema no es publicar un día. Es publicar todos los días sin quedarte en blanco.",
+        "Por eso hoy montas tu fábrica: 30 ideas y 7 guiones en 20 minutos.",
+        "Toda idea cae en uno de cinco cajones: enseñar algo útil, contar tu historia, mostrar el detrás de cámaras, resolver una objeción y vender.",
+        "La IA te llena los cajones. Tú eliges y le pones tu voz.",
+        "Un guion de reel tiene cuatro partes: gancho en los primeros 2 segundos, problema, solución y llamada a la acción.",
+        "Si el gancho no para el dedo, el resto no importa. Por eso pedimos siempre 3 ganchos distintos.",
+        "Al terminar tendrás un mes entero de temas. Mañana lo convertimos en vídeos sin salir a cámara."
+      ],
+      "ejemplo": {
+        "texto": "En Lobos el calendario de 30 días es un solo archivo con fecha, tema y estado de cada pieza. Mezclamos historias de la manada, herramientas de IA, detrás del robot y piezas de venta. Gracias a eso sale contenido dos veces al día aunque yo esté trabajando.",
+        "imagen": "img/dia3-calendario-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "30 ideas en 5 cajones",
+          "texto": "Mi oferta es: [tu frase]. Mi público es [quién] y su mayor problema es [problema]. Dame 30 ideas de contenido para Instagram y TikTok repartidas en 5 cajones (6 por cajón): 1) enseñar algo útil, 2) mi historia, 3) detrás de cámaras, 4) objeciones antes de comprar, 5) venta directa. Cada idea en una línea con un título que dé ganas de verlo. Formato: tabla con número, cajón e idea."
+        },
+        {
+          "titulo": "Guion de reel de 30 a 45 segundos",
+          "texto": "Escribe el guion de un reel de 30 a 45 segundos sobre: [idea elegida]. Estructura: 3 ganchos alternativos para los 2 primeros segundos, problema (1 frase), solución en 3 pasos, llamada a la acción «Comenta [PALABRA] y te mando [regalo]». Frases cortas, para leer en voz alta. Añade el texto en pantalla de cada parte."
+        },
+        {
+          "titulo": "Calendario de 30 días",
+          "texto": "Con estas 30 ideas [pega la tabla], ordénalas en un calendario de 30 días empezando el [fecha]. Alterna los cajones para no repetir dos días seguidos el mismo, y pon una pieza de venta cada 4 o 5 días. Formato: tabla con fecha, formato (reel o carrusel), idea y cajón."
+        }
+      ],
+      "pasos": [
+        "Usa el prompt de 30 ideas.",
+        "Marca las 7 que más te gustaría ver a ti.",
+        "Saca el guion de esas 7 con el segundo prompt.",
+        "Pide el calendario de 30 días.",
+        "Guarda la tabla en tu nota o en una hoja de cálculo."
+      ],
+      "reto": "Publica hoy una historia con la idea número 1 de tu lista, aunque sea solo texto sobre fondo de color. La primera pieza es la que más cuesta."
+    },
+    {
+      "dia": 4,
+      "titulo": "Reels sin salir a cámara",
+      "minutos": 20,
+      "video": "videos/dia4.mp4",
+      "guion": [
+        "No hace falta salir a cámara para que te vean. Nosotros llevamos semanas publicando reels sin poner la cara.",
+        "Un reel sin cámara tiene tres capas: una voz, unas imágenes y unos subtítulos.",
+        "La voz puede ser la tuya grabada con el móvil o una voz de IA. Lo importante es que suene natural: frases cortas y pausas.",
+        "Las imágenes salen de Canva, de capturas de pantalla o de imágenes hechas con IA. Cambia de imagen cada 2 o 3 segundos para que no se aburran.",
+        "Los subtítulos, siempre. La mayoría ve los reels sin sonido.",
+        "Y la música, libre de derechos dentro del vídeo, o el sonido en tendencia que añades desde la app al publicar.",
+        "Hoy coges el guion número 1 de tu fábrica y lo conviertes en tu primer reel. Que no sea perfecto: que esté publicado."
+      ],
+      "ejemplo": {
+        "texto": "Todos los reels de Lobos llevan la voz de IA «Alex», música hecha para nosotros y el logo del lobo real. Los primeros eran sencillos; los mejoramos semana a semana. Si hubiéramos esperado a que fueran perfectos, todavía no habríamos publicado ninguno.",
+        "imagen": "img/dia4-reel-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Guion para voz",
+          "texto": "Convierte este guion en un texto para leer en voz alta en 30 a 40 segundos: [pega tu guion]. Frases de máximo 12 palabras, comas y puntos donde haya que respirar, y marca con [PAUSA] los silencios. Que suene a [tu país], cercano, como si se lo contaras a un amigo."
+        },
+        {
+          "titulo": "Plano a plano",
+          "texto": "Divide este texto en escenas de 2 a 3 segundos: [pega el texto]. Para cada escena dime: qué imagen poner (captura, foto o imagen de IA), el texto corto en pantalla (máximo 5 palabras) y, si es imagen de IA, el prompt para generarla en formato vertical 9:16."
+        },
+        {
+          "titulo": "Portada que para el dedo",
+          "texto": "Dame 5 textos de portada para este reel sobre [tema], de máximo 6 palabras, que den curiosidad sin mentir. Que se lean bien en pequeño."
+        }
+      ],
+      "pasos": [
+        "Elige el guion número 1 de tu fábrica (misión 3).",
+        "Pásalo por el prompt «Guion para voz» y grábalo con tu voz o con la voz de IA de CapCut.",
+        "Saca las escenas con el prompt «Plano a plano» y móntalas en CapCut o Canva en formato vertical.",
+        "Activa los subtítulos automáticos y añade música libre.",
+        "Exporta y guárdalo. Mañana lo programas."
+      ],
+      "reto": "Termina tu primer reel y súbelo a tus historias con el texto «Mi primer reel sin cámara». Si te da vergüenza, mejor: eso significa que estás avanzando."
+    },
+    {
+      "dia": 5,
+      "titulo": "Publica en automático",
+      "minutos": 20,
+      "video": "videos/dia5.mp4",
+      "guion": [
+        "Aquí está el secreto de Lobos: el contenido sale aunque yo esté trabajando.",
+        "Hay dos niveles. El nivel 1 es gratis y lo montas hoy: programar en Meta Business Suite.",
+        "Desde Business Suite programas Instagram y Facebook a la vez, con fecha y hora. Subes la semana entera de una sentada.",
+        "TikTok también deja programar desde TikTok Studio en el ordenador.",
+        "El nivel 2 es lo que hicimos nosotros: un robot con la API oficial que lee un calendario y publica solo en las tres redes, dos veces al día.",
+        "Empieza por el nivel 1. Cuando publiques sin fallar durante un mes, el nivel 2 tiene sentido.",
+        "Una regla para no tener problemas: marca siempre el contenido hecho con IA, no publiques lo mismo diez veces y no compres seguidores."
+      ],
+      "ejemplo": {
+        "texto": "El publicador de Lobos es un robot gratuito en GitHub. Cada día, a las 13:40 y a las 19:40 (hora de España), mira el calendario, coge la pieza aprobada y la publica en Instagram y Facebook, y deja el borrador en TikTok. Nada sale sin que yo lo haya aprobado antes.",
+        "imagen": "img/dia5-publicador-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Textos de la semana",
+          "texto": "Tengo estas 7 piezas para la semana: [lista de ideas]. Escribe para cada una el texto de la publicación: primera línea gancho, 3 a 5 líneas de valor, llamada a la acción «Comenta [PALABRA]» y 5 hashtags de [tema] en español. Versión para Instagram y versión corta para TikTok."
+        },
+        {
+          "titulo": "Mejor hora para publicar",
+          "texto": "Mi público está en [país o países] y son [tipo de persona, por ejemplo: trabajadores, madres, estudiantes]. Propón 2 horas al día para publicar, explicando por qué, y ten en cuenta la diferencia horaria si son varios países."
+        }
+      ],
+      "pasos": [
+        "Entra en business.facebook.com con tu cuenta y conecta Instagram si aún no lo está.",
+        "Ve a Planificador y crea una publicación nueva para Instagram y Facebook.",
+        "Sube tu reel de la misión 4 con su texto y prográmalo para mañana.",
+        "Programa al menos 3 piezas más de tu calendario.",
+        "Activa la etiqueta de contenido IA cuando la app te la pida."
+      ],
+      "reto": "Deja programados como mínimo 3 días de contenido y haz una captura del planificador lleno. Esa captura es tu primera semana en piloto automático."
+    },
+    {
+      "dia": 6,
+      "titulo": "Mensajes que venden",
+      "minutos": 15,
+      "video": "videos/dia6.mp4",
+      "guion": [
+        "Publicar trae visitas. Las ventas llegan por mensaje.",
+        "La gente no compra desde un reel: comenta, te escribe, pregunta, y ahí decide.",
+        "Por eso cada pieza termina con «comenta una palabra». Cuando alguien la comenta, un asistente como ManyChat le manda tu regalo o tu enlace por mensaje directo, al momento.",
+        "ManyChat tiene un plan gratis para empezar: una palabra, una respuesta y un enlace.",
+        "Y en WhatsApp Business preparas un mensaje de bienvenida y respuestas rápidas para las preguntas de siempre: precio, cómo se paga, si sirve para mí.",
+        "La IA te escribe esas respuestas. Tú les das tu tono.",
+        "Responder rápido vende más que responder perfecto."
+      ],
+      "ejemplo": {
+        "texto": "En Lobos, quien comenta «IA» en un reel recibe por mensaje directo la Guía del Lobo gratis, en segundos y sin que yo toque el móvil. Así empieza la conversación y, a partir de ahí, la venta.",
+        "imagen": "img/dia6-manychat-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Respuestas a las preguntas de siempre",
+          "texto": "Vendo [tu producto] a [precio] para [público]. Escribe respuestas cortas de WhatsApp (máximo 3 líneas) para estas preguntas: ¿cuánto cuesta?, ¿cómo pago?, ¿sirve si empiezo de cero?, ¿y si no me funciona?, lo pienso y te digo. Tono cercano, sin presionar, y cada respuesta termina con una pregunta que siga la conversación."
+        },
+        {
+          "titulo": "Mensaje automático de la palabra clave",
+          "texto": "Alguien comentó [PALABRA] en mi reel sobre [tema]. Escribe el mensaje directo automático que recibe: saludo, el regalo prometido con el enlace [enlace], y una pregunta para saber qué necesita. Máximo 4 líneas."
+        }
+      ],
+      "pasos": [
+        "Crea una cuenta gratis en ManyChat y conéctala con tu Instagram.",
+        "Monta la automatización «Enviar enlace desde comentarios» con tu palabra clave.",
+        "Instala WhatsApp Business si no lo tienes y escribe el mensaje de bienvenida.",
+        "Crea 5 respuestas rápidas con el primer prompt.",
+        "Pruébalo: comenta tu palabra desde otra cuenta y mira si llega el mensaje."
+      ],
+      "reto": "Haz que un amigo comente tu palabra clave y te escriba por WhatsApp. Si las dos cosas le llegan sin que tú hagas nada, tu sistema de mensajes funciona."
+    },
+    {
+      "dia": 7,
+      "titulo": "Tu primera venta",
+      "minutos": 20,
+      "video": "videos/dia7.mp4",
+      "guion": [
+        "Último día, y es el que más importa: hoy pones algo a la venta.",
+        "No hace falta un curso enorme. Puede ser una guía, una plantilla, una sesión o un servicio. Lo que salió en tu misión 1.",
+        "Para cobrar por internet desde Colombia o España, Hotmart te lo pone fácil: subes el producto, pones el precio y te da un enlace de pago.",
+        "El precio: empieza bajo, para que comprar sea fácil. Entre 5 y 20 euros, o su equivalente en pesos.",
+        "Y para venderlo, un post en cuatro partes: el problema, lo que cambia con tu producto, qué incluye y la llamada a la acción.",
+        "Tu primera venta no te hará rico. Te demostrará que funciona, y eso lo cambia todo.",
+        "Bienvenido de verdad a la manada. Ahora a repetir cada semana."
+      ],
+      "ejemplo": {
+        "texto": "Este mismo curso es nuestro ejemplo: lo creamos con IA, lo subimos a Hotmart a 14,99 € y lo vendemos con el sistema de los días 3 a 6. Mi primera venta por internet fue en diciembre de 2020; empezar pequeño fue lo que me permitió seguir.",
+        "imagen": "img/dia7-hotmart-lobos.jpg"
+      },
+      "prompts": [
+        {
+          "titulo": "Tu producto en una página",
+          "texto": "Mi oferta es: [tu frase de la misión 1]. Diseña un producto digital sencillo que pueda crear en 3 días: nombre, qué incluye (máximo 5 partes), formato (PDF, vídeos, plantillas o sesión) y precio de entrada en euros y en pesos colombianos. Dame también la descripción para Hotmart en 5 líneas."
+        },
+        {
+          "titulo": "Post de venta en 4 partes",
+          "texto": "Escribe un carrusel de venta de 6 láminas para [producto] a [precio], dirigido a [público]. Lámina 1: gancho con el problema. 2 y 3: el problema y lo que cuesta no resolverlo. 4: lo que cambia con el producto. 5: qué incluye y precio. 6: llamada a la acción «Comenta [PALABRA]». Máximo 20 palabras por lámina. Sin testimonios ni cifras inventadas."
+        }
+      ],
+      "pasos": [
+        "Saca tu producto con el primer prompt y créalo (empieza por la parte más pequeña).",
+        "Crea tu cuenta en Hotmart y da de alta el producto con su precio.",
+        "Copia tu enlace de pago y ponlo en la respuesta automática de ManyChat.",
+        "Haz el carrusel de venta con el segundo prompt y prográmalo.",
+        "Cuéntaselo a 10 personas que conozcas por WhatsApp."
+      ],
+      "reto": "Publica tu post de venta y manda tu enlace a 10 personas. Cuando llegue tu primera venta, cuéntanoslo en @lobosvisionariosia: lo celebramos con toda la manada."
+    }
+  ],
+  "bonos": [
+    { "titulo": "IA Quickstart Checklist", "texto": "El checklist de la web para arrancar con la IA paso a paso.", "url": "/checklist.html" },
+    { "titulo": "Calendario de 30 días", "texto": "Qué publicar cada día durante un mes, listo para descargar.", "url": "" }
+  ]
+}
