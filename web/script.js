@@ -1,160 +1,136 @@
-// ===== FAQ ACCORDION =====
-function toggleFaq(btn) {
-    const answer = btn.nextElementSibling;
-    const isOpen = btn.classList.contains('open');
-    // Close all
-    document.querySelectorAll('.faq-q.open').forEach(b => {
-        b.classList.remove('open');
-        b.nextElementSibling.classList.remove('open');
-    });
-    // Open clicked if it was closed
-    if (!isOpen) {
-        btn.classList.add('open');
-        answer.classList.add('open');
-    }
+// Lobos Visionarios · landing v2 (25 dic 2026)
+var LV_PRECIO = 14.99;
+var LV_PRODUCTO = 'Domina la IA PRO: Edición Lobo';
+
+function lvTrack(evento, datos) {
+    if (typeof fbq !== 'undefined') fbq('track', evento, datos || {});
 }
 
-// ===== HAMBURGER MENU =====
-const hamburger = document.getElementById('hamburger');
-const mainNav   = document.getElementById('main-nav');
-
-if (hamburger && mainNav) {
-    hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('open');
-        mainNav.classList.toggle('open');
-        document.body.style.overflow = mainNav.classList.contains('open') ? 'hidden' : '';
-    });
-
-    // Cerrar al hacer clic en un link del menú
-    mainNav.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            hamburger.classList.remove('open');
-            mainNav.classList.remove('open');
-            document.body.style.overflow = '';
-        });
-    });
-}
-
-// Scroll Reveal Animation
-
-document.addEventListener('DOMContentLoaded', () => {
-    const observerOptions = {
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
-    }, observerOptions);
-
-    // Elements to animate
-    const animateElements = document.querySelectorAll('.feature-card, .module-card, .section-title');
-    
-    animateElements.forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-    });
-});
-
-// Smooth Scroll
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth'
-            });
-        }
-    });
-});
-
-// Navbar background change on scroll
-window.addEventListener('scroll', () => {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        navbar.style.background = 'rgba(5, 7, 10, 0.95)';
-        navbar.style.padding = '1rem 0';
-    } else {
-        navbar.style.background = 'rgba(5, 7, 10, 0.8)';
-        navbar.style.padding = '1.5rem 0';
-    }
-});
-
-// Exit Intent Pop-up Logic
-let modalShown = false;
-
-document.addEventListener('mouseleave', (e) => {
-    if (e.clientY < 0 && !modalShown) {
-        document.getElementById('exit-modal').style.display = 'block';
-        modalShown = true;
-    }
-});
-
-// Close Modal
-document.querySelector('.close-modal').addEventListener('click', () => {
-    document.getElementById('exit-modal').style.display = 'none';
-});
-
-window.addEventListener('click', (e) => {
-    const modal = document.getElementById('exit-modal');
-    if (e.target == modal) {
-        modal.style.display = 'none';
-    }
-});
-
-// ===== WHATSAPP FORM =====
-const waForm = document.getElementById('wa-form');
-if (waForm) {
-    waForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const name = document.getElementById('wa-name').value.trim();
-
-        // Mensaje exacto del brief de marca
-        const msg = encodeURIComponent(`Hola, soy ${name}. Quiero saber más sobre Dominando la IA PRO`);
-
-        // Facebook Pixel: Lead desde WhatsApp
-        if (typeof fbq !== 'undefined') {
-            fbq('track', 'Lead', { content_name: 'WhatsApp Support Lead' });
-        }
-
-        window.open(`https://wa.me/34614882187?text=${msg}`, '_blank');
-    });
-}
-
-// ===== PIXEL TRACKING FUNCTIONS =====
-
-// Clic en botón de compra → evento InitiateCheckout
+// Clic en cualquier botón de compra → InitiateCheckout
 function trackPurchaseClick() {
-    if (typeof fbq !== 'undefined') {
-        fbq('track', 'InitiateCheckout', {
-            content_name: 'Dominando la IA PRO',
-            value: 24.99,
-            currency: 'USD'
+    lvTrack('InitiateCheckout', { content_name: LV_PRODUCTO, value: LV_PRECIO, currency: 'USD' });
+}
+document.querySelectorAll('[data-compra]').forEach(function (a) {
+    a.addEventListener('click', trackPurchaseClick);
+});
+
+// Menú móvil
+var hamb = document.getElementById('hamb');
+var menu = document.getElementById('menu');
+if (hamb && menu) {
+    hamb.addEventListener('click', function () {
+        var abierto = menu.classList.toggle('abierto');
+        hamb.classList.toggle('abierto', abierto);
+        hamb.setAttribute('aria-expanded', abierto);
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+            menu.classList.remove('abierto');
+            hamb.classList.remove('abierto');
+            hamb.setAttribute('aria-expanded', 'false');
         });
+    });
+}
+
+// Navegación sólida, barra móvil
+var nav = document.getElementById('nav');
+var barra = document.getElementById('barra');
+var oferta = document.getElementById('cta');
+function alDesplazar() {
+    var y = window.scrollY;
+    nav.classList.toggle('solida', y > 40);
+    if (barra) {
+        var r = oferta ? oferta.getBoundingClientRect() : null;
+        var enOferta = r && r.top < window.innerHeight && r.bottom > 0;
+        barra.classList.toggle('ver', y > window.innerHeight * 0.8 && !enOferta);
     }
 }
+window.addEventListener('scroll', alDesplazar, { passive: true });
+alDesplazar();
 
-// Usuario llega a la sección CTA → evento ViewContent
-const ctaSection = document.getElementById('cta');
-if (ctaSection) {
-    const ctaObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                if (typeof fbq !== 'undefined') {
-                    fbq('track', 'ViewContent', {
-                        content_name: 'CTA Section - Dominando la IA PRO',
-                        value: 24.99,
-                        currency: 'USD'
-                    });
-                }
-                ctaObserver.unobserve(entry.target);
-            }
+// Aparición suave al hacer scroll
+if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('ok'); obs.unobserve(e.target); }
         });
-    }, { threshold: 0.5 });
-    ctaObserver.observe(ctaSection);
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.sec h2, .tarjeta, .mision, .linea li, .col, .caja, .frase, .tira').forEach(function (el) {
+        el.classList.add('rev');
+        obs.observe(el);
+    });
 }
 
+// Llega a la oferta → ViewContent (una vez)
+if (oferta && 'IntersectionObserver' in window) {
+    var obsOferta = new IntersectionObserver(function (entradas) {
+        if (entradas[0].isIntersecting) {
+            lvTrack('ViewContent', { content_name: LV_PRODUCTO, value: LV_PRECIO, currency: 'USD' });
+            obsOferta.disconnect();
+        }
+    }, { threshold: 0.4 });
+    obsOferta.observe(oferta);
+}
+
+// Ventana de salida (downsell): ratón sale por arriba en escritorio,
+// o en móvil cuando alguien vuelve rápido hacia arriba tras leer la oferta.
+var modal = document.getElementById('exit-modal');
+var modalVisto = false;
+try { modalVisto = sessionStorage.getItem('lv_modal') === '1'; } catch (e) {}
+function abrirModal() {
+    if (modalVisto || !modal) return;
+    modalVisto = true;
+    try { sessionStorage.setItem('lv_modal', '1'); } catch (e) {}
+    modal.hidden = false;
+}
+function cerrarModal() { if (modal) modal.hidden = true; }
+document.addEventListener('mouseleave', function (e) { if (e.clientY < 0) abrirModal(); });
+if (modal) {
+    modal.querySelector('.cerrar').addEventListener('click', cerrarModal);
+    modal.addEventListener('click', function (e) { if (e.target === modal) cerrarModal(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') cerrarModal(); });
+}
+var vioOferta = false, ultY = 0, ultT = 0;
+window.addEventListener('scroll', function () {
+    if (oferta && oferta.getBoundingClientRect().top < window.innerHeight * 0.5) vioOferta = true;
+    var y = window.scrollY, t = Date.now();
+    if (vioOferta && window.matchMedia('(max-width:900px)').matches && ultT && (ultY - y) > 900 && (t - ultT) < 600) abrirModal();
+    if (t - ultT > 300) { ultY = y; ultT = t; }
+}, { passive: true });
+
+// WhatsApp
+var waForm = document.getElementById('wa-form');
+if (waForm) {
+    waForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nombre = document.getElementById('wa-name').value.trim();
+        var msg = encodeURIComponent('Hola Anderson, soy ' + nombre + '. Quiero saber más sobre ' + LV_PRODUCTO);
+        lvTrack('Lead', { content_name: 'WhatsApp' });
+        window.open('https://wa.me/34614882187?text=' + msg, '_blank');
+    });
+}
+
+// Avatar en movimiento (WebM con transparencia). Safari/iOS no muestra la
+// transparencia del VP9, así que allí se queda la imagen fija.
+(function () {
+    var img = document.querySelector('.hero-av .av');
+    if (!img) return;
+    var ua = navigator.userAgent;
+    var webkitApple = /iPhone|iPad|iPod/.test(ua) || (/Safari/.test(ua) && !/Chrome|Chromium|Edg|OPR|Firefox/.test(ua));
+    var v = document.createElement('video');
+    if (webkitApple || !v.canPlayType('video/webm; codecs="vp9"')) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (navigator.connection && navigator.connection.saveData) return;
+    v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+    v.poster = img.currentSrc || img.src;
+    v.className = img.className;
+    v.width = 720; v.height = 880;
+    v.setAttribute('aria-label', img.alt);
+    v.src = '/assets/v2/anderson-saluda-busto.webm';
+    v.addEventListener('playing', function () { img.replaceWith(v); }, { once: true });
+    v.style.position = 'absolute'; v.style.opacity = '0';
+    img.parentNode.appendChild(v);
+    v.play().catch(function () {});
+    v.addEventListener('playing', function () { v.style.position = ''; v.style.opacity = ''; }, { once: true });
+})();

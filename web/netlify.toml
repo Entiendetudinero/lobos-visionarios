@@ -41,3 +41,8 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+[[redirects]]
+  from = "/curso"
+  to = "/?src=mc_curso"
+  status = 302

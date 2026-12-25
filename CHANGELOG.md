@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.29.0] · 2026-12-25 · Web nueva: Edición Lobo a 14,99 USD
+### Cambiado
+- `web/index.html`, `style.css`, `script.js` rehechos: neuroventas (instinto → emoción → lógica), historia real de Anderson (2020, Valencia 2022, la manada), 7 misiones, antes/después, para quién, oferta, FAQ y cierre. Identidad azul y Montserrat.
+- Precio del curso Domina la IA PRO: Edición Lobo a 14,99 USD en toda la página (píxel InitiateCheckout/ViewContent 14.99). Downsell /downsell igual (4,99 USD), ventana de salida en escritorio y móvil.
+- Avatar 3D de Anderson con el logo en la camiseta (GLB del hilo del avatar): saludo en bucle WebM con transparencia en el hero (imagen fija en Safari/iOS) y pose de manos abiertas en la oferta. og-image nueva.
+### Añadido
+- Enlace corto `/curso` → `/?src=mc_curso` (ManyChat CURSO).
+
 ## [1.28.0] · 2026-12-25 · Regalo, videollamada y stickers aprobados
 ### Cambiado
 - LV-061 «Se te olvidó un regalo» y LV-060 «La videollamada de Nochebuena» aprobados por Anderson el 25 dic a las 03:30 y publicados al momento (aún Nochebuena en Colombia). LV-062 «Stickers con audio» aprobado para el 25 dic a las 13:40.
