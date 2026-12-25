@@ -2047,16 +2047,29 @@
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "17891050746505048",
+      "publicado_en": "2026-12-25T03:44+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-25T03:45+01:00",
+          "id": "1850101836245301",
+          "enlace": "https://www.facebook.com/reel/1850101836245301/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-25T03:45+01:00",
+          "id": "v_inbox_file~v2.7723066880671385608",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-060",
       "fecha": "2026-12-25",
       "hora": "03:40",
@@ -2065,12 +2078,12 @@
       "gancho": "Hay una Navidad que solo entienden los que viven lejos",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-25_reel_videollamada.mp4"
+        "03-contenido/publicado/2026-12-25_reel_videollamada.mp4"
       ],
       "pie": "Hay una Navidad que solo entienden los que viven lejos: la que se celebra por videollamada 📱🎄\nY cuando preguntan «¿cómo te va?», dices «bien»… aunque no sea del todo cierto.\nAnderson hizo su primera venta digital en 2020, con un equipo. En 2022 llegó a Valencia. Camarero, cocinero, repartidor… y nunca soltó lo digital. Hoy enseña a vender con IA desde el móvil.\nSi quieres empezar 2027 con algo tuyo desde el celular: Domina la IA PRO, Edición Lobo (14,99 €).\nComenta CURSO y te mando el enlace. Y mándaselo a quien pasa esta Navidad lejos de casa 🐺",
       "hashtags": "#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios",
       "formula": "PASTOR",
-      "notas": "23 dic: idea 4 del radar del 23 dic, aprobada para producir por Anderson. Sin el detalle no confirmado de 'primera Navidad en Valencia con turnos de cocina'; solo datos confirmados (primera venta 2020 con equipo, Valencia desde 2022, trabajos). Extra el 25 a las 13:40 junto a LV-042. CTA CURSO: requiere flujo ManyChat CURSO activo. Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia). Publicación inmediata (Nochebuena en Colombia)."
+      "notas": "23 dic: idea 4 del radar del 23 dic, aprobada para producir por Anderson. Sin el detalle no confirmado de 'primera Navidad en Valencia con turnos de cocina'; solo datos confirmados (primera venta 2020 con equipo, Valencia desde 2022, trabajos). Extra el 25 a las 13:40 junto a LV-042. CTA CURSO: requiere flujo ManyChat CURSO activo. Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia). Publicación inmediata (Nochebuena en Colombia). https://www.instagram.com/reel/DhWu3K6hqkn/"
     },
     {
       "zona": "Europe/Madrid",

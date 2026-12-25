@@ -1381,17 +1381,30 @@
    "hora": "03:40",
    "formato": "reel",
    "titulo": "La videollamada de Nochebuena",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-25_reel_videollamada.mp4"
+    "03-contenido/publicado/2026-12-25_reel_videollamada.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-25T03:45+01:00",
+     "id": "1850101836245301",
+     "enlace": "https://www.facebook.com/reel/1850101836245301/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-25T03:45+01:00",
+     "id": "v_inbox_file~v2.7723066880671385608",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhWu3K6hqkn/",
    "textos": {
     "tiktok": "Hay una Navidad que solo entienden los que viven lejos: la que se celebra por videollamada 📱🎄\nY cuando preguntan «¿cómo te va?», dices «bien»… aunque no sea del todo cierto.\nAnderson hizo su primera venta digital en 2020, con un equipo. En 2022 llegó a Valencia. Camarero, cocinero, repartidor… y nunca soltó lo digital. Hoy enseña a vender con IA desde el móvil.\nSi quieres empezar 2027 con algo tuyo desde el celular: Domina la IA PRO, Edición Lobo (14,99 €).\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Hay una Navidad que solo entienden los que viven lejos: la que se celebra por videollamada 📱🎄\nY cuando preguntan «¿cómo te va?», dices «bien»… aunque no sea del todo cierto.\nAnderson hizo su primera venta digital en 2020, con un equipo. En 2022 llegó a Valencia. Camarero, cocinero, repartidor… y nunca soltó lo digital. Hoy enseña a vender con IA desde el móvil.\nSi quieres empezar 2027 con algo tuyo desde el celular: Domina la IA PRO, Edición Lobo (14,99 €).\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios"
