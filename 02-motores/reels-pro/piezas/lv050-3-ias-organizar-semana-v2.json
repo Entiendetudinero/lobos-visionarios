@@ -1,0 +1,72 @@
+[
+ {
+  "tipo": "antesdespues",
+  "dur": 5,
+  "h": "TU LUNES",
+  "t2": 1.8,
+  "antes": "23 pendientes en la cabeza 😵",
+  "despues": "1. Responder clientes\n2. Publicar\n3. Llamar al proveedor\n*Solo 3. Lo importante primero.*",
+  "text": "Tres IAs gratis",
+  "voz": "¿Tu semana se te va sin hacer lo importante? | Tres I As gratis para organizarla."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tag": "IA 1",
+  "big": "ChatGPT",
+  "size": 150,
+  "sub": "Le dictas todo y te devuelve un *plan por días*",
+  "text": "Vacía tu cabeza",
+  "voz": "Uno: ChatGPT. Díctale con la voz todo lo que tienes pendiente, y pídele un plan por días, con lo importante primero."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tag": "IA 2",
+  "big": "Gemini",
+  "size": 150,
+  "sub": "Conectado a tu *Gmail y Google Calendar*",
+  "text": "Tu agenda, al día",
+  "voz": "Dos: Gemini. Conéctalo a tu correo y a tu calendario de Google, y pregúntale qué tienes esta semana y qué correos debes contestar."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tag": "IA 3",
+  "big": "Claude",
+  "size": 150,
+  "sub": "Convierte tus ideas en *textos listos*",
+  "text": "Contenido, adelantado",
+  "voz": "Tres: Claude. Pásale tus ideas de la semana, y te devuelve los textos de tus publicaciones, listos para revisar."
+ },
+ {
+  "tipo": "phone",
+  "dur": 6,
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "Cópialo 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Tengo esto pendiente: […]. Organízalo de lunes a viernes, máximo 3 tareas al día, lo importante primero."
+   },
+   {
+    "de": "bot",
+    "t": 3.2,
+    "tw": 1.8,
+    "txt": "Lunes: 1. Clientes ✅ 2. Publicar ✅ 3. Proveedor ✅\nMartes: …"
+   }
+  ],
+  "text": "El prompt del domingo",
+  "voz": "El domingo, usa este prompt: organízalo de lunes a viernes, máximo tres tareas al día, lo importante primero."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Cada domingo",
+  "text": "10 minutos que te salvan la semana",
+  "voz": "Guárdalo. Diez minutos el domingo, te salvan la semana."
+ }
+]

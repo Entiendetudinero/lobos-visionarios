@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "titulo",
+  "dur": 3.5,
+  "tag": "PRIMERA VENTA",
+  "big": "No es tu producto",
+  "size": 120,
+  "sub": "Son estos *3 errores*",
+  "text": "¿Aún sin tu primera venta?",
+  "voz": "Si todavía no has hecho tu primera venta, casi nunca es por el producto. | Son estos tres errores."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 6,
+  "h": "ERROR 1 · VENDER A TODOS",
+  "t2": 1.8,
+  "antes": "Vendo tortas caseras para todo el mundo 🎂",
+  "despues": "Tortas sin azúcar para *diabéticos en Valencia* 🎂\nPedidos con 48 h",
+  "text": "Elige a una persona",
+  "voz": "Uno: venderle a todo el mundo. Mira: tortas para todos, o tortas sin azúcar para diabéticos en Valencia. La segunda, alguien la está buscando hoy."
+ },
+ {
+  "tipo": "mito",
+  "dur": 4.5,
+  "mito": "Primero tiene que estar perfecto",
+  "verdad": "La versión 1 publicada vende más que la *perfecta que nunca sale*",
+  "t2": 1.5,
+  "text": "Publica la versión 1",
+  "voz": "Dos: esperar a que esté perfecto. La primera versión publicada vende más que la perfecta que nunca sale."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 5.5,
+  "h": "ERROR 3 · HABLAR DEL PRODUCTO",
+  "t2": 1.8,
+  "antes": "Curso de 7 módulos con 20 vídeos",
+  "despues": "En 7 días tienes *tu oferta publicada* y lista para vender",
+  "text": "Vende el después",
+  "voz": "Tres: hablar del producto. Nadie compra siete módulos. Compra lo que consigue con ellos."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5,
+  "h": "HAZ ESTO",
+  "icons": [
+   "🎯",
+   "🚀",
+   "✨"
+  ],
+  "items": [
+   "Una persona, un problema|Escríbelo en una frase",
+   "Publica la versión 1|Mejórala con lo que te pregunten",
+   "Vende el después|Cómo vive tu cliente al terminar"
+  ],
+  "text": "Tu plan para la primera venta",
+  "voz": "Haz esto: una persona y un problema. Publica la versión uno. Y vende el después."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 🔖",
+  "kicker": "🐺 Lobos Visionarios",
+  "text": "¿Cuál te pasa a ti?",
+  "voz": "Guárdalo, y dime en comentarios cuál de los tres te pasa a ti."
+ }
+]

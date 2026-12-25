@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:MS;src:url(Montserrat.woff2)}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:MS,"Noto Color Emoji",sans-serif;color:#fff;background:#04070d}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(1000px 800px at 80% 10%,#0f2a4a 0%,#07101e 50%,#03060b 100%)}
+#grid{inset:0;background-image:linear-gradient(rgba(46,168,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(46,168,255,.06) 1px,transparent 1px);background-size:60px 60px}
+#ghost{right:-300px;bottom:0px;width:900px;opacity:.10}
+#bug{left:80px;top:150px;display:flex;align-items:center;gap:18px}
+#bug .b{width:76px;height:76px;border-radius:50%;background:#071426 url(lobo-real.png) center/118% no-repeat;border:3px solid #2EA8FF;box-shadow:0 0 22px #2EA8FF88}
+#bug .t{font-size:24px;font-weight:800;letter-spacing:5px}#bug .t b{color:#2EA8FF}#bug small{display:block;font-size:18px;letter-spacing:4px;color:#8fb2d3}
+#num{right:80px;top:170px;font-size:24px;font-weight:800;color:#8fb2d3;letter-spacing:3px}
+#c{left:80px;right:80px;top:300px;bottom:380px;display:flex;flex-direction:column;justify-content:center}
+#foot{left:80px;right:80px;bottom:250px;display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:700;color:#8fb2d3}
+.dots{display:flex;gap:10px}.dots b{width:12px;height:12px;border-radius:8px;background:#ffffff30}.dots b.on{width:40px;background:#2EA8FF}
+.tag{display:inline-block;font-size:26px;font-weight:900;letter-spacing:5px;color:#04070d;background:#2EA8FF;padding:10px 20px;border-radius:10px;margin-bottom:34px;box-shadow:0 0 26px #2EA8FF77;align-self:flex-start}
+h1{font-size:110px;line-height:1;font-weight:900;letter-spacing:-3px;margin:0 0 40px}
+.emo{width:220px;height:220px;border-radius:56px;display:grid;place-items:center;font-size:120px;margin-bottom:44px;background:linear-gradient(150deg,rgba(46,168,255,.35),rgba(13,79,143,.25));border:2px solid rgba(46,168,255,.5);box-shadow:0 0 60px rgba(46,168,255,.25)}
+h2{font-size:84px;line-height:1.05;font-weight:900;letter-spacing:-2px;margin:0 0 36px}
+.g{background:linear-gradient(180deg,#fff,#5fbaff);-webkit-background-clip:text;color:transparent}.a{color:#2EA8FF}
+p{font-size:46px;line-height:1.38;color:#d3deea;margin:0 0 26px;font-weight:600}p b{color:#fff;font-weight:800}
+.glass{background:linear-gradient(160deg,rgba(22,44,70,.72),rgba(8,18,32,.72));border:2px solid rgba(46,168,255,.38);border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.it{display:flex;gap:28px;align-items:center;padding:28px 32px;margin-bottom:22px;font-size:38px;font-weight:800;line-height:1.18}
+.it i{font-style:normal;flex:0 0 84px;height:84px;border-radius:24px;background:linear-gradient(150deg,#2EA8FF,#0d4f8f);display:grid;place-items:center;font-size:42px;font-weight:900}
+.it small{display:block;font-size:28px;color:#8fb2d3;font-weight:600;margin-top:6px}
+.note{font-size:26px;color:#7f99b5;font-weight:600;margin-top:18px}
+.pill{display:inline-block;background:#2EA8FF;color:#04070d;font-weight:900;font-size:52px;padding:24px 50px;border-radius:999px;box-shadow:0 0 40px #2EA8FF88;align-self:flex-start;margin-top:20px}
+.box{padding:40px 44px;font-size:38px;line-height:1.4;font-weight:600;color:#dcecff}
+.compacto .it{padding:18px 28px;margin-bottom:14px;font-size:34px}.compacto .it i{flex-basis:64px;height:64px;font-size:32px}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+@keyframes glow{0%,100%{box-shadow:0 0 40px #2EA8FF88}50%{box-shadow:0 0 90px #2EA8FFee}}
+@keyframes drift{from{background-position:0 0}to{background-position:0 120px}}
+.anim #c>*{opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+.anim .pill{animation:pop .6s forwards,glow 1.6s 1s infinite!important}
+.anim #ghost{animation:zoom 8s linear forwards}
+.anim #grid{animation:drift 8s linear forwards}
+.anim .it{opacity:0;animation:up .55s forwards}
+</style></head><body>
+<div id="bg" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
+<div id="bug" class="abs"><div class="b"></div><div class="t">LOBOS VISIONARIOS <b>IA</b><small>LA MANADA DIGITAL</small></div></div>
+<div id="num" class="abs"></div><div id="c" class="abs"></div>
+<div id="foot" class="abs"><span>@lobosvisionariosia</span><div class="dots" id="dots"></div><span id="sw">Desliza →</span></div>
+<script>
+const hl=s=>(s||'').replace(/\*(.+?)\*/g,'<span class="a">$1</span>');
+window.seek=t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
+window.slide=(S,i)=>{const s=S[i],n=S.length;document.getElementById('num').textContent=s.esquina||'';
+ document.getElementById('dots').innerHTML='';document.getElementById('sw').textContent=s.pie||'';
+ const g=document.getElementById('ghost');g.style.opacity=s.portada||s.final?.55:.22;g.style.width=s.portada||s.final?'1000px':'900px';g.style.filter=s.portada||s.final?'drop-shadow(0 0 40px rgba(46,168,255,.5))':'none';
+ let h='';if(s.emoji)h+=`<div class="emo">${s.emoji}</div>`;if(s.tag)h+=`<div class="tag">${s.tag}</div>`;
+ if(s.h1)h+=`<h1>${hl(s.h1)}</h1>`;if(s.h2)h+=`<h2>${hl(s.h2)}</h2>`;
+ (s.p||[]).forEach(x=>h+=`<p>${hl(x)}</p>`);
+ if(s.items)h+=s.items.map((x,k)=>{const [a,b]=x.split('|');return `<div class="glass it"><i>${s.icons?s.icons[k]:k+1}</i><div>${hl(a)}${b?`<small>${hl(b)}</small>`:''}</div></div>`}).join('');
+ if(s.box)h+=`<div class="glass box">${hl(s.box)}</div>`;
+ if(s.pill)h+=`<div class="pill">${(s.pill||'').replace(/\*/g,'')}</div>`;
+ if(s.nota)h+=`<div class="note">${s.nota}</div>`;
+ const c=document.getElementById('c');c.innerHTML=h;c.classList.toggle('compacto',(s.items||[]).length>4);let d=.25;[...c.children].forEach(e=>{e.style.animationDelay=d+'s';d+=.35;if(e.classList.contains('it')){}});[...c.querySelectorAll('.it')].forEach((e,k)=>e.style.animationDelay=(.9+k*.25)+'s');};
+</script></body></html>

@@ -1,0 +1,6 @@
+[
+{"tipo":"novena","modo":"cena","dur":5,"musica":"novena","burbuja":"¿Y tú de qué vives? ¿De mirar el celular? 🤨","tb":0.3,"tag":"HISTORIA ILUSTRATIVA","text":"¿Y tú de qué vives?","voz":"{intriga} Cena de Nochebuena. | Y el tío de siempre: | {golpe} “¿y tú de qué vives? ¿De mirar el celular?”"},
+{"tipo":"mito","dur":6,"mito":"Vender por internet no es un trabajo de verdad","verdad":"Hay clientes *reales*, horas y constancia. Cambia la herramienta, no el esfuerzo.","size":78,"t2":2.2,"text":"Cambia la herramienta","voz":"Vender por internet no es un trabajo de verdad. | {golpe} Falso. | {cercano} Detrás de cada venta hay clientes reales, horas, y constancia. | Cambia la herramienta. No el esfuerzo."},
+{"tipo":"novena","modo":"pedido","dur":7,"tono":"cercano","titulo":"LO QUE HICE ESTE AÑO","pedidos":[["🛒 PRIMERA VENTA","Un pedido pagado ✔",1.6],["🙋 PRIMER CLIENTE","«¿Me haces otro para enero?»",3.0],["📚 LO QUE APRENDÍ","Publicar, responder, cobrar",4.4]],"tf":4.6,"text":"No discutas: enséñaselo","voz":"La próxima vez, no discutas. | Enséñale tu primera venta, | tu primer cliente, | o lo que aprendiste este año."},
+{"tipo":"outro","dur":5,"tono":"cercano","pill":"Etiqueta al tío 😂","kicker":"🐺 Orgullo de manada","text":"Mándaselo a ese tío","voz":"Este año, responde con orgullo. | Y mándaselo a ese tío… antes de la cena."}
+]

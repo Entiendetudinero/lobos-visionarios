@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0B0E10">
-<title>Lobos · subir a TikTok y Facebook</title>
+<title>Lobos · TikTok y Facebook</title>
 <link rel="apple-touch-icon" href="../regalos/assets/lobo.jpg">
 <style>
 @font-face{font-family:M;src:url(../regalos/assets/Montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -42,6 +42,9 @@ video,.car img{display:block;width:100%;max-height:62vh;background:#000;object-f
 .tt{background:var(--tt)}.fb{background:var(--fb)}.gris{background:#24303d}
 .bts .full{grid-column:1/-1}
 .ok{background:#1f9d55!important}
+.tk{background:var(--carta);border:1px solid var(--linea);border-left:4px solid var(--tt);border-radius:14px;margin:12px 0;padding:12px 14px}
+.tk .n{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tt);font-weight:800}
+.tk h2{font-size:16px;font-weight:800;margin:2px 0 6px}
 .vacio{text-align:center;color:var(--acento);padding:40px 10px}
 footer{text-align:center;color:#6f7d8b;font-size:12px;margin-top:26px}
 </style>
@@ -49,13 +52,13 @@ footer{text-align:center;color:#6f7d8b;font-size:12px;margin-top:26px}
 <body>
 <div class="w">
 <header><img src="../regalos/assets/lobo.jpg" alt=""><h1><small>Lobos Visionarios IA</small>Subir a TikTok y Facebook</h1></header>
-<div class="pasos"><b>Así de rápido:</b> 1) <b>Vídeo</b> → elige TikTok (o "Guardar vídeo"). 2) <b>Copiar texto</b> y pégalo al publicar. 3) Toca <b>Ya lo subí</b> para tachar la pieza.</div>
-<div class="filtro"><button data-f="pend" class="on">Pendientes</button><button data-f="todo">Todas</button></div>
+
+<div class="filtro"><button data-f="tt" class="on">TikTok por publicar</button><button data-f="pend">Pendientes</button><button data-f="todo">Todas</button></div>
 <div id="lista"><p class="vacio">Cargando…</p></div>
 <footer>Se actualiza solo cuando el robot publica en Instagram.</footer>
 </div>
 <script>
-var BASE='../', filtro='pend', datos=[];
+var BASE='../', filtro='tt', datos=[];
 var HECHO=JSON.parse(localStorage.getItem('lobos-hecho')||'{}');
 function guardaHecho(){localStorage.setItem('lobos-hecho',JSON.stringify(HECHO))}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -91,8 +94,25 @@ function bloqueRed(p,r,nom,cls){
    '<button class="'+cls+'" data-a="txt" data-r="'+r+'">Copiar texto</button>'+
    '<button class="gris" data-a="hecho" data-r="'+r+'">'+(HECHO[p.id+':'+r]?'Desmarcar':'Ya lo subí')+'</button></div></div>';
 }
+function ttPend(){
+  return datos.filter(function(p){var e=(p.estado_redes||{}).tiktok;return e&&['en-bandeja','manual'].indexOf(e.estado)>=0&&!HECHO[p.id+':tiktok']})
+   .sort(function(a,b){var x=a.estado_redes.tiktok,y=b.estado_redes.tiktok;return(x.en||a.fecha).localeCompare(y.en||b.fecha)});
+}
+function f2(s){return s?s.slice(8,10)+'/'+s.slice(5,7)+(s.length>11?' '+s.slice(11,16):''):''}
+function pintaTT(l){
+  var ps=ttPend();
+  document.querySelector('[data-f=tt]').textContent='TikTok por publicar ('+ps.length+')';
+  if(!ps.length){l.innerHTML='<p class="vacio">🐺 No tienes nada pendiente en TikTok.</p>';return}
+  l.innerHTML='<div class="pasos">Están en el <b>mismo orden en que te llegan a la bandeja de TikTok</b>. Abre el borrador, toca <b>Copiar</b>, pégalo, pon un sonido en tendencia, publica y marca <b>Publicado</b>.</div>'+
+  ps.map(function(p,i){var e=p.estado_redes.tiktok,man=e.estado=='manual';
+    return'<div class="tk" data-i="'+datos.indexOf(p)+'"><div class="n">#'+(i+1)+' · '+(man?'súbelo tú (no está en la bandeja)':'llegó '+f2(e.en))+' · '+esc(p.id)+'</div><h2>'+esc(p.titulo)+'</h2><pre style="white-space:pre-wrap;font:13.5px M,system-ui;background:#0d1319;border-radius:10px;padding:10px;margin:0 0 8px;color:#DCE6F0;max-height:150px;overflow:auto">'+esc(p.textos.tiktok)+'</pre><div class="bts">'+
+    '<button class="tt" data-a="txt" data-r="tiktok">Copiar descripción + hashtags</button><button class="gris" data-a="hecho" data-r="tiktok">Publicado ✓</button>'+
+    (man?'<button class="gris full" data-a="share">Guardar vídeo</button>':'')+'</div></div>'}).join('');
+}
 function pinta(){
   var l=document.getElementById('lista');
+  if(filtro=='tt'){pintaTT(l);return}
+  document.querySelector('[data-f=tt]').textContent='TikTok por publicar ('+ttPend().length+')';
   var ps=datos.filter(function(p){return filtro=='todo'||pendiente(p,'tiktok')||pendiente(p,'facebook')});
   if(!ps.length){l.innerHTML='<p class="vacio">🐺 Todo al día. No hay nada pendiente de subir.</p>';return}
   l.innerHTML=ps.map(function(p,i){
@@ -108,7 +128,7 @@ function pinta(){
 }
 document.getElementById('lista').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
-  var p=datos[+b.closest('.p').dataset.i],a=b.dataset.a,r=b.dataset.r;
+  var p=datos[+b.closest('.p,.tk').dataset.i],a=b.dataset.a,r=b.dataset.r;
   if(a=='txt')copiar(p.textos[r],b,'¡Copiado!');
   if(a=='share')compartir(p,b);
   if(a=='hecho'){var k=p.id+':'+r;if(HECHO[k])delete HECHO[k];else HECHO[k]=Date.now();guardaHecho();pinta()}

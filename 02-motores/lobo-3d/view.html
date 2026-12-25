@@ -1,0 +1,14 @@
+<!doctype html><html><body style="margin:0;background:#06101f"><canvas id=c width=1080 height=1920></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+const r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});r.outputColorSpace=THREE.SRGBColorSpace;r.toneMapping=THREE.ACESFilmicToneMapping;
+const s=new THREE.Scene();s.background=new THREE.Color('#0a1a33');const cam=new THREE.PerspectiveCamera(30,1080/1920,.01,50);
+s.add(new THREE.HemisphereLight('#cfe6ff','#203040',1.2));const d=new THREE.DirectionalLight('#fff',2.2);d.position.set(1,2,2);s.add(d);const rim=new THREE.DirectionalLight('#2EA8FF',2);rim.position.set(-2,1.5,-1.5);s.add(rim);
+const g=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URLSearchParams(location.search).get('f')||'lobo-s.glb');s.add(g.scene);
+let mesh;g.scene.traverse(o=>{if(o.isMesh)mesh=o});window.mesh=mesh;
+window.show=(w,az=0,y=.55,dist=2.6,ty=null)=>{mesh.morphTargetInfluences&&mesh.morphTargetInfluences.forEach((_,i)=>mesh.morphTargetInfluences[i]=w[i]||0);cam.position.set(Math.sin(az)*dist,y,Math.cos(az)*dist);cam.lookAt(0,ty??y,0);r.render(s,cam);return c.toDataURL('image/jpeg',.85)};
+window.grid=()=>{const m=new THREE.LineBasicMaterial({color:'#ff3355'});for(let y=0.70;y<=1.0;y+=0.02){const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-.3,y,-.3),new THREE.Vector3(-.3,y,.35)]);s.add(new THREE.Line(g,m))}
+ const m2=new THREE.LineBasicMaterial({color:'#33ff66'});for(let z=0;z<=0.24;z+=0.02){const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-.3,.70,z),new THREE.Vector3(-.3,1.0,z)]);s.add(new THREE.Line(g,m2))}};
+window.ready=true;
+</script></body></html>

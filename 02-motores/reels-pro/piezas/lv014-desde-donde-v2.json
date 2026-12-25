@@ -1,0 +1,95 @@
+[
+ {
+  "tipo": "ciudades",
+  "dur": 6.5,
+  "cstep": 0.4,
+  "cities": [
+   [
+    "Medellín",
+    60,
+    700
+   ],
+   [
+    "Bogotá",
+    330,
+    820
+   ],
+   [
+    "Cali",
+    110,
+    920
+   ],
+   [
+    "Valencia",
+    640,
+    560
+   ],
+   [
+    "Madrid",
+    720,
+    660
+   ],
+   [
+    "Barcelona",
+    600,
+    760
+   ]
+  ],
+  "text": "De Colombia a España",
+  "voz": "De Bogotá a Valencia, cada día se suman lobos nuevos a la manada."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tag": "QUIÉN ESTÁ DETRÁS",
+  "big": "Valencia",
+  "size": 170,
+  "sub": "Colombiano, aquí desde *2022*",
+  "text": "Así empecé de nuevo",
+  "voz": "Yo soy colombiano, y vivo en Valencia desde dos mil veintidós. | Sé lo que es empezar de cero en otro país."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "POR QUÉ TE LO PREGUNTO",
+  "icons": [
+   "📍",
+   "🤝",
+   "🎯"
+  ],
+  "items": [
+   "Contenido de tu ciudad|Ejemplos que te suenen",
+   "Lobos cerca de ti|Para conectar la manada",
+   "Lo que haces|Para ayudarte con tu caso"
+  ],
+  "text": "Quiero conocerte",
+  "voz": "¿Por qué te lo pregunto? Para hacer ejemplos de tu ciudad. Para conectar lobos que viven cerca. Y para ayudarte con lo que haces de verdad."
+ },
+ {
+  "tipo": "phone",
+  "dur": 6,
+  "titulo": "Comentarios",
+  "subt": "Reel · Lobos Visionarios",
+  "ph": "Añade un comentario…",
+  "input": "Valencia · vendo con IA 🐺",
+  "i0": 0.6,
+  "idur": 1.6,
+  "msgs": [
+   {
+    "de": "bot",
+    "t": 0.3,
+    "txt": "¿Desde qué ciudad nos lees? 👇"
+   }
+  ],
+  "label": "Así 👇",
+  "text": "Ciudad y a qué te dedicas",
+  "voz": "Cuéntame en comentarios desde qué ciudad nos lees, | y a qué te dedicas. Así, como en el ejemplo."
+ },
+ {
+  "tipo": "outro",
+  "dur": 3.5,
+  "pill": "Comenta tu ciudad",
+  "text": "Te respondo a todos",
+  "voz": "Te respondo a todos."
+ }
+]

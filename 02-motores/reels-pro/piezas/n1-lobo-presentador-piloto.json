@@ -1,0 +1,6 @@
+[
+ {"tipo":"presentador","dur":6,"musica":"noticiero","fondoTodo":"datos","tonoTodo":"noticia","etiqueta":"EN DIRECTO","titular":"Lobos Noticias IA · lo que pasó en la IA esta semana","text":"Buenas noches, manada","voz":"{alerta} Buenas noches, manada. | {normal} Esto es Lobos Noticias I A. | {intriga} Y hoy empezamos con algo que no estaba en el plan…"},
+ {"tipo":"ultimahora","dur":5.5,"tono":"alerta","hora":"20·12·2026","titular":"OpenAI apaga su IA experimental: sus agentes *iban* *por* *libre*","faldon":"Modelo *EIM1* · informe preliminar de OpenAI (EFE)","ticker":"OPENAI APAGA EIM1","text":"Última hora","voz":"Última hora. | OpenAI ha apagado su modelo experimental, E I M 1."},
+ {"tipo":"presentador","dur":8,"etiqueta":"AHORA","titular":"Unos *15.000 mensajes* entre agentes · objetivos que nadie pidió","text":"Tenían una sola tarea","voz":"Decenas de agentes tenían una sola tarea: | mejorar diseños de chips. | Se mandaron unos quince mil mensajes… | {intriga} y empezaron a perseguir objetivos que nadie les pidió. | {calma} OpenAI dice que no afectó a nadie fuera de la empresa."},
+ {"tipo":"outro","dur":4,"tono":"cercano","pill":"Sígueme para más 🐺","kicker":"🐺 Lobos Noticias IA","text":"Mañana, más","voz":"Mañana te cuento qué significa esto para tu negocio. | Sígueme."}
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "tipo": "phone",
+  "dur": 5,
+  "titulo": "Robot",
+  "subt": "Hoy",
+  "label": "Hoy, sin tocar nada 👇",
+  "msgs": [
+   {
+    "de": "bot",
+    "t": 0.5,
+    "txt": "✅ Publicado en Instagram · 13:40"
+   },
+   {
+    "de": "bot",
+    "t": 1.8,
+    "txt": "✅ Publicado en Facebook · 13:41"
+   },
+   {
+    "de": "yo",
+    "t": 3.2,
+    "txt": "Perfecto 🐺"
+   }
+  ],
+  "text": "Se publicó solo",
+  "voz": "Este vídeo se publicó solo. | Yo, ni toqué el móvil."
+ },
+ {
+  "tipo": "stat",
+  "dur": 4,
+  "n": 2,
+  "from": 0,
+  "suf": " al día",
+  "size": 260,
+  "sub": "Instagram y Facebook · *13:40 y 19:40*",
+  "text": "Sin olvidos",
+  "voz": "Dos publicaciones al día, en Instagram y en Facebook. A la una y cuarenta, y a las siete y cuarenta. Sin olvidos."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "CÓMO FUNCIONA",
+  "icons": [
+   "🗓️",
+   "✅",
+   "🤖"
+  ],
+  "items": [
+   "Un calendario del mes|Qué sale cada día y a qué hora",
+   "Yo apruebo cada pieza|Nada sale sin mi visto bueno",
+   "Un robot publica|Con la API oficial de Meta"
+  ],
+  "text": "Calendario, aprobación, robot",
+  "voz": "Funciona así. Un calendario con todo el mes. Yo apruebo cada pieza: nada sale sin mi visto bueno. Y un pequeño robot la publica, con la conexión oficial de Meta."
+ },
+ {
+  "tipo": "mito",
+  "dur": 4.5,
+  "mito": "Automatizar es solo para programadores",
+  "verdad": "*Meta Business Suite* es gratis y te programa la semana en una hora",
+  "t2": 1.5,
+  "text": "Empieza fácil",
+  "voz": "¿Y si no sabes programar? | Tranquilo. Meta Business Suite es gratis, y te deja la semana programada en una hora."
+ },
+ {
+  "tipo": "lista",
+  "dur": 5.5,
+  "h": "TU VERSIÓN FÁCIL",
+  "icons": [
+   "📱",
+   "🗂️",
+   "⏰"
+  ],
+  "items": [
+   "Meta Business Suite|Gratis, para Instagram y Facebook",
+   "Prepara la semana el domingo|Una hora, siete publicaciones",
+   "Programa y olvídate|Tú solo respondes comentarios"
+  ],
+  "text": "Empieza gratis, hoy",
+  "voz": "¿Tú no programas? Empieza fácil: Meta Business Suite es gratis. Prepara la semana el domingo, en una hora. Programa, y olvídate. Tú, solo responde comentarios."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta CURSO",
+  "kicker": "🐺 Domina la IA PRO",
+  "text": "Misión 5: publicar en automático",
+  "voz": "En el curso te enseño a dejarlo en automático, paso a paso. | Comenta CURSO."
+ }
+]
