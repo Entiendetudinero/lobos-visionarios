@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
+### Cambiado
+- LV-063 (reel, 26 dic 13:40) y LV-064 (carrusel, 27 dic 13:40) aprobados por Anderson el 25 dic a las 18:12.
+
+## [1.31.0] · 2026-12-25 · Radar 25 dic: móvil nuevo y Reyes
+### Añadido
+- LV-063 «¿Te regalaron un móvil?» (reel BAB, extra 26 dic 13:40) y LV-064 «Faltan 10 días para Reyes» (carrusel AIDA de 7 láminas, extra 27 dic 13:40), en borrador. Guiones `reels-pro/piezas/r15-movil-nuevo.json` y `carrusel-pro/piezas/lv063-reyes-10-dias.json`.
+
 ## [1.30.0] · 2026-12-25 · Precios en USD
 ### Cambiado
 - Decisión de Anderson: los precios se dan siempre en USD. El curso pasa a «14,99 USD» en lo pendiente de publicar: reels LV-021 (27 dic) y LV-048 (31 dic), rehechos con la voz diciendo «catorce dólares con noventa y nueve»; historias animadas del 25 dic, 26 dic (prompt COP y USD), 28 dic, 1 ene y 5 ene (×2); pies y títulos del calendario.

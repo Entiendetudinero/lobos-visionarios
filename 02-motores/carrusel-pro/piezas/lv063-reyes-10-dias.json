@@ -1,0 +1,61 @@
+[
+ {
+  "portada": 1,
+  "tag": "👑 REYES · 6 DE ENERO",
+  "h1": "Faltan *10 días* para Reyes",
+  "p": [
+   "Hoy todos descansan. Tú tienes 10 días de ventaja."
+  ]
+ },
+ {
+  "emoji": "🗺️",
+  "tag": "POR QUÉ IMPORTA",
+  "h2": "Dos países, *una ola*",
+  "items": [
+   "España|Reyes, 6 de enero: el gran día de regalos",
+   "Colombia|Enero arranca con ganas de empezar algo nuevo"
+  ]
+ },
+ {
+  "emoji": "⏳",
+  "tag": "EL ERROR",
+  "h2": "El que publica tarde llega *cuando ya compraron*",
+  "p": [
+   "Si avisas el 5 de enero, tu cliente ya tiene el regalo."
+  ]
+ },
+ {
+  "emoji": "🤖",
+  "tag": "PLAN CON IA · 3 PROMPTS",
+  "h2": "Pídeselo a tu *IA* hoy",
+  "items": [
+   "Tus packs|«Dame 5 ideas de pack de regalo para Reyes con [tu producto]»",
+   "Cuenta atrás|«Escribe 3 publicaciones de cuenta atrás para Reyes»",
+   "Aviso por WhatsApp|«Redacta un mensaje para avisar a mis clientes, sin sonar pesado»"
+  ]
+ },
+ {
+  "emoji": "🗓️",
+  "tag": "TU CALENDARIO",
+  "h2": "Tres fechas y *listo*",
+  "items": [
+   "27 dic|Anuncia tu pack de Reyes",
+   "2 ene|Recuerda: quedan 4 días",
+   "4 ene|Último día de envío"
+  ]
+ },
+ {
+  "emoji": "⚡",
+  "tag": "HAZLO HOY",
+  "h2": "15 minutos y tu plan está *hecho*",
+  "box": "Copia los 3 prompts de la lámina 4, cambia [tu producto] y pégalos en tu IA."
+ },
+ {
+  "final": 1,
+  "h2": "Mientras otros esperan a enero, *tú ya vendes*",
+  "pill": "Guárdalo 📌",
+  "p": [
+   "y mándaselo a alguien que vende 🐺"
+  ]
+ }
+]
