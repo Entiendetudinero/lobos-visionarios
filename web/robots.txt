@@ -3,5 +3,6 @@ Allow: /
 Disallow: /downsell
 Disallow: /checklist
 Disallow: /order-bump
+Disallow: /gracias
 
 Sitemap: https://lobosvisionarios.es/sitemap.xml
