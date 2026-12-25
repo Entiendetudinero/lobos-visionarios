@@ -72,7 +72,7 @@ export function tarjetaInstalar({ cerrable = false } = {}) {
       <strong>📲 Ponla en tu pantalla de inicio</strong>
       <ol>${pasos}</ol>
       <button class="boton" type="button" data-instalar-directo ${avisoInstalar ? '' : 'hidden'}>Instalar app</button>
-      <small>Al abrirla desde el icono, entra con tu email una vez más. Hazlo antes de empezar: tu avance se guarda en la app instalada.</small>
+      <small>Al abrirla desde el icono, entra con tu email una vez más. Tu avance se guarda con tu email y te espera ahí.</small>
     </aside>`;
 }
 
@@ -117,7 +117,10 @@ export function abrirGuia() {
   const cerrar = () => {
     guardar('guia-vista', Date.now());
     capa.remove();
+    removeEventListener('hashchange', cerrar);
   };
+  // Si se cambia de pantalla (atrás del móvil, enlace), la guía no se queda encima
+  addEventListener('hashchange', cerrar);
 
   const pintar = () => {
     const p = PASOS[i];

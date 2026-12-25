@@ -7,9 +7,11 @@ import * as entrada from './entrada.js';
 import * as ruta from './ruta.js';
 import * as mision from './mision.js';
 import * as reto from './reto.js';
+import { sincronizar } from './sync.js';
 
 const vista = document.getElementById('vista');
 const ctx = { contenido: null, ir };
+let sincronizado = false;
 
 // Las pantallas se añaden aquí a medida que se construyen.
 const pantallas = { entrada, diagnostico, ruta, mision, reto, biblioteca };
@@ -29,6 +31,10 @@ async function mostrar() {
   if (!sesion()) return pintar('entrada', params);
   if (!ctx.contenido) ctx.contenido = await cargarContenido();
   if (!ctx.contenido) return pintar('entrada', params);
+  if (!sincronizado) {
+    sincronizado = true;
+    await sincronizar();
+  }
 
   const destino = !nombre || nombre === 'entrada' ? 'ruta' : nombre;
   // La primera vez, antes de la ruta, el diagnóstico
