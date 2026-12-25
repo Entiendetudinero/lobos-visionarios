@@ -1,6 +1,6 @@
 {
   "curso": "Domina la IA PRO: Edición Lobo",
-  "precio": "14,99 €",
+  "precio": "14,99 USD",
   "version": "2026-12-17 (misiones 0 a 7)",
   "diagnostico": {
     "titulo": "¿Qué lobo eres hoy?",
@@ -306,7 +306,7 @@
         "Bienvenido de verdad a la manada. Ahora a repetir cada semana."
       ],
       "ejemplo": {
-        "texto": "Este mismo curso es nuestro ejemplo: lo creamos con IA, lo subimos a Hotmart a 14,99 € y lo vendemos con el sistema de los días 3 a 6. Mi primera venta por internet fue en diciembre de 2020; empezar pequeño fue lo que me permitió seguir.",
+        "texto": "Este mismo curso es nuestro ejemplo: lo creamos con IA, lo subimos a Hotmart a 14,99 USD y lo vendemos con el sistema de los días 3 a 6. Mi primera venta por internet fue en diciembre de 2020; empezar pequeño fue lo que me permitió seguir.",
         "imagen": "img/dia7-hotmart-lobos.jpg"
       },
       "prompts": [
