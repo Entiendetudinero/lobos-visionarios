@@ -29,3 +29,4 @@ h1{font-size:clamp(1.8rem,6vw,2.5rem);font-weight:900;line-height:1.12;letter-sp
 .ayuda a{flex:1 1 180px;text-align:center;text-decoration:none;font-weight:700;font-size:.92rem;border:1px solid var(--azul);border-radius:999px;padding:.7rem 1rem}
 footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--linea);font-size:.8rem;color:var(--suave);text-align:center}
 footer a{color:var(--suave)}
+.aviso-red{border-color:var(--azul);margin:0 0 1rem}

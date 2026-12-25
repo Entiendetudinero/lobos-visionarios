@@ -373,3 +373,46 @@ body.con-pestanas #vista { padding-bottom: calc(var(--abajo) + 96px); }
 .bono i { font-style: normal; font-weight: 800; font-size: 14px; color: var(--azul); }
 .bono.pronto { background: var(--fondo-2); border-color: var(--borde); }
 .bono.pronto i { color: var(--texto-3); }
+
+/* Guía de primera vez e instalación */
+.boton[hidden] { display: none; }
+.ruta-ayuda {
+  width: 38px; height: 38px; flex: none; border-radius: 50%; cursor: pointer;
+  background: var(--fondo-2); border: 1px solid var(--borde); color: var(--azul);
+  font-family: inherit; font-weight: 900; font-size: 18px; line-height: 1;
+}
+.guia-instalar {
+  position: relative; display: grid; gap: 10px; margin: 0 0 22px; padding: 16px 18px;
+  border-radius: var(--radio); background: var(--fondo-2); border: 1px solid var(--borde);
+  text-align: left; font-size: 15px; color: var(--texto-2);
+}
+.guia-instalar.aviso-red { border-color: var(--azul); box-shadow: 0 0 0 3px rgba(46,168,255,.15); }
+.guia-instalar strong { color: var(--texto); font-size: 16px; padding-right: 28px; }
+.guia-instalar p { margin: 0; }
+.guia-instalar ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.guia-instalar b { color: var(--texto); }
+.guia-instalar small { color: var(--texto-3); font-size: 13px; }
+.guia-instalar .boton { min-height: 48px; font-size: 16px; }
+.guia-cerrar {
+  position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--texto-3); font-size: 24px; line-height: 1; cursor: pointer;
+}
+.guia-capa {
+  position: fixed; inset: 0; z-index: 50; display: grid; place-items: end center;
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  background: rgba(3,6,9,.72); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+.guia-caja {
+  position: relative; width: min(100%, 440px); display: grid; gap: 10px; justify-items: center; text-align: center;
+  padding: 28px 22px 20px; border-radius: 24px; background: var(--fondo-2); border: 1px solid var(--borde);
+  animation: guia-sube .25s ease-out;
+}
+.guia-icono { font-size: 54px; line-height: 1; }
+.guia-caja small { color: var(--azul); font-weight: 700; font-size: 13px; }
+.guia-caja h2 { margin: 0; font-size: 22px; font-weight: 900; }
+.guia-caja p { margin: 0; color: var(--texto-2); font-size: 16px; line-height: 1.45; }
+.guia-puntos { display: flex; gap: 6px; margin: 6px 0; }
+.guia-puntos span { width: 8px; height: 8px; border-radius: 50%; background: var(--borde); }
+.guia-puntos span.actual { width: 22px; border-radius: 999px; background: var(--azul); }
+.guia-botones { display: flex; gap: 10px; width: 100%; }
+@keyframes guia-sube { from { transform: translateY(30px); opacity: 0; } }
