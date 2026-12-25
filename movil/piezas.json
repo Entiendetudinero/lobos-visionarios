@@ -1346,17 +1346,30 @@
    "hora": "03:40",
    "formato": "reel",
    "titulo": "Se te olvidó un regalo: hazlo en 10 minutos con IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-24_reel_regalo-ia.mp4"
+    "03-contenido/publicado/2026-12-24_reel_regalo-ia.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-25T03:40+01:00",
+     "id": "2050783432283359",
+     "enlace": "https://www.facebook.com/reel/2050783432283359/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-25T03:41+01:00",
+     "id": "v_inbox_file~v2.7723065450318268437",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhWuQitgH1S/",
    "textos": {
     "tiktok": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺\n\n#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺\n\n#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios"

@@ -1827,16 +1827,29 @@
       "colaboradores": [
         "andersonjaramillol"
       ],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "18104991050198822",
+      "publicado_en": "2026-12-25T03:39+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-25T03:40+01:00",
+          "id": "2050783432283359",
+          "enlace": "https://www.facebook.com/reel/2050783432283359/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-25T03:41+01:00",
+          "id": "v_inbox_file~v2.7723065450318268437",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-061",
       "fecha": "2026-12-25",
       "hora": "03:40",
@@ -1845,12 +1858,12 @@
       "gancho": "¿Se te olvidó un regalo?",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-24_reel_regalo-ia.mp4"
+        "03-contenido/publicado/2026-12-24_reel_regalo-ia.mp4"
       ],
       "pie": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺",
       "hashtags": "#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios",
       "formula": "AIDA",
-      "notas": "24 dic: idea 4 del radar del 24 dic, elegida por Anderson en la tarjeta del radar para producir. Solo vale hoy: extra 24 dic 13:40 junto a la novena. La carta de ejemplo la escribió Claude (se muestra en Claude). Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia). Publicación inmediata (Nochebuena en Colombia)."
+      "notas": "24 dic: idea 4 del radar del 24 dic, elegida por Anderson en la tarjeta del radar para producir. Solo vale hoy: extra 24 dic 13:40 junto a la novena. La carta de ejemplo la escribió Claude (se muestra en Claude). Borrador pendiente de su aprobado. 25 dic 03:30: APROBADO por Anderson (\"lo que tengamos por publicar… aprobado!\", aún es Nochebuena en Colombia). Publicación inmediata (Nochebuena en Colombia). https://www.instagram.com/reel/DhWuQitgH1S/"
     },
     {
       "id": "LV-018",
