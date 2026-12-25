@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.30.0] · 2026-12-25 · Precios en USD
+### Cambiado
+- Decisión de Anderson: los precios se dan siempre en USD. El curso pasa a «14,99 USD» en lo pendiente de publicar: reels LV-021 (27 dic) y LV-048 (31 dic), rehechos con la voz diciendo «catorce dólares con noventa y nueve»; historias animadas del 25 dic, 26 dic (prompt COP y USD), 28 dic, 1 ene y 5 ene (×2); pies y títulos del calendario.
+
 ## [1.29.0] · 2026-12-25 · Web nueva: Edición Lobo a 14,99 USD
 ### Cambiado
 - `web/index.html`, `style.css`, `script.js` rehechos: neuroventas (instinto → emoción → lógica), historia real de Anderson (2020, Valencia 2022, la manada), 7 misiones, antes/después, para quién, oferta, FAQ y cierre. Identidad azul y Montserrat.
