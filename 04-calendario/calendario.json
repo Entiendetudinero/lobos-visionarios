@@ -2267,6 +2267,39 @@
       "formula": "Antes-Después-Puente"
     },
     {
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "id": "LV-063",
+      "fecha": "2026-12-26",
+      "hora": "13:40",
+      "formato": "reel",
+      "pilar": "paso-a-paso",
+      "titulo": "¿Te regalaron un móvil? Que no sea solo para TikTok",
+      "gancho": "¿Te regalaron un móvil nuevo?",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-26_reel_movil-nuevo.mp4"
+      ],
+      "pie": "¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta semana decide si es un juguete o una herramienta.\n5 pasos para hoy:\n💬 Pasa tu WhatsApp con la copia de seguridad, sin perder nada\n💼 Instala WhatsApp Business: clientes por un lado, familia por otro\n🤖 Pon una IA en la pantalla de inicio (ChatGPT, Gemini o Claude)\n📁 Crea la carpeta «Negocio» con Canva, CapCut y tu IA\n🔐 Activa la verificación en dos pasos\nEl regalo no es el móvil: es lo que vas a construir con él en 2027. Guárdalo y mándaselo a quien estrenó móvil esta Navidad 🐺",
+      "hashtags": "#movilnuevo #navidad #whatsappbusiness #inteligenciaartificial #lobosvisionarios",
+      "formula": "BAB",
+      "notas": "25 dic: idea 1 del radar del 25 dic, elegida por Anderson para producir. Ventana 25-27 dic: extra 26 dic 13:40 junto a LV-043. Borrador pendiente de su aprobado."
+    },
+    {
       "id": "LV-H023",
       "fecha": "2026-12-26",
       "hora": "13:40",
@@ -2422,6 +2455,45 @@
       ],
       "estado_redes": {},
       "formula": "AIDA"
+    },
+    {
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "id": "LV-064",
+      "fecha": "2026-12-27",
+      "hora": "13:40",
+      "formato": "carrusel",
+      "pilar": "paso-a-paso",
+      "titulo": "Faltan 10 días para Reyes: el que se prepara hoy, vende",
+      "gancho": "Faltan 10 días para Reyes",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/01.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/02.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/03.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/04.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/05.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/06.jpg",
+        "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/07.jpg"
+      ],
+      "pie": "Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, tú puedes tener listo tu plan hoy.\nEl que publica tarde llega cuando el cliente ya compró.\nPlan con IA en 3 prompts:\n1️⃣ «Dame 5 ideas de pack de regalo para Reyes con [tu producto]»\n2️⃣ «Escribe 3 publicaciones de cuenta atrás para Reyes»\n3️⃣ «Redacta un mensaje de WhatsApp para avisar a mis clientes, sin sonar pesado»\nTu calendario: 27 dic anuncia · 2 ene recuerda · 4 ene último día de envío.\nGuárdalo y mándaselo a alguien que vende 🐺",
+      "hashtags": "#reyesmagos #vendereninternet #emprendedores #españa #lobosvisionarios",
+      "formula": "AIDA",
+      "notas": "25 dic: idea 2 del radar del 25 dic, elegida por Anderson para producir. Cuenta: 10 días desde el 27 dic hasta el 6 ene. Extra 27 dic 13:40 junto a LV-044. Si cambia de día, ajustar el número de días. Borrador pendiente de su aprobado."
     },
     {
       "id": "LV-021",
