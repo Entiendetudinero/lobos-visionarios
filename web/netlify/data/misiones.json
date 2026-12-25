@@ -331,6 +331,6 @@
   ],
   "bonos": [
     { "titulo": "IA Quickstart Checklist", "texto": "El checklist de la web para arrancar con la IA paso a paso.", "url": "/checklist.html" },
-    { "titulo": "Calendario de 30 días", "texto": "Qué publicar cada día durante un mes, listo para descargar.", "url": "" }
+    { "titulo": "Calendario de 30 días", "texto": "Qué publicar cada día durante un mes, listo para descargar.", "url": "/calendario.html" }
   ]
 }

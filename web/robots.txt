@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /downsell
 Disallow: /checklist
+Disallow: /calendario
 Disallow: /order-bump
 Disallow: /gracias
 
