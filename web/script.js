@@ -110,27 +110,3 @@ if (waForm) {
     });
 }
 
-// Avatar en movimiento (WebM con transparencia). Safari/iOS no muestra la
-// transparencia del VP9, así que allí se queda la imagen fija.
-(function () {
-    var img = document.querySelector('.hero-av .av');
-    if (!img) return;
-    var ua = navigator.userAgent;
-    var webkitApple = /iPhone|iPad|iPod/.test(ua) || (/Safari/.test(ua) && !/Chrome|Chromium|Edg|OPR|Firefox/.test(ua));
-    var v = document.createElement('video');
-    if (webkitApple || !v.canPlayType('video/webm; codecs="vp9"')) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    if (navigator.connection && navigator.connection.saveData) return;
-    v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
-    v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
-    v.poster = img.currentSrc || img.src;
-    v.className = img.className;
-    v.width = 720; v.height = 880;
-    v.setAttribute('aria-label', img.alt);
-    v.src = '/assets/v2/anderson-saluda-busto.webm';
-    v.addEventListener('playing', function () { img.replaceWith(v); }, { once: true });
-    v.style.position = 'absolute'; v.style.opacity = '0';
-    img.parentNode.appendChild(v);
-    v.play().catch(function () {});
-    v.addEventListener('playing', function () { v.style.position = ''; v.style.opacity = ''; }, { once: true });
-})();
