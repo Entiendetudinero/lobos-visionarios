@@ -1,0 +1,62 @@
+[
+ {
+  "tipo": "noticia",
+  "dur": 5.5,
+  "fondoTodo": "tunel",
+  "tonoTodo": "noticia",
+  "ticker": "ÚLTIMA HORA IA",
+  "fuente": "CMA · Reino Unido",
+  "fecha": "15 dic 2026",
+  "titular": "Obligan a Meta a abrir *WhatsApp* a otras IAs",
+  "dato": "Medida cautelar para los números del Reino Unido",
+  "text": "Última hora en WhatsApp",
+  "voz": "Última hora: | el regulador del Reino Unido obliga a Meta a abrir WhatsApp a las inteligencias artificiales de la competencia.",
+  "que": "Tu cliente vive en WhatsApp: *prepárate*",
+  "queTop": 960
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4.5,
+  "tag": "POR QUÉ",
+  "big": "Meta jugaba sola",
+  "size": 120,
+  "sub": "Su propia IA tenía *acceso prioritario*; las rivales, trabas",
+  "text": "Su IA, con ventaja",
+  "voz": "¿Por qué? | Meta daba acceso prioritario a su propia I A dentro de WhatsApp, y les ponía trabas a las demás."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4.5,
+  "tag": "¿Y EN ESPAÑA?",
+  "big": "Europa ya lo pidió",
+  "size": 112,
+  "sub": "En junio, Bruselas exigió *acceso gratis*. Meta recurrió",
+  "text": "Europa va por el mismo camino",
+  "voz": "¿Y en España? | Europa ya se lo exigió en junio: acceso gratis para las I As rivales. Meta recurrió."
+ },
+ {
+  "tipo": "lista",
+  "dur": 6,
+  "h": "QUÉ SIGNIFICA PARA TI",
+  "icons": [
+   "💬",
+   "🤖",
+   "🛒"
+  ],
+  "items": [
+   "Tu cliente vive en WhatsApp|Ahí pregunta y ahí compra",
+   "Puede haber más IAs dentro|No solo la de Meta",
+   "Prepara tus respuestas hoy|Catálogo y preguntas frecuentes"
+  ],
+  "text": "Lo que puedes hacer ya",
+  "voz": "¿Qué significa para ti? | Tu cliente vive en WhatsApp. Pronto puede haber más I As ahí dentro, no solo la de Meta. | Así que prepara hoy tu catálogo y tus respuestas a las preguntas de siempre."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Noticias IA",
+  "text": "Te mando las IAs gratis que ya puedes usar",
+  "voz": "Comenta I A, y te mando mi guía con las I As gratis que ya puedes usar."
+ }
+]

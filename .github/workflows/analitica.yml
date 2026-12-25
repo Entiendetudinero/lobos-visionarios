@@ -1,0 +1,52 @@
+# Analítica diaria: lee nuestras cuentas (Instagram y Facebook) y las de los referentes de IA,
+# y deja el informe en 08-analitica/. No publica nada. Gratis en repos públicos.
+name: Analítica diaria
+
+on:
+  schedule:
+    - cron: "11 18 * * *"   # 19:11 en España en invierno; GitHub puede retrasarlo
+  workflow_dispatch:
+  repository_dispatch:
+    types: [analitica]      # la lanza Claude cada noche antes de escribir el informe
+  push:                     # en otras ramas solo prueba: no guarda nada
+    paths:
+      - "08-analitica/analitica.py"
+      - "08-analitica/referentes.json"
+      - ".github/workflows/analitica.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analitica-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  analitica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: 08-analitica   # el repo pesa más de 1 GB por los vídeos
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Leer las cuentas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 08-analitica/analitica.py
+      - name: Guardar el informe
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "lobos-analitica"
+          git config user.email "lobos-analitica@users.noreply.github.com"
+          git add 08-analitica
+          git diff --cached --quiet && exit 0
+          git commit -m "analítica: $(TZ=Europe/Madrid date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

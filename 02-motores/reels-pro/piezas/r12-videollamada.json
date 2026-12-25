@@ -1,0 +1,90 @@
+[
+{
+"tipo": "novena",
+"modo": "llamada",
+"dur": 6,
+"musica": "lofi",
+"tono": "calma",
+"text": "Navidad por videollamada",
+"voz": "Hay una Navidad que solo entienden los que viven lejos: | la que se celebra… por videollamada."
+},
+{
+"tipo": "novena",
+"modo": "llamada",
+"dur": 9,
+"tono": "calma",
+"burbujas": [
+[
+"¿Cómo te va, mijo? 🥹",
+440,
+400,
+3.6,
+"der",
+42,
+520
+],
+[
+"Bien, bien… 🙂",
+70,
+560,
+5.6,
+"izq",
+42,
+420
+]
+],
+"text": "Y tú dices: bien",
+"voz": "Estás lejos, trabajando duro, | y a veces sientes que no avanzas. | Y cuando te preguntan “¿cómo te va?”… | {golpe} dices “bien”. Aunque no sea del todo cierto."
+},
+{
+"tipo": "lista",
+"dur": 10,
+"tono": "cercano",
+"h": "LA HISTORIA DE ANDERSON",
+"icons": [
+"💻",
+"✈️",
+"🍳",
+"🐺"
+],
+"items": [
+"2020|Su primera venta digital, con un equipo",
+"2022|Llega a Valencia",
+"Camarero, cocinero, repartidor|Y nunca soltó lo digital",
+"Hoy|Enseña a vender con IA desde el móvil"
+],
+"text": "La historia de Anderson",
+"voz": "Anderson lo sabe. | En 2020 hizo su primera venta digital, con un equipo. | En 2022 llegó a Valencia. | Camarero, cocinero, repartidor… | y nunca soltó lo digital."
+},
+{
+"tipo": "novena",
+"modo": "cierre",
+"dur": 7,
+"tono": "ilusion",
+"tv": 0.5,
+"frase": "La manada nunca está sola",
+"tf": 3.5,
+"text": "La manada nunca está sola",
+"voz": "Hoy cuida de su manada desde el móvil, | y enseña a otros a vender con I A, | estén donde estén."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "cercano",
+"tag": "PARA EMPEZAR 2027",
+"big": "Domina la IA PRO",
+"size": 120,
+"sub": "Edición Lobo · *14,99 €*",
+"text": "Algo tuyo desde el móvil",
+"voz": "Si quieres empezar 2027 con algo tuyo desde el celular: | Domina la I A PRO, Edición Lobo. | Catorce noventa y nueve."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Comenta CURSO",
+"kicker": "🐺 Aquí nadie emprende solo",
+"text": "Mándaselo a quien está lejos",
+"voz": "Comenta CURSO y te mando el enlace. | Y mándaselo a quien pasa esta Navidad lejos de casa."
+}
+]

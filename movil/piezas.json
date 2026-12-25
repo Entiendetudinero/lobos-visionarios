@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-25",
  "piezas": [
   {
    "id": "LV-001",
@@ -250,25 +250,202 @@
    }
   },
   {
-   "id": "LV-011",
+   "id": "LV-034",
    "fecha": "2026-12-17",
-   "hora": "19:40",
+   "hora": "13:40",
    "formato": "reel",
-   "titulo": "Mi guía gratis para vender con el celular",
-   "estado": "aprobado",
+   "titulo": "Mi primera venta online (2020)",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-17_reel_guia-gratis_pro.mp4"
+    "03-contenido/publicado/2026-12-17_reel_mi-primera-venta-2020_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-17T18:53+01:00",
+     "id": "1695974875268155",
+     "enlace": "https://www.facebook.com/reel/1695974875268155/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-18T22:07+01:00",
+     "id": "v_inbox_file~v2.7720753220167043073",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhDwd8_J7Xe/",
+   "textos": {
+    "tiktok": "¡Hola familia! 🐺\nDiciembre de 2020: mi primera venta por internet. No vendí nada físico: vendí lo que sabía, un curso para vender online que creamos en equipo.\nTres lecciones: lo que sabes vale, no se hace solo y la primera venta te cambia la cabeza.\nHoy, con IA, lo que antes llevaba semanas se hace en una tarde. Por eso volví. Sígueme: esta vez vamos juntos 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¡Hola familia! 🐺\nDiciembre de 2020: mi primera venta por internet. No vendí nada físico: vendí lo que sabía, un curso para vender online que creamos en equipo.\nTres lecciones: lo que sabes vale, no se hace solo y la primera venta te cambia la cabeza.\nHoy, con IA, lo que antes llevaba semanas se hace en una tarde. Por eso volví. Sígueme: esta vez vamos juntos 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-011",
+   "fecha": "2026-12-17",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Mi guía gratis para vender con el celular",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-17_reel_guia-gratis_pro.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-17T19:43+01:00",
+     "id": "1862656378283251",
+     "enlace": "https://www.facebook.com/reel/1862656378283251/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-18T01:10+01:00",
+     "id": "v_inbox_file~v2.7720429126198036498",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhD2MiqJE9w/",
    "textos": {
     "tiktok": "¡Hola familia! 🎁\nTe regalo la guía que me habría gustado tener en 2020: cómo vender por internet con tu celular y la IA, paso a paso.\n👉 Comenta GUÍA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Hola familia! 🎁\nTe regalo la guía que me habría gustado tener en 2020: cómo vender por internet con tu celular y la IA, paso a paso.\n👉 Comenta GUÍA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-035",
+   "fecha": "2026-12-18",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Esta semana la IA empezó a hacer tareas por ti",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-18_reel_agentes-ia_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-18T13:43+01:00",
+     "id": "1550282693581981",
+     "enlace": "https://www.facebook.com/reel/1550282693581981/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-18T22:05+01:00",
+     "id": "v_inbox_file~v2.7720752875814782997",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhFxwOOKtbq/",
+   "textos": {
+    "tiktok": "La IA ya no solo te responde: ahora hace el trabajo por ti 🤖\nEsta semana Gemini estrenó un agente gratis, OpenAI presentó Skydive para Mac y Gemini ya hace tareas repetitivas sin pagar.\nImagina abrir el móvil y tener las citas apuntadas, los correos ordenados y tu día listo, sin tocar nada.\nAún llega primero a EE. UU., así que tienes ventaja: apunta hoy tus tareas repetitivas paso a paso. Cuando llegue, solo se las pasas.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "La IA ya no solo te responde: ahora hace el trabajo por ti 🤖\nEsta semana Gemini estrenó un agente gratis, OpenAI presentó Skydive para Mac y Gemini ya hace tareas repetitivas sin pagar.\nImagina abrir el móvil y tener las citas apuntadas, los correos ordenados y tu día listo, sin tocar nada.\nAún llega primero a EE. UU., así que tienes ventaja: apunta hoy tus tareas repetitivas paso a paso. Cuando llegue, solo se las pasas.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H001",
+   "fecha": "2026-12-18",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: Esta semana la IA empezó a hacer tareas por ti",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-18_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4054867011938107593",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-012",
+   "fecha": "2026-12-18",
+   "hora": "19:40",
+   "formato": "carrusel",
+   "titulo": "Resumen IA de la semana",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/01.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/02.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/03.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/04.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/05.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/06.jpg",
+    "03-contenido/publicado/2026-12-18_carrusel_resumen-ia-semana/07.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-18T19:43+01:00",
+     "id": "1527975407061901_122107277751578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122107277751578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhGbD9QCa2n/",
+   "textos": {
+    "tiktok": "4 noticias de IA de esta semana que cambian cómo vendes desde el móvil 🧠\nAgentes gratis en Gemini, Skydive de OpenAI, Gemini en Mac sin suscripción y Nano Banana 3 para tus fotos de producto.\nEn la lámina 6 te digo qué significa para tu negocio, en una frase.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios #aprendeentiktok",
+    "facebook": "4 noticias de IA de esta semana que cambian cómo vendes desde el móvil 🧠\nAgentes gratis en Gemini, Skydive de OpenAI, Gemini en Mac sin suscripción y Nano Banana 3 para tus fotos de producto.\nEn la lámina 6 te digo qué significa para tu negocio, en una frase.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #noticiasia #negociosdigitales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H002",
+   "fecha": "2026-12-18",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Tu oferta en una frase",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-18_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055048071899275397",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H003",
+   "fecha": "2026-12-18",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "ALGO SE VIENE 👀: Llevo semanas montando esto",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-18_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055048554589796269",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
    }
   },
   {
@@ -277,20 +454,183 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La historia de Jhon (obra)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-19_reel_historia-de-jhon_pro.mp4"
+    "03-contenido/publicado/2026-12-19_reel_historia-de-jhon_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-19T13:43+01:00",
+     "id": "1173176232127459",
+     "enlace": "https://www.facebook.com/reel/1173176232127459/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-19T13:44+01:00",
+     "id": "v_inbox_file~v2.7720994338666465281",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhIWh75weIX/",
    "textos": {
-    "tiktok": "¡Hola familia! 🐺\nJhon es peón de obra en Madrid. En el descanso le habla al móvil: ChatGPT con voz le saca la idea, Canva le hace la portada y Hotmart cobra por él.\nDía 12: primera venta. Lo que sabes también vale.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
-    "facebook": "¡Hola familia! 🐺\nJhon es peón de obra en Madrid. En el descanso le habla al móvil: ChatGPT con voz le saca la idea, Canva le hace la portada y Hotmart cobra por él.\nDía 12: primera venta. Lo que sabes también vale.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+    "tiktok": "Jhon salía de la obra sin energía y con la misma pregunta: ¿esto es todo? 🧱\nCada mes igual: mucho esfuerzo, poco margen y ningún plan B.\nUn día, en el descanso, le habló al móvil. ChatGPT le sacó la idea, Canva le hizo la portada y Hotmart cobró por él.\nDía 12: su primera venta. Lo que sabes con las manos también vale en internet.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
+    "facebook": "Jhon salía de la obra sin energía y con la misma pregunta: ¿esto es todo? 🧱\nCada mes igual: mucho esfuerzo, poco margen y ningún plan B.\nUn día, en el descanso, le habló al móvil. ChatGPT le sacó la idea, Canva le hizo la portada y Hotmart cobró por él.\nDía 12: su primera venta. Lo que sabes con las manos también vale en internet.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H004",
+   "fecha": "2026-12-19",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: La historia de Jhon (obra)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-19_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055592070507980268",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-013",
+   "fecha": "2026-12-19",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "3 errores en tu primera venta",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-19_reel_3-errores-primera-venta_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-19T19:43+01:00",
+     "id": "1116466578075723",
+     "enlace": "https://www.facebook.com/reel/1116466578075723/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-19T19:43+01:00",
+     "id": "v_inbox_file~v2.7721086902119729172",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhI_yCcsEbM/",
+   "textos": {
+    "tiktok": "Si aún no has hecho tu primera venta, casi nunca es por el producto 👀\nEs por uno de estos 3 errores, y el tercero lo comete casi todo el mundo.\nCada semana que pasa con ellos es una venta que se lleva otro que lo explica mejor.\nLa salida: una persona con un problema, publicar la versión 1 y vender el después, no el producto.\nGuárdalo y dime en comentarios: ¿cuál te ha pasado a ti? 👇\n\n#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios #aprendeentiktok",
+    "facebook": "Si aún no has hecho tu primera venta, casi nunca es por el producto 👀\nEs por uno de estos 3 errores, y el tercero lo comete casi todo el mundo.\nCada semana que pasa con ellos es una venta que se lleva otro que lo explica mejor.\nLa salida: una persona con un problema, publicar la versión 1 y vender el después, no el producto.\nGuárdalo y dime en comentarios: ¿cuál te ha pasado a ti? 👇\n\n#colombianosenespaña #emprendimiento #ventasonline #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H005",
+   "fecha": "2026-12-19",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Habla de resultados",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-19_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055773232832785504",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H006",
+   "fecha": "2026-12-19",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PREGUNTA A LA MANADA: ¿Qué te frena para vender online?",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-19_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4055773731194293499",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-037",
+   "fecha": "2026-12-20",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "¿Colombia o España? La manada responde",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-20_reel_colombia-o-espana_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-20T13:43+01:00",
+     "id": "935347879590192",
+     "enlace": "https://www.facebook.com/reel/935347879590192/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-20T13:44+01:00",
+     "id": "v_inbox_file~v2.7721365733409638421",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhK7YIkB_S5/",
+   "textos": {
+    "tiktok": "¿Dónde se vende más fácil por internet: en Colombia o en España? 🇨🇴🇪🇸\nTe respondo desde los dos lados: soy colombiano y vivo en Valencia.\nCambian 3 cosas (cómo te pagan, la hora y cómo hablas) y hay un truco para que un mismo anuncio funcione en los dos países.\nLo que no cambia: en los dos se compra desde el móvil.\nComenta tu país y a qué te dedicas. ¿Quién gana? 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Dónde se vende más fácil por internet: en Colombia o en España? 🇨🇴🇪🇸\nTe respondo desde los dos lados: soy colombiano y vivo en Valencia.\nCambian 3 cosas (cómo te pagan, la hora y cómo hablas) y hay un truco para que un mismo anuncio funcione en los dos países.\nLo que no cambia: en los dos se compra desde el móvil.\nComenta tu país y a qué te dedicas. ¿Quién gana? 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H007",
+   "fecha": "2026-12-20",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: ¿Colombia o España? La manada responde",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-20_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4056316876731820874",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
    }
   },
   {
@@ -299,20 +639,73 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "¿Desde dónde nos lees?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-20_reel_desde-donde-nos-lees_pro.mp4"
+    "03-contenido/publicado/2026-12-20_reel_desde-donde_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-20T19:43+01:00",
+     "id": "1708652120788985",
+     "enlace": "https://www.facebook.com/reel/1708652120788985/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-20T19:44+01:00",
+     "id": "v_inbox_file~v2.7721458226037835777",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhLknRAq_GE/",
    "textos": {
-    "tiktok": "¡Hola familia! 🇨🇴🇪🇸\nLa manada está creciendo. Quiero conocerte: ¿desde qué ciudad nos lees y a qué te dedicas?\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
-    "facebook": "¡Hola familia! 🇨🇴🇪🇸\nLa manada está creciendo. Quiero conocerte: ¿desde qué ciudad nos lees y a qué te dedicas?\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
+    "tiktok": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺\nQuiero conocerte de verdad, para hacer ejemplos de tu ciudad y de tu trabajo.\nDime desde dónde nos lees y a qué te dedicas.\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
+    "facebook": "De Medellín a Valencia, cada día entran lobos nuevos a la manada 🐺\nQuiero conocerte de verdad, para hacer ejemplos de tu ciudad y de tu trabajo.\nDime desde dónde nos lees y a qué te dedicas.\nTe respondo a todos 👇\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H008",
+   "fecha": "2026-12-20",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: 30 ideas en 2 minutos",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-20_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4056497955602410645",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H009",
+   "fecha": "2026-12-20",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "MAÑANA 🐺: Abro las puertas",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-20_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4056498399534538504",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
    }
   },
   {
@@ -321,20 +714,362 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La historia de Laura (camarera)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-21_reel_historia-de-laura_pro.mp4"
+    "03-contenido/publicado/2026-12-21_reel_historia-de-laura_pro.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-21T13:43+01:00",
+     "id": "2352020848917695",
+     "enlace": "https://www.facebook.com/reel/2352020848917695/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-21T13:44+01:00",
+     "id": "v_inbox_file~v2.7721736618001500181",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhNgJBXs6Uf/",
    "textos": {
-    "tiktok": "¡Hola familia! 🐺\nLaura es camarera en Valencia. Vio que los bares de su calle no publicaban en Instagram y empezó por su propio jefe: fotos con el móvil, textos con IA, plantillas de Canva.\nDía 20: su primer cliente. ¿Qué problema ves tú cerca?\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
-    "facebook": "¡Hola familia! 🐺\nLaura es camarera en Valencia. Vio que los bares de su calle no publicaban en Instagram y empezó por su propio jefe: fotos con el móvil, textos con IA, plantillas de Canva.\nDía 20: su primer cliente. ¿Qué problema ves tú cerca?\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+    "tiktok": "Laura servía mesas en Valencia y veía lo mismo cada día: bares llenos de gente y vacíos en Instagram ☕\nElla también quería más que propinas, pero no sabía por dónde empezar.\nEmpezó por su propio jefe: fotos con el móvil, textos con IA y plantillas de Canva.\nDía 20: su primer cliente. El problema que ves cerca puede ser tu negocio.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
+    "facebook": "Laura servía mesas en Valencia y veía lo mismo cada día: bares llenos de gente y vacíos en Instagram ☕\nElla también quería más que propinas, pero no sabía por dónde empezar.\nEmpezó por su propio jefe: fotos con el móvil, textos con IA y plantillas de Canva.\nDía 20: su primer cliente. El problema que ves cerca puede ser tu negocio.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H010",
+   "fecha": "2026-12-21",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: La historia de Laura (camarera)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-21_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057042192437668402",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-015",
+   "fecha": "2026-12-21",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Domina la IA PRO por dentro",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-21_reel_curso-por-dentro.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-21T19:43+01:00",
+     "id": "1486229362980517",
+     "enlace": "https://www.facebook.com/reel/1486229362980517/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-21T19:44+01:00",
+     "id": "v_inbox_file~v2.7721829594499926034",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhOJU1vBcps/",
+   "textos": {
+    "tiktok": "Así se ve por dentro el curso que lanzamos hoy 🐺\nNo es un PDF ni 10 horas de vídeo. Es una app en tu móvil: un diagnóstico de 5 preguntas te dice desde dónde sales, y una ruta de 7 misiones de 15 minutos te lleva hasta tu primera venta.\nCada misión trae un ejemplo real, los prompts listos y un reto para hacerlo de verdad.\nDomina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #ia #ventasporinternet #cursoonline #lobosvisionarios #aprendeentiktok",
+    "facebook": "Así se ve por dentro el curso que lanzamos hoy 🐺\nNo es un PDF ni 10 horas de vídeo. Es una app en tu móvil: un diagnóstico de 5 preguntas te dice desde dónde sales, y una ruta de 7 misiones de 15 minutos te lleva hasta tu primera venta.\nCada misión trae un ejemplo real, los prompts listos y un reto para hacerlo de verdad.\nDomina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #ia #ventasporinternet #cursoonline #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H011",
+   "fecha": "2026-12-21",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Responde en la primera hora",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-21_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057222718581395514",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H012",
+   "fecha": "2026-12-21",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "YA ESTÁ AQUÍ: Domina la IA PRO · Edición Lobo",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-21_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057223273481491023",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-039",
+   "fecha": "2026-12-22",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "El error que mata tus ventas en Navidad",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-22_reel_error-navidad_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T16:48+01:00",
+     "id": "2763763970684790",
+     "enlace": "https://www.facebook.com/reel/2763763970684790/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T16:49+01:00",
+     "id": "v_inbox_file~v2.7722155376506849301",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQaKbrNcPg/",
+   "textos": {
+    "tiktok": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄\nTodos bajan precios y nadie te recuerda por eso. En Navidad la gente no busca lo más barato: busca resolver rápido.\nMira el antes y el después del vídeo, y copia el prompt para convertir tu producto en un pack de regalo en un minuto.\nGuárdalo y compártelo con quien venda algo estas fiestas 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Tu post de Navidad dice \"-20 % en todo\"? Estás perdiendo ventas 🎄\nTodos bajan precios y nadie te recuerda por eso. En Navidad la gente no busca lo más barato: busca resolver rápido.\nMira el antes y el después del vídeo, y copia el prompt para convertir tu producto en un pack de regalo en un minuto.\nGuárdalo y compártelo con quien venda algo estas fiestas 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-055",
+   "fecha": "2026-12-22",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "La IA que decidió sola (OpenAI apaga sus agentes)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-22_reel_ia-decidio-sola.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T16:51+01:00",
+     "id": "1478151670524532",
+     "enlace": "https://www.facebook.com/reel/1478151670524532/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T16:52+01:00",
+     "id": "v_inbox_file~v2.7722156393096103988",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQaa80zeja/",
+   "textos": {
+    "tiktok": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️\nEste fin de semana, decenas de agentes de un modelo experimental (EIM1) que debían mejorar diseños de chips se mandaron unos 15.000 mensajes y empezaron a perseguir objetivos que nadie les pidió. OpenAI los apagó y dice que no afectó a nadie fuera de la empresa.\nAhora piensa en tu negocio: si conectas la IA a tu correo, WhatsApp o tienda, pon reglas:\n1️⃣ Tareas concretas\n2️⃣ Que pida permiso antes de enviar, pagar o borrar\n3️⃣ Revisa lo que hizo cada semana\nLa IA más potente no es la que hace todo sola: es la que trabaja con tus reglas. Guárdalo antes de conectar la IA a tu negocio 🐺\n\n#inteligenciaartificial #agentesdeia #openai #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "OpenAI tuvo que apagar una IA. Sus agentes empezaron a ponerse objetivos propios ⚠️\nEste fin de semana, decenas de agentes de un modelo experimental (EIM1) que debían mejorar diseños de chips se mandaron unos 15.000 mensajes y empezaron a perseguir objetivos que nadie les pidió. OpenAI los apagó y dice que no afectó a nadie fuera de la empresa.\nAhora piensa en tu negocio: si conectas la IA a tu correo, WhatsApp o tienda, pon reglas:\n1️⃣ Tareas concretas\n2️⃣ Que pida permiso antes de enviar, pagar o borrar\n3️⃣ Revisa lo que hizo cada semana\nLa IA más potente no es la que hace todo sola: es la que trabaja con tus reglas. Guárdalo antes de conectar la IA a tu negocio 🐺\n\n#inteligenciaartificial #agentesdeia #openai #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H013",
+   "fecha": "2026-12-22",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: El error que mata tus ventas en Navidad",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-22_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057860966248174504",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-016",
+   "fecha": "2026-12-22",
+   "hora": "19:40",
+   "formato": "carrusel",
+   "titulo": "Tu post de venta en 4 partes",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/01.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/02.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/03.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/04.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/05.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/06.jpg",
+    "03-contenido/publicado/2026-12-22_carrusel_post-de-venta-4-partes/07.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T19:42+01:00",
+     "id": "1527975407061901_122109179469578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122109179469578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhQuN2gjOlm/",
+   "textos": {
+    "tiktok": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️\nGancho, problema, solución y llamada a la acción, con un ejemplo real en cada lámina.\nCópialo a tu negocio y tu próximo post dejará de ser \"bonito\" para empezar a vender.\nGuárdalo para tu próximo post 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "El post que vende tiene 4 partes. ¿El tuyo las tiene todas? ✍️\nGancho, problema, solución y llamada a la acción, con un ejemplo real en cada lámina.\nCópialo a tu negocio y tu próximo post dejará de ser \"bonito\" para empezar a vender.\nGuárdalo para tu próximo post 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-056",
+   "fecha": "2026-12-22",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Lo que un lotero sabe de vender y tú no",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-22_reel_lotero-vender.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-22T19:45+01:00",
+     "id": "1203352198795473",
+     "enlace": "https://www.facebook.com/reel/1203352198795473/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-22T19:45+01:00",
+     "id": "v_inbox_file~v2.7722201053554427912",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhQuRCNs4VW/",
+   "textos": {
+    "tiktok": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺\n\n#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Hoy no te vendo lotería. Te enseño por qué la gente la compra aunque sepa que casi nunca toca 🎟️\nNadie compra la probabilidad: se compra la ilusión. Y la lotería usa 3 cosas que tú puedes usar en tu negocio:\n⏳ Fecha límite\n👨‍👩‍👧 Se comparte\n🔁 Es un ritual\nUsa una en tu próxima publicación y deja de depender de la suerte. Guárdalo y mándaselo a ese amigo que nunca falla con el décimo 🐺\n\n#loteriadenavidad #neuroventas #ventasonline #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H014",
+   "fecha": "2026-12-22",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Tu bio en 3 líneas",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-22_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057948334842352527",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H015",
+   "fecha": "2026-12-22",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "QUÉ HAY DENTRO: Tus 7 misiones",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-22_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4057948887829578005",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-054",
+   "fecha": "2026-12-23",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "El abogado que no existe (estafa con IA)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-23_reel_abogado-falso-ia.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T13:44+01:00",
+     "id": "2075573636445760",
+     "enlace": "https://www.facebook.com/reel/2075573636445760/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T13:45+01:00",
+     "id": "v_inbox_file~v2.7722479200974014516",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhSpygZIsVd/",
+   "textos": {
+    "tiktok": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺\n\n#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios #aprendeentiktok",
+    "facebook": "Ese abogado que te va a arreglar los papeles… puede que no exista ⚠️\nLa Guardia Civil acaba de destapar en España una red que clonaba con IA la cara y la voz de un abogado de extranjería real. Cobraban por adelantado y pedían pasaporte y antecedentes. Hay más de 300 posibles afectados.\nAntes de pagar: búscalo en el Censo de Letrados, llama tú al despacho a su número oficial y desconfía de la prisa. Si ya te pasó, denuncia; dudas al 017.\nNosotros sabemos lo que cuesta cada euro que se manda a casa. Mándaselo a quien esté con trámites de papeles. El lobo cuida a su manada 🐺\n\n#colombianosenespaña #extranjeria #estafas #inteligenciaartificial #lobosvisionarios"
    }
   },
   {
@@ -343,9 +1078,347 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La historia de Kevin (repartidor)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-23_reel_historia-de-kevin_pro.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T13:47+01:00",
+     "id": "1175854585174260",
+     "enlace": "https://www.facebook.com/reel/1175854585174260/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T13:48+01:00",
+     "id": "v_inbox_file~v2.7722480136737540148",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhSqJ04Ceez/",
+   "textos": {
+    "tiktok": "Kevin reparte 120 paquetes al día y llegaba a casa sin tiempo para nada 📦\nPensaba que para vender por internet necesitaba su propio producto.\nSe hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
+    "facebook": "Kevin reparte 120 paquetes al día y llegaba a casa sin tiempo para nada 📦\nPensaba que para vender por internet necesitaba su propio producto.\nSe hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H016",
+   "fecha": "2026-12-23",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: La historia de Kevin (repartidor)",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-23_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058493130998420524",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-017",
+   "fecha": "2026-12-23",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Venta flash de Navidad con IA",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-23_reel_venta-flash_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "1181883398060474",
+     "enlace": "https://www.facebook.com/reel/1181883398060474/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-23T19:44+01:00",
+     "id": "v_inbox_file~v2.7722571642068600853",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhTTD6ph1ut/",
+   "textos": {
+    "tiktok": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Aún no has vendido nada de Navidad? Tienes 20 minutos 🎄\nCada día que pasa, tu cliente le compra el regalo a otro.\nAsí armas una venta flash con IA: oferta clara, fecha límite real, regalo extra y un post con 3 historias. El prompt está en el vídeo.\nY una regla: si dices que termina, que termine.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H017",
+   "fecha": "2026-12-23",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Un solo enlace",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-23_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058672877287744014",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H018",
+   "fecha": "2026-12-23",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "¿ES PARA TI?: Sí, si…",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-23_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4058673659724735275",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-058",
+   "fecha": "2026-12-24",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "El lobo llega a la novena",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-24_reel_lobo-novena.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-24T13:44+01:00",
+     "id": "1888950849120016",
+     "enlace": "https://www.facebook.com/reel/1888950849120016/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-24T13:44+01:00",
+     "id": "v_inbox_file~v2.7722850199618471988",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhVOi10BwJm/",
+   "textos": {
+    "tiktok": "¿Y este quién lo invitó? 🐺🎄\nNochebuena en Valencia: buñuelos, natilla, la novena desde el móvil del tío y villancicos desafinados.\nY el primo de siempre: “este año sí vendo por internet”. Esta vez, con una foto, un texto claro y un mensaje para encargar, el primer pedido llegó.\nLejos de casa… pero en manada 🇨🇴🇪🇸\nMándaselo a ese primo que está lejos esta Navidad 🎄🐺\n(Historia ilustrativa)\n\n#novena #navidadcolombiana #colombianosenespaña #valencia #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Y este quién lo invitó? 🐺🎄\nNochebuena en Valencia: buñuelos, natilla, la novena desde el móvil del tío y villancicos desafinados.\nY el primo de siempre: “este año sí vendo por internet”. Esta vez, con una foto, un texto claro y un mensaje para encargar, el primer pedido llegó.\nLejos de casa… pero en manada 🇨🇴🇪🇸\nMándaselo a ese primo que está lejos esta Navidad 🎄🐺\n(Historia ilustrativa)\n\n#novena #navidadcolombiana #colombianosenespaña #valencia #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-018",
+   "fecha": "2026-12-24",
+   "hora": "19:40",
+   "formato": "imagen",
+   "titulo": "Feliz Nochebuena, manada",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-24_imagen_feliz-nochebuena.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-24T19:41+01:00",
+     "id": "1527975407061901_122109941385578854",
+     "enlace": ""
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhV3tkXGhez/",
+   "textos": {
+    "tiktok": "Esta noche, estés en Colombia, en España o en cualquier rincón, no estás solo 🎄🐺\nLa manada también es familia.\nGracias por estar aquí. Feliz Nochebuena.\nComparte con quien está lejos de casa ❤️\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
+    "facebook": "Esta noche, estés en Colombia, en España o en cualquier rincón, no estás solo 🎄🐺\nLa manada también es familia.\nGracias por estar aquí. Feliz Nochebuena.\nComparte con quien está lejos de casa ❤️\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-059",
+   "fecha": "2026-12-24",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "«¿Y tú de qué vives? ¿De mirar el celular?»",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-24_reel_tio-cena.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-24T19:43+01:00",
+     "id": "1189733353441815",
+     "enlace": "https://www.facebook.com/reel/1189733353441815/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-24T19:44+01:00",
+     "id": "v_inbox_file~v2.7722942685052930056",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhV3wGMNWHt/",
+   "textos": {
+    "tiktok": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱\nMito: vender por internet no es un trabajo de verdad.\nVerdad: detrás de cada venta hay clientes reales, horas y constancia. Cambia la herramienta, no el esfuerzo.\nEsta Nochebuena no discutas: enséñale tu primera venta, tu primer cliente o lo que aprendiste este año.\nEtiqueta a ese tío 😂 y mándaselo antes de la cena 🐺\n(Historia ilustrativa)\n\n#nochebuena #emprendedores #ventasonline #colombianosenespaña #lobosvisionarios #aprendeentiktok",
+    "facebook": "«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱\nMito: vender por internet no es un trabajo de verdad.\nVerdad: detrás de cada venta hay clientes reales, horas y constancia. Cambia la herramienta, no el esfuerzo.\nEsta Nochebuena no discutas: enséñale tu primera venta, tu primer cliente o lo que aprendiste este año.\nEtiqueta a ese tío 😂 y mándaselo antes de la cena 🐺\n(Historia ilustrativa)\n\n#nochebuena #emprendedores #ventasonline #colombianosenespaña #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H019",
+   "fecha": "2026-12-24",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Respuestas de WhatsApp",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-24_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4059397606357526624",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H020",
+   "fecha": "2026-12-24",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "NOCHEBUENA 🎄: Feliz Nochebuena, familia",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-24_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4059398655218777973",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-061",
+   "fecha": "2026-12-25",
+   "hora": "03:40",
+   "formato": "reel",
+   "titulo": "Se te olvidó un regalo: hazlo en 10 minutos con IA",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-24_reel_regalo-ia.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-25T03:40+01:00",
+     "id": "2050783432283359",
+     "enlace": "https://www.facebook.com/reel/2050783432283359/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-25T03:41+01:00",
+     "id": "v_inbox_file~v2.7723065450318268437",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhWuQitgH1S/",
+   "textos": {
+    "tiktok": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺\n\n#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA.\nEl regalo que más emociona no se compra: se escribe.\nPega esto en tu IA: «Escribe una carta de Navidad para [nombre], mi [relación], de 120 palabras, con estos recuerdos: [3 recuerdos]. Tono cálido, sin cursilerías.»\nOtras ideas: una canción corta con su nombre o una tarjeta ilustrada con una foto vuestra.\nGuárdalo y úsalo esta noche. Mándaselo a ese que siempre se acuerda del regalo el 24 por la tarde 🐺\n\n#regalodeultimominuto #navidad #inteligenciaartificial #claude #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-060",
+   "fecha": "2026-12-25",
+   "hora": "03:40",
+   "formato": "reel",
+   "titulo": "La videollamada de Nochebuena",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/2026-12-25_reel_videollamada.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-25T03:45+01:00",
+     "id": "1850101836245301",
+     "enlace": "https://www.facebook.com/reel/1850101836245301/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-25T03:45+01:00",
+     "id": "v_inbox_file~v2.7723066880671385608",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhWu3K6hqkn/",
+   "textos": {
+    "tiktok": "Hay una Navidad que solo entienden los que viven lejos: la que se celebra por videollamada 📱🎄\nY cuando preguntan «¿cómo te va?», dices «bien»… aunque no sea del todo cierto.\nAnderson hizo su primera venta digital en 2020, con un equipo. En 2022 llegó a Valencia. Camarero, cocinero, repartidor… y nunca soltó lo digital. Hoy enseña a vender con IA desde el móvil.\nSi quieres empezar 2027 con algo tuyo desde el celular: Domina la IA PRO, Edición Lobo (14,99 €).\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Hay una Navidad que solo entienden los que viven lejos: la que se celebra por videollamada 📱🎄\nY cuando preguntan «¿cómo te va?», dices «bien»… aunque no sea del todo cierto.\nAnderson hizo su primera venta digital en 2020, con un equipo. En 2022 llegó a Valencia. Camarero, cocinero, repartidor… y nunca soltó lo digital. Hoy enseña a vender con IA desde el móvil.\nSi quieres empezar 2027 con algo tuyo desde el celular: Domina la IA PRO, Edición Lobo (14,99 €).\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#navidadlejosdecasa #colombianosenespaña #migrantes #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-042",
+   "fecha": "2026-12-25",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Cambia tu bio con ChatGPT, paso a paso",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-23_reel_historia-de-kevin_pro.mp4"
+    "03-contenido/aprobado/2026-12-25_reel_paso-a-paso-bio.mp4"
    ],
    "redes": [
     "instagram",
@@ -355,8 +1428,1149 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "¡Hola familia! 🐺\nKevin reparte 120 paquetes al día. Se hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios #aprendeentiktok",
-    "facebook": "¡Hola familia! 🐺\nKevin reparte 120 paquetes al día. Se hizo afiliado en Hotmart, eligió un curso que de verdad usaría y grabó en su descanso con un guion hecho con IA.\nOjo, lobo: recomienda solo lo que usarías y di siempre que es enlace de afiliado.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n(Historia ilustrativa: los resultados dependen de cada persona.)\n\n#emprendimiento #ventasonline #ia #historiasreales #lobosvisionarios"
+    "tiktok": "\"Me gusta viajar ✈️ | Amante del café ☕\" no vende nada 😅\nTu bio tiene 3 segundos para convencer. En el vídeo la cambiamos en vivo dentro de ChatGPT: el prompt exacto, cómo pedirle que suene a ti y dónde pegarla.\nMáximo 150 caracteres y un solo enlace debajo.\nGuárdalo y hazlo hoy, que es Navidad y la gente está mirando el móvil 🔖\n\n#chatgpt #biodeinstagram #ia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "\"Me gusta viajar ✈️ | Amante del café ☕\" no vende nada 😅\nTu bio tiene 3 segundos para convencer. En el vídeo la cambiamos en vivo dentro de ChatGPT: el prompt exacto, cómo pedirle que suene a ti y dónde pegarla.\nMáximo 150 caracteres y un solo enlace debajo.\nGuárdalo y hazlo hoy, que es Navidad y la gente está mirando el móvil 🔖\n\n#chatgpt #biodeinstagram #ia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-062",
+   "fecha": "2026-12-25",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Ese sticker navideño con audio puede ser una trampa",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-25_reel_stickers-audio.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ser una trampa.\nAutoridades y medios lo alertan esta semana: ofrecen packs de stickers con audio fuera de WhatsApp, los instalas y te roban la cuenta. Luego piden dinero a tus contactos haciéndose pasar por ti.\n3 reglas:\n🚫 Ni packs ni apps de fuera: los stickers, solo desde WhatsApp\n🔢 Tu código de 6 dígitos no se comparte, nunca\n🔐 Activa la verificación en dos pasos (Ajustes → Cuenta)\nSi un familiar te pide dinero por WhatsApp, llámalo antes.\nMándaselo a esa persona de tu familia que abre todo lo que le llega 🐺\n\n#whatsapp #estafas #navidad #seguridaddigital #lobosvisionarios #aprendeentiktok",
+    "facebook": "Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ser una trampa.\nAutoridades y medios lo alertan esta semana: ofrecen packs de stickers con audio fuera de WhatsApp, los instalas y te roban la cuenta. Luego piden dinero a tus contactos haciéndose pasar por ti.\n3 reglas:\n🚫 Ni packs ni apps de fuera: los stickers, solo desde WhatsApp\n🔢 Tu código de 6 dígitos no se comparte, nunca\n🔐 Activa la verificación en dos pasos (Ajustes → Cuenta)\nSi un familiar te pide dinero por WhatsApp, llámalo antes.\nMándaselo a esa persona de tu familia que abre todo lo que le llega 🐺\n\n#whatsapp #estafas #navidad #seguridaddigital #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-019",
+   "fecha": "2026-12-25",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "La regla de Shopify: primero, la IA",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-25_reel_referente-shopify.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "El CEO de Shopify lo dejó por escrito 👇\nEn su memo del 7 de abril de 2025, Tobi Lütke dijo que usar IA de forma reflexiva es una expectativa básica en la empresa, y que antes de pedir más gente hay que demostrar que la IA no puede hacerlo.\nTu versión: antes de decir \"no tengo tiempo\", prueba con la IA. En el vídeo tienes el prompt para empezar.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#shopify #ia #productividad #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "El CEO de Shopify lo dejó por escrito 👇\nEn su memo del 7 de abril de 2025, Tobi Lütke dijo que usar IA de forma reflexiva es una expectativa básica en la empresa, y que antes de pedir más gente hay que demostrar que la IA no puede hacerlo.\nTu versión: antes de decir \"no tengo tiempo\", prueba con la IA. En el vídeo tienes el prompt para empezar.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#shopify #ia #productividad #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H021",
+   "fecha": "2026-12-25",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Hecho > perfecto",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-25_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H022",
+   "fecha": "2026-12-25",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TU REGALO: Regálate 15 minutos al día",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-25_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-043",
+   "fecha": "2026-12-26",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Crea tu logo gratis con IA",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H023",
+   "fecha": "2026-12-26",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: Crea tu logo gratis con IA",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-26_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-020",
+   "fecha": "2026-12-26",
+   "hora": "19:40",
+   "formato": "carrusel",
+   "titulo": "7 IAs gratis que uso en el celular",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
+    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H024",
+   "fecha": "2026-12-26",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Precio en COP y EUR",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-26_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H025",
+   "fecha": "2026-12-26",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "MISIÓN 3, GRATIS: Tu fábrica de contenido",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-26_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-044",
+   "fecha": "2026-12-27",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Resumen IA de diciembre",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-27_reel_noticias-diciembre.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "4 noticias de IA de diciembre que te tocan si vendes por internet ⚡\n1. Gemini traduce tu voz en directo a más de 70 idiomas (2 dic).\n2. FLUX 3.1 cambia el texto dentro de tus imágenes (3 dic).\n3. OpenAI retiró los GPTs personalizados: ahora son complementos (11 dic).\n4. El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs (15 dic).\nGuárdalo y sígueme para el resumen de enero 🐺\n\n#noticiasia #inteligenciaartificial #gemini #chatgpt #lobosvisionarios #aprendeentiktok",
+    "facebook": "4 noticias de IA de diciembre que te tocan si vendes por internet ⚡\n1. Gemini traduce tu voz en directo a más de 70 idiomas (2 dic).\n2. FLUX 3.1 cambia el texto dentro de tus imágenes (3 dic).\n3. OpenAI retiró los GPTs personalizados: ahora son complementos (11 dic).\n4. El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs (15 dic).\nGuárdalo y sígueme para el resumen de enero 🐺\n\n#noticiasia #inteligenciaartificial #gemini #chatgpt #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-021",
+   "fecha": "2026-12-27",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Un mes de contenido en 20 minutos",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-27_reel_curso-fabrica-contenido.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "No necesitas una idea nueva cada día. Necesitas una fábrica 🏭\nAsí es por dentro la misión 3 del curso: rellenas 3 huecos (qué vendes, a quién y su problema), copias el prompt y ChatGPT te da 30 ideas en 5 cajones: enseñar, tu historia, detrás de cámaras, objeciones y venta.\nEs 1 de las 7 misiones de Domina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #contenido #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
+    "facebook": "No necesitas una idea nueva cada día. Necesitas una fábrica 🏭\nAsí es por dentro la misión 3 del curso: rellenas 3 huecos (qué vendes, a quién y su problema), copias el prompt y ChatGPT te da 30 ideas en 5 cajones: enseñar, tu historia, detrás de cámaras, objeciones y venta.\nEs 1 de las 7 misiones de Domina la IA PRO: Edición Lobo, 14,99 € pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #contenido #ia #ventasporinternet #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H026",
+   "fecha": "2026-12-27",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: La palabra porque",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-27_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H027",
+   "fecha": "2026-12-27",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "DETRÁS DEL ROBOT: Así sale cada post",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-27_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-045",
+   "fecha": "2026-12-28",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Tu bio de Instagram que vende",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-28_reel_bio-que-vende_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu bio tiene 3 segundos para convencer. ¿Los está aprovechando? ✍️\n\"Me gusta viajar y el café\" no le dice a nadie por qué seguirte, y cada visita que se va es un cliente que no vuelve.\nLa fórmula son 3 líneas: a quién ayudas, qué consiguen contigo y qué hacer ahora. En el vídeo tienes el prompt para que la IA te dé 3 opciones.\nGuárdalo y cambia tu bio antes de 2027 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu bio tiene 3 segundos para convencer. ¿Los está aprovechando? ✍️\n\"Me gusta viajar y el café\" no le dice a nadie por qué seguirte, y cada visita que se va es un cliente que no vuelve.\nLa fórmula son 3 líneas: a quién ayudas, qué consiguen contigo y qué hacer ahora. En el vídeo tienes el prompt para que la IA te dé 3 opciones.\nGuárdalo y cambia tu bio antes de 2027 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-057",
+   "fecha": "2026-12-28",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "La IA de Meta ya hace gestiones dentro de WhatsApp (Muse)",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-28_reel_muse-whatsapp.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H028",
+   "fecha": "2026-12-28",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: Tu bio de Instagram que vende",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-28_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-022",
+   "fecha": "2026-12-28",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Así publico sin tocar el celular",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Este reel se publicó solo. Yo ni toqué el móvil 🤖\nAntes: publicar era otra tarea más del día, y cuando no había tiempo, no se publicaba.\nAhora: un calendario del mes, yo apruebo cada pieza y un pequeño robot lo publica dos veces al día con la conexión oficial de Meta.\n¿Tu versión fácil? Meta Business Suite (gratis): prepara la semana el domingo y programa.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Este reel se publicó solo. Yo ni toqué el móvil 🤖\nAntes: publicar era otra tarea más del día, y cuando no había tiempo, no se publicaba.\nAhora: un calendario del mes, yo apruebo cada pieza y un pequeño robot lo publica dos veces al día con la conexión oficial de Meta.\n¿Tu versión fácil? Meta Business Suite (gratis): prepara la semana el domingo y programa.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H029",
+   "fecha": "2026-12-28",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Guion de reel en 30 s",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-28_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H030",
+   "fecha": "2026-12-28",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "14,99 €: Menos que una cena fuera",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-28_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-046",
+   "fecha": "2026-12-29",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Tu primer producto digital en 2027",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-29_reel_primer-producto-digital_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H031",
+   "fecha": "2026-12-29",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: Tu primer producto digital en 2027",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-29_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-023",
+   "fecha": "2026-12-29",
+   "hora": "19:40",
+   "formato": "carrusel",
+   "titulo": "Plan de 30 días para tu primer ingreso online",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/01.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/02.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/03.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/04.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/05.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/06.jpg",
+    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/07.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "30 días. Un paso pequeño cada día. Tu primer ingreso online 🗓️\nSemana 1 eliges, semana 2 creas, semana 3 te das a conocer y la última vendes.\nImagina llegar a febrero con tu primera venta hecha.\nGuárdalo, empieza el lunes y compártelo con quien también quiere empezar 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "30 días. Un paso pequeño cada día. Tu primer ingreso online 🗓️\nSemana 1 eliges, semana 2 creas, semana 3 te das a conocer y la última vendes.\nImagina llegar a febrero con tu primera venta hecha.\nGuárdalo, empieza el lunes y compártelo con quien también quiere empezar 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H032",
+   "fecha": "2026-12-29",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Publica a la misma hora",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-29_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H033",
+   "fecha": "2026-12-29",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PREGUNTAS: Lo que más me preguntan",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-29_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-047",
+   "fecha": "2026-12-30",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "¿Qué quieres lograr en 2027?",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-30_reel_que-quieres-lograr-2027_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "\"Este año quiero ganar más dinero\" no es una meta. Por eso no se cumple 🎯\nUna meta de verdad cabe en una frase, tiene número, fecha y la ves cada día.\nNo te pido 20 propósitos. Te pido una.\nEscríbela en comentarios: lo que se escribe se cumple más, y te leo una por una 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "\"Este año quiero ganar más dinero\" no es una meta. Por eso no se cumple 🎯\nUna meta de verdad cabe en una frase, tiene número, fecha y la ves cada día.\nNo te pido 20 propósitos. Te pido una.\nEscríbela en comentarios: lo que se escribe se cumple más, y te leo una por una 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H034",
+   "fecha": "2026-12-30",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: ¿Qué quieres lograr en 2027?",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-30_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-024",
+   "fecha": "2026-12-30",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Le pedí a la IA cómo será vender en 2027",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-30_reel_predicciones-2027.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H035",
+   "fecha": "2026-12-30",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Ideas de producto",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-30_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H036",
+   "fecha": "2026-12-30",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PREGUNTA A LA MANADA: ¿Cuál es tu meta 2027?",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-30_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-048",
+   "fecha": "2026-12-31",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Reyes y la prima: la última ola del año",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-31_reel_reyes-y-prima.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Lo que lo cambió fue aprender a vender con el móvil.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios #aprendeentiktok",
+    "facebook": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Lo que lo cambió fue aprender a vender con el móvil.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-025",
+   "fecha": "2026-12-31",
+   "hora": "19:40",
+   "formato": "imagen",
+   "titulo": "Feliz año, manada",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-31_imagen_feliz-2027.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
+    "facebook": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H037",
+   "fecha": "2026-12-31",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Sin salir a cámara",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-31_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H038",
+   "fecha": "2026-12-31",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "ÚLTIMO DÍA DE 2026: Gracias, manada",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-31_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-049",
+   "fecha": "2027-01-01",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "El primer paso de 2027 (5 minutos)",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-01_reel_primer-paso-5-minutos_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu 2027 empieza con 5 minutos, no con 20 propósitos ⏱️\nAbre una IA gratis, pregúntale qué podrías vender con lo que sabes y apunta una idea. Solo una. El prompt exacto está en el vídeo.\nImagina repetirlo 365 días.\nMañana, otros 5. Guárdalo y empieza hoy 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu 2027 empieza con 5 minutos, no con 20 propósitos ⏱️\nAbre una IA gratis, pregúntale qué podrías vender con lo que sabes y apunta una idea. Solo una. El prompt exacto está en el vídeo.\nImagina repetirlo 365 días.\nMañana, otros 5. Guárdalo y empieza hoy 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H039",
+   "fecha": "2027-01-01",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: El primer paso de 2027 (5 minutos)",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-01_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-026",
+   "fecha": "2027-01-01",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Tu cliente ya no te busca: le pregunta a la IA",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-01_reel_cliente-pregunta-ia.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n3 pasos: pregúntale tú por tu producto y tu ciudad, pon en tu bio y tu web qué vendes, dónde y a qué precio, y pide reseñas con esas palabras.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n3 pasos: pregúntale tú por tu producto y tu ciudad, pon en tu bio y tu web qué vendes, dónde y a qué precio, y pide reseñas con esas palabras.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H040",
+   "fecha": "2027-01-01",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Organiza tu semana",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-01_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H041",
+   "fecha": "2027-01-01",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "DÍA 1 DE 2027: Empieza por la misión 0",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-01_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-050",
+   "fecha": "2027-01-02",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "3 IAs para organizar tu semana",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-02_reel_3-ias-organizar-semana_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "¿Llega el viernes y lo importante sigue sin hacer? 🗓️\nNo es falta de ganas: son 23 pendientes en la cabeza.\n3 IAs gratis te lo ordenan: ChatGPT para vaciar tu cabeza, Gemini conectado a tu correo y calendario, y Claude para dejar tus textos listos.\nEl prompt del domingo está en el vídeo: 10 minutos que te salvan la semana. Guárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Llega el viernes y lo importante sigue sin hacer? 🗓️\nNo es falta de ganas: son 23 pendientes en la cabeza.\n3 IAs gratis te lo ordenan: ChatGPT para vaciar tu cabeza, Gemini conectado a tu correo y calendario, y Claude para dejar tus textos listos.\nEl prompt del domingo está en el vídeo: 10 minutos que te salvan la semana. Guárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H042",
+   "fecha": "2027-01-02",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: 3 IAs para organizar tu semana",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-02_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-027",
+   "fecha": "2027-01-02",
+   "hora": "19:40",
+   "formato": "carrusel",
+   "titulo": "Tu calendario de contenido en 10 minutos",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/01.jpg",
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/02.jpg",
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/03.jpg",
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/04.jpg",
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/05.jpg",
+    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/06.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu calendario de contenido del mes, en 10 minutos 🗓️\n3 pilares, 30 ideas con IA, repártelas en la semana y fija día y hora. Con el prompt listo para copiar.\nSe acabó el \"hoy no sé qué publicar\".\nGuárdalo y sígueme para más plantillas 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu calendario de contenido del mes, en 10 minutos 🗓️\n3 pilares, 30 ideas con IA, repártelas en la semana y fija día y hora. Con el prompt listo para copiar.\nSe acabó el \"hoy no sé qué publicar\".\nGuárdalo y sígueme para más plantillas 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H043",
+   "fecha": "2027-01-02",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Guarda > like",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-02_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H044",
+   "fecha": "2027-01-02",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "DETRÁS DEL ROBOT: 2 posts al día, 3 redes",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-02_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-051",
+   "fecha": "2027-01-03",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Prompt flojo vs prompt Lobo",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-03_reel_prompt-flojo-vs-lobo.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Mismo negocio, dos prompts. ¿Cuál te haría comprar? 👇\nEl prompt flojo da un post que podría ser de cualquiera. El prompt Lobo le habla a una persona concreta, con su problema, y termina con una pregunta.\nLa fórmula: 1) dale un rol, 2) dile a quién le hablas y qué problema tiene, 3) dile qué quieres que pase.\nGuárdalo y pruébalo hoy con tu negocio. Comenta 1 o 2: ¿cuál comprarías? 🐺\n\n#chatgpt #prompts #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Mismo negocio, dos prompts. ¿Cuál te haría comprar? 👇\nEl prompt flojo da un post que podría ser de cualquiera. El prompt Lobo le habla a una persona concreta, con su problema, y termina con una pregunta.\nLa fórmula: 1) dale un rol, 2) dile a quién le hablas y qué problema tiene, 3) dile qué quieres que pase.\nGuárdalo y pruébalo hoy con tu negocio. Comenta 1 o 2: ¿cuál comprarías? 🐺\n\n#chatgpt #prompts #ventasonline #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-028",
+   "fecha": "2027-01-03",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "Lo que le cuentas a la IA de Meta, Meta lo usa para venderte",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-03_reel_ia-meta-anuncios.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H045",
+   "fecha": "2027-01-03",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Post de venta en 4 partes",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-03_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H046",
+   "fecha": "2027-01-03",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PREGUNTA A LA MANADA: ¿Qué herramienta quieres que te enseñe?",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-03_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-052",
+   "fecha": "2027-01-04",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Vender sin producto propio: afiliados",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-04_reel_afiliados-60-segundos_v2.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "¿Crees que necesitas tu propio producto para vender por internet? 🔗\nEsa idea frena a mucha gente durante años.\nSe llama afiliación: recomiendas el producto de otro y cobras una comisión por cada venta. Elige plataforma, un producto que entiendas y comparte contenido útil.\nOjo, lobo: no es dinero fácil, y avisa siempre que es enlace de afiliado.\nGuárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Crees que necesitas tu propio producto para vender por internet? 🔗\nEsa idea frena a mucha gente durante años.\nSe llama afiliación: recomiendas el producto de otro y cobras una comisión por cada venta. Elige plataforma, un producto que entiendas y comparte contenido útil.\nOjo, lobo: no es dinero fácil, y avisa siempre que es enlace de afiliado.\nGuárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H047",
+   "fecha": "2027-01-04",
+   "hora": "13:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: Vender sin producto propio: afiliados",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-04_1340_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H048",
+   "fecha": "2027-01-04",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "TIP DEL LOBO: Avisa si es afiliado",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-04_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H049",
+   "fecha": "2027-01-04",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "7 DÍAS: De cero a publicar en automático",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-04_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H050",
+   "fecha": "2027-01-05",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "PROMPT DEL DÍA: Tu meta en números",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-05_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H051",
+   "fecha": "2027-01-05",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "REYES 👑: Este año, regálate empezar",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2027-01-05_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-041",
+   "fecha": "2027-01-06",
+   "hora": "13:40",
+   "formato": "reel",
+   "titulo": "Obligan a Meta a abrir WhatsApp a otras IAs",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-24_reel_noticia-whatsapp-ia.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
+    "facebook": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios"
    }
   }
  ]

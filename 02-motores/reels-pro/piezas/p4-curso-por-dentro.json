@@ -1,0 +1,100 @@
+[
+ {
+  "tipo": "pantalla",
+  "dur": 5,
+  "fondoTodo": "ondas",
+  "tonoTodo": "venta",
+  "img": "capturas/curso-d1.jpg",
+  "focos": [
+   {
+    "t": 1.6,
+    "x": 50,
+    "y": 30,
+    "z": 1.0,
+    "r": 0,
+    "txt": "Diagnóstico: *5 preguntas*",
+    "ty": 1430
+   }
+  ],
+  "text": "Así se ve por dentro",
+  "voz": "Así se ve por dentro Domina la I A PRO, Edición Lobo. | Empiezas con un diagnóstico de cinco preguntas."
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 4.5,
+  "img": "capturas/curso-d6.jpg",
+  "focos": [
+   {
+    "t": 1.2,
+    "x": 50,
+    "y": 36,
+    "z": 1.0,
+    "r": 0,
+    "txt": "Tu punto de partida y tu *misión clave*",
+    "ty": 1430
+   }
+  ],
+  "text": "Sabes desde dónde sales",
+  "voz": "Y te dice qué lobo eres, | y cuál es tu misión clave."
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 6,
+  "img": "capturas/curso-d7-full.jpg",
+  "scroll": 694,
+  "s0": 1.2,
+  "sd": 3.5,
+  "focos": [
+   {
+    "t": 0.3,
+    "x": 50,
+    "y": 20,
+    "z": 1,
+    "r": 0,
+    "txt": "*7 misiones* de 15 min, desde el móvil",
+    "ty": 1430
+   }
+  ],
+  "text": "Tu ruta de lobo",
+  "voz": "Luego, tu ruta: | siete misiones de unos quince minutos, | desde el móvil."
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 6.5,
+  "img": "capturas/curso-hz-full.jpg",
+  "scroll": 1247,
+  "s0": 0.8,
+  "sd": 3.5,
+  "focos": [
+   {
+    "t": 0.3,
+    "x": 50,
+    "y": 20,
+    "z": 1,
+    "r": 0,
+    "txt": "Ejemplo real · paso a paso · *reto*",
+    "ty": 1430
+   }
+  ],
+  "text": "Ejemplo, pasos y reto",
+  "voz": "Cada misión trae un ejemplo real, | una lista de pasos, | y un reto para hacerlo de verdad. | Sin salir a cámara."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4.5,
+  "tag": "DESDE EL 21 DIC",
+  "big": "14,99 €",
+  "size": 200,
+  "sub": "Pago único · *app en tu móvil*",
+  "text": "Precio de lanzamiento",
+  "voz": "Todo por catorce euros con noventa y nueve. | Pago único."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta CURSO",
+  "kicker": "🐺 Domina la IA PRO",
+  "text": "Te paso el acceso",
+  "voz": "Comenta CURSO, | y te paso el acceso."
+ }
+]

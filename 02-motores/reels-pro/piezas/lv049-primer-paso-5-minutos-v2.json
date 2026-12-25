@@ -1,0 +1,79 @@
+[
+ {
+  "tipo": "stat",
+  "dur": 4,
+  "n": 5,
+  "from": 0,
+  "suf": " min",
+  "size": 300,
+  "sub": "Tu *día 1* de 2027",
+  "text": "Solo cinco minutos",
+  "voz": "¡Feliz dos mil veintisiete, familia! | Hoy no te pido grandes cambios. | Solo cinco minutos."
+ },
+ {
+  "tipo": "calle",
+  "pj": "dani",
+  "dur": 4.5,
+  "vel": 130,
+  "movil": 1,
+  "text": "Mientras vas de camino",
+  "voz": "Cinco minutos. En el bus, en el descanso, o de camino a casa."
+ },
+ {
+  "tipo": "phone",
+  "titulo": "ChatGPT",
+  "subt": "Prompt",
+  "label": "Min 2 a 4 👇",
+  "msgs": [
+   {
+    "de": "yo",
+    "t": 0.5,
+    "txt": "Sé [lo que sabes]. ¿Qué 3 cosas sencillas podría vender por internet con eso?"
+   },
+   {
+    "de": "bot",
+    "t": 3.0,
+    "tw": 2.2,
+    "txt": "1. Una guía corta en PDF…\n2. Una plantilla que ahorre tiempo…\n3. Clases por videollamada…"
+   }
+  ],
+  "dur": 6,
+  "text": "Abre, pregunta, apunta",
+  "voz": "Abre una I A gratis, y pregúntale esto: sé tal cosa, ¿qué podría vender por internet? | En el minuto cinco, apunta una idea. | Solo una."
+ },
+ {
+  "tipo": "dia",
+  "pj": "dani",
+  "dur": 4.5,
+  "dia": 1,
+  "valor": 0,
+  "barras": [
+   0
+  ],
+  "app": "MI 2027",
+  "tareas": [
+   "5 minutos con la IA",
+   "Una idea apuntada"
+  ],
+  "text": "Día 1: hecho",
+  "voz": "Y ya está. Día uno, hecho."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4,
+  "tag": "EL SECRETO",
+  "big": "Mañana, otros 5",
+  "size": 120,
+  "sub": "Pequeño, pero *todos los días*",
+  "text": "La constancia gana",
+  "voz": "El secreto no es el primer día. Es repetirlo mañana. Pequeño, pero todos los días."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Día 1",
+  "text": "Empieza hoy",
+  "voz": "Guárdalo, y empieza hoy. Tu día uno es ahora."
+ }
+]

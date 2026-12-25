@@ -73,3 +73,8 @@
   for = "/app/sw.js"
   [headers.values]
     Cache-Control = "no-cache"
+
+[[redirects]]
+  from = "/curso"
+  to = "/?src=mc_curso"
+  status = 302

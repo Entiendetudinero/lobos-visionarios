@@ -2,6 +2,118 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.29.0] · 2026-12-25 · Web nueva: Edición Lobo a 14,99 USD
+### Cambiado
+- `web/index.html`, `style.css`, `script.js` rehechos: neuroventas (instinto → emoción → lógica), historia real de Anderson (2020, Valencia 2022, la manada), 7 misiones, antes/después, para quién, oferta, FAQ y cierre. Identidad azul y Montserrat.
+- Precio del curso Domina la IA PRO: Edición Lobo a 14,99 USD en toda la página (píxel InitiateCheckout/ViewContent 14.99). Downsell /downsell igual (4,99 USD), ventana de salida en escritorio y móvil.
+- Avatar 3D de Anderson con el logo en la camiseta (GLB del hilo del avatar): saludo en bucle WebM con transparencia en el hero (imagen fija en Safari/iOS) y pose de manos abiertas en la oferta. og-image nueva.
+### Añadido
+- Enlace corto `/curso` → `/?src=mc_curso` (ManyChat CURSO).
+
+## [1.28.0] · 2026-12-25 · Regalo, videollamada y stickers aprobados
+### Cambiado
+- LV-061 «Se te olvidó un regalo» y LV-060 «La videollamada de Nochebuena» aprobados por Anderson el 25 dic a las 03:30 y publicados al momento (aún Nochebuena en Colombia). LV-062 «Stickers con audio» aprobado para el 25 dic a las 13:40.
+
+## [1.27.0] · 2026-12-24 · Radar 24 dic: regalo con IA y stickers con audio
+### Añadido
+- LV-061 «Se te olvidó un regalo» (AIDA, extra 24 dic 13:40) y LV-062 «Stickers con audio: trampa» (noticiero, 25 dic 13:40), en borrador. Guiones `reels-pro/piezas/r13-*.json` y `r14-*.json`.
+
+## [1.26.0] · 2026-12-24 · Novena y tío de la cena aprobados
+### Cambiado
+- LV-058 «El lobo llega a la novena» (24 dic 13:40) y LV-059 «¿Y tú de qué vives?» (24 dic 19:40) aprobados por Anderson el 24 dic a las 10:37; MP4 en `03-contenido/aprobado/`.
+- LV-041 (noticia de WhatsApp) pasa del 24 dic al 6 ene 13:40.
+
+## [1.25.0] · 2026-12-23 · Radar 23 dic: el tío de la cena y la videollamada
+### Añadido
+- LV-059 «¿Y tú de qué vives?» (mito vs realidad, extra 24 dic 19:40) y LV-060 «La videollamada de Nochebuena» (PASTOR, CTA CURSO, extra 25 dic 13:40), en borrador. Guiones `reels-pro/piezas/r11-*.json` y `r12-*.json`.
+- Escena `novena`: modos nuevos `cena`, `pedido` y `llamada`.
+
+## [1.24.0] · 2026-12-22 · El lobo llega a la novena
+### Añadido
+- LV-058 «El lobo llega a la novena» (reel extra jue 24 dic 13:40, borrador pendiente del aprobado de Anderson). Guion `reels-pro/piezas/r10-lobo-novena.json`.
+- `reels-pro/novena.js`: escena `novena` (modos puerta, sala, primo, movil, cierre) con el lobo azul oficial en 3D (`lobo3d-frente/izq/der.png`, renders del modelo de Tripo) y la familia de `personas.js`.
+- Música propia `novena` (aguinaldo: tiple, guacharaca, maracas, tambora, cascabeles) en `musica-estilos.py` y efecto `timbre` en `sfx.py`.
+
+## [1.23.0] · 2026-12-22 · Radar 22 dic aprobado
+### Añadido
+- LV-056 «Lo que un lotero sabe de vender y tú no» (extra hoy 22 dic 19:40, solo vale hoy) y LV-057 «Muse, la IA de Meta, en WhatsApp» (formato noticiero, extra lun 28 dic 13:40). Guiones `reels-pro/piezas/r8-*.json` y `r9-*.json`. Aprobados por Anderson el 22 dic a las 10:10.
+
+## [1.22.0] · 2026-12-21 · Formato noticiero y tonos de voz
+### Añadido
+- `reels-pro`: escenas `intriga` (arranque en frío: pregunta tecleada y frase CLASIFICADA que se desclasifica) y `ultimahora` (destello, rótulo ÚLTIMA HORA que golpea, EN DIRECTO, faldón LOBOS NOTICIAS IA y ticker). `noticia` admite `queTag`.
+- `sfx.py`: `bomba` (succión + braam + boom), `noticiero` (sintonía), `reloj` (tic-tac) y `glitch`.
+- `musica-estilos.py`: estilo `noticiero` (tensión de informativo).
+- `voz.py`: tonos de locutor con `{intriga}`, `{alerta}`, `{calma}`, `{golpe}`, `{cercano}`, `{ilusion}` dentro de la voz, o `"tono"` en la escena (velocidad, tono, volumen y silencios).
+- `presentador`: el lobo del logo como presentador holográfico en plató (boca con la envolvente `env` de `voz.py`, parpadeo, cabeceo).
+- Pilotos `piezas/r6-ia-decidio-sola-v2.json` y `piezas/n1-lobo-presentador-piloto.json`.
+
+## [1.21.0] · 2026-12-21 · Analítica diaria
+### Añadido
+- `08-analitica/`: robot de solo lectura que mira cada tarde nuestras cuentas de Instagram y Facebook, si @andersonjaramillol aceptó la invitación de colaborador y las cuentas de `referentes.json`. Informe en `hoy.md`.
+- Los referentes y las vistas de Instagram se activan cuando `IG_TOKEN` tenga el permiso `instagram_manage_insights`.
+
+## [1.20.0] · 2026-12-21 · Siete reels del radar aprobados
+### Cambiado
+- Aprobados por Anderson (21 dic 23:01): LV-055 (22 dic), LV-054 (23 dic, junto a Kevin), LV-024 (30 dic), LV-048 (31 dic), LV-026 (1 ene), LV-051 y LV-028 (3 ene). MP4 en `03-contenido/aprobado/`.
+
+## [1.19.0] · 2026-12-21 · Radar 21 dic en borrador
+### Añadido
+- LV-055 «La IA que decidió sola» (OpenAI apaga sus agentes EIM1), pieza extra mar 22 dic 13:40, y LV-024 pasa a «Le pedí a la IA cómo será vender en 2027» (30 dic 19:40). Guiones `reels-pro/piezas/r6-*.json` y `r7-*.json`. Borradores pendientes del aprobado de Anderson.
+
+## [1.18.0] · 2026-12-18 · Sonido variado y clips de stock
+### Añadido
+- `voz-musica/musica-estilos.py`: músicas propias en 6 estilos (trap, lofi, house, cine, dembow, epico). `hacer.sh` elige con `"musica"` en la 1ª escena, la variable `ESTILO` o, si no, uno fijo según el nombre del guion.
+- `sfx.py`: sonidos gancho `latido` (inicio), `teclas` (ASMR al escribir el prompt), `ding` (respuesta y noticias) y `caja` (precio en €).
+- Fondos con clip real: escena con `clip`/`clipN` (fotogramas en `reels-pro/clips/`, fuera del repo), tinte azul de marca. `clip.sh` prepara un vídeo y `stock.py` busca y baja clips de Pixabay (PIXABAY_KEY) o Pexels.
+
+## [1.17.0] · 2026-12-18 · Cuatro pilares de contenido
+### Añadido
+- `02-motores/reels-pro/apps.js`: escena `app` (móvil con ChatGPT/Gemini/Claude: se abre la app, se teclea el prompt y sale la respuesta), `noticia` (titular con cinta de última hora y fuente), `referente` (persona real con dato y fuente) y `pantalla` (captura real de la app del curso con zoom, desplazamiento y focos).
+- Fondos dinámicos en `engine.html` (aurora, túnel, ondas, datos, prisma) con paletas por pilar; `fondo`/`tono` por escena o `fondoTodo`/`tonoTodo` para todo el vídeo.
+- `capturas/`: pantallas de la app Edición Lobo (diagnóstico, resultado, ruta, misión 0).
+- Guiones (borrador): `piezas/p1-noticia-whatsapp-ia.json`, `p2-paso-a-paso-bio.json`, `p3-referente-shopify.json`, `p4-curso-por-dentro.json`, `p5-noticias-diciembre.json`, `p6-curso-fabrica.json`.
+### Cambiado
+- Calendario: los 6 huecos sin producir del 21 al 27 dic (LV-015, 041, 042, 019, 044, 021) pasan a piezas de los 4 pilares en estado borrador, con pie y fórmula.
+- 18 dic 22:07: Anderson aprobó las 6; MP4 en `03-contenido/aprobado`.
+## [1.17.0] · 2026-12-18 · TikTok por publicar
+### Añadido
+- Página del móvil (`movil/`): pestaña "TikTok por publicar", con los borradores en el orden en que llegan a la bandeja, botón para copiar descripción + hashtags y "Publicado ✓".
+
+## [1.16.0] · 2026-12-18 · Colaborador y métricas
+### Añadido
+- `publicar.py metricas` (workflow publicar con red=metricas): seguidores, publicaciones y estadísticas (las estadísticas necesitan un token con permiso de insights).
+### Cambiado
+- `comprobar.yml` ya no renueva el token de TikTok (lo rotaba sin guardarlo y lo dejaba caducado).
+- Desde el 19 dic, reels, carruseles e imágenes invitan a @andersonjaramillol como colaborador (las historias no lo admiten).
+
+## [1.15.0] · 2026-12-18 · Neuroventas
+### Añadido
+- `00-docs/neuroventas.md` y campo `formula` en el calendario (AIDA, PAS, PASTOR, Antes-Después-Puente, Pertenencia).
+### Cambiado
+- Textos (pie) de las 24 piezas aprobadas del 18 dic al 4 ene reescritos con su fórmula y gancho en la primera línea.
+
+## [1.14.0] · 2026-12-18 · Radar de tendencias
+### Añadido
+- `07-radar/`: radar diario (06:15 y 18:15 España) con Google Trends Colombia/España, Google Noticias del nicho, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub. Puntúa temas, detecta lo que sube frente a la última semana y propone 5 ideas con fórmulas de venta (PAS, AIDA, PASTOR…). Versión móvil en GitHub Pages.
+
+## [1.13.0] · 2026-12-18 · Reels con formato de valor
+### Añadido
+- Motor reels-pro: escenas `antesdespues` y `mito` (sello FALSO), y texto tecleado (`tw`) en los mensajes del móvil.
+- Guiones v2 (`piezas/*-v2.json`) de los reels del 18 dic al 4 ene: abren con un caso, un mito o un antes y después; el lobo solo al final.
+### Cambiado
+- LV-035, LV-013 y LV-037 usan la versión v2 (aprobada por Anderson el 18 dic 00:32).
+- LV-014, 039, 017, 043, 045, 022, 046, 047, 049, 050 y 052 usan la versión v2 (aprobada el 18 dic 07:13). LV-017 y LV-022 cambian su CTA a «Comenta CURSO».
+
+## [1.12.1] · 2026-12-17 · Historias animadas
+### Cambiado
+- Las 51 historias pasan a MP4 animado de 7 s con música (`historias/render-video.js`, `hacer-video.sh`); el robot publica las animadas (elegido por Anderson).
+
+## [1.12.0] · 2026-12-17 · Historias diarias
+### Añadido
+- `02-motores/historias`: motor de historias 1080x1920 (`generar.py` crea el calendario y `render.js` las imágenes).
+- Calendario de historias del 18 dic al 5 ene (LV-H001…LV-H051, borrador): 13:40 aviso del post nuevo; 19:40 prompt o tip del día y una historia de manada o de venta de Domina la IA PRO: Edición Lobo (14,99 €, desde el lun 21).
+- Historias para destacadas (Empieza aquí, Curso, Herramientas IA) y portada nueva «Curso».
+
 ## [1.11.0] · 2026-12-16 · Lote del mes: 17 dic – 4 ene
 ### Añadido
 - `02-motores/carrusel-pro`: motor de carruseles e imágenes PRO (JSON de láminas → JPEG 1080x1350, lobo real, Montserrat). Láminas `portada`, `final`, listas, cajas de ejemplo y notas.

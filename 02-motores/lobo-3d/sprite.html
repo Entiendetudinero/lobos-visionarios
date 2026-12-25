@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset=utf-8><style>body{margin:0;background:transparent}</style>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<canvas id=c width=1000 height=1600></canvas>
+<script type=module>
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const r=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true,preserveDrawingBuffer:true});r.setClearColor(0,0);r.outputColorSpace=THREE.SRGBColorSpace;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.1;
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(24,1000/1600,.05,50);
+s.add(new THREE.HemisphereLight('#ffe9cf','#2a1a10',1.0));const key=new THREE.DirectionalLight('#ffd7a0',2.6);key.position.set(1.4,2,2.2);s.add(key);
+const fill=new THREE.DirectionalLight('#fff4e0',.8);fill.position.set(-2,1,2);s.add(fill);
+const rim=new THREE.DirectionalLight('#2EA8FF',3.0);rim.position.set(-2,1.6,-1.5);s.add(rim);const rim2=new THREE.DirectionalLight('#ffb86b',1.4);rim2.position.set(2,1.2,-1.2);s.add(rim2);
+const g=await new GLTFLoader().loadAsync('lobo.glb');s.add(g.scene);
+const b=new THREE.Box3().setFromObject(g.scene);window.box=[b.min.toArray(),b.max.toArray()];
+window.shot=(yaw,cy,h,camy)=>{g.scene.rotation.y=yaw;const d=h/2/Math.tan(12*Math.PI/180);cam.position.set(0,camy??cy,d);cam.lookAt(0,cy,0);r.render(s,cam);return c.toDataURL('image/png')};
+window.ready=1;
+</script></body></html>

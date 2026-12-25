@@ -1,0 +1,58 @@
+[
+ {
+  "tipo": "referente",
+  "dur": 6,
+  "fondoTodo": "prisma",
+  "tonoTodo": "referente",
+  "nombre": "Tobi Lütke",
+  "quien": "CEO de Shopify",
+  "dato": "\"Usar IA de forma reflexiva es una *expectativa básica* en Shopify\"",
+  "fuente": "memo interno publicado el 7 abr 2025",
+  "text": "Usar IA ya no es opcional",
+  "voz": "El jefe de Shopify, una de las mayores plataformas de tiendas online del mundo, | le dijo a toda su empresa: | usar inteligencia artificial ya no es opcional."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tag": "SU REGLA",
+  "big": "Primero, la IA",
+  "size": 130,
+  "sub": "Antes de pedir más gente, demuestra que *la IA no puede hacerlo*",
+  "text": "Primero prueba con la IA",
+  "voz": "Y puso una regla: | antes de pedir otra persona en el equipo, demuestra que la I A no puede hacer ese trabajo."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 5.5,
+  "h": "Y EN TU NEGOCIO",
+  "la": "LO QUE DICES",
+  "lb": "LO QUE HACE UN LOBO",
+  "t2": 2,
+  "antes": "No tengo tiempo para publicar ni responder",
+  "despues": "Antes de decir *no tengo tiempo*, pruebo con la IA",
+  "text": "Tu versión de esa regla",
+  "voz": "Si una empresa gigante trabaja así, | imagina tu negocio. | Antes de decir no tengo tiempo, prueba con la I A."
+ },
+ {
+  "tipo": "app",
+  "app": "chatgpt",
+  "home": false,
+  "dur": 11,
+  "paso": "PRUÉBALO",
+  "pasoTxt": "Copia este prompt",
+  "cps": 26,
+  "wps": 8,
+  "prompt": "Hago todo a mano en mi negocio de [tu negocio]. Dime 3 tareas que la IA puede hacer por mí esta semana.",
+  "respuesta": "Estas 3 te ahorran horas:\n\n**1.** Responder las preguntas frecuentes de WhatsApp\n**2.** Escribir tus publicaciones de la semana\n**3.** Crear fotos de producto con fondo limpio",
+  "text": "Empieza por aquí",
+  "voz": "Empieza por aquí: | pregúntale qué tres tareas de tu negocio puede hacer por ti esta semana. | Y elige una."
+ },
+ {
+  "tipo": "outro",
+  "dur": 4.5,
+  "pill": "Comenta IA",
+  "kicker": "🐺 Los que ya lo hacen",
+  "text": "Las IAs gratis para empezar",
+  "voz": "Comenta I A, y te mando las I As gratis para empezar hoy."
+ }
+]

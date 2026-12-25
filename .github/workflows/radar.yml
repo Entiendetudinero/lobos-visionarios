@@ -1,0 +1,70 @@
+# Radar de tendencias: cada mañana busca lo que se mueve en el nicho (IA + vender por internet)
+# en Colombia, España y el mundo tech, y deja el informe en 07-radar/ (y en GitHub Pages, para el móvil).
+# Gratis en repos públicos. Si añades el secreto ANTHROPIC_API_KEY, las ideas las escribe Claude.
+name: Radar de tendencias
+
+on:
+  schedule:
+    # GitHub retrasa o se salta a veces las tareas programadas: dos intentos por la mañana
+    # en minutos poco usados. Si el primero ya hizo el informe, el segundo lo actualiza.
+    - cron: "41 4 * * *"   # 05:41 en España (23:41 en Colombia)
+    - cron: "53 5 * * *"   # 06:53 en España: segundo intento de la mañana
+    - cron: "23 17 * * *"  # 18:23 en España (12:23 en Colombia): barrido de la tarde
+  push:
+    branches: [main]   # solo main: en otras ramas causaba conflictos
+    paths:
+      - "07-radar/radar.py"
+      - "07-radar/temas.json"
+      - ".github/workflows/radar.yml"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [radar]   # lo lanza Claude a las 07:17 si GitHub retrasa el programado
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar tendencias
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 07-radar/radar.py
+      - name: Aviso por WhatsApp (solo el barrido de la mañana)
+        if: github.event.schedule == '41 4 * * *' || github.event.schedule == '53 5 * * *' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch'
+        env:
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: |
+          if [ -z "$WHATSAPP_PHONE" ] || [ -z "$CALLMEBOT_APIKEY" ]; then echo "WhatsApp sin configurar (faltan WHATSAPP_PHONE y CALLMEBOT_APIKEY)"; exit 0; fi
+          hoy=$(TZ=Europe/Madrid date +%F)
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$(cat 07-radar/whatsapp-enviado.txt 2>/dev/null)" = "$hoy" ]; then echo "El WhatsApp de hoy ya salió"; exit 0; fi
+          curl -sS -G "https://api.callmebot.com/whatsapp.php" \
+            --data-urlencode "phone=$WHATSAPP_PHONE" \
+            --data-urlencode "text@07-radar/whatsapp.txt" \
+            --data-urlencode "apikey=$CALLMEBOT_APIKEY" | sed 's/<[^>]*>//g' | head -c 400 && echo "$hoy" > 07-radar/whatsapp-enviado.txt || echo "::warning::CallMeBot no respondió"
+      - name: Guardar el informe
+        run: |
+          git config user.name "lobos-radar"
+          git config user.email "lobos-radar@users.noreply.github.com"
+          git add 07-radar
+          git diff --cached --quiet && exit 0
+          git commit -m "radar: tendencias del $(TZ=Europe/Madrid date +%F)"
+          b="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull --rebase origin "$b" && git push origin "HEAD:$b" && exit 0; sleep 5; done
+          exit 1
+      - name: Resumen
+        if: always()
+        run: '[ -f 07-radar/hoy.md ] && cat 07-radar/hoy.md >> "$GITHUB_STEP_SUMMARY" || true'
