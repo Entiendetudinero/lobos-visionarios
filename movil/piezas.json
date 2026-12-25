@@ -1486,17 +1486,30 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "La regla de Shopify: primero, la IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-25_reel_referente-shopify.mp4"
+    "03-contenido/publicado/2026-12-25_reel_referente-shopify.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-25T19:43+01:00",
+     "id": "1526995629527092",
+     "enlace": "https://www.facebook.com/reel/1526995629527092/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-25T19:44+01:00",
+     "id": "v_inbox_file~v2.7723313627364755463",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhYcjh2BoCq/",
    "textos": {
     "tiktok": "El CEO de Shopify lo dejó por escrito 👇\nEn su memo del 7 de abril de 2025, Tobi Lütke dijo que usar IA de forma reflexiva es una expectativa básica en la empresa, y que antes de pedir más gente hay que demostrar que la IA no puede hacerlo.\nTu versión: antes de decir \"no tengo tiempo\", prueba con la IA. En el vídeo tienes el prompt para empezar.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#shopify #ia #productividad #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "El CEO de Shopify lo dejó por escrito 👇\nEn su memo del 7 de abril de 2025, Tobi Lütke dijo que usar IA de forma reflexiva es una expectativa básica en la empresa, y que antes de pedir más gente hay que demostrar que la IA no puede hacerlo.\nTu versión: antes de decir \"no tengo tiempo\", prueba con la IA. En el vídeo tienes el prompt para empezar.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#shopify #ia #productividad #emprendedores #lobosvisionarios"
@@ -1508,15 +1521,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Hecho > perfecto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-25_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-25_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060121752753171953",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1528,15 +1541,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TU REGALO: Regálate 15 minutos al día",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-25_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-25_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060122347061578073",
    "textos": {
     "tiktok": "",
     "facebook": ""
