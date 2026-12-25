@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Calendario de 30 días | Lobos Visionarios</title>
+<link rel="icon" href="/assets/favicon.png">
+<style>
+@font-face{font-family:Montserrat;src:url(/app/fonts/Montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,system-ui,sans-serif;background:#0B0E10;color:#e9eef4;line-height:1.5}
+main{width:min(720px,100% - 2rem);margin:0 auto;padding:2.5rem 0 4rem}
+.marca{color:#2EA8FF;font-weight:800;letter-spacing:.1em;font-size:.8rem}
+h1{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:900;line-height:1.1;margin:.6rem 0 .8rem}
+.lead{color:#C9D3DD}
+.prompt{background:#121820;border:1px solid #1f2a36;border-radius:16px;padding:1rem 1.1rem;margin:1.4rem 0}
+.prompt p{color:#C9D3DD;font-size:.92rem;margin:.4rem 0 .9rem}
+.acciones{display:flex;gap:.7rem;flex-wrap:wrap}
+button{font:inherit;font-weight:800;color:#fff;background:#125f9e;border:0;border-radius:999px;padding:.75rem 1.3rem;cursor:pointer}
+button.sec{background:none;border:1px solid #2EA8FF}
+#avance{color:#2EA8FF;font-weight:700;margin-top:1.2rem}
+h2{font-size:1.15rem;margin:2rem 0 .8rem}
+ol{list-style:none;display:grid;gap:.6rem}
+label{display:flex;gap:.8rem;align-items:flex-start;background:#121820;border:1px solid #1f2a36;border-radius:14px;padding:.85rem 1rem;cursor:pointer}
+input{width:22px;height:22px;accent-color:#2EA8FF;flex:none;margin-top:.15rem}
+.dia{font-weight:900;color:#2EA8FF;min-width:1.7rem}
+.txt{display:grid;gap:.15rem}
+.txt i{font-style:normal;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9fb0c2}
+.txt small{color:#C9D3DD;font-size:.88rem}
+label:has(:checked){border-color:#2EA8FF;opacity:.65}
+@media print{
+ @page{margin:12mm}
+ body{background:#fff;color:#111}.prompt,.acciones,#avance{display:none}main{width:100%;padding:0}
+ h1{font-size:20pt}h2{font-size:12pt;margin:10pt 0 4pt;break-after:avoid}ol{gap:3pt}
+ label{background:none;border-color:#bbb;border-radius:6px;padding:4pt 6pt;break-inside:avoid;opacity:1!important}
+ .txt b{font-size:9.5pt}.txt small,.lead{color:#333;font-size:8.5pt}.txt i{color:#555;font-size:7pt}
+}
+</style>
+</head>
+<body>
+<main>
+<p class="marca">LOBOS VISIONARIOS</p>
+<h1>Tu calendario de 30 días</h1>
+<p class="lead">Una pieza al día para pasar de que no te conozcan a que te compren. Cambia lo que va entre [corchetes] por lo tuyo y marca cada día al publicarlo.</p>
+<div class="prompt">
+<b>¿Sin ideas para hoy? Pídeselo a la IA</b>
+<p id="p">Vendo [tu producto] a [tu cliente], y su mayor problema es [problema]. Hoy me toca publicar esto: [copia aquí el tema del día]. Escríbeme 3 versiones cortas, con una primera frase que frene el dedo, un solo consejo útil y una pregunta al final. Habla cercano, sin prometer resultados.</p>
+<div class="acciones"><button id="copiar" type="button">Copiar prompt</button><button class="sec" type="button" onclick="print()">Descargar en PDF</button></div>
+</div>
+<p id="avance" aria-live="polite"></p>
+<h2>Semana 1 · Que te conozcan</h2>
+<ol start="1">
+<li><label><input type="checkbox" data-dia="1"><span class="dia">1</span><span class="txt"><i class="reel">Reel</i><b>Quién soy y a quién ayudo</b><small>«Si eres [tu cliente] y te pasa [problema], quédate.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="2"><span class="dia">2</span><span class="txt"><i class="historia">Historia</i><b>Encuesta: ¿qué te cuesta más?</b><small>Pon dos opciones reales y escribe a quien vote.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="3"><span class="dia">3</span><span class="txt"><i class="carrusel">Carrusel</i><b>3 errores que comete tu cliente</b><small>«El error 2 lo veo cada semana.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="4"><span class="dia">4</span><span class="txt"><i class="reel">Reel</i><b>Por qué empecé con esto</b><small>«Hubo un día en que dije: hasta aquí.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="5"><span class="dia">5</span><span class="txt"><i class="historia">Historia</i><b>Tu rincón de trabajo, sin arreglar</b><small>«Aquí pasa todo.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="6"><span class="dia">6</span><span class="txt"><i class="reel">Reel</i><b>Un truco que se hace en 1 minuto</b><small>«Guarda esto, lo vas a usar hoy.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="7"><span class="dia">7</span><span class="txt"><i class="descanso">Descanso</i><b>Responde todos los mensajes</b><small>Apunta las 3 preguntas que más se repiten.</small></span></label></li>
+</ol>
+<h2>Semana 2 · Que confíen</h2>
+<ol start="8">
+<li><label><input type="checkbox" data-dia="8"><span class="dia">8</span><span class="txt"><i class="reel">Reel</i><b>Responde la pregunta más repetida</b><small>«Me lo preguntan siempre, así que ahí va.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="9"><span class="dia">9</span><span class="txt"><i class="carrusel">Carrusel</i><b>Antes y después (real, tuyo o de un cliente)</b><small>«Así estaba. Esto cambió.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="10"><span class="dia">10</span><span class="txt"><i class="historia">Historia</i><b>Caja de preguntas</b><small>«Pregúntame lo que quieras sobre [tu tema].»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="11"><span class="dia">11</span><span class="txt"><i class="reel">Reel</i><b>Un mito de tu sector</b><small>«Te han dicho que necesitas [mito]. No es verdad.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="12"><span class="dia">12</span><span class="txt"><i class="carrusel">Carrusel</i><b>Tu método en 4 pasos</b><small>«Guárdalo y hazlo este fin de semana.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="13"><span class="dia">13</span><span class="txt"><i class="reel">Reel</i><b>Detrás de cámaras: cómo preparas lo que vendes</b><small>«Esto no se ve, y es lo que más importa.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="14"><span class="dia">14</span><span class="txt"><i class="descanso">Descanso</i><b>Mira qué pieza se guardó más</b><small>La semana que viene repites ese tema.</small></span></label></li>
+</ol>
+<h2>Semana 3 · Que lo quieran</h2>
+<ol start="15">
+<li><label><input type="checkbox" data-dia="15"><span class="dia">15</span><span class="txt"><i class="reel">Reel</i><b>El problema, contado como una escena</b><small>«Son las 11 de la noche y sigues con [problema].»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="16"><span class="dia">16</span><span class="txt"><i class="historia">Historia</i><b>Enseña tu producto por dentro</b><small>Graba la pantalla o el producto 10 segundos.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="17"><span class="dia">17</span><span class="txt"><i class="carrusel">Carrusel</i><b>Para quién es y para quién no</b><small>«Si buscas [atajo], esto no es para ti.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="18"><span class="dia">18</span><span class="txt"><i class="reel">Reel</i><b>Responde «no tengo tiempo»</b><small>«Yo tampoco lo tenía. Hice esto.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="19"><span class="dia">19</span><span class="txt"><i class="historia">Historia</i><b>Cuenta atrás: mañana abro algo</b><small>Usa el sticker de cuenta atrás.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="20"><span class="dia">20</span><span class="txt"><i class="reel">Reel</i><b>Presenta tu oferta</b><small>«Hice esto para [cliente] que quiere [resultado].»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="21"><span class="dia">21</span><span class="txt"><i class="descanso">Descanso</i><b>Escribe a quien reaccionó</b><small>Un mensaje corto y con su nombre, sin copiar y pegar.</small></span></label></li>
+</ol>
+<h2>Semana 4 · Que compren</h2>
+<ol start="22">
+<li><label><input type="checkbox" data-dia="22"><span class="dia">22</span><span class="txt"><i class="reel">Reel</i><b>Qué incluye, en 30 segundos</b><small>«Esto es todo lo que te llevas.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="23"><span class="dia">23</span><span class="txt"><i class="carrusel">Carrusel</i><b>5 dudas antes de comprar, respondidas</b><small>Usa las dudas que apuntaste en la semana 1.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="24"><span class="dia">24</span><span class="txt"><i class="historia">Historia</i><b>Enlace directo a tu oferta</b><small>«Si lo estabas pensando, aquí está.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="25"><span class="dia">25</span><span class="txt"><i class="reel">Reel</i><b>La opinión de un cliente, con su permiso</b><small>Si aún no tienes, cuenta qué te ha enseñado este mes.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="26"><span class="dia">26</span><span class="txt"><i class="reel">Reel</i><b>Qué pasa si no haces nada</b><small>«Dentro de un mes puedes estar igual.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="27"><span class="dia">27</span><span class="txt"><i class="historia">Historia</i><b>Último recordatorio</b><small>Solo di que se acaba algo si de verdad se acaba.</small></span></label></li>
+<li><label><input type="checkbox" data-dia="28"><span class="dia">28</span><span class="txt"><i class="descanso">Descanso</i><b>Cuenta tus ventas y tus mensajes</b><small>Lo que funcionó se repite. Lo demás, fuera.</small></span></label></li>
+</ol>
+<h2>Cierre del mes</h2>
+<ol start="29">
+<li><label><input type="checkbox" data-dia="29"><span class="dia">29</span><span class="txt"><i class="carrusel">Carrusel</i><b>Lo que aprendí en 30 días</b><small>«Empecé sin saber si iba a poder.»</small></span></label></li>
+<li><label><input type="checkbox" data-dia="30"><span class="dia">30</span><span class="txt"><i class="reel">Reel</i><b>Qué viene ahora</b><small>«El mes que viene quiero [meta]. ¿Te vienes?»</small></span></label></li>
+</ol>
+</main>
+<script>
+var K='lv_calendario',hechos=[];
+try{hechos=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+var cajas=[].slice.call(document.querySelectorAll('[data-dia]'));
+function pinta(){document.getElementById('avance').textContent=cajas.filter(function(c){return c.checked}).length+' de 30 días publicados'}
+cajas.forEach(function(c){
+  c.checked=hechos.indexOf(c.dataset.dia)>-1;
+  c.addEventListener('change',function(){
+    try{localStorage.setItem(K,JSON.stringify(cajas.filter(function(x){return x.checked}).map(function(x){return x.dataset.dia})))}catch(e){}
+    pinta();
+  });
+});
+pinta();
+document.getElementById('copiar').addEventListener('click',function(){
+  var b=this,t=document.getElementById('p');
+  function ok(){b.textContent='¡Copiado!';setTimeout(function(){b.textContent='Copiar prompt'},1800)}
+  function aMano(){var r=document.createRange();r.selectNodeContents(t);var s=getSelection();s.removeAllRanges();s.addRange(r);if(document.execCommand('copy'))ok()}
+  if(navigator.clipboard)navigator.clipboard.writeText(t.textContent).then(ok,aMano);else aMano();
+});
+</script>
+</body>
+</html>
