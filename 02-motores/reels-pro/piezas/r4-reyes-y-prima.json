@@ -4,6 +4,6 @@
  {"tipo":"antesdespues","dur":5.5,"h":"TU ENERO","t2":2,"antes":"Cuesta de enero: gastos y cero ventas","despues":"Tu oferta de Reyes lista *esta semana*","text":"Elige tu enero","voz":"Si no haces nada, llega la cuesta de enero: gastos, y cero ventas. | O preparas tu oferta de Reyes esta misma semana."},
  {"tipo":"titulo","dur":6,"tag":"MI HISTORIA","big":"Valencia, 2022","size":130,"sub":"Camarero, cocinero, repartidor… hasta que aprendí a *vender con el móvil*","text":"Yo también empecé de cero","voz":"Cuando llegué a Valencia, en dos mil veintidós, trabajé de camarero, de cocinero y de repartidor. | Lo que lo cambió fue aprender a vender con el móvil."},
  {"tipo":"pantalla","dur":5.5,"img":"capturas/curso-m1.jpg","focos":[{"t":0.4,"x":50,"y":30,"z":1,"r":0,"txt":"Misión 1: *tu oferta en una frase*","ty":1430}],"text":"Tu oferta con IA","voz":"En el curso, la misión uno te ayuda a crear tu oferta con I A, | en quince minutos."},
- {"tipo":"titulo","dur":4.5,"tag":"DOMINA LA IA PRO","big":"14,99 €","size":200,"sub":"Pago único · *app en tu móvil*","text":"Para tu oferta de Reyes","voz":"Catorce euros con noventa y nueve. | Pago único."},
+ {"tipo":"titulo","dur":4.5,"tag":"DOMINA LA IA PRO","big":"14,99 USD","size":200,"sub":"Pago único · *app en tu móvil*","text":"Para tu oferta de Reyes","voz":"Catorce dólares con noventa y nueve. | Pago único."},
  {"tipo":"outro","dur":4.5,"pill":"Comenta CURSO","kicker":"🐺 Domina la IA PRO","text":"Te mando el enlace","voz":"Comenta CURSO, | y te mando el enlace."}
 ]
