@@ -3,6 +3,7 @@
 import { TOTAL_DIAS, apertura, completadas, racha, situacion } from './progreso.js';
 import { leer } from './almacen.js';
 import { esc } from './util.js';
+import { abrirGuia, activarTarjeta, guiaVista, mostrarEnRuta, tarjetaInstalar } from './guia.js';
 
 const NODO = 68;       // diámetro de cada parada
 const PASO = 116;      // separación vertical entre paradas
@@ -31,14 +32,20 @@ export function render(vista, { contenido, ir }) {
           <strong>Tu ruta de lobo</strong>
           <span>${diag ? esc(diag.nivel) : 'Edición Lobo'} · ${hechas} de ${TOTAL_DIAS}</span>
         </div>
+        <button class="ruta-ayuda" type="button" aria-label="Cómo funciona">?</button>
         <div class="ruta-racha" title="Días seguidos completando retos">🔥 <b>${dias}</b><small>${dias === 1 ? 'día' : 'días'}</small></div>
       </div>
       <div class="ruta-barra" role="progressbar" aria-valuemin="0" aria-valuemax="${TOTAL_DIAS}" aria-valuenow="${hechas}">
         <span style="width:${(hechas / TOTAL_DIAS) * 100}%"></span>
       </div>
     </header>
+    ${mostrarEnRuta() ? tarjetaInstalar({ cerrable: true }) : ''}
     <section class="ruta-camino" aria-label="Misiones"></section>
     <p class="ruta-aviso" role="status" hidden></p>`;
+
+  activarTarjeta(vista);
+  vista.querySelector('.ruta-ayuda').addEventListener('click', abrirGuia);
+  if (!guiaVista()) abrirGuia();
 
   const camino = vista.querySelector('.ruta-camino');
   const aviso = vista.querySelector('.ruta-aviso');

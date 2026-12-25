@@ -23,13 +23,26 @@
 <p class="lead">Tu acceso a <strong>Domina la IA PRO: Edición Lobo</strong> ya está listo. Son 7 misiones de 15 minutos, y la primera la puedes hacer hoy mismo.</p>
 </section>
 
+<div class="caja aviso-red" id="aviso-red" hidden>
+<h2>📲 Estás dentro de <span data-red>Instagram</span></h2>
+<p>Para instalar la app en tu móvil, ábrela fuera de aquí: toca los <strong>tres puntos</strong> de arriba a la derecha y elige <strong data-opcion>«Abrir en el navegador externo»</strong>. Luego sigue el paso 2.</p>
+<div class="ayuda"><a data-abrir href="https://lobosvisionarios.es/app/">Abrir en Safari</a><a href="#" data-copiar>Copiar enlace</a></div>
+</div>
+<script>
+(function(){var ua=navigator.userAgent||'',red=/Instagram/i.test(ua)?'Instagram':/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?'Facebook':/musical_ly|TikTok|Bytedance/i.test(ua)?'TikTok':null;if(!red)return;
+var and=/Android/i.test(ua),c=document.getElementById('aviso-red');c.hidden=false;c.querySelector('[data-red]').textContent=red;
+c.querySelector('[data-opcion]').textContent=and?'«Abrir en Chrome»':'«Abrir en el navegador externo»';
+var a=c.querySelector('[data-abrir]');if(and){a.textContent='Abrir en Chrome';a.href='intent://lobosvisionarios.es/app/#Intent;scheme=https;package=com.android.chrome;end';}else{a.href='x-safari-https://lobosvisionarios.es/app/';}
+c.querySelector('[data-copiar]').addEventListener('click',function(e){e.preventDefault();var t=e.currentTarget;navigator.clipboard.writeText('https://lobosvisionarios.es/app/').then(function(){t.textContent='✓ Copiado';},function(){t.textContent='lobosvisionarios.es/app';});});})();
+</script>
+
 <a class="btn" href="/app/">Entrar a mi app 🐺</a>
 <p class="nota">Entra con <strong>el mismo email que usaste para pagar</strong>. No necesitas contraseña.</p>
 
 <ol class="pasos">
 <li><h2>Entra con tu email de compra</h2><p>Abre lobosvisionarios.es/app y escribe el email que usaste en Hotmart. Si la app aún no te encuentra, espera 2 minutos mientras se confirma el pago y vuelve a intentarlo.</p></li>
-<li><h2>Ponla en tu pantalla de inicio</h2><p><strong>iPhone:</strong> en Safari, botón Compartir → «Añadir a pantalla de inicio». <strong>Android:</strong> en Chrome, menú ⋮ → «Instalar app». Así la abres como cualquier otra app.</p></li>
-<li><h2>Empieza por la misión 0</h2><p>Es un diagnóstico de 2 minutos. Te dice tu nivel de lobo y por dónde empezar.</p></li>
+<li><h2>Ponla en tu pantalla de inicio</h2><p><strong>iPhone:</strong> en Safari, botón Compartir → «Añadir a pantalla de inicio». <strong>Android:</strong> en Chrome, menú ⋮ → «Instalar app». Así la abres como cualquier otra app. Hazlo antes de empezar: al abrirla desde el icono entras con tu email una vez más y tu avance se guarda ahí.</p></li>
+<li><h2>Empieza por la misión 0</h2><p>Primero un diagnóstico de 2 minutos que te dice tu nivel de lobo. Luego, cada día: mira el vídeo, desliza las tarjetas (ejemplo, prompt, hazlo ahora) y toca «¡Reto hecho!» para abrir la siguiente misión.</p></li>
 <li><h2>Guarda el email de Hotmart</h2><p>Ahí tienes tu comprobante y los bonos. Si no lo ves, mira en Promociones o Spam.</p></li>
 </ol>
 

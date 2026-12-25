@@ -1,5 +1,6 @@
 // Pantalla 1 · Entrada: logo, saludo y acceso con el email de compra.
 import { entrar } from './api.js';
+import { activarTarjeta, tarjetaInstalar } from './guia.js';
 
 const ERRORES = {
   email: 'Revisa el email: parece que le falta algo.',
@@ -13,6 +14,7 @@ export function render(vista, { ir }) {
       <img class="entrada-logo" src="img/lobo-512.webp" alt="Lobos Visionarios IA" width="180" height="186">
       <h1>¡Hola familia!</h1>
       <p class="entrada-sub">Domina la IA PRO · <strong>Edición Lobo</strong><br>7 misiones para vender con el celular y la IA.</p>
+      ${tarjetaInstalar()}
       <form class="entrada-form" novalidate>
         <label for="email">Tu email de compra</label>
         <input id="email" name="email" type="email" inputmode="email" autocomplete="email"
@@ -23,6 +25,7 @@ export function render(vista, { ir }) {
       <p class="entrada-ayuda">¿Problemas para entrar? <a href="https://instagram.com/lobosvisionariosia" target="_blank" rel="noopener">Escríbenos por Instagram</a></p>
     </section>`;
 
+  activarTarjeta(vista);
   const form = vista.querySelector('form');
   const input = form.email;
   const error = form.querySelector('.entrada-error');
