@@ -1,0 +1,455 @@
+1
+00:00:01,000 --> 00:00:02,784
+Son las once de la noche.
+
+2
+00:00:03,498 --> 00:00:05,327
+Sigues mirando el celular.
+
+3
+00:00:06,042 --> 00:00:08,998
+Y ya no te acuerdas de qué estabas buscando.
+
+4
+00:00:10,713 --> 00:00:13,506
+Un vídeo más. Solo uno.
+
+5
+00:00:14,220 --> 00:00:17,012
+Y cuando levantas la cabeza, ya es mañana.
+
+6
+00:00:18,726 --> 00:00:22,212
+Nos dijeron que la tecnología nos iba a regalar tiempo.
+
+7
+00:00:22,738 --> 00:00:24,194
+¿Dónde está el tuyo?
+
+8
+00:00:26,476 --> 00:00:28,891
+Tal vez hicimos la pregunta al revés.
+
+9
+00:00:29,353 --> 00:00:32,878
+No es qué puede hacer la inteligencia artificial por tu negocio.
+
+10
+00:00:33,341 --> 00:00:35,617
+Es qué harías tú con una hora más al día.
+
+11
+00:00:37,079 --> 00:00:39,490
+Quédate, porque hoy no te vengo a vender nada.
+
+12
+00:00:39,868 --> 00:00:43,956
+Te voy a contar cómo se recupera una hora. Y para qué sirve de verdad.
+
+13
+00:00:46,035 --> 00:00:50,515
+Imagina que cada mañana te dejan veinticuatro monedas encima de la mesa.
+
+14
+00:00:50,976 --> 00:00:53,872
+Ocho se van en dormir. Con suerte.
+
+15
+00:00:54,334 --> 00:00:56,364
+Nueve, en trabajar, ir y volver.
+
+16
+00:00:56,827 --> 00:00:59,428
+Tres, en la casa, la comida y los pendientes.
+
+17
+00:00:59,890 --> 00:01:03,134
+Otras tres se te caen del bolsillo mirando una pantalla.
+
+18
+00:01:03,596 --> 00:01:04,640
+Te queda una.
+
+19
+00:01:07,223 --> 00:01:12,348
+Una sola moneda para aprender, para moverte, para abrazar a los tuyos y para pensar en tu futuro.
+
+20
+00:01:13,810 --> 00:01:17,275
+Y todavía hay quien te dice que lo que te falta son ganas.
+
+21
+00:01:17,800 --> 00:01:19,482
+A ti no te faltan ganas.
+
+22
+00:01:20,007 --> 00:01:21,289
+Te faltan manos.
+
+23
+00:01:23,671 --> 00:01:27,148
+Hubo un día en que alguien lavó la ropa a mano por última vez.
+
+24
+00:01:27,610 --> 00:01:30,512
+Y me cuesta creer que echara de menos el agua helada.
+
+25
+00:01:31,975 --> 00:01:34,824
+Con la inteligencia artificial pasa algo parecido.
+
+26
+00:01:35,203 --> 00:01:38,249
+No viene a vivir por ti. Viene a lavar la ropa.
+
+27
+00:01:39,626 --> 00:01:42,688
+Y esta vez la ayuda no es solo para las grandes empresas.
+
+28
+00:01:43,066 --> 00:01:45,691
+Cabe en tu bolsillo, y puedes empezar gratis.
+
+29
+00:01:47,069 --> 00:01:49,409
+Por eso ya no la veas como una opción más.
+
+30
+00:01:49,787 --> 00:01:51,310
+Mírala como un camino.
+
+31
+00:01:53,192 --> 00:01:56,363
+Hay quien ya va andando, y hay quien sigue mirando el mapa.
+
+32
+00:01:56,826 --> 00:01:59,511
+Lo bueno de un camino es que puedes entrar hoy.
+
+33
+00:02:01,273 --> 00:02:02,990
+Ya sé lo que estás pensando.
+
+34
+00:02:03,452 --> 00:02:07,699
+Eso es para jóvenes. Eso es para gente que sabe de computadoras.
+
+35
+00:02:09,160 --> 00:02:13,541
+Mira, si sabes explicarle a alguien cómo llegar a tu casa, sabes usar esto.
+
+36
+00:02:14,003 --> 00:02:17,310
+No hay que hablarle raro. Hay que hablarle claro.
+
+37
+00:02:18,773 --> 00:02:20,484
+¿Y si me quita el trabajo?
+
+38
+00:02:21,199 --> 00:02:26,897
+Es una pregunta justa, y no te voy a mentir: muchos trabajos van a cambiar.
+
+39
+00:02:27,611 --> 00:02:33,290
+Pero esconderse nunca paró un cambio. Aprender, en cambio, te da sitio en él.
+
+40
+00:02:35,405 --> 00:02:39,638
+Vamos a lo práctico. Tres pasos, y para ninguno hace falta programar.
+
+41
+00:02:40,932 --> 00:02:45,024
+Paso uno. Durante tres días, apunta todo lo que repites.
+
+42
+00:02:45,487 --> 00:02:51,106
+Los mensajes que contestas siempre igual. Qué se cocina. La lista de la compra.
+
+43
+00:02:51,568 --> 00:02:54,420
+Y ese correo que llevas una semana sin empezar.
+
+44
+00:02:55,882 --> 00:03:01,062
+Paso dos. Elige una sola cosa y cuéntasela a la inteligencia artificial.
+
+45
+00:03:01,524 --> 00:03:06,286
+Como se la contarías a un amigo. Quiénes son, qué necesitan y qué no quieren.
+
+46
+00:03:06,748 --> 00:03:10,557
+Y lo que te robaba la tarde del domingo ya tiene un punto de partida.
+
+47
+00:03:12,718 --> 00:03:18,022
+Luego lo revisas. Quitas lo que no te gusta. Cambias lo que haga falta.
+
+48
+00:03:18,484 --> 00:03:20,539
+En tu casa sigues mandando tú.
+
+49
+00:03:22,001 --> 00:03:23,914
+Y si tienes un negocio, igual.
+
+50
+00:03:24,376 --> 00:03:29,313
+Esas cinco preguntas que te hace todo el mundo se responden una vez, y se responden bien.
+
+51
+00:03:30,775 --> 00:03:35,779
+Imagina a alguien que hace tortas por encargo y contesta mensajes hasta la medianoche.
+
+52
+00:03:36,241 --> 00:03:41,318
+Con esto, las respuestas ya están escritas. Solo revisa, ajusta y envía.
+
+53
+00:03:41,781 --> 00:03:43,890
+Y vuelve a lo suyo, que son las tortas.
+
+54
+00:03:45,851 --> 00:03:49,137
+Paso tres. Y aquí es donde falla casi todo el mundo.
+
+55
+00:03:49,431 --> 00:03:51,268
+Protege la hora que ganaste.
+
+56
+00:03:52,150 --> 00:03:56,036
+Ponle nombre y ponla en el calendario, como si fuera una cita con el médico.
+
+57
+00:03:57,330 --> 00:04:00,870
+Porque una hora libre sin dueño dura cinco minutos.
+
+58
+00:04:01,584 --> 00:04:05,494
+La llena el trabajo. O la llena la pantalla.
+
+59
+00:04:07,707 --> 00:04:11,122
+Un aviso, de corazón. No le entregues todo.
+
+60
+00:04:11,648 --> 00:04:16,201
+Ni tus contraseñas, ni tus datos del banco, ni las decisiones importantes.
+
+61
+00:04:17,726 --> 00:04:20,214
+Y hay cosas que nunca deberías ahorrarte.
+
+62
+00:04:20,676 --> 00:04:25,375
+El cuento de tus hijos. La llamada a tu mamá. Pedir perdón.
+
+63
+00:04:27,237 --> 00:04:30,515
+¿Y el bolsillo? El bolsillo también respira.
+
+64
+00:04:30,977 --> 00:04:35,054
+Con tiempo puedes ordenar tus cuentas y ver por dónde se te va el dinero.
+
+65
+00:04:36,517 --> 00:04:39,685
+Puedes aprender un oficio nuevo o empezar algo tuyo.
+
+66
+00:04:40,062 --> 00:04:42,317
+No es magia, y no pasa de un día para otro.
+
+67
+00:04:42,695 --> 00:04:45,702
+Pero agotado y sin tiempo, eso ni siquiera se empieza.
+
+68
+00:04:47,580 --> 00:04:50,877
+Y ahora, lo importante. Qué haces con ella.
+
+69
+00:04:52,402 --> 00:04:56,500
+Un fuego necesita tres cosas. Calor, leña y aire.
+
+70
+00:04:57,025 --> 00:04:58,679
+Quítale una, la que quieras.
+
+71
+00:04:59,204 --> 00:05:00,073
+Se apaga.
+
+72
+00:05:00,955 --> 00:05:02,532
+Y tú funcionas igual.
+
+73
+00:05:04,758 --> 00:05:08,638
+El calor es tu mente. La chispa que lo enciende todo.
+
+74
+00:05:10,164 --> 00:05:15,818
+Dale algo pequeño cada día. Diez páginas. Una palabra en otro idioma.
+
+75
+00:05:16,282 --> 00:05:19,111
+Esa pregunta que siempre te dio vergüenza hacer.
+
+76
+00:05:20,573 --> 00:05:22,498
+Pero dale también silencio.
+
+77
+00:05:23,022 --> 00:05:25,855
+Una cabeza llena de ruido no inventa nada.
+
+78
+00:05:26,380 --> 00:05:30,866
+Probemos ahora mismo. Cinco segundos, tú y yo, sin hacer nada.
+
+79
+00:05:37,391 --> 00:05:40,059
+¿Ves? El mundo siguió girando.
+
+80
+00:05:41,984 --> 00:05:43,354
+La leña es tu cuerpo.
+
+81
+00:05:43,816 --> 00:05:46,409
+Sin leña no arde ni la mejor de las ideas.
+
+82
+00:05:47,870 --> 00:05:49,901
+No te hablo de un cuerpo de revista.
+
+83
+00:05:50,363 --> 00:05:56,685
+Te hablo de subir las escaleras sin quedarte sin aire. De tirarte al suelo a jugar, y poder levantarte.
+
+84
+00:05:58,148 --> 00:06:02,308
+Empieza caminando. Sin aplicación, sin récords y sin foto.
+
+85
+00:06:02,769 --> 00:06:04,141
+Solo tú y tus pasos.
+
+86
+00:06:05,603 --> 00:06:09,816
+Habrá días en que corras. Habrá días en que apenas salgas a la puerta.
+
+87
+00:06:10,194 --> 00:06:11,234
+Los dos cuentan.
+
+88
+00:06:12,812 --> 00:06:13,500
+Y duerme.
+
+89
+00:06:14,025 --> 00:06:18,566
+Descansar no es perder el tiempo. Descansar es echar leña.
+
+90
+00:06:20,092 --> 00:06:21,770
+Y el aire es tu espíritu.
+
+91
+00:06:22,295 --> 00:06:25,674
+No se ve. Pero cuando falta, se acaba todo.
+
+92
+00:06:27,199 --> 00:06:32,775
+Para unos es la fe. Para otros es la familia, la música o el mar a primera hora.
+
+93
+00:06:34,300 --> 00:06:38,616
+Regálate un momento al día para dar las gracias, sin pedir nada a cambio.
+
+94
+00:06:39,140 --> 00:06:42,010
+Es pequeño. Y te cambia la mirada.
+
+95
+00:06:43,836 --> 00:06:45,983
+No importa tanto cómo lo llames.
+
+96
+00:06:46,508 --> 00:06:48,964
+Importa que sepas para quién te levantas.
+
+97
+00:06:50,489 --> 00:06:56,195
+Piénsalo un momento. Si te regalaran una última hora, ¿la pasarías contestando correos?
+
+98
+00:06:58,757 --> 00:07:00,167
+Fíjate en un lobo.
+
+99
+00:07:00,880 --> 00:07:06,050
+No corre todo el día. Corre cuando toca, y descansa cuando toca.
+
+100
+00:07:07,765 --> 00:07:09,509
+Y casi siempre vive en manada.
+
+101
+00:07:09,886 --> 00:07:14,000
+Porque la fuerza no está en hacerlo todo. Está en no hacerlo solo.
+
+102
+00:07:15,778 --> 00:07:17,746
+Te propongo un reto de siete días.
+
+103
+00:07:19,040 --> 00:07:22,145
+Una tarea que le entregas a la máquina. Una sola.
+
+104
+00:07:22,523 --> 00:07:24,839
+Y la hora que recuperes la repartes así.
+
+105
+00:07:25,217 --> 00:07:29,354
+Veinte minutos para tu mente, veinte para tu cuerpo y veinte para los tuyos.
+
+106
+00:07:30,733 --> 00:07:32,979
+No te va a cambiar la vida en una semana.
+
+107
+00:07:33,357 --> 00:07:35,649
+Pero te va a recordar que todavía es tuya.
+
+108
+00:07:37,727 --> 00:07:39,948
+Son las once de la noche, otra vez.
+
+109
+00:07:40,473 --> 00:07:42,854
+Pero hoy el celular está boca abajo.
+
+110
+00:07:43,379 --> 00:07:46,762
+El menú, hecho. Los mensajes, contestados.
+
+111
+00:07:48,287 --> 00:07:51,347
+Y tú estás aquí. De verdad, aquí.
+
+112
+00:07:53,572 --> 00:07:55,503
+Que la máquina haga lo repetitivo.
+
+113
+00:07:55,881 --> 00:07:57,472
+Y tú, vuelve a vivir.
+
+114
+00:07:58,356 --> 00:08:02,519
+Cuéntame en los comentarios qué harías con tu hora. Voy a leerlos.

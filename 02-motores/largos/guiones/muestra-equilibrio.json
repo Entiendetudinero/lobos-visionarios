@@ -1,0 +1,9 @@
+[
+{"escena": "ciudad", "tono": "intriga", "entrada": 1.0, "frases": ["Son las once de la noche.", "Sigues mirando el celular.", "Y ya no te acuerdas de qué estabas buscando."], "sfx": [["pop", 1.2], ["pop", 3.1], ["pop", 3.6], ["tick", 5], ["pop", 6.2]]},
+{"escena": "reloj", "tono": "calma", "frases": ["Nos dijeron que la tecnología nos iba a regalar tiempo.", "{golpe}¿Dónde está el tuyo?"], "cola": 0.9, "sfx": [["reloj", 0.3, 3], ["bomba", 5.2]]},
+{"escena": "hora", "tono": "cercano", "frases": ["Tal vez hicimos la pregunta al revés.", "No es qué puede hacer la inteligencia artificial por tu negocio.", "Es qué harías tú con una hora más al día."], "sfx": [["rise", 7.6], ["ding", 7.9]]},
+{"escena": "mente", "tono": "calma", "rotulo": "MENTE", "frases": ["Una parte para tu mente.", "Leer diez páginas. O quedarte en silencio, que también es aprender."]},
+{"escena": "cuerpo", "tono": "cercano", "rotulo": "CUERPO", "frases": ["Otra para tu cuerpo.", "Salir a caminar sin prisa. Dormir como si importara, porque importa."]},
+{"escena": "espiritu", "tono": "calma", "rotulo": "ESPÍRITU", "frases": ["Y otra para tu espíritu.", "Los tuyos. Tu fe. Aquello por lo que te levantas cada mañana."], "sfx": []},
+{"escena": "final", "tono": "ilusion", "frases": ["Que la máquina haga lo repetitivo.", "{golpe}Y tú, vuelve a vivir."], "cola": 3.0, "sfx": [["boom", 3.2]]}
+]
