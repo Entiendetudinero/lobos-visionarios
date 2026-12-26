@@ -1,0 +1,24 @@
+name: Subir vídeo largo a YouTube
+# Se lanza al subir una ficha en 05-publicador/largos/. Si la ficha ya tiene youtube_id, no hace nada.
+on:
+  push:
+    paths: ["05-publicador/largos/*.json"]
+permissions: { contents: read }
+concurrency: { group: youtube-largo, cancel-in-progress: false }
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            05-publicador
+            03-contenido/aprobado/videos-largos
+            04-calendario
+      - env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID || 'UC-jmLKFAlWxua0BdXJEFn0Q' }}
+        run: for f in 05-publicador/largos/*.json; do python3 05-publicador/youtube-largo.py "$f"; done

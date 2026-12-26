@@ -1,0 +1,10 @@
+# Vídeos largos 16:9 (YouTube)
+
+`bash hacer.sh guiones/x.json salida.mp4 cine` hace todo: voz Kokoro, escenas animadas, subtítulos palabra a palabra, música propia y efectos. También deja un `.srt` para YouTube.
+
+- Escenas en `motor.html`: ciudad (`apagado`), reloj, hora, mente, cuerpo, espiritu, final, monedas, titular (`l1`, `l2`), capitulo (`n`, `t`), lista (`t`, `items`), chat (`p`, `r`, `desde`) y fuego. Cada una es una función `(p, s, e)`.
+- En cualquier escena: `palabra` grande desde la frase `en`, `musica` para abrir una parte con otro estilo, `mudo` para bajar la música antes de la primera frase, `sfx`, `entrada` y `cola`.
+- Fotos de prueba: `node render.js /tmp/largo foto 3.5 12`.
+- Clips de Pixabay: subir `clips/x.json` (`{"calle": "people walking city"}`). GitHub los busca con el secreto `PIXABAY_KEY` y escribe los candidatos en el registro. Con ese registro, `bajar-clips.py ver` hace las hojas de miniaturas y `bajar-clips.py elegir` baja los que use el guion (`"clip": "calle-2"`). `lento: 1.2` si el clip es más corto que la escena.
+- Medido el 26 dic 2026 (4 núcleos, sin GPU): 62 s de vídeo en unos 2 min 20 s.
+- Cada vídeo necesita guion y escenas propias: YouTube no monetiza plantillas repetidas en masa.

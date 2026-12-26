@@ -2,10 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.39.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
-- `07-radar/radar.py`: nueva sección «👀 Lo más VISTO del nicho» (YouTube CO y ES, 72 h, ordenado por vistas por hora; se activa con el secreto gratuito `YOUTUBE_API_KEY`). Sale también en la web y en el WhatsApp.
-- `temas.json`: `busquedas_youtube`.
-- `radar.yml`: el aviso de WhatsApp sale solo lunes y jueves (noticias como contenido extra, máximo 2 por semana).
+## [1.39.0] · 2026-12-26 · Motor de vídeos largos
+### Añadido
+- `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.
+- Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY`; `bajar-clips.py` baja los elegidos.
+- Primer vídeo completo, de 8 minutos: `guiones/una-hora.json`. Publicado en YouTube el 26 dic: https://www.youtube.com/watch?v=Li5Cz4efMTI
+- Workflow `youtube-largo.yml`: sube a YouTube los vídeos largos aprobados (ficha en `05-publicador/largos/`), sin repetir ninguno.
 
 ## [1.38.0] · 2026-12-26 · Carrusel cursos de IA aprobado
 - LV-066 aprobado por Anderson (26 dic 22:49): sale el 2 ene 13:40. Regalo regalos/cursos-ia/ en vivo.
@@ -213,7 +215,6 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - `02-motores/reels-cine/` incorporado al repo.
 ### Cambiado
 - Borradores PRO para aprobar: LV-008 "Nano Banana 3" (14 dic), LV-011 "Guía gratis" (17 dic) y LV-014 "¿Desde dónde nos lees?" (20 dic).
-
 
 ## [1.4.0] · 2026-12-10 · Voz y música de videojuego
 ### Añadido
