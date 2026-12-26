@@ -2,10 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.38.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
+## [1.39.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
 - `07-radar/radar.py`: nueva sección «👀 Lo más VISTO del nicho» (YouTube CO y ES, 72 h, ordenado por vistas por hora; se activa con el secreto gratuito `YOUTUBE_API_KEY`). Sale también en la web y en el WhatsApp.
 - `temas.json`: `busquedas_youtube`.
 - `radar.yml`: el aviso de WhatsApp sale solo lunes y jueves (noticias como contenido extra, máximo 2 por semana).
+
+## [1.38.0] · 2026-12-26 · Carrusel cursos de IA aprobado
+- LV-066 aprobado por Anderson (26 dic 22:49): sale el 2 ene 13:40. Regalo regalos/cursos-ia/ en vivo.
 
 ## [1.37.0] · 2026-12-26 · Nochevieja «Lejos de casa» aprobada
 - LV-065 aprobado por Anderson (26 dic 22:46): sale el 31 dic 19:40.
