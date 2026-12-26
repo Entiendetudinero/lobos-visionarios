@@ -21,4 +21,4 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID || 'UC-jmLKFAlWxua0BdXJEFn0Q' }}
-        run: for f in 05-publicador/largos/*.json; do python3 05-publicador/youtube-largo.py "$f"; done
+        run: for f in 05-publicador/largos/*.json; do echo "$f"; python3 05-publicador/youtube-largo.py "$f" || mal=1; done; [ -z "$mal" ]
