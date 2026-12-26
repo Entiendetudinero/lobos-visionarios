@@ -4025,6 +4025,41 @@
         "instagram"
       ],
       "estado_redes": {}
+    },
+    {
+      "id": "LV-066",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "carrusel",
+      "pilar": "valor",
+      "titulo": "Cursos gratis de IA con certificado",
+      "gancho": "3 cursos de IA gratis con certificado",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/01.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/02.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/03.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/04.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/05.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/06.jpg",
+        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/07.jpg"
+      ],
+      "pie": "Comenta IA y te mando la lista 🐺\n\nCursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum.\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\n\nGuárdalo y mándaselo a esa persona que está buscando trabajo.",
+      "hashtags": "#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "26 dic: propuesta de la analítica aprobada por Anderson (21:41). Cursos comprobados en web oficial 26 dic: Elementos de la IA (elementsofai.com/es, gratis, español, certificado gratis según FAQ oficial, ~30 h según UNED), AI Fluency (academy.claude.com, 4 h, insignia tras examen, inglés), IBM AI Fundamentals (credencial gratis en Credly, 18+). Regalo: regalos/cursos-ia/ enlazado arriba en regalos/guia/ (flujo IA). Extra junto a LV-050.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "estado_redes": {}
     }
   ],
   "franjas": {
