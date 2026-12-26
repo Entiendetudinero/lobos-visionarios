@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25",
+ "generado": "2026-12-26",
  "piezas": [
   {
    "id": "LV-001",
@@ -1561,17 +1561,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Crea tu logo gratis con IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
+    "03-contenido/publicado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-26T13:43+01:00",
+     "id": "2686072165188061",
+     "enlace": "https://www.facebook.com/reel/2686072165188061/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-26T13:44+01:00",
+     "id": "v_inbox_file~v2.7723592275553224722",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhaYKE5An2C/",
    "textos": {
     "tiktok": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -1583,17 +1596,30 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "¿Te regalaron un móvil? Que no sea solo para TikTok",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-26_reel_movil-nuevo.mp4"
+    "03-contenido/publicado/2026-12-26_reel_movil-nuevo.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-26T13:46+01:00",
+     "id": "4792498134408048",
+     "enlace": "https://www.facebook.com/reel/4792498134408048/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-26T13:47+01:00",
+     "id": "v_inbox_file~v2.7723592988605974546",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhaYbGJxdfa/",
    "textos": {
     "tiktok": "¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta semana decide si es un juguete o una herramienta.\n5 pasos para hoy:\n💬 Pasa tu WhatsApp con la copia de seguridad, sin perder nada\n💼 Instala WhatsApp Business: clientes por un lado, familia por otro\n🤖 Pon una IA en la pantalla de inicio (ChatGPT, Gemini o Claude)\n📁 Crea la carpeta «Negocio» con Canva, CapCut y tu IA\n🔐 Activa la verificación en dos pasos\nEl regalo no es el móvil: es lo que vas a construir con él en 2027. Guárdalo y mándaselo a quien estrenó móvil esta Navidad 🐺\n\n#movilnuevo #navidad #whatsappbusiness #inteligenciaartificial #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta semana decide si es un juguete o una herramienta.\n5 pasos para hoy:\n💬 Pasa tu WhatsApp con la copia de seguridad, sin perder nada\n💼 Instala WhatsApp Business: clientes por un lado, familia por otro\n🤖 Pon una IA en la pantalla de inicio (ChatGPT, Gemini o Claude)\n📁 Crea la carpeta «Negocio» con Canva, CapCut y tu IA\n🔐 Activa la verificación en dos pasos\nEl regalo no es el móvil: es lo que vas a construir con él en 2027. Guárdalo y mándaselo a quien estrenó móvil esta Navidad 🐺\n\n#movilnuevo #navidad #whatsappbusiness #inteligenciaartificial #lobosvisionarios"
@@ -1605,15 +1631,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: Crea tu logo gratis con IA",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-26_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060667071862935170",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1625,24 +1651,31 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "7 IAs gratis que uso en el celular",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-26T19:44+01:00",
+     "id": "1527975407061901_122110599801578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122110599801578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhbBje8DZPt/",
    "textos": {
     "tiktok": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -1654,9 +1687,49 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Precio en COP y USD",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-26_1940_tip.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060846535622181455",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H025",
+   "fecha": "2026-12-26",
+   "hora": "19:40",
+   "formato": "historia",
+   "titulo": "MISIÓN 3, GRATIS: Tu fábrica de contenido",
+   "estado": "publicado",
+   "archivos": [
+    "03-contenido/publicado/historias-animadas/2026-12-26_1941_manada.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060846917236837032",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H052",
+   "fecha": "2026-12-26",
+   "hora": "20:41",
+   "formato": "historia",
+   "titulo": "Safari: 🌄 Buenas tardes, manada: hoy el plan fue otro",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_1940_tip.mp4"
+    "03-contenido/aprobado/historias-animadas/2026-12-26_safari_1.mp4"
    ],
    "redes": [
     "instagram"
@@ -1669,14 +1742,54 @@
    }
   },
   {
-   "id": "LV-H025",
+   "id": "LV-H053",
    "fecha": "2026-12-26",
-   "hora": "19:40",
+   "hora": "20:42",
    "formato": "historia",
-   "titulo": "MISIÓN 3, GRATIS: Tu fábrica de contenido",
+   "titulo": "Safari: Vida real: se acercó sin pedir permiso",
    "estado": "aprobado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_1941_manada.mp4"
+    "03-contenido/aprobado/historias-animadas/2026-12-26_safari_2.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H054",
+   "fecha": "2026-12-26",
+   "hora": "20:43",
+   "formato": "historia",
+   "titulo": "Safari: Lección de manada: aquí nadie come solo",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-26_safari_3.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
+   "id": "LV-H055",
+   "fecha": "2026-12-26",
+   "hora": "20:44",
+   "formato": "historia",
+   "titulo": "Safari: Paso a paso: cada una a su ritmo, mismo camino",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-26_safari_4.mp4"
    ],
    "redes": [
     "instagram"

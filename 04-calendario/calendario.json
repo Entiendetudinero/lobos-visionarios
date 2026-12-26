@@ -2257,22 +2257,35 @@
       "gancho": "Tu negocio necesita logo y no tienes presupuesto",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
+        "03-contenido/publicado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
       ],
       "pie": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhaYKE5An2C/",
+      "publicado_id": "17880887433584052",
+      "publicado_en": "2026-12-26T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T13:43+01:00",
+          "id": "2686072165188061",
+          "enlace": "https://www.facebook.com/reel/2686072165188061/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-26T13:44+01:00",
+          "id": "v_inbox_file~v2.7723592275553224722",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Antes-Después-Puente"
     },
     {
@@ -2280,16 +2293,29 @@
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
       "colaboradores": [],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "18169453441496523",
+      "publicado_en": "2026-12-26T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T13:46+01:00",
+          "id": "4792498134408048",
+          "enlace": "https://www.facebook.com/reel/4792498134408048/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-26T13:47+01:00",
+          "id": "v_inbox_file~v2.7723592988605974546",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-063",
       "fecha": "2026-12-26",
       "hora": "13:40",
@@ -2299,12 +2325,12 @@
       "gancho": "¿Te regalaron un móvil nuevo?",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_reel_movil-nuevo.mp4"
+        "03-contenido/publicado/2026-12-26_reel_movil-nuevo.mp4"
       ],
       "pie": "¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta semana decide si es un juguete o una herramienta.\n5 pasos para hoy:\n💬 Pasa tu WhatsApp con la copia de seguridad, sin perder nada\n💼 Instala WhatsApp Business: clientes por un lado, familia por otro\n🤖 Pon una IA en la pantalla de inicio (ChatGPT, Gemini o Claude)\n📁 Crea la carpeta «Negocio» con Canva, CapCut y tu IA\n🔐 Activa la verificación en dos pasos\nEl regalo no es el móvil: es lo que vas a construir con él en 2027. Guárdalo y mándaselo a quien estrenó móvil esta Navidad 🐺",
       "hashtags": "#movilnuevo #navidad #whatsappbusiness #inteligenciaartificial #lobosvisionarios",
       "formula": "BAB",
-      "notas": "25 dic: idea 1 del radar del 25 dic, elegida por Anderson para producir. Ventana 25-27 dic: extra 26 dic 13:40 junto a LV-043. Borrador pendiente de su aprobado. 25 dic 18:12: APROBADO por Anderson."
+      "notas": "25 dic: idea 1 del radar del 25 dic, elegida por Anderson para producir. Ventana 25-27 dic: extra 26 dic 13:40 junto a LV-043. Borrador pendiente de su aprobado. 25 dic 18:12: APROBADO por Anderson. https://www.instagram.com/reel/DhaYbGJxdfa/"
     },
     {
       "id": "LV-H023",
@@ -2319,15 +2345,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060667071862935170",
+      "publicado_id": "18085946381724049",
+      "publicado_en": "2026-12-26T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2347,29 +2373,36 @@
       "gancho": "Tu kit de IA gratis para 2027",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
       ],
       "pie": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhbBje8DZPt/",
+      "publicado_id": "17993727554877902",
+      "publicado_en": "2026-12-26T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T19:44+01:00",
+          "id": "1527975407061901_122110599801578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122110599801578854"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -2385,15 +2418,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060846535622181455",
+      "publicado_id": "18032929523703056",
+      "publicado_en": "2026-12-26T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2413,15 +2446,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060846917236837032",
+      "publicado_id": "18201957367421562",
+      "publicado_en": "2026-12-26T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -3117,6 +3150,37 @@
       ],
       "estado_redes": {},
       "formula": "Pertenencia"
+    },
+    {
+      "id": "LV-065",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Lejos de casa: uvas en Valencia, maleta en Colombia",
+      "gancho": "En España, 12 uvas. En Colombia, la maleta por la cuadra.",
+      "cta": "Mándaselo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-31_reel_lejos-nochevieja.mp4"
+      ],
+      "pie": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)",
+      "hashtags": "#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "26 dic: serie «Lejos de casa» (Anderson dijo «Si» a la propuesta del hilo de analítica; la videollamada de Nochebuena fue récord con 136 vistas). Historia ilustrativa, sin detalles personales de Anderson. Extra 31 dic 19:40 junto a LV-025. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PASTOR"
     },
     {
       "id": "LV-H037",
@@ -3834,6 +3898,118 @@
       "colaboradores": [],
       "estado": "aprobado",
       "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H052",
+      "fecha": "2026-12-26",
+      "hora": "20:41",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "manada",
+      "titulo": "Safari: 🌄 Buenas tardes, manada: hoy el plan fue otro",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2026-12-26_safari_1.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "26 dic: fotos reales del safari de Anderson (matrícula tapada; foto del volante descartada). Aprobado por Anderson el 26 dic 20:38.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H053",
+      "fecha": "2026-12-26",
+      "hora": "20:42",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "manada",
+      "titulo": "Safari: Vida real: se acercó sin pedir permiso",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2026-12-26_safari_2.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "26 dic: fotos reales del safari de Anderson (matrícula tapada; foto del volante descartada). Aprobado por Anderson el 26 dic 20:38.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H054",
+      "fecha": "2026-12-26",
+      "hora": "20:43",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "manada",
+      "titulo": "Safari: Lección de manada: aquí nadie come solo",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2026-12-26_safari_3.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "26 dic: fotos reales del safari de Anderson (matrícula tapada; foto del volante descartada). Aprobado por Anderson el 26 dic 20:38.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H055",
+      "fecha": "2026-12-26",
+      "hora": "20:44",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "venta",
+      "titulo": "Safari: Paso a paso: cada una a su ritmo, mismo camino",
+      "gancho": "",
+      "cta": "Escríbeme CURSO por DM",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2026-12-26_safari_4.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "26 dic: fotos reales del safari de Anderson (matrícula tapada; foto del volante descartada). Aprobado por Anderson el 26 dic 20:38.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,

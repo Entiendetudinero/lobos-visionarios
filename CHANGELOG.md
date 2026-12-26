@@ -2,10 +2,18 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.33.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
+## [1.35.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
 - `07-radar/radar.py`: nueva sección «👀 Lo más VISTO del nicho» (YouTube CO y ES, 72 h, ordenado por vistas por hora; se activa con el secreto gratuito `YOUTUBE_API_KEY`). Sale también en la web y en el WhatsApp.
 - `temas.json`: `busquedas_youtube`.
 - `radar.yml`: el aviso de WhatsApp sale solo lunes y jueves (noticias como contenido extra, máximo 2 por semana).
+
+## [1.34.0] · 2026-12-26 · Historias del safari aprobadas
+- 4 historias animadas con fotos reales del safari (LV-H052…055, 26 dic 20:41-20:44), aprobadas por Anderson a las 20:38. Motor de historias admite foto de fondo (campos foto/pos).
+
+## [1.33.0] · 2026-12-26 · Serie «Lejos de casa»: Nochevieja
+### Añadido
+- LV-065 «Lejos de casa: uvas en Valencia, maleta en Colombia» (reel extra 31 dic 19:40, borrador). Guion `reels-pro/piezas/r16-lejos-nochevieja.json`.
+- Escena `novena`: modos `uvas` (doce campanadas con contador y dos relojes) y `maleta` (vuelta a la cuadra al amanecer, con el lobo).
 
 ## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
 ### Cambiado
