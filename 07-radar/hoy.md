@@ -1,54 +1,58 @@
-# 🐺 Radar Lobo · 26/12/2026
+# 🐺 Radar Lobo · 27/12/2026
 
-_241 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub._
+_232 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face, GitHub y YouTube._
 
 🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 primera vez
 
 ## ⚡ Lo más importante hoy: oportunidades de viralidad
 
-**🔥🔥🔥 ChatGPT / OpenAI** · [¿ChatGPT tiene límite de mensajes? Cuándo se restablece](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qWnlMaDQtZ0xHcTRkLU0tOUQ0TWJfV1pJeGwwRjgxdGVXcEdpTHRBVmhLY3BBMjVjVmZqdkJ1WkNCVncxc2tweVJPTWdvSzhaUEJV?oc=5)
+**🔥🔥🔥 Estafas y fraudes digitales** · [jugador de fútbol](https://www.infobae.com/colombia/2026/12/26/colombiano-se-hacia-pasar-como-jugador-de-futbol-pero-era-requerido-por-hurto-calificado-y-agravado-y-estafa-en-su-pais-y-chile/)
 
-Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 20 noticias en 24 h.
+Por qué: sube x1.3 frente a la semana; la gente lo está buscando en Google hoy; pega en Colombia y en España a la vez; 16 noticias en 24 h.
+
+**🔥🔥 ChatGPT / OpenAI** · [Por qué ChatGPT menciona algunas empresas de flores y omite la suya](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUt5d2h0ZGVfRHYyWlV2TFZZZ3Z0c0l2MEd2RWNHMjlIV241QlJpbnc3Uk5ZZ3dUYjhvYWZtMmcxUTUxUE12RkZlN3NwSUtjSVVvVURINjlOaEhlcFF6WmtPakZuTWlXakJua2hxWEFDSWo2bklONFBUNS1rSFZ3Snk0eVhEcDdwTW5GZm5qVXRIeDVuZ0hvNmlvYkxVUlRESjNaQw?oc=5)
+
+Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 21 noticias en 24 h.
 
 **🔥🔥 Agentes de IA** · [Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cuentas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVURaZWhwUzdYWk42YTViVmI4NTNkOVE5MXJlRVl6em1xX3FubzVwbHNkdEpocDM5c2dEOUptZ3p3VDQwQi00djBTUEtNajBVc3FORjJQMTIxUGJGZ0dMLVZNVldQYUFCN01abElLYnlzLU10amdKUXRWOUtoa0JYc2JoTWdjZnYxU1RSZ0c0SG05S0NaMEdzZ2xWRVZSemltUkhuY25Qc2VTQk1jWE1icnFPQkI4YkxDWG5sY282RUtsMEJKalFtSUtPcWVBaVd0ZzRBQ053?oc=5)
 
-Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 19 noticias en 24 h.
+Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 17 noticias en 24 h.
 
-**🔥🔥 Instagram (algoritmo y novedades)** · [⛷️ Con la apertura este sábado de la estación de Aramón Javalambre, en Teruel, todas las estaciones de esquí a](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxb0V0c2hoamkwT3lTMEZtZ2p4Q2lENWNjbVV4UTVSNGRQZU5jZkR2S3V6eWJTLU1vdWVwSzZuVV9xTmVQS2laWnFWcUlzNjlRS1hGbjJR?oc=5)
+**🎯 Newsjacking: «jugador de fútbol»** · [Colombiano se hacía pasar como jugador de fútbol, pero era requerido por hurto calificado y agravado, y estafa](https://www.infobae.com/colombia/2026/12/26/colombiano-se-hacia-pasar-como-jugador-de-futbol-pero-era-requerido-por-hurto-calificado-y-agravado-y-estafa-en-su-pais-y-chile/)
 
-Por qué: pega en Colombia y en España a la vez; 19 noticias en 24 h.
-
-**🎯 Newsjacking: «abrigo»** · [Kate Middleton apuesta por un diseño de moda española en la misa de Navidad de Sandringham · La gran sorpresa ](https://www.lavanguardia.com/gente/20261226/11717180/kate-middleton-apuesta-diseno-moda-espanola-misa-navidad-sandringham.html)
-
-Por qué: tendencia en Google 🇪🇸 (500+ búsquedas); conéctalo con vender por internet o con IA.
+Por qué: tendencia en Google 🇨🇴 (1000+ búsquedas); conéctalo con vender por internet o con IA.
 
 _Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._
+
+## 👀 Lo más VISTO del nicho (YouTube, últimas 72 h)
+
+_Sin datos: falta el secreto YOUTUBE_API_KEY (gratis) o YouTube no respondió._
 
 ## 🎯 Ideas para publicar en 48 h
 
 ### 1. Esto que pasó con ChatGPT te puede hacer ganar (o perder) clientes en 2027
 **PAS** · Reel 30-45 s · tema: ChatGPT / OpenAI
 
-Problema: «¿ChatGPT tiene límite de mensajes? Cuándo se restablece». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
+Problema: «Por qué ChatGPT menciona algunas empresas de flores y omite la suya». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
 
 👉 CTA: Comenta IA y te paso los 3 pasos
-📌 Por qué hoy: ¿ChatGPT tiene límite de mensajes? Cuándo se restablece (📰 noticias-CO)
+📌 Por qué hoy: Por qué ChatGPT menciona algunas empresas de flores y omite la suya (📰 noticias-CO)
 
-### 2. Casi nadie en Colombia ni en España está hablando de esto: Agentes de IA
-**AIDA** · Carrusel 7 láminas · tema: Agentes de IA
+### 2. Casi nadie en Colombia ni en España está hablando de esto: Estafas y fraudes digitales
+**AIDA** · Carrusel 7 láminas · tema: Estafas y fraudes digitales
 
-Atención: «Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cuentas» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
+Atención: «Colombiano se hacía pasar como jugador de fútbol, pero era requerido por hurto calificado y agravado, y estafa en su paí» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
 
 👉 CTA: Guárdalo para cuando lo necesites
-📌 Por qué hoy: Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cuentas (📰 noticias-CO)
+📌 Por qué hoy: «jugador de fútbol» es tendencia en Google 🇨🇴 (1000+ búsquedas · Colombiano se hacía pasar como jugador de fútbol, pero era requerido por hurto calificado y agravado, y estafa en su país y Chile · Detectan en Rumichaca a colombiano requerido por hurto y estafa en Colombia y Chile)
 
 ### 3. Si vendes por internet, mira esto antes de que se haga viral
-**PASTOR** · Reel con historia 45-60 s · tema: Instagram (algoritmo y novedades)
+**PASTOR** · Reel con historia 45-60 s · tema: Agentes de IA
 
-Problema: «⛷️ Con la apertura este sábado de la estación de Aramón Javalambre, en Teruel, todas las estaciones de esquí aragonesas ». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Instagram. Oferta: Edición Lobo. Respuesta: comenta CURSO.
+Problema: «Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cuentas». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Agentes de IA. Oferta: Edición Lobo. Respuesta: comenta CURSO.
 
 👉 CTA: Comenta CURSO
-📌 Por qué hoy: ⛷️ Con la apertura este sábado de la estación de Aramón Javalambre, en Teruel, todas las estaciones de esquí aragonesas están ya operativas en estas fechas navideñas. #javalambre #esqui #nieve #temporada (📰 noticias-CO)
+📌 Por qué hoy: Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cuentas (📰 noticias-CO)
 
 ### 4. El error que todos van a cometer con Vender por internet esta semana
 **Antes / Después (BAB)** · Reel antes-después 30 s · tema: Vender por internet / e-commerce
@@ -70,44 +74,44 @@ Mito que la gente repite estos días sobre Empleo e IA → sello FALSO → la re
 
 | | Tema | Puntos | Dónde | Titular top |
 |---|---|---|---|---|
-| ➡️ | ChatGPT / OpenAI | 95 (x0.8) | 🇨🇴🇪🇸🌍 | [¿ChatGPT tiene límite de mensajes? Cuándo se restablece - Fello AI](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qWnlMaDQtZ0xHcTRkLU0tOUQ0TWJfV1pJeGwwRjgxdGVXcEdpTHRBVmhLY3BBMjVjVmZqdkJ1WkNCVncxc2tweVJPTWdvSzhaUEJV?oc=5) |
-| ➡️ | Agentes de IA | 93 (x1.1) | 🇨🇴🇪🇸🌍 | [Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cue](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVURaZWhwUzdYWk42YTViVmI4NTNkOVE5MXJlRVl6em1xX3FubzVwbHNkdEpocDM5c2dEOUptZ3p3VDQwQi00djBTUEtNajBVc3FORjJQMTIxUGJGZ0dMLVZNVldQYUFCN01abElLYnlzLU10amdKUXRWOUtoa0JYc2JoTWdjZnYxU1RSZ0c0SG05S0NaMEdzZ2xWRVZSemltUkhuY25Qc2VTQk1jWE1icnFPQkI4YkxDWG5sY282RUtsMEJKalFtSUtPcWVBaVd0ZzRBQ053?oc=5) |
-| ➡️ | Instagram (algoritmo y novedades) | 76 (x1.1) | 🇨🇴🇪🇸 | [⛷️ Con la apertura este sábado de la estación de Aramón Javalambre, en Teruel, t](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxb0V0c2hoamkwT3lTMEZtZ2p4Q2lENWNjbVV4UTVSNGRQZU5jZkR2S3V6eWJTLU1vdWVwSzZuVV9xTmVQS2laWnFWcUlzNjlRS1hGbjJR?oc=5) |
-| ➡️ | Vender por internet / e-commerce | 72 (x1.1) | 🇨🇴🇪🇸 | [Vender productos de segunda mano por Internet puede tener consecuencias fiscales](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdklhVmhDVDFxSmdwcGZIaEZSaGQwQlJXMzAxcXYtQm9CV1Fpa2d3Y0JVakprWXlHNlF4Mk4yenlaQ0NSS19EbjJkdEk1X3lScUcyZnNuNTEwQWY1eEZMdmZMQVpzbHNaVC1fZi1FQk9aV2l1blRFN1g1dHlfeFM2ZmdYOU5BT1FaRDMzUnNUZDFvLWdTcV83OFd2ZTAyd3hUdlFtU1VWbklmQkNUZ1JMV1BheVdVRUNlbllKNk94aTZYYVRmWG5WVENLaDh0d1ZlWkhQLVIwbw?oc=5) |
-| ➡️ | Empleo e IA (miedo a perder el trabajo) | 72 (x1.1) | 🇨🇴🇪🇸 | [Agentes de IA y empleo: la CEO de Afflelou asegura que ya cuestan más que contra](https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FQSDFBT0J4WENHbWMwODJtcTgyTXcwMUJCQ25kbVV4emVvcUhTdlZLdnM0TG9hNHR4SktSWWFhdE9MM0pfUUVDV2FCUkpJM2hyc0F3WWxlalU4a3hzdXdjWVpDUmp5emt4U2J1d0VKTkVfX3psbnIwTW96VGNwS1ppVTc?oc=5) |
-| ➡️ | Gemini / Google IA | 63 (x0.9) | 🇨🇴🇪🇸🌍 | [ChatGPT sigue líder, pero Gemini y Claude le recortan terreno en la web - Pisapa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm9jOFpNUk8tMTVSdy05SmlyQ2ZjSXFneWlSaHZtS0p3VmZldFJsRTZXcHdidjJWeXdESXoyMGFSdEtPajZrVFJWVnRHeFNuVDRqNlFqeXB3bFI1bWFKYUE0WUVXanFFTVBMeHQ0ZVY4RXhnckgwQVQtU1JtSjhzOTRxdVZaeHNBSnU2RlFMOWJvMHdlRldvVjhnWdIBoAFBVV95cUxPcXlpWDB5a2Zqc3RKSjdiM0g2bnlneWhtOFdvOGVGLUh5VndJcUZKanB0ellSQzRCRWNEaWNtTGRjcG1VQWZLRlVQRHZZNTR6cGdGNy13aFhwbGhhT3h3T0JjWHd2UUhlTXBqVDJSUUZibkVicjZadU5INEdUUndnS0p3SXdHNkJPZU5EcVhUQW5sOS1CQ2ZlTWhmV3RfcmNO?oc=5) |
-| ➡️ | Estafas y fraudes digitales | 60 (x1.0) | 🇨🇴🇪🇸 | [51% de las empresas en Latinoamérica detectó o sospechó fraude con agentes de IA](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWVJWkR6cFFVVDNJODRqcnpzTHdENkViMHk0b2tHVkFiZy1aMW9RMERTV1dfV1VkTWRfR3VGS2dJbHdhdExtcmxSZW9HWmdtV0dDcmJUeWp1eWJIZnlESlpUd3ZieU5VS0htRXpPZUFxU2tYUW4wQUxxdGgtdjhycjdydnd1b3NNSlNvZFpIdmU3LUJLNzJwRkkzd0lWUFhHRUhiWXA3TWhOYjRpOTI3UndZT0haTXlkVFE?oc=5) |
-| ➡️ | TikTok (Shop y algoritmo) | 48 (x0.9) | 🇨🇴 | [Shein y TikTok Shop, bajo la lupa por las condiciones laborales de los trabajado](https://news.google.com/rss/articles/CBMimAJBVV95cUxQRThnLTN3cC0xRjBielFONkNqdnZzV3hJNV9rN0lqcWRZWjdGYTdjSTZQY2t6N3pLWW5zQkl2QlVwVjg2UU5fOHoxaXVhUUdXaXVTSEdzMEdDVTE2QU9jMjZNaFBvUWlDNm5nSFh1SklYY2RWVnBCZ3JENkotdVhUYW9vOUI4VGYyVVlaSXgxcmtVRDh5dVhpdGRmV2dEaUt0TC1VeTUwSWpSS2cxRlg2UU9UR2xZVzF1UV9LSGxjNEVHeHRxUkZrSEU1YXRTcTVJWmZmdnRLM3o2VnRLRHdRcC1mbE9tTVNnbE5EU2t3RGtFckJpeDZfLVk2REJ1TEhlQlFQODVuVGxROGx0ZFpTRUFMejd6N2lY0gGsAkFVX3lxTE1qVTN3WlFfclhyZENZUTlhRHpOVGJJSGtWVDMyN3F4X0YzbmthcFBYRURKcUdfLVNFdC05VllLSlNLRlBmdlVaYl9sQjJXLVgwVGRUczVDVFBwSUxUNTJPeWFBYVJyTDl2RENxVU5FNFRCSEZFODlJbzRnTHFhZzNEOW53UzVtUXdqWl9VdnNjYkN4d3ZIeHJHT3B4aEoxNDNmdnVOekRTdU5YanljTlVBbjNUOHJuYW15emNxYTJpZW80NTB0M0gtWHhTN1o4emJyVEVQTEowUHRhX205SHJfOE9ZWUtlRWdsNkktV1pJc1pwUF9BVjdGWVloUTVPZ3BYMXhkWTZ4c3JFV2hmdFZpVXozdEVpdW1VQnAyejRjNWZoaVpES05iaVlsMw?oc=5) |
-| ➡️ | WhatsApp para vender | 44 (x1.0) | 🇨🇴🇪🇸 | [Marta Aperador, experta en ciberseguridad: "He visto cámaras dentro de casa con ](https://news.google.com/rss/articles/CBMimgJBVV95cUxOazl2ZmxkbTBHTzNucFVLdGswTFFEcHc1aUtaNmZVeUdtOWhpR3JwQUJlZDR6cWpRcl82eGlRTVBMUlJySGVPS1JTNU1ySHVJOE9RM0hkQVItS3J3NEYzdHdELWJEOGpFMVltdzdfcG5ITEJWVDNIOFB1ZE5GVzhxSVlIQ2ZvTkJmY2d1MmlRU2tPY2NHRWllbUJBcHM2Uk91bkdHVktrT2thTG9aVVhoOXlxNHlYeDZpMC1oNDJNdlZpNTcyd1dUWXdqWDI0R0V1aHVGS1pYeFUxcFJpWTRnNVh2c1E4SFh0azNETzZDTU5JN3pOdzVWTHI3VGV1RkZlSy13ajhFRVpMZy1Pbll2NjdQQk92WWg3aUE?oc=5) |
-| ➡️ | Meta IA (WhatsApp, Instagram) | 40 (x0.8) | 🇨🇴 | [Amazon negocia abrir su tienda a agentes de Meta y OpenAI - El Ecosistema Startu](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb3h0VGIxdUZxc0RGRElmZldfN2ZlcWdJaGZoOHJrb3gxVjRrLW5sQ1FEUHJ1R3pyNUFhbUl5MDkzVFBHWjBhVkIxeWtwSlpINVNFdmJ6REdkVlk1WUUzRTRqMTh0d3RSd194NVdTcHBhdjRpMHBFYWN3em5qSmdNZjBqUldyNTRKdjZmaGVtOVJtUQ?oc=5) |
-| 📈 | Fechas de consumo (Navidad, Reyes, rebajas) | 30 (x1.3) | 🇨🇴🇪🇸 | [abrigo](https://www.lavanguardia.com/gente/20261226/11717180/kate-middleton-apuesta-diseno-moda-espanola-misa-navidad-sandringham.html) |
-| ➡️ | Automatización (n8n, Make, Zapier) | 24 (x0.7) | 🇨🇴🇪🇸 | [Tendencias de marketing y redes sociales que marcarán 2027 - Empresa Actual](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YcXFHT092Ql9iQzJsLTJhVC1kaXlZN2k1MldHSUpDT3Ntd3N5ZUhUd01ic1ROZE5BY0kxdEkwMWYybEpSMHhNT2x3Y1RHWXljZzBJQk5aclV4U3BYM3hXOXM3Y25abWc?oc=5) |
+| ➡️ | ChatGPT / OpenAI | 96 (x0.9) | 🇨🇴🇪🇸🌍 | [Por qué ChatGPT menciona algunas empresas de flores y omite la suya - Thursd](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUt5d2h0ZGVfRHYyWlV2TFZZZ3Z0c0l2MEd2RWNHMjlIV241QlJpbnc3Uk5ZZ3dUYjhvYWZtMmcxUTUxUE12RkZlN3NwSUtjSVVvVURINjlOaEhlcFF6WmtPakZuTWlXakJua2hxWEFDSWo2bklONFBUNS1rSFZ3Snk0eVhEcDdwTW5GZm5qVXRIeDVuZ0hvNmlvYkxVUlRESjNaQw?oc=5) |
+| 📈 | Estafas y fraudes digitales | 74 (x1.3) | 🇨🇴🇪🇸 | [jugador de fútbol](https://www.infobae.com/colombia/2026/12/26/colombiano-se-hacia-pasar-como-jugador-de-futbol-pero-era-requerido-por-hurto-calificado-y-agravado-y-estafa-en-su-pais-y-chile/) |
+| ➡️ | Agentes de IA | 85 (x1.0) | 🇨🇴🇪🇸🌍 | [Chase pone límites a los agentes de IA: pueden comprar, pero no entrar a las cue](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVURaZWhwUzdYWk42YTViVmI4NTNkOVE5MXJlRVl6em1xX3FubzVwbHNkdEpocDM5c2dEOUptZ3p3VDQwQi00djBTUEtNajBVc3FORjJQMTIxUGJGZ0dMLVZNVldQYUFCN01abElLYnlzLU10amdKUXRWOUtoa0JYc2JoTWdjZnYxU1RSZ0c0SG05S0NaMEdzZ2xWRVZSemltUkhuY25Qc2VTQk1jWE1icnFPQkI4YkxDWG5sY282RUtsMEJKalFtSUtPcWVBaVd0ZzRBQ053?oc=5) |
+| ➡️ | Vender por internet / e-commerce | 72 (x1.0) | 🇨🇴🇪🇸 | [Vender productos de segunda mano por Internet puede tener consecuencias fiscales](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdklhVmhDVDFxSmdwcGZIaEZSaGQwQlJXMzAxcXYtQm9CV1Fpa2d3Y0JVakprWXlHNlF4Mk4yenlaQ0NSS19EbjJkdEk1X3lScUcyZnNuNTEwQWY1eEZMdmZMQVpzbHNaVC1fZi1FQk9aV2l1blRFN1g1dHlfeFM2ZmdYOU5BT1FaRDMzUnNUZDFvLWdTcV83OFd2ZTAyd3hUdlFtU1VWbklmQkNUZ1JMV1BheVdVRUNlbllKNk94aTZYYVRmWG5WVENLaDh0d1ZlWkhQLVIwbw?oc=5) |
+| ➡️ | Empleo e IA (miedo a perder el trabajo) | 68 (x1.0) | 🇨🇴🇪🇸 | [Agentes de IA y empleo: la CEO de Afflelou asegura que ya cuestan más que contra](https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FQSDFBT0J4WENHbWMwODJtcTgyTXcwMUJCQ25kbVV4emVvcUhTdlZLdnM0TG9hNHR4SktSWWFhdE9MM0pfUUVDV2FCUkpJM2hyc0F3WWxlalU4a3hzdXdjWVpDUmp5emt4U2J1d0VKTkVfX3psbnIwTW96VGNwS1ppVTc?oc=5) |
+| ➡️ | Instagram (algoritmo y novedades) | 68 (x1.0) | 🇨🇴🇪🇸 | [🎄 Este es el Belén viviente con fines benéficos que se ha representado en Tauste](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zQm5XZ2p5bEl3QXB5TEhrZFl5VHdzRE5RNVltcXVJblNuVEpfQ0c2WUd6Q0hDUy10ZVVaMTNQakVCX2hkN0hEbmxkOVZOS2ppR3hqMHlB?oc=5) |
+| ➡️ | Gemini / Google IA | 67 (x1.0) | 🇨🇴🇪🇸🌍 | [Google AI Pro vs ChatGPT Plus vs Claude Pro, cuánto cuestan - Pasquale Pillitter](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2xfc1hucUtvWDdKTElsYUVTY2ZMMGxsMHVrU1Nia2NIeDVBS253TkMtSS1VQ2tYQlRvdVNOOEJVdXI2cEl1NllCMzNtV2lXbVMxakl1X1VoeXdkQnJwbHRHVUpMLTJ4MHRVNHNqeUkxeGlMeEJadVJJQUxMckExNlJBSWtGQk5RVk9ic0FfbWw2eHM3aFFENDZ0Zw?oc=5) |
+| 📈 | Fechas de consumo (Navidad, Reyes, rebajas) | 35 (x1.3) | 🇨🇴🇪🇸 | [jamón](https://www.20minutos.es/gastronomia/recetas/samantha-vallejo-nagera-chef-aperitivo-mas-facil-no-lleva-aceitunas-sino-jamon-cocido-chalotas-mayonesa-pan-molde_7061054_0.html) |
+| ➡️ | Meta IA (WhatsApp, Instagram) | 40 (x0.8) | 🇨🇴 | [Winslop, limpiar Windows 11 de bloatware y funciones de IA - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiekFVX3lxTE1MbVI1MjFLWHJsdUtSRHZiOGVMelBXOHJ2TGl6Z0U0Z052Y0lySGh0VExNNENmYVNGZ0dTSUlDcm5ONmRrQmhfMERGSnNYeGdpVmhzR1Z6UmJfdmFDM1FzSXJ5X0plWEowYXA2Uk9aUzZYT0JuY0dlSmxn?oc=5) |
+| ➡️ | WhatsApp para vender | 32 (x0.7) | 🇨🇴 | [Marta Aperador, experta en ciberseguridad: "He visto cámaras dentro de casa con ](https://news.google.com/rss/articles/CBMimgJBVV95cUxOazl2ZmxkbTBHTzNucFVLdGswTFFEcHc1aUtaNmZVeUdtOWhpR3JwQUJlZDR6cWpRcl82eGlRTVBMUlJySGVPS1JTNU1ySHVJOE9RM0hkQVItS3J3NEYzdHdELWJEOGpFMVltdzdfcG5ITEJWVDNIOFB1ZE5GVzhxSVlIQ2ZvTkJmY2d1MmlRU2tPY2NHRWllbUJBcHM2Uk91bkdHVktrT2thTG9aVVhoOXlxNHlYeDZpMC1oNDJNdlZpNTcyd1dUWXdqWDI0R0V1aHVGS1pYeFUxcFJpWTRnNVh2c1E4SFh0azNETzZDTU5JN3pOdzVWTHI3VGV1RkZlSy13ajhFRVpMZy1Pbll2NjdQQk92WWg3aUE?oc=5) |
+| 📉 | TikTok (Shop y algoritmo) | 36 (x0.7) | 🇨🇴 | [Shein y TikTok Shop, bajo la lupa por las condiciones laborales de los trabajado](https://news.google.com/rss/articles/CBMimAJBVV95cUxQRThnLTN3cC0xRjBielFONkNqdnZzV3hJNV9rN0lqcWRZWjdGYTdjSTZQY2t6N3pLWW5zQkl2QlVwVjg2UU5fOHoxaXVhUUdXaXVTSEdzMEdDVTE2QU9jMjZNaFBvUWlDNm5nSFh1SklYY2RWVnBCZ3JENkotdVhUYW9vOUI4VGYyVVlaSXgxcmtVRDh5dVhpdGRmV2dEaUt0TC1VeTUwSWpSS2cxRlg2UU9UR2xZVzF1UV9LSGxjNEVHeHRxUkZrSEU1YXRTcTVJWmZmdnRLM3o2VnRLRHdRcC1mbE9tTVNnbE5EU2t3RGtFckJpeDZfLVk2REJ1TEhlQlFQODVuVGxROGx0ZFpTRUFMejd6N2lY0gGsAkFVX3lxTE1qVTN3WlFfclhyZENZUTlhRHpOVGJJSGtWVDMyN3F4X0YzbmthcFBYRURKcUdfLVNFdC05VllLSlNLRlBmdlVaYl9sQjJXLVgwVGRUczVDVFBwSUxUNTJPeWFBYVJyTDl2RENxVU5FNFRCSEZFODlJbzRnTHFhZzNEOW53UzVtUXdqWl9VdnNjYkN4d3ZIeHJHT3B4aEoxNDNmdnVOekRTdU5YanljTlVBbjNUOHJuYW15emNxYTJpZW80NTB0M0gtWHhTN1o4emJyVEVQTEowUHRhX205SHJfOE9ZWUtlRWdsNkktV1pJc1pwUF9BVjdGWVloUTVPZ3BYMXhkWTZ4c3JFV2hmdFZpVXozdEVpdW1VQnAyejRjNWZoaVpES05iaVlsMw?oc=5) |
+| ➡️ | Automatización (n8n, Make, Zapier) | 24 (x0.7) | 🇨🇴 | [Caixin: IA compromete a 50 firmas de pago en China - El Ecosistema Startup](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnlxVUdET2dlT2RpX3U3SFNWU0N3SlFuVWlqZHVWZDVkV2FRQW9wb0tVTWQyNXVkdFV1M0dpV2VESEFwODF0Tnc4M1JHOXk1bk9UWjczRG5CNE1MVXFiLUNRallKdDk4cGtIUGQxWkhlQ1pId3h0OThqM0Z3dGdiTWk5Um10RU0?oc=5) |
 
 ## 🔎 Lo más buscado hoy en Google
 
-**🇨🇴 Colombia:** [cuba estados unidos](https://cnnespanol.cnn.com/2026/12/26/latinoamerica/video/avistan-buque-guerra-frente-cuba-trax), [harry kane](https://talksport.com/football/4790029/marcus-rashford-bayern-munich-manchester-united-january-transfer/), [newcastle - manchester city](https://www.bbc.com/sport/football/live/cm200679g4e5t), [26 de diciembre](https://www.bluradio.com/economia/juegos-de-azar/dorado-tarde-resultado-del-ultimo-sorteo-de-hoy-sabado-26-de-diciembre-de-2026-so35), [erling haaland](https://www.olbg.com/news/erling-haaland-next-club-odds-bookies-back-city-keep-their-striker-8-13-despite-appeal-uncertainty), [wizards - trail blazers](https://www.blazersedge.com/trail-blazers-discussion-game-threads/120282/discussion-portland-trail-blazers-washington-wizards-time-tv-injury-report), [espionaje](https://www.eltiempo.com/politica/gobierno/gobierno-de-abelardo-de-la-espriella-desmiente-al-expresidente-gustavo-petro-por-supuesta-reactivacion-de-pegasus-y-desnutricion-en-la-guajira-3611995), [posiciones de ipswich town football club contra brentford](https://www.bbc.com/sport/football/live/cr5yy3dex763t), [clarence munyai](https://www.worldathletics.org/en/organisation/news/south-african-record-holder-munyai-dies), [hull city](https://m.dongqiudi.com/tr/news/526075)
+**🇨🇴 Colombia:** [lotería de boyaca último sorteo](https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-loteria-de-bogota-y-loteria-de-medellin-sorteo-extra-2026) 🎯, [ley de reforma del estado](https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-pone-en-marcha-la-reforma-del-estado-las-cinco-claves-del-memorando-con-las-que-busca-reducir-en-40-su-tamano-3612031), [jazz - pacers](https://athlonsports.com/nba/indiana-pacers/tyrese-haliburton-injury-status-pacers-jazz-december-26-2026), [ecuador](https://www.cancilleria.gov.co/sala-de-prensa/noticias/el-gobierno-de-colombia-expresa-sus-condolencias-la-republica-del-ecuador-por-las-victimas-de-las-lluvias-e-inundaciones), [jamón](https://www.20minutos.es/gastronomia/recetas/samantha-vallejo-nagera-chef-aperitivo-mas-facil-no-lleva-aceitunas-sino-jamon-cocido-chalotas-mayonesa-pan-molde_7061054_0.html) 🎯, [maría ángela holguín](https://www.infobae.com/colombia/2026/12/26/maria-fernanda-cabal-responde-al-hijo-de-juan-manuel-santos-por-defender-a-maria-angela-holguin-tras-su-intencion-de-llegar-a-a-secretaria-general-de-las-naciones-unidas/), [michael waltz](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930), [jugador de fútbol](https://www.infobae.com/colombia/2026/12/26/colombiano-se-hacia-pasar-como-jugador-de-futbol-pero-era-requerido-por-hurto-calificado-y-agravado-y-estafa-en-su-pais-y-chile/) 🎯, [marlos moreno](https://www.semana.com/deportes/articulo/horas-criticas-en-negociacion-de-marlos-moreno-y-atletico-nacional-asi-va-la-renovacion/202648/), [union saint-gilloise](https://m.dongqiudi.com/en/news/50006302)
 
-**🇪🇸 España:** [donnarumma](https://as.com/futbol/donnarumma-sigue-el-lio-f202612-n/), [laura escanes](https://www.elnacional.cat/enblau/es/television/laura-escanes-comparte-mejores-imagenes-cena-navidad-con-su-padre-como-dos-gotas-d_1745334_102.html) 🎯, [ágreda](https://sorianoticias.com/noticia/2026-12-25-un-incendio-afecta-a-una-panaderia-del-poligono-valdemies-de-agreda-140341), [hawks - hornets](https://steady.page/en/2cc6967c-aa7f-4618-8466-cf58c5d64d0e/posts/e76182e9-4f06-449d-addf-93ef6cbf788f/), [teresa ladrero](https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/26/vecinos-arcosur-zaragoza-cuestionan-prolongacion-tranvia-piden-una-conexion-directa-centro-zaragoza-un-trasbordo-no-es-una-ampliacion-2080025.html), [francesca eastwood](https://pagesix.com/2026/12/23/celebrity-news/clint-eastwoods-cause-of-death-revealed/), [organización nacional de ciegos españoles](https://elpais.com/sorteos/2026-12-25/cuponazo-de-la-once-comprobar-sorteo-del-viernes-25-de-diciembre.html), [álvaro arbeloa](https://www.marca.com/futbol/premier-league/cronica/2026/12/26/fulham-arbeloa-toca-fondo-dos-meses-ganar-canticos-sacked-in-the-morning-borde-descenso.html), [abrigo](https://www.lavanguardia.com/gente/20261226/11717180/kate-middleton-apuesta-diseno-moda-espanola-misa-navidad-sandringham.html) 🎯, [windows rust](https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/)
+**🇪🇸 España:** [timberwolves contra oklahoma city thunder](https://as.com/baloncesto/nba/mara-y-oklahoma-agrandan-la-herida-de-gobert-y-minnesota-f202612-n/), [johnny galecki](https://people.com/national-lampoons-christmas-vacation-cast-where-are-they-now-12238657), [rihanna](https://www.thezoereport.com/culture/rihanna-asap-rocky-couples-style-holiday), [sorteo primitiva hoy](https://www.lavanguardia.com/comprobar-loteria/primitiva/primitiva-20261226/), [pueblo salvaje](https://www.rtve.es/play/videos/especiales-de-navidad/2026-pueblo-salvaje-manuel-carrasco/17373585/) 🎯, [luis zahera](https://www.cuerpomente.com/psicologia/reflexion-luis-zahera-aplauden-psicologos-ego-es-demonio-uno-mismo_21104), [jazz - pacers](https://athlonsports.com/nba/indiana-pacers/tyrese-haliburton-injury-status-pacers-jazz-december-26-2026), [figaro](https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226), [laia sanz](https://www.motorpasion.com/otras-competiciones/laia-sanz-nadie-me-ha-regalado-nada-receta-exito-piloto-20-mundiales-que-ha-ganado-dedo-colgando), [tod](https://www.t-online.de/unterhaltung/stars/id_101592724/clint-eastwoods-sohn-scott-bricht-nach-dem-tod-seines-vaters-das-schweigen.html)
 
 🎯 = se puede conectar con nuestro nicho (newsjacking).
 
 ## 📈 Palabras que suben en titulares (vs. la última semana)
 
-**contratar** (5 hoy / 0.1 media), **amazon** (5 hoy / 0.6 media), **redes** (5 hoy / 0.6 media), **usuarios** (5 hoy / 1.3 media), **trabajos** (5 hoy / 0.0 media), **pagan** (4 hoy / 0.0 media), **afflelou** (4 hoy / 0.0 media), **cuales** (4 hoy / 0.3 media), **estados** (3 hoy / 0.0 media), **unidos** (3 hoy / 0.0 media), **cambio** (3 hoy / 0.6 media), **gran** (3 hoy / 0.3 media)
+**contratar** (5 hoy / 0.7 media), **amazon** (5 hoy / 1.3 media), **redes** (5 hoy / 1.0 media), **cuanto** (5 hoy / 1.0 media), **pagan** (4 hoy / 0.6 media), **afflelou** (4 hoy / 0.6 media), **trabajos** (4 hoy / 0.7 media), **sorteo** (3 hoy / 0.4 media), **cuestan** (3 hoy / 0.3 media), **regalo** (3 hoy / 0.6 media), **microsoft** (3 hoy / 0.4 media), **clave** (3 hoy / 0.4 media)
 
 ## 🛠️ Herramientas nuevas que despegan (llegar antes)
 
-- 🧑‍💻 [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · 519 puntos
-- ⭐ [yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android](https://github.com/yetone/alma) · ⭐ 6110 en 7 días
-- ⭐ [fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust](https://github.com/fursonek/smooth) · ⭐ 5915 en 7 días
-- ⭐ [21ar/open-ui: A curated collection of real-world UI interactions, motion patterns, and design guides for desig](https://github.com/21ar/open-ui) · ⭐ 4944 en 7 días
-- 🧑‍💻 [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) · 201 puntos
-- 🧑‍💻 [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) · 189 puntos
-- ⭐ [anomalyco/bloodshot: A code-first film studio written in Blood](https://github.com/anomalyco/bloodshot) · ⭐ 2635 en 7 días
-- 🧑‍💻 [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) · 102 puntos
-- 🚀 [SolidCraft](https://www.producthunt.com/products/solidcraft) · Open-source 3D CAD for you and your coding agent Discussion | Link
+- 🧑‍💻 [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · 676 puntos
+- ⭐ [fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust](https://github.com/fursonek/smooth) · ⭐ 6140 en 7 días
+- ⭐ [yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android](https://github.com/yetone/alma) · ⭐ 6129 en 7 días
+- ⭐ [21ar/open-ui: A curated collection of real-world UI interactions, motion patterns, and design guides for desig](https://github.com/21ar/open-ui) · ⭐ 4974 en 7 días
+- 🧑‍💻 [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) · 219 puntos
+- ⭐ [anomalyco/bloodshot: A code-first film studio written in Blood](https://github.com/anomalyco/bloodshot) · ⭐ 2843 en 7 días
+- 🧑‍💻 [Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip) · 14 puntos
+- 🚀 [Google Flow Agent](https://www.producthunt.com/products/google-flow) · Make a 60-second video with voice and music in one chat Discussion | Link
 - 🚀 [GPT-6.2 Cyber](https://www.producthunt.com/products/openai) · OpenAI's security model for exploits, patches and binaries Discussion | Link
-- 🚀 [ThinkRail](https://www.producthunt.com/products/thinkrail) · the agentic IDE that gets better every time you use it Discussion | Link
+- 🚀 [Figma for ChatGPT](https://www.producthunt.com/products/figma) · Design, spec and hand off to code without leaving ChatGPT Discussion | Link
 - 🚀 [Vercel Racing Club](https://www.producthunt.com/products/vercel) · Race against drivers trained by leading AI models Discussion | Link
-- 🤗 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 2008 likes · image-text-to-text
-- 🤗 [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) · 2831 likes · image-text-to-text
+- 🤗 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 2026 likes · image-text-to-text
+- 🤗 [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) · 2847 likes · image-text-to-text
+- 🤗 [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) · 945 likes · text-generation
