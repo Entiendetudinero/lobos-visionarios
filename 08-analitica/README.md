@@ -4,6 +4,7 @@ Cada tarde un robot de GitHub Actions lee nuestras cuentas y las de los referent
 
 - **Informe de hoy:** [`hoy.md`](hoy.md) · histórico en `datos/` y `historial.json`
 - **A quién vigilamos:** [`referentes.json`](referentes.json). Para añadir una cuenta, escribe su usuario sin @. Tiene que ser profesional.
+- **Analizar una cuenta suelta:** `gh api -X POST repos/Entiendetudinero/lobos-visionarios/dispatches -f event_type=analitica -f 'client_payload[cuenta]=USUARIO'` y leer el log. No guarda nada en el repositorio.
 - **Lanzarlo a mano:** Actions → Analítica diaria → Run workflow
 
 ## Qué hace falta

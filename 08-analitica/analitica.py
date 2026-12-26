@@ -2,6 +2,7 @@
 """Analítica diaria de Lobos Visionarios: nuestras cuentas + referentes de IA. Solo lee, no publica.
 
   python3 08-analitica/analitica.py
+  python3 08-analitica/analitica.py ficha USUARIO   # analiza una cuenta y la imprime, sin guardar nada
 
 Deja hoy.md, datos/AAAA-MM-DD.json e historial.json en esta carpeta.
 El repo es público: aquí solo se guardan cifras que cualquiera ve en la red
@@ -20,7 +21,7 @@ API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v27.0") 
 PROPIA, PRINCIPAL = "lobosvisionariosia", "andersonjaramillol"
 CAMPOS = "timestamp,caption,media_type,media_product_type,like_count,comments_count,view_count,permalink"
 # "comenta IA", "comment CODES": palabra clave en los comentarios para recibir algo
-CLAVE = re.compile(r"\b(?i:coment[aá]|escribe|comment)\b[^\n]{0,25}?[\"“'«]?\b([A-ZÁÉÍÓÚÑ]{2,}\d*)\b")
+CLAVE = re.compile(r"\b(?i:coment[aá]|escribe|comment)\b[^\n]{0,25}?(?:[\"“'‘«]([^\W_][\w ]{0,24})[\"”'’»]|\b([A-ZÁÉÍÓÚÑ]{2,}\d*)\b)")
 ENVIO = re.compile(r"env[ií]a(?:le|lo|selo)|m[aá]nda(?:le|lo|selo)|comp[aá]rte|reenv[ií]a|p[aá]sale|send this|share this", re.I)
 
 
@@ -64,7 +65,7 @@ def post(m):
         "vistas": m.get("view_count", m.get("views")),
         "likes": m.get("like_count", (m.get("likes") or {}).get("summary", {}).get("total_count")),
         "comentarios": m.get("comments_count", (m.get("comments") or {}).get("summary", {}).get("total_count")),
-        "gancho": limpio(pie), "clave": clave.group(1) if clave else None, "pide_envio": bool(ENVIO.search(pie)),
+        "gancho": limpio(pie), "clave": (clave[1] or clave[2]) if clave else None, "pide_envio": bool(ENVIO.search(pie)),
         "enlace": "https://www.facebook.com" + enlace if enlace.startswith("/") else enlace,
     }
 
@@ -180,7 +181,26 @@ def informe(datos, historial):
     return "\n".join(s) + "\n"
 
 
+def ficha(usuario):
+    """Resumen de una cuenta, con los pies completos de sus 8 piezas más vistas."""
+    ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
+    q = f"business_discovery.username({usuario}){{username,name,biography,website,followers_count,media_count,media.limit(50){{{CAMPOS}}}}}"
+    d = leer(ig_id, token, fields=q)["business_discovery"]
+    crudos = d.get("media", {}).get("data", [])
+    c = resumen({"seguidores": d.get("followers_count"),
+                 "posts": sorted((post(m) for m in crudos), key=lambda p: p["fecha"], reverse=True)}, datetime.now(timezone.utc))
+    print(f"# @{usuario} · {d.get('name')} · {num(c['seguidores'])} seguidores · {num(d.get('media_count'))} publicaciones")
+    print("Bio:", limpio(d.get("biography"), 400), "·", d.get("website"))
+    print({k: c[k] for k in ("mediana_vistas", "interaccion", "posts_semana", "pct_clave", "pct_envio")})
+    for p in c["posts"]:
+        print(p["fecha"][:16], p["tipo"], "vistas", num(p["vistas"]), "likes", num(p["likes"]), "com", num(p["comentarios"]), "·", p["gancho"][:70])
+    for m in sorted(crudos, key=lambda m: m.get("view_count") or m.get("like_count") or 0, reverse=True)[:8]:
+        print(f"\n--- {m.get('view_count')} vistas · {m.get('like_count')} likes · {m.get('comments_count')} com · {m['timestamp'][:10]} · {m.get('permalink')}\n{m.get('caption') or ''}")
+
+
 def main():
+    if sys.argv[1:2] == ["ficha"]:
+        return ficha(sys.argv[2].lstrip("@"))
     ig_id, ig_tok = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
     pagina, fb_tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
     ahora = datetime.now(timezone.utc)
