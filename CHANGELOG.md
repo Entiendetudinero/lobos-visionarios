@@ -2,12 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.35.0] · 2026-12-26 · Ficha de cualquier cuenta de referencia
+## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
-- `analitica.py ficha USUARIO`: analiza una cuenta profesional de Instagram bajo demanda (cifras, últimas 50 piezas y pies completos de las 8 más destacadas) sin guardar nada. También desde el workflow, con `cuenta`.
-- @alamin.8020ai en la lista de referentes diarios.
-### Corregido
-- La palabra clave de los pies se cuenta también cuando va entre comillas y no está en mayúsculas («Christmas»).
+- `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*`; solo publica en el canal fijado en `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
+- Página `/legal/`: mención a los servicios de la API de YouTube.
+- Imagen del canal en `perfiles/youtube/` (perfil, portada, marca de agua, ejemplos de miniatura y textos). Fuentes y plantilla de miniaturas en `01-marca/youtube/`.
 
 ## [1.34.0] · 2026-12-26 · Historias del safari aprobadas
 - 4 historias animadas con fotos reales del safari (LV-H052…055, 26 dic 20:41-20:44), aprobadas por Anderson a las 20:38. Motor de historias admite foto de fondo (campos foto/pos).
