@@ -2,11 +2,17 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.36.0] · 2026-12-26 · Motor de vídeos largos
+## [1.38.0] · 2026-12-26 · Motor de vídeos largos
 ### Añadido
 - `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.
 - Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY`; `bajar-clips.py` baja los elegidos.
 - Primer vídeo completo, de 8 minutos: `guiones/una-hora.json` (borrador, sin publicar).
+
+## [1.37.0] · 2026-12-26 · Nochevieja «Lejos de casa» aprobada
+- LV-065 aprobado por Anderson (26 dic 22:46): sale el 31 dic 19:40.
+
+## [1.36.0] · 2026-12-26 · Carrusel «Cursos gratis de IA con certificado»
+- LV-066 en borrador (2 ene 13:40, 7 láminas AIDA). Regalo nuevo regalos/cursos-ia/ con los 3 cursos comprobados, enlazado en la Guía del Lobo (palabra IA).
 
 ## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
