@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.33.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
+- `07-radar/radar.py`: nueva sección «👀 Lo más VISTO del nicho» (YouTube CO y ES, 72 h, ordenado por vistas por hora; se activa con el secreto gratuito `YOUTUBE_API_KEY`). Sale también en la web y en el WhatsApp.
+- `temas.json`: `busquedas_youtube`.
+- `radar.yml`: el aviso de WhatsApp sale solo lunes y jueves (noticias como contenido extra, máximo 2 por semana).
+
 ## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
 ### Cambiado
 - LV-063 (reel, 26 dic 13:40) y LV-064 (carrusel, 27 dic 13:40) aprobados por Anderson el 25 dic a las 18:12.

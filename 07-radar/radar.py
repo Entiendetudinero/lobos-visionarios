@@ -10,6 +10,7 @@ negocios digitales) en Colombia, España y en el mundo tech, y deja:
   07-radar/ideas.json               ideas de contenido acumuladas (para el calendario)
 
 Solo usa la librería estándar de Python. Cada fuente es opcional: si una falla, sigue.
+Si existe YOUTUBE_API_KEY (gratis), añade lo más VISTO del nicho en YouTube (72 h).
 Si existe ANTHROPIC_API_KEY, Claude escribe las ideas con neuroventas (AIDA, PAS, PASTOR…);
 si no, se usan plantillas propias.
 
@@ -187,6 +188,64 @@ def recoger(cfg):
             vistos.add(k)
             unicos.append(i)
     return unicos
+
+
+def youtube_vistos(cfg):
+    """Lo más VISTO del nicho en YouTube (Shorts y vídeos) de las últimas 72 h, en Colombia y España.
+
+    Usa la YouTube Data API v3 (gratis: 10.000 unidades/día; esto gasta ~1.300). Solo si existe
+    el secreto YOUTUBE_API_KEY. Devuelve vídeos ordenados por vistas por hora (lo que se está
+    haciendo viral AHORA, no lo que acumuló vistas durante años)."""
+    clave = os.environ.get("YOUTUBE_API_KEY")
+    if not clave:
+        return []
+    desde = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=72)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids, origen = [], {}
+    for q in cfg.get("busquedas_youtube", []):
+        for pais, idioma in (("CO", "es"), ("ES", "es")):
+            try:
+                url = "https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode({
+                    "part": "id", "type": "video", "q": q, "order": "viewCount", "publishedAfter": desde,
+                    "regionCode": pais, "relevanceLanguage": idioma, "maxResults": 15, "key": clave})
+                r = bajar(url)
+                if not r:
+                    continue
+                for r in json.loads(r).get("items", []):
+                    v = r["id"]["videoId"]
+                    if v not in origen:
+                        ids.append(v)
+                        origen[v] = set()
+                    origen[v].add(pais)
+            except Exception as ex:  # noqa: BLE001
+                LOG.append(f"youtube «{q}» {pais}: {str(ex).replace(clave, '***')[:120]}")
+    vids = []
+    for n in range(0, len(ids), 50):
+        try:
+            url = "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode({
+                "part": "snippet,statistics,contentDetails", "id": ",".join(ids[n:n + 50]), "key": clave})
+            r = bajar(url)
+            if not r:
+                continue
+            for v in json.loads(r).get("items", []):
+                st, sn = v.get("statistics", {}), v["snippet"]
+                vistas = int(st.get("viewCount", 0))
+                pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+                horas = max(1.0, (dt.datetime.now(dt.timezone.utc) - pub).total_seconds() / 3600)
+                dur = v.get("contentDetails", {}).get("duration", "")
+                corto = not re.search(r"\d+H", dur) and int((re.search(r"(\d+)M", dur) or [0, 0])[1]) < 3
+                vids.append({"titulo": html.unescape(sn["title"]), "canal": sn["channelTitle"], "vistas": vistas,
+                             "likes": int(st.get("likeCount", 0)), "comentarios": int(st.get("commentCount", 0)),
+                             "por_hora": vistas / horas, "horas": round(horas), "corto": corto,
+                             "paises": "".join(MERCADO[f"trends-{x}"] for x in sorted(origen.get(v["id"], ()))),
+                             "url": f"https://www.youtube.com/watch?v={v['id']}"})
+        except Exception as ex:  # noqa: BLE001
+            LOG.append(f"youtube vídeos: {str(ex).replace(clave, '***')[:120]}")
+    vids.sort(key=lambda x: x["por_hora"], reverse=True)
+    return vids[:12]
+
+
+def miles(n):
+    return f"{n / 1e6:.1f} M".replace(".", ",") if n >= 1e6 else f"{n / 1e3:.0f} mil" if n >= 1e3 else str(n)
 
 
 # ---------------------------------------------------------------- análisis
@@ -388,14 +447,23 @@ def ico(f):
     return ICONO_FUENTE.get(f.split("-")[0], "•")
 
 
-def escribir_md(top, trends, suben, herramientas, ideas, n_items, ops=()):
+def escribir_md(top, trends, suben, herramientas, ideas, n_items, ops=(), yt=None):
     L = [f"# 🐺 Radar Lobo · {HOY.strftime('%d/%m/%Y')}", "",
-         f"_{n_items} señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face y GitHub._",
+         f"_{n_items} señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face, GitHub y YouTube._",
          "", "🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 primera vez", "",
          "## ⚡ Lo más importante hoy: oportunidades de viralidad", ""]
     for o in ops:
         L += [f"**{o['nivel']} {o['tema']}** · [{o['titular'][:110]}]({o['url']})", "", "Por qué: " + "; ".join(o["motivos"]) + ".", ""]
-    L += ["_Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._", "", "## 🎯 Ideas para publicar en 48 h", ""]
+    L += ["_Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._", "", "## 👀 Lo más VISTO del nicho (YouTube, últimas 72 h)", ""]
+    if yt:
+        L.append("_Ordenado por vistas por hora: lo que se está haciendo viral ahora. 🎬 = Short._")
+        L.append("")
+        for v in yt:
+            L.append(f"- {'🎬' if v['corto'] else '▶️'} **{miles(v['vistas'])} vistas** en {v['horas']} h {v['paises']} · "
+                     f"[{v['titulo'][:95]}]({v['url']}) · {v['canal']}")
+    else:
+        L.append("_Sin datos: falta el secreto YOUTUBE_API_KEY (gratis) o YouTube no respondió._")
+    L += ["", "## 🎯 Ideas para publicar en 48 h", ""]
     for n, i in enumerate(ideas, 1):
         L += [f"### {n}. {i.get('gancho', '')}",
               f"**{i.get('formula', '')}** · {i.get('formato', '')} · tema: {i.get('tema', '')}", "",
@@ -425,8 +493,10 @@ def escribir_md(top, trends, suben, herramientas, ideas, n_items, ops=()):
     return "\n".join(L) + "\n"
 
 
-def escribir_html(md_top, top, trends, suben, herramientas, ideas, ops=()):
+def escribir_html(md_top, top, trends, suben, herramientas, ideas, ops=(), yt=None):
     e = html.escape
+    vistos = "".join(f"<li>{'🎬' if v['corto'] else '▶️'} <b>{miles(v['vistas'])}</b> en {v['horas']} h {v['paises']} · "
+                     f"<a href='{e(v['url'])}'>{e(v['titulo'][:90])}</a><br><small>{e(v['canal'])}</small></li>" for v in (yt or []))
     viral = "".join(f"<div class='c v'><div class=k>{o['nivel']} {e(o['tema'])}</div><p><a href='{e(o['url'])}'>{e(o['titular'][:110])}</a></p>"
                     f"<p class=s>{e('; '.join(o['motivos']))}</p></div>" for o in ops)
     tarjetas = "".join(
@@ -455,6 +525,7 @@ h1{{color:#2EA8FF;margin:.2em 0}}h2{{color:#2EA8FF;border-bottom:1px solid #125F
 .p.n{{border-color:#2EA8FF;background:#0f2a40}}li{{margin:8px 0}}small{{color:#9fb0c0}}</style></head><body><main>
 <h1>🐺 Radar Lobo</h1><div class=s>{HOY.strftime('%d/%m/%Y')} · 🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 nuevo</div>
 <h2>⚡ Oportunidades de viralidad</h2>{viral}<p class=s>Ventana de 24-48 h.</p>
+<h2>👀 Lo más visto del nicho (YouTube, 72 h)</h2><ul>{vistos or '<i>Sin datos (falta YOUTUBE_API_KEY).</i>'}</ul>
 <h2>🎯 Ideas para publicar en 48 h</h2>{tarjetas}
 <h2>📊 Temas del nicho</h2><table>{filas}</table>
 <h2>🔎 Lo más buscado hoy en Google</h2>{busq}<p class=s>En azul: se puede conectar con el nicho.</p>
@@ -466,7 +537,7 @@ h1{{color:#2EA8FF;margin:.2em 0}}h2{{color:#2EA8FF;border-bottom:1px solid #125F
 HILO = "https://claude.ai/code/project/chan_01RzESqup9XzYTcx9Ha5pSNm?thread=cmsg_01RzESqup9XzYTcx9Ha5pSNmTD6VKYr8CiM1czuCmaRLrY"
 
 
-def resumen_whatsapp(top, trends, ops=()):
+def resumen_whatsapp(top, trends, ops=(), yt=None):
     """Aviso corto para WhatsApp (CallMeBot)."""
     L = [f"🐺 *Radar Lobo · {HOY.strftime('%d/%m')}*", "", "⚡ *Oportunidades de viralidad (24-48 h):*"]
     for o in ops:
@@ -475,10 +546,13 @@ def resumen_whatsapp(top, trends, ops=()):
     for nombre, t in top[:5]:
         tit = re.sub(r"\s+-\s+[^-]+$", "", t["items"][0]["titulo"])[:70]
         L.append(f"{t['flecha']} {nombre}: {tit}")
+    if yt:
+        L += ["", "👀 *Lo más visto del nicho (72 h):*"]
+        L += [f"{miles(v['vistas'])} · {v['titulo'][:70]}" for v in yt[:3]]
     nicho = [i["titulo"] for i in trends if i.get("nicho")][:4]
     if nicho:
         L += ["", "🎯 *Búsquedas de Google para aprovechar:* " + ", ".join(nicho)]
-    L += ["", "✍️ A las 07:17 te dejo las 5 ideas con neuroventas y los botones Aprobar / Revisar:", HILO,
+    L += ["", "✍️ A las 07:17 te dejo las 2 noticias de la semana con Sorpresa + AIDA y los botones Aprobar / Revisar:", HILO,
           "", "📊 Informe completo: https://entiendetudinero.github.io/lobos-visionarios/07-radar/"]
     return "\n".join(L)
 
@@ -535,15 +609,16 @@ def main():
     ideas = ideas_claude(top, trends, suben) or ideas_plantilla(top)
 
     ops = oportunidades(top, trends)
-    md = escribir_md(top, trends, suben, herramientas, ideas, len(items), ops)
+    yt = [] if "--sin-red" in sys.argv else youtube_vistos(cfg)
+    md = escribir_md(top, trends, suben, herramientas, ideas, len(items), ops, yt)
     if "--sin-red" in sys.argv:
         print(md)
         return
     (AQUI / "informes").mkdir(exist_ok=True)
     (AQUI / "informes" / f"{HOY.isoformat()}.md").write_text(md, encoding="utf-8")
     (AQUI / "hoy.md").write_text(md, encoding="utf-8")
-    (AQUI / "whatsapp.txt").write_text(resumen_whatsapp(top, trends, ops), encoding="utf-8")
-    (AQUI / "index.html").write_text(escribir_html(md, top, trends, suben, herramientas, ideas, ops), encoding="utf-8")
+    (AQUI / "whatsapp.txt").write_text(resumen_whatsapp(top, trends, ops, yt), encoding="utf-8")
+    (AQUI / "index.html").write_text(escribir_html(md, top, trends, suben, herramientas, ideas, ops, yt), encoding="utf-8")
     indice = sorted((AQUI / "informes").glob("2*.md"), reverse=True)
     (AQUI / "informes" / "index.html").write_text(
         "<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Informes Radar Lobo</title>"
@@ -552,7 +627,8 @@ def main():
         + "</ul>", encoding="utf-8")
 
     historial.append({"fecha": HOY.isoformat(), "temas": {n: round(t["puntos"], 1) for n, t in temas.items()},
-                      "palabras": conteo, "fuentes": dict(Counter(i["fuente"] for i in items))})
+                      "palabras": conteo, "fuentes": {**dict(Counter(i["fuente"] for i in items)), "youtube": len(yt)},
+                      "youtube": [{k: v[k] for k in ("titulo", "vistas", "horas", "url")} for v in yt[:8]]})
     hist_p.write_text(json.dumps(historial[-60:], ensure_ascii=False, indent=1), encoding="utf-8")
 
     ideas_p = AQUI / "ideas.json"
