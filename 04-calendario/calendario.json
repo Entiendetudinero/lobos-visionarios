@@ -4060,6 +4060,37 @@
         "facebook"
       ],
       "estado_redes": {}
+    },
+    {
+      "id": "LV-067",
+      "fecha": "2026-12-27",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "entretener",
+      "titulo": "Lobo, ¿qué hiciste?",
+      "gancho": "¡Lobo! ¿Qué hiciste?",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-27_reel_lobo-que-hiciste.mp4"
+      ],
+      "pie": "¡Lobo! ¿Qué hiciste? 😳🐺\nMientras yo miraba el atardecer, mi Lobo ya había publicado el ril en Instagram, Facebook y YouTube… y dejado el de TikTok listo en la bandeja.\nCada mañana revisa lo que se mueve en el nicho, escribe el guion, pone voz y música, y en unos 8 minutos lo tiene montado. Pero nada sale sin mi «aprobado».\n¿Quieres empezar con tu propio lobo? Comenta IA y te mando las 3 IAs gratis que uso 👇\nY mándaselo a ese amigo que todavía publica a mano 😅",
+      "hashtags": "#inteligenciaartificial #automatizacion #creadoresdecontenido #ia #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: formato nuevo «Lobo, ¿qué hiciste?» (avatar de Anderson + Lobo, 3D), v3. Reel extra junto a LV-021. Aprobado por Anderson el 27 dic 00:36 (tarjeta: «Aprobado: hoy domingo 19:40»).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
     }
   ],
   "franjas": {
