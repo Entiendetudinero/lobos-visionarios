@@ -2,10 +2,18 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.33.0] · 2026-12-26 · YouTube Shorts
+## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
 - `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*` y la variable `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
 - Página `/legal/`: mención a los servicios de la API de YouTube.
+
+## [1.34.0] · 2026-12-26 · Historias del safari aprobadas
+- 4 historias animadas con fotos reales del safari (LV-H052…055, 26 dic 20:41-20:44), aprobadas por Anderson a las 20:38. Motor de historias admite foto de fondo (campos foto/pos).
+
+## [1.33.0] · 2026-12-26 · Serie «Lejos de casa»: Nochevieja
+### Añadido
+- LV-065 «Lejos de casa: uvas en Valencia, maleta en Colombia» (reel extra 31 dic 19:40, borrador). Guion `reels-pro/piezas/r16-lejos-nochevieja.json`.
+- Escena `novena`: modos `uvas` (doce campanadas con contador y dos relojes) y `maleta` (vuelta a la cuadra al amanecer, con el lobo).
 
 ## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
 ### Cambiado
