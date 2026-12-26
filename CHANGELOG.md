@@ -4,7 +4,8 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 
 ## [1.40.0] · 2026-12-26 · Shorts del vídeo largo
 ### Añadido
-- El motor de vídeos largos también saca vídeos verticales. Tres Shorts de «¿Dónde está tu hora?» en borrador: monedas, fuego y lobo.
+- El motor de vídeos largos también saca vídeos verticales. Tres Shorts de «¿Dónde está tu hora?» programados en YouTube el 27, 28 y 29 dic a las 17:00: monedas, fuego y lobo.
+- `youtube-largo.py` admite `publicar_en` para programar la hora.
 
 ## [1.39.0] · 2026-12-26 · Motor de vídeos largos
 ### Añadido
