@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.36.0] · 2026-12-26 · Motor de vídeos largos
+### Añadido
+- `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.
+- Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY` y los deja como artefacto.
+
 ## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
 - `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*`; solo publica en el canal fijado en `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.

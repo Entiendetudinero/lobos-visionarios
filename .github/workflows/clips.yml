@@ -1,0 +1,25 @@
+name: Buscar clips para vídeos largos
+# Se lanza al subir un pedido en 02-motores/largos/clips/*.json o a mano. Los clips quedan como artefacto, no en el repo.
+on:
+  push:
+    paths: ["02-motores/largos/clips/*.json"]
+  workflow_dispatch:
+    inputs:
+      pedido: { description: "Pedido (nombre del archivo sin .json)", required: true }
+permissions: { contents: read }
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PEDIDO: ${{ inputs.pedido }}
+        run: |
+          cd 02-motores/largos
+          if [ -n "$PEDIDO" ]; then L="clips/$PEDIDO.json"; else L=$(git diff --name-only --diff-filter=AM --relative HEAD~1 -- clips); fi
+          for f in $L; do python3 buscar-clips.py "$f" "/tmp/clips/$(basename "$f" .json)"; done
+      - uses: actions/upload-artifact@v4
+        with: { name: clips, path: /tmp/clips, retention-days: 7, if-no-files-found: ignore }
