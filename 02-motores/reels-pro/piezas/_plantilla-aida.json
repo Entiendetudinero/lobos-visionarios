@@ -1,0 +1,7 @@
+[
+{"_nota":"0-3 s SORPRESA: sonido fuerte (bomba/glitch/timbre) + titular grande o imagen inesperada. Nada de logo ni saludo.","tipo":"intriga","dur":3,"musica":"house","tono":"golpe","tag":"⚡ ...","pregunta":"Titular que sorprende","oculto":"*revelación* *corta*","rev":1.8,"text":"2 a 5 palabras","voz":"Una frase que choca."},
+{"_nota":"ATENCIÓN: por qué te importa a ti, hoy.","tipo":"mito","dur":5,"mito":"Lo que todos creen","verdad":"Lo que de verdad pasa","text":"...","voz":"..."},
+{"_nota":"INTERÉS: el dato, el caso o la demo real.","tipo":"app","app":"claude","dur":10,"prompt":"...","respuesta":"...","text":"...","voz":"..."},
+{"_nota":"DESEO: el antes y después, lo que ganas. Dinero en pantalla escrito D1N3R0 / gan4ncias (en la voz, normal).","tipo":"antesdespues","dur":6,"antes":"...","despues":"...","text":"...","voz":"..."},
+{"_nota":"ACCIÓN: una sola orden clara + 'mándaselo a…' (persona concreta).","tipo":"outro","dur":5,"pill":"Guárdalo 📌","kicker":"🐺 ...","text":"Mándaselo a ...","voz":"..."}
+]
