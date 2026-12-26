@@ -7,7 +7,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publicar as P
 
 f = json.load(open(sys.argv[1], encoding="utf-8"))
-if f.get("youtube_id"): sys.exit(print("Ya publicado:", f["youtube_id"]))
+def miniatura(vid):
+    try:
+        P.yt_abrir(urllib.request.Request(f"{P.YT}/upload/youtube/v3/thumbnails/set?videoId={vid}&uploadType=media", data=(P.RAIZ / f["miniatura"]).read_bytes(), method="POST",
+                   headers={"Authorization": f"Bearer {P.yt_token()}", "Content-Type": "image/jpeg"}), "miniatura")
+        print("Miniatura: ok")
+    except Exception as e: print("Miniatura: NO,", e)  # 403 = falta verificar el teléfono en youtube.com/verify
+
+if f.get("youtube_id"):
+    print("Ya publicado:", f["youtube_id"])
+    if not f.get("miniatura_puesta"): miniatura(f["youtube_id"])
+    sys.exit()
 if not f.get("aprobado"): sys.exit("La ficha no está aprobada")
 aut = {"Authorization": f"Bearer {P.yt_token()}"}
 canal, cid = P.yt_canal()
@@ -24,7 +34,4 @@ cab, _ = P.yt_abrir(urllib.request.Request(f"{P.YT}/upload/youtube/v3/videos?upl
     headers={**aut, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(datos))}), "inicio de subida")
 _, v = P.yt_abrir(urllib.request.Request(cab["Location"], data=datos, method="PUT", headers={"Content-Type": "video/mp4"}), "subida")
 print(f"PUBLICADO {v['id']} · {v.get('status', {}).get('privacyStatus')} · https://www.youtube.com/watch?v={v['id']}", flush=True)
-try:
-    P.yt_abrir(urllib.request.Request(f"{P.YT}/upload/youtube/v3/thumbnails/set?videoId={v['id']}&uploadType=media", data=(P.RAIZ / f["miniatura"]).read_bytes(), method="POST", headers={**aut, "Content-Type": "image/jpeg"}), "miniatura")
-    print("Miniatura: ok")
-except Exception as e: print("Miniatura: NO,", e)
+miniatura(v["id"])
