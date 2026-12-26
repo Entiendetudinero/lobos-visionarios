@@ -36,15 +36,22 @@ p{font-size:46px;line-height:1.38;color:#d3deea;margin:0 0 26px;font-weight:600}
 .anim #ghost{animation:zoom 8s linear forwards}
 .anim #grid{animation:drift 8s linear forwards}
 .anim .it{opacity:0;animation:up .55s forwards}
+#ph{inset:0;background-size:cover;background-position:center;display:none}
+#phv{inset:0;display:none;background:linear-gradient(180deg,rgba(3,6,11,.55) 0%,rgba(3,6,11,0) 22%,rgba(3,6,11,0) 42%,rgba(3,6,11,.78) 66%,rgba(3,6,11,.95) 100%)}
+.foto #ph,.foto #phv{display:block}.foto #grid,.foto #ghost{display:none}
+.foto #c{top:auto;bottom:360px;justify-content:flex-end}.foto h2{font-size:80px;text-shadow:0 4px 30px rgba(0,0,0,.6)}.foto p{color:#eef4fb;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.foto #bug .t,.foto #num{text-shadow:0 2px 14px rgba(0,0,0,.8)}.foto #foot{color:#dbe7f3}
+.anim.foto #ph{animation:kb 8s linear forwards}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14)}}
 </style></head><body>
-<div id="bg" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
+<div id="bg" class="abs"></div><div id="ph" class="abs"></div><div id="phv" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
 <div id="bug" class="abs"><div class="b"></div><div class="t">LOBOS VISIONARIOS <b>IA</b><small>LA MANADA DIGITAL</small></div></div>
 <div id="num" class="abs"></div><div id="c" class="abs"></div>
 <div id="foot" class="abs"><span>@lobosvisionariosia</span><div class="dots" id="dots"></div><span id="sw">Desliza →</span></div>
 <script>
 const hl=s=>(s||'').replace(/\*(.+?)\*/g,'<span class="a">$1</span>');
 window.seek=t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
-window.slide=(S,i)=>{const s=S[i],n=S.length;document.getElementById('num').textContent=s.esquina||'';
+window.slide=(S,i)=>{const s=S[i],n=S.length;document.body.classList.toggle('foto',!!s.foto);const ph=document.getElementById('ph');ph.style.backgroundImage=s.foto?`url(${s.foto})`:'';ph.style.backgroundPosition=s.pos||'center';document.getElementById('num').textContent=s.esquina||'';
  document.getElementById('dots').innerHTML='';document.getElementById('sw').textContent=s.pie||'';
  const g=document.getElementById('ghost');g.style.opacity=s.portada||s.final?.55:.22;g.style.width=s.portada||s.final?'1000px':'900px';g.style.filter=s.portada||s.final?'drop-shadow(0 0 40px rgba(46,168,255,.5))':'none';
  let h='';if(s.emoji)h+=`<div class="emo">${s.emoji}</div>`;if(s.tag)h+=`<div class="tag">${s.tag}</div>`;
