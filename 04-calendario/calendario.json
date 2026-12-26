@@ -2373,29 +2373,36 @@
       "gancho": "Tu kit de IA gratis para 2027",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
-        "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
+        "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
       ],
       "pie": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhbBje8DZPt/",
+      "publicado_id": "17993727554877902",
+      "publicado_en": "2026-12-26T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T19:44+01:00",
+          "id": "1527975407061901_122110599801578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122110599801578854"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -2411,15 +2418,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060846535622181455",
+      "publicado_id": "18032929523703056",
+      "publicado_en": "2026-12-26T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2439,15 +2446,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060846917236837032",
+      "publicado_id": "18201957367421562",
+      "publicado_en": "2026-12-26T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"

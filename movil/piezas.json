@@ -1651,24 +1651,31 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "7 IAs gratis que uso en el celular",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
-    "03-contenido/aprobado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/01.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/02.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/03.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/04.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/05.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/06.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/07.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/08.jpg",
+    "03-contenido/publicado/2026-12-26_carrusel_7-ias-gratis/09.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-26T19:44+01:00",
+     "id": "1527975407061901_122110599801578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122110599801578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhbBje8DZPt/",
    "textos": {
     "tiktok": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "7 IAs gratis que tengo en el móvil y que hacen el trabajo de un equipo 📱\nPara escribir, crear imágenes, editar vídeo, organizarme y vender. Todas con versión gratis.\nNo hace falta usarlas todas: empieza por una esta semana.\nGuárdalo y compártelo con quien quiere empezar con IA 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -1680,15 +1687,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Precio en COP y USD",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-26_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060846535622181455",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1700,15 +1707,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "MISIÓN 3, GRATIS: Tu fábrica de contenido",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-26_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060846917236837032",
    "textos": {
     "tiktok": "",
     "facebook": ""
