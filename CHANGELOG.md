@@ -5,7 +5,8 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 ## [1.36.0] · 2026-12-26 · Motor de vídeos largos
 ### Añadido
 - `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.
-- Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY` y los deja como artefacto.
+- Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY`; `bajar-clips.py` baja los elegidos.
+- Primer vídeo completo, de 8 minutos: `guiones/una-hora.json` (borrador, sin publicar).
 
 ## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido

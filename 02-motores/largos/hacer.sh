@@ -12,6 +12,6 @@ for i,e in enumerate(d['escenas']):
 json.dump({'tot':d['tot'],'ev':ev},open(sys.argv[1]+'/ev.json','w')); print(d['tot'])
 P
 )
-python3 $VM/musica-estilos.py "$S" "$T/musica.wav" "$EST" & python3 $VM/sfx.py "$T/ev.json" "$T/sfx.wav" & wait
+python3 musica-partes.py "$T/tiempos.json" "$T/musica.wav" "$EST" & python3 $VM/sfx.py "$T/ev.json" "$T/sfx.wav" & wait
 ffmpeg -y -v error -i "$T/mudo.mp4" -c:v libx264 -preset fast -crf 25 -maxrate 10M -bufsize 20M -pix_fmt yuv420p "$T/v.mp4"
 bash $VM/mezclar-pro.sh "$T/v.mp4" "$T/voz.wav" "$T/musica.wav" "$T/sfx.wav" "$OUT"; cp "$T/subtitulos.srt" "${OUT%.mp4}.srt"
