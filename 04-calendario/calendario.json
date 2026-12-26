@@ -2257,22 +2257,35 @@
       "gancho": "Tu negocio necesita logo y no tienes presupuesto",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
+        "03-contenido/publicado/2026-12-26_reel_logo-gratis-ia_v2.mp4"
       ],
       "pie": "Este lobo lo hicimos con IA. Gratis 🎨\nSi tu negocio aún no tiene logo, o lo hiciste \"rápido\" y no te representa, mira cómo se hace en 3 pasos desde el móvil: describe tu marca, genéralo en Gemini con Nano Banana y termínalo en Canva.\nEl prompt está en el vídeo, y el error que debes evitar con las letras también.\nGuárdalo y enséñame tu logo en comentarios 🔖",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhaYKE5An2C/",
+      "publicado_id": "17880887433584052",
+      "publicado_en": "2026-12-26T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T13:43+01:00",
+          "id": "2686072165188061",
+          "enlace": "https://www.facebook.com/reel/2686072165188061/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-26T13:44+01:00",
+          "id": "v_inbox_file~v2.7723592275553224722",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "formula": "Antes-Después-Puente"
     },
     {
@@ -2280,16 +2293,29 @@
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
       "colaboradores": [],
-      "estado": "aprobado",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "publicado_id": "18169453441496523",
+      "publicado_en": "2026-12-26T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-26T13:46+01:00",
+          "id": "4792498134408048",
+          "enlace": "https://www.facebook.com/reel/4792498134408048/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-26T13:47+01:00",
+          "id": "v_inbox_file~v2.7723592988605974546",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "id": "LV-063",
       "fecha": "2026-12-26",
       "hora": "13:40",
@@ -2299,12 +2325,12 @@
       "gancho": "¿Te regalaron un móvil nuevo?",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-26_reel_movil-nuevo.mp4"
+        "03-contenido/publicado/2026-12-26_reel_movil-nuevo.mp4"
       ],
       "pie": "¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta semana decide si es un juguete o una herramienta.\n5 pasos para hoy:\n💬 Pasa tu WhatsApp con la copia de seguridad, sin perder nada\n💼 Instala WhatsApp Business: clientes por un lado, familia por otro\n🤖 Pon una IA en la pantalla de inicio (ChatGPT, Gemini o Claude)\n📁 Crea la carpeta «Negocio» con Canva, CapCut y tu IA\n🔐 Activa la verificación en dos pasos\nEl regalo no es el móvil: es lo que vas a construir con él en 2027. Guárdalo y mándaselo a quien estrenó móvil esta Navidad 🐺",
       "hashtags": "#movilnuevo #navidad #whatsappbusiness #inteligenciaartificial #lobosvisionarios",
       "formula": "BAB",
-      "notas": "25 dic: idea 1 del radar del 25 dic, elegida por Anderson para producir. Ventana 25-27 dic: extra 26 dic 13:40 junto a LV-043. Borrador pendiente de su aprobado. 25 dic 18:12: APROBADO por Anderson."
+      "notas": "25 dic: idea 1 del radar del 25 dic, elegida por Anderson para producir. Ventana 25-27 dic: extra 26 dic 13:40 junto a LV-043. Borrador pendiente de su aprobado. 25 dic 18:12: APROBADO por Anderson. https://www.instagram.com/reel/DhaYbGJxdfa/"
     },
     {
       "id": "LV-H023",
@@ -2319,15 +2345,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-26_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-26_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4060667071862935170",
+      "publicado_id": "18085946381724049",
+      "publicado_en": "2026-12-26T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
