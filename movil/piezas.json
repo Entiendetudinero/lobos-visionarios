@@ -262,7 +262,8 @@
    "redes": [
     "instagram",
     "facebook",
-    "tiktok"
+    "tiktok",
+    "youtube"
    ],
    "estado_redes": {
     "facebook": {
@@ -276,6 +277,13 @@
      "en": "2026-12-18T22:07+01:00",
      "id": "v_inbox_file~v2.7720753220167043073",
      "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-26T21:22+01:00",
+     "id": "FuWOj1F8f-s",
+     "enlace": "https://www.youtube.com/shorts/FuWOj1F8f-s",
+     "privacidad": "public"
     }
    },
    "instagram": "https://www.instagram.com/reel/DhDwd8_J7Xe/",
