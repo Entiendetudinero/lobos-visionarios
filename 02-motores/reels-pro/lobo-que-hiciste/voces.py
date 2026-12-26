@@ -10,10 +10,22 @@ norm=lambda s:re.sub(r'[^a-záéíóúñü ]','',s.lower()).split()
 if who=='L':
   from kokoro_onnx import Kokoro
   C=os.path.expanduser('~/.cache/kokoro/');k=Kokoro(C+'kokoro-v1.0.onnx',C+'voices-v1.0.bin')
+  # palabras inglesas con su pronunciación real (no "españolizada"): fonemas IPA directos
+  FON={'instagram':'ˈinstaɡɾam','facebook':'fˈeisbuk','youtube':'jutˈub','tiktok':'tˈiktok','reel':'rˈil','ril':'rˈil','reels':'rˈils','shorts':'ʃˈoɾts','chatgpt':'tʃˌat dʒˌi pi tˈi','online':'onlˈain'}
+  def fon(p):
+    out=[];buf=[]
+    for w in re.split(r'(\s+)',p):
+      key=re.sub(r'[^a-z]','',w.lower())
+      if key in FON:
+        if ''.join(buf).strip():out.append(k.tokenizer.phonemize(''.join(buf),'es'))
+        buf=[];pre=re.match(r'^\W*',w).group();post=re.search(r'\W*$',w).group();out.append(pre+FON[key]+post)
+      else:buf.append(w)
+    if ''.join(buf).strip():out.append(k.tokenizer.phonemize(''.join(buf),'es'))
+    return ' '.join(out)
   for i,l in todo:
     parts=[p.strip() for p in (l[2] if len(l)>2 else l[1]).split('|') if p.strip()];seg=[]
     for p in parts:
-      a,sr=k.create(p,voice='em_alex',speed=1.04,lang='es');seg+=[a,np.zeros(int(PAUSA*sr))]
+      a,sr=k.create(fon(p),voice='em_alex',speed=1.04,is_phonemes=True);seg+=[a,np.zeros(int(PAUSA*sr))]
     sf.write(f'{out}/{i:02d}.wav',np.concatenate(seg[:-1]),sr);print(i,flush=True)
 else:
   import torch,torchaudio as ta

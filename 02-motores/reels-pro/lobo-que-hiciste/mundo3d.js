@@ -4,12 +4,14 @@
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 const W=1080,H=1920,Q=new URLSearchParams(location.search);
-const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(+(Q.get('pr')||1.4));R.setSize(W,H);
 R.outputColorSpace=THREE.SRGBColorSpace;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.08;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
 document.getElementById('cv').appendChild(R.domElement);
 const S=new THREE.Scene();S.fog=new THREE.Fog('#d8857a',14,60);
+{const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.35}
 const cam=new THREE.PerspectiveCamera(30,W/H,.05,200);
 const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.75,metalness:0,...o});
 const canvasTex=(w,h,fn,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;if(rep){t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(...rep)}t.anisotropy=8;return t};
@@ -75,17 +77,40 @@ const A=GA.scene,Wf=GW.scene;fit(A,1.74);fit(Wf,1.9);A.rotation.y=-Math.PI/2+.42
 const bones=o=>{const m={};o.traverse(b=>{if(b.isBone)m[b.name.replace('mixamorig','').replace(':','')]=b});return m};const BA=bones(A),BW=bones(Wf);
 const MXA=new THREE.AnimationMixer(A),MXW=new THREE.AnimationMixer(Wf);
 const clipA=n=>GA.animations.find(c=>c.name.startsWith(n));
-const acts={};for(const [k,n] of [['habla','captura_8841'],['habla2','captura_8840'],['movil','play_mobile_game'],['relax','standing_relax']]){const a=MXA.clipAction(clipA(n));a.play();a.setEffectiveWeight(0);acts[k]=a}
+const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+// gestos tranquilos: cada clip se suaviza (media gaussiana de cuaterniones) y se acerca a su pose media (menos amplitud = sin tics)
+const smoothClip=(c,win,amp,name,legsFrom)=>{const tr=[];for(const t of c.tracks){const isQ=t.name.endsWith('.quaternion');const n=isQ?4:3,v=t.values,K=v.length/n;
+ const fps=K/Math.max(.001,c.duration),r=Math.max(1,Math.round(win*fps)),sg=r/2,out=new Float32Array(v.length);
+ const mean=new Array(n).fill(0);for(let k=0;k<K;k++){let sgn=1;if(isQ){let d=0;for(let j=0;j<4;j++)d+=v[k*4+j]*v[j];sgn=d<0?-1:1}for(let j=0;j<n;j++)mean[j]+=sgn*v[k*n+j]/K}
+ if(isQ){const l=Math.hypot(...mean);for(let j=0;j<4;j++)mean[j]/=l}
+ for(let k=0;k<K;k++){const acc=new Array(n).fill(0);let ws=0;for(let o=-r;o<=r;o++){const kk=Math.min(K-1,Math.max(0,k+o)),w=Math.exp(-o*o/(2*sg*sg));let sgn=1;if(isQ){let d=0;for(let j=0;j<4;j++)d+=v[kk*4+j]*v[k*4+j];sgn=d<0?-1:1}for(let j=0;j<n;j++)acc[j]+=w*sgn*v[kk*n+j];ws+=w}
+  for(let j=0;j<n;j++)acc[j]/=ws;if(isQ){let d=0;for(let j=0;j<4;j++)d+=acc[j]*mean[j];const m=d<0?mean.map(x=>-x):mean;const q=new THREE.Quaternion(...m).slerp(new THREE.Quaternion(...acc).normalize(),amp);out.set([q.x,q.y,q.z,q.w],k*4)}
+  else for(let j=0;j<3;j++)out[k*3+j]=mean[j]+(acc[j]-mean[j])*amp}
+ const T=isQ?THREE.QuaternionKeyframeTrack:THREE.VectorKeyframeTrack;tr.push(new T(t.name,t.times,out))}
+ return new THREE.AnimationClip(name,c.duration,tr)};
+const LEG=/(UpLeg|Leg|Foot|Toe)/;
+const mixLegs=(talk,listen)=>{const lm={};listen.tracks.forEach(t=>lm[t.name]=t);talk.tracks=talk.tracks.map(t=>LEG.test(t.name)&&lm[t.name]?lm[t.name]:t);return talk};
+const mk=(MX,c)=>{const a=MX.clipAction(c);a.play();a.setEffectiveWeight(0);return a};
+const cA=clipA('captura_8841'),acts={habla:mk(MXA,mixLegs(smoothClip(cA,.45,.75,'aT'),smoothClip(cA,2.5,.3,'aL'))),escucha:mk(MXA,smoothClip(cA,2.5,.3,'aL2')),movil:mk(MXA,smoothClip(clipA('play_mobile_game'),.3,.85,'aM'))};
 // re-dirigir clip de Anderson al lobo: q_lobo = reposo_lobo · reposo_anderson⁻¹ · q_anderson
 const rest=o=>{const m={};o.traverse(b=>{if(b.isBone)m[b.name]=b.quaternion.clone()});return m};const rW=rest(Wf),rA=rest(A);
 const retarget=(c)=>{const tr=[];for(const t of c.tracks){const [bn,pr]=t.name.split('.');if(!rW[bn]||pr!=='quaternion')continue;const v=t.values.slice(),q=new THREE.Quaternion(),ia=rA[bn].clone().invert();
  for(let i=0;i<v.length;i+=4){q.fromArray(v,i);q.premultiply(ia).premultiply(rW[bn]);q.toArray(v,i)}tr.push(new THREE.QuaternionKeyframeTrack(t.name,t.times,v))}return new THREE.AnimationClip(c.name,c.duration,tr)};
-const wacts={};for(const [k,n] of [['habla','captura_8840'],['habla2','captura_8841'],['relax','standing_relax']]){const a=MXW.clipAction(retarget(clipA(n)));a.play();a.setEffectiveWeight(0);wacts[k]=a}
-const baseW={};for(const k in BW)baseW[k]=BW[k].quaternion.clone();
+const cW=retarget(clipA('captura_8840')),wacts={habla:mk(MXW,mixLegs(smoothClip(cW,.5,.7,'wT'),smoothClip(cW,3,.25,'wL'))),escucha:mk(MXW,smoothClip(cW,3,.25,'wL2'))};
+// hocico del Lobo: la mandíbula inferior (vértices del hocico bajo la línea de la boca) gira sobre la bisagra
+let WJ=null;Wf.traverse(o=>{if(o.isSkinnedMesh&&!WJ){const hi=o.skeleton.bones.findIndex(b=>/Head$/.test(b.name));const g=o.geometry,P=g.attributes.position,J=g.attributes.skinIndex,Wt=g.attributes.skinWeight;const H=[];
+ for(let i=0;i<P.count;i++){let w=0;for(let k=0;k<4;k++)if(J.getComponent(i,k)===hi)w+=Wt.getComponent(i,k);if(w>.3)H.push(i)}
+ let mn=[1e9,1e9,1e9],mx=[-1e9,-1e9,-1e9];for(const i of H){const p=[P.getX(i),P.getY(i),P.getZ(i)];for(let k=0;k<3;k++){mn[k]=Math.min(mn[k],p[k]);mx[k]=Math.max(mx[k],p[k])}}
+ const Z0=+(Q.get('jz')||.6),Y0=+(Q.get('jy')||.15),Y1=+(Q.get('jy1')||.10);const idx=[],wt=[];
+ for(const i of H){const z=(P.getZ(i)-mn[2])/(mx[2]-mn[2]),y=(P.getY(i)-mn[1])/(mx[1]-mn[1]);if(z<Z0-.05)continue;const yl=Y0+(Y1-Y0)*Math.min(1,Math.max(0,(z-Z0)/(1-Z0)));
+  if(y<yl){idx.push(i);wt.push(sm(Z0-.05,Z0+.08,z)*sm(yl+.0,yl-.03,y))}}
+ const hz=mn[2]+Z0*(mx[2]-mn[2]),hy=mn[1]+Y0*(mx[1]-mn[1]);WJ={P,idx,wt,hz,hy,orig:Float32Array.from(P.array)}}});
+function wjaw(a){if(!WJ)return;const {P,idx,wt,hz,hy,orig}=WJ;for(let n=0;n<idx.length;n++){const i=idx[n],an=a*wt[n],y=orig[i*3+1]-hy,z=orig[i*3+2]-hz,c=Math.cos(an),s=Math.sin(an);P.setY(i,hy+y*c-z*s);P.setZ(i,hz+y*s+z*c)}P.needsUpdate=true}
+// material del Lobo: menos plástico, más pelo (sin brillo de metal)
+Wf.traverse(m=>{if(m.isMesh){const M=m.material;M.metalness=0;M.roughness=1;M.metalnessMap=null;if(M.normalScale)M.normalScale.set(.8,.8);M.envMapIntensity=.6;M.needsUpdate=true}});
 // boca de Anderson (mandíbula procedural + calcomanía de labios, como en la captura)
 let JAW=null;A.traverse(o=>{if(o.isSkinnedMesh&&!JAW){const hi=o.skeleton.bones.findIndex(b=>/Head$/.test(b.name));const g=o.geometry,P=g.attributes.position,Jn=g.attributes.skinIndex,Wt=g.attributes.skinWeight;const idx=[];let ymin=1e9,ymax=-1e9,zmax=-1e9;
  for(let i=0;i<P.count;i++){let w=0;for(let k=0;k<4;k++)if(Jn.getComponent(i,k)===hi)w+=Wt.getComponent(i,k);if(w>.5){idx.push(i);const y=P.getY(i),z=P.getX(i);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);zmax=Math.max(zmax,z)}}JAW={o,idx,ymin,ymax,zmax,orig:Float32Array.from(P.array),P}}});
-const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 function jaw(m){if(!JAW)return;const {idx,ymin,ymax,zmax,orig,P}=JAW;const Hh=ymax-ymin,ym=ymin+Hh*.155,zc=zmax-Hh*.35;
  for(const i of idx){const z=orig[i*3],y=orig[i*3+1],x=orig[i*3+2];let dy=0;if(y<ym&&z>zc){const fy=sm(ymin-Hh*.05,ym-Hh*.02,y)*(1-sm(ym-Hh*.08,ym,y))+(y<ym-Hh*.08?1:0);dy=-m*Hh*.05*Math.min(1,fy)*(1-sm(Hh*.12,Hh*.32,Math.abs(x)))*sm(zc,zc+Hh*.15,z)}P.setY(i,y+dy)}P.needsUpdate=true}
 const MC=document.createElement('canvas');MC.width=512;MC.height=256;const mg=MC.getContext('2d');const MT=new THREE.CanvasTexture(MC);MT.colorSpace=THREE.SRGBColorSpace;
@@ -103,20 +128,22 @@ let MOUTH=null;function setupMouth(){if(!JAW)return false;const {o,idx,ymin,ymax
 const hp=(B)=>B.Head.getWorldPosition(new THREE.Vector3());
 const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
 function camFor(name,lt){A.updateMatrixWorld(true);Wf.updateMatrixWorld(true);const ha=hp(BA),hw=hp(BW);const mid=ha.clone().add(hw).multiplyScalar(.5);const dl=Math.min(lt,3)*.06;
- const P={wide:[[mid.x,1.5,7.2-dl],[mid.x,1.05,0],30],A:[[ha.x+.55,ha.y+.05,ha.z+1.55-dl*.5],[ha.x,ha.y-.08,ha.z],30],L:[[hw.x-.55,hw.y+.03,hw.z+1.7-dl*.5],[hw.x,hw.y-.1,hw.z],30],
+ const P={wide:[[mid.x,1.5,7.2-dl],[mid.x,1.05,0],30],A:[[ha.x+.75,ha.y+.02,ha.z+2.3-dl*.5],[ha.x+.12,ha.y-.18,ha.z],30],L:[[hw.x-.8,hw.y,hw.z+2.5-dl*.5],[hw.x-.12,hw.y-.22,hw.z],30],
   A2:[[ha.x+.9,ha.y-.15,ha.z+2.6-dl],[ha.x,ha.y-.35,ha.z],30],L2:[[hw.x-.9,hw.y-.15,hw.z+2.7-dl],[hw.x,hw.y-.4,hw.z],30],sit:[[mid.x,1.3,6.4-dl],[mid.x,.95,0],30]}[name]||null;
- const p=P||[[mid.x,1.5,7.2-dl],[mid.x,1.05,0],30];cam.fov=p[2];cam.position.set(...p[0]);cam.position.x+=Math.sin(lt*.7)*.03;cam.lookAt(new THREE.Vector3(...p[1]));cam.updateProjectionMatrix()}
+ const p=P||[[mid.x,1.5,7.2-dl],[mid.x,1.05,0],30];cam.fov=p[2];cam.position.set(...p[0]);cam.position.x+=Math.sin(lt*.5)*.02;cam.position.y+=Math.sin(lt*.37)*.01;cam.lookAt(new THREE.Vector3(...p[1]));cam.updateProjectionMatrix()}
 let VIS=[];window.setVis=v=>{VIS=v};
-const setW=(acts,k,t,off)=>{for(const n in acts){const a=acts[n];if(n===k){a.setEffectiveWeight(1);a.time=(t+off)%a.getClip().duration}else a.setEffectiveWeight(0)}};
+// peso de "hablando" con rampas suaves (0,4 s) para que los cambios no salten
+const talkW=(D,who,t)=>{let w=0;for(const l of D.lines)if(l.who===who){const x=Math.min(sm(l.t0-.45,l.t0+.05,t),1-sm(l.t1-.05,l.t1+.45,t));w=Math.max(w,x)}return w};
+const blend=(acts,ws,t,off,sc)=>{for(const n in acts){const a=acts[n];a.setEffectiveWeight(ws[n]||0);a.time=((t*sc+off)%a.getClip().duration+a.getClip().duration)%a.getClip().duration}};
+const envS=(D,t,win)=>{let s=0,n=0;for(let k=-win;k<=win;k++){s+=D.envL[Math.max(0,Math.floor(t*50)+k)]||0;n++}return s/n};
 window.R3=(t,sh,D)=>{if(MOUTH===null)MOUTH=setupMouth();
  const sit=t>=D.sit;chair.visible=sit;
- setW(acts,sit?'movil':'habla',t,sit?0:(D.offA??30));MXA.update(0);
+ const ta=talkW(D,'A',t);blend(acts,sit?{movil:1}:{habla:ta,escucha:1-ta},t,sit?0:(D.offA??30),.85);MXA.update(0);
  if(sit){A.position.set(-.62,.0,-.12);A.rotation.y=-Math.PI/2+.42}else{A.position.set(-.52,0,0)}
- // lobo: gestos de habla mientras habla, más quieto cuando escucha
- const lv=(D.envL[Math.floor(t*50)]||0);const talking=D.lines.some(l=>l.who==='L'&&t>=l.t0-.2&&t<=l.t1+.2);
- setW(wacts,'habla',t,D.offW??52);MXW.update(0);
- for(const k in BW){let d=talking?0:.55;if(/Hand(Thumb|Index|Middle|Ring|Pinky)/.test(k))d=Math.max(d,.5);if(/^(Left|Right)UpLeg|Leg|Foot|Toe/.test(k))d=.85;if(d>0)BW[k].quaternion.slerp(baseW[k],d)}
- if(BW.Head){const e=new THREE.Euler(-lv*.09+Math.sin(t*1.9)*.02,Math.sin(t*.7)*.05,Math.sin(t*1.1)*.02);BW.Head.quaternion.multiply(new THREE.Quaternion().setFromEuler(e))}
+ const tl=talkW(D,'L',t);blend(wacts,{habla:tl,escucha:1-tl},t,D.offW??52,.8);MXW.update(0);
+ // Lobo: hocico con la voz (envolvente corta) y cabeza que asiente lento (envolvente larga), pequeño
+ const ej=envS(D,t,3),el=envS(D,t,20);wjaw(Q.get('jd')?+Q.get('jd'):Math.min(.32,ej*.55)*tl);
+ if(BW.Head){const e=new THREE.Euler(-el*.05*tl+Math.sin(t*.9)*.012,Math.sin(t*.35)*.03,Math.sin(t*.5)*.012);BW.Head.quaternion.multiply(new THREE.Quaternion().setFromEuler(e))}
  const f=Math.floor(t*30),vv=VIS[f]||[.9,0,0,'X'];jaw(vv[1]*.5);drawMouth(vv[0],vv[1],vv[2],vv[3]);
  BULBS.forEach((b,i)=>b.scale.setScalar(1+.08*Math.sin(t*3+i*1.7)));warm.forEach((l,i)=>l.intensity=4.2+.4*Math.sin(t*2.3+i));
  camFor(sh.cam,t-sh.t);R.render(S,cam)};
