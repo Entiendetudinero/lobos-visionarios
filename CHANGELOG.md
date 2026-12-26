@@ -6,7 +6,8 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 ### Añadido
 - `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.
 - Workflow `clips.yml`: busca clips en Pixabay con el secreto `PIXABAY_KEY`; `bajar-clips.py` baja los elegidos.
-- Primer vídeo completo, de 8 minutos: `guiones/una-hora.json` (borrador, sin publicar).
+- Primer vídeo completo, de 8 minutos: `guiones/una-hora.json`. Publicado en YouTube el 26 dic: https://www.youtube.com/watch?v=Li5Cz4efMTI
+- Workflow `youtube-largo.yml`: sube a YouTube los vídeos largos aprobados (ficha en `05-publicador/largos/`), sin repetir ninguno.
 
 ## [1.38.0] · 2026-12-26 · Carrusel cursos de IA aprobado
 - LV-066 aprobado por Anderson (26 dic 22:49): sale el 2 ene 13:40. Regalo regalos/cursos-ia/ en vivo.
