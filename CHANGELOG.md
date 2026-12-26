@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.37.0] · 2026-12-26 · Nochevieja «Lejos de casa» aprobada
+- LV-065 aprobado por Anderson (26 dic 22:46): sale el 31 dic 19:40.
+
+## [1.36.0] · 2026-12-26 · Carrusel «Cursos gratis de IA con certificado»
+- LV-066 en borrador (2 ene 13:40, 7 láminas AIDA). Regalo nuevo regalos/cursos-ia/ con los 3 cursos comprobados, enlazado en la Guía del Lobo (palabra IA).
+
 ## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
 - `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*`; solo publica en el canal fijado en `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
