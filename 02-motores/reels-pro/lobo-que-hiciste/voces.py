@@ -1,17 +1,33 @@
-import json,sys,numpy as np,soundfile as sf
-D=json.load(open('sys.argv[2] if len(sys.argv)>2 else 'piloto-dialogo.json''))
-if sys.argv[1]=='L':
-  from kokoro_onnx import Kokoro;import os
+#!/usr/bin/env python3
+"""Voces de «Lobo, ¿qué hiciste?». Uso: voces.py L|A dialogo.json carpeta [indices]
+Cada línea: [quien, subtítulo, (texto hablado opcional; '|' = pausa de 0,32 s)]. L = Kokoro em_alex; A = voz clonada de Anderson (Chatterbox, venv /tmp/cb).
+A: genera con varias semillas y se queda con la que whisper transcribe igual al texto (evita repeticiones)."""
+import json,sys,os,re,numpy as np,soundfile as sf
+who,dj,out=sys.argv[1],sys.argv[2],sys.argv[3];sel=[int(x) for x in sys.argv[4].split(',')] if len(sys.argv)>4 else None
+D=json.load(open(dj));os.makedirs(out,exist_ok=True);PAUSA=.32
+todo=[(i,l) for i,l in enumerate(D) if l[0]==who and (sel is None or i in sel)]
+norm=lambda s:re.sub(r'[^a-záéíóúñü ]','',s.lower()).split()
+if who=='L':
+  from kokoro_onnx import Kokoro
   C=os.path.expanduser('~/.cache/kokoro/');k=Kokoro(C+'kokoro-v1.0.onnx',C+'voices-v1.0.bin')
-  for i,(w,t) in enumerate(D):
-    if w!='L':continue
-    a,sr=k.create(t,voice='em_alex',speed=1.08,lang='es');sf.write(f'/tmp/lqh/voz/{i:02d}.wav',a,sr);print(i,len(a)/sr,flush=True)
+  for i,l in todo:
+    parts=[p.strip() for p in (l[2] if len(l)>2 else l[1]).split('|') if p.strip()];seg=[]
+    for p in parts:
+      a,sr=k.create(p,voice='em_alex',speed=1.04,lang='es');seg+=[a,np.zeros(int(PAUSA*sr))]
+    sf.write(f'{out}/{i:02d}.wav',np.concatenate(seg[:-1]),sr);print(i,flush=True)
 else:
   import torch,torchaudio as ta
   from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-  torch.set_num_threads(3);m=ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-  for i,(w,t) in enumerate(D):
-    if w!='A':continue
-    torch.manual_seed(7+i)
-    x=m.generate(t,language_id="es",audio_prompt_path="/mnt/project-files/lobos-visionarios/01-marca/avatar-anderson/voz/referencia-clonado-v2.wav",exaggeration=0.6,cfg_weight=0.3)
-    ta.save(f'/tmp/lqh/voz/{i:02d}.wav',x,m.sr);print(i,x.shape[1]/m.sr,flush=True)
+  from faster_whisper import WhisperModel
+  torch.set_num_threads(4);m=ChatterboxMultilingualTTS.from_pretrained(device="cpu");W=WhisperModel('small',device='cpu',compute_type='int8')
+  REF="/mnt/project-files/lobos-visionarios/01-marca/avatar-anderson/voz/referencia-clonado-v2.wav"
+  for i,l in todo:
+    txt=l[2] if len(l)>2 else l[1];best=None
+    for sd in (7,21,33,45,58):
+      torch.manual_seed(sd+i);x=m.generate(txt.replace('|',','),language_id="es",audio_prompt_path=REF,exaggeration=0.6,cfg_weight=0.3)
+      ta.save('/tmp/_v.wav',x,m.sr);s,_=W.transcribe('/tmp/_v.wav',language='es',word_timestamps=True);s=list(s)
+      got=norm(' '.join(y.text for y in s));want=norm(txt);end=max([w.end for y in s for w in y.words] or [x.shape[1]/m.sr])
+      ok=got==want;print(i,sd,ok,got,flush=True)
+      if ok or best is None: best=(x[:, :int((end+.25)*m.sr)],ok)
+      if ok:break
+    ta.save(f'{out}/{i:02d}.wav',best[0],m.sr)

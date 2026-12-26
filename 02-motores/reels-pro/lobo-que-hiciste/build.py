@@ -7,17 +7,18 @@ Escribe salida_dir/data.json (para escena.html), voz.wav y eventos.json (para sf
 import json, sys, re, numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 dlg = json.load(open(sys.argv[1])); VD = sys.argv[2]; OUT = sys.argv[3]
-SR = 48000; INTRO = 1.0; GAP = 0.14; TAIL = 1.4
+SR = 48000; INTRO = 1.0; GAP = 0.42; TAIL = 1.4
 PLAN = {0: [[0, 'A', None]], 1: [[0, 'L', None], [.42, 'wide', 'redes']], 2: [[0, 'wide', 'tiktok']], 3: [[0, 'A', None]],
         4: [[0, 'L2', None], [.33, 'wide', 'radar']], 5: [[0, 'wide', 'fabrica']], 6: [[0, 'wide', None]],
         7: [[0, 'L', None], [.4, 'wide', 'aprobado']], 8: [[0, 'A2', None]], 9: [[0, 'wide', 'timer']], 10: [[0, 'sit', None]],
         11: [[0, 'L2', None], [.3, 'wide', 'horario']], 12: [[0, 'L', None], [.3, 'wide', 'cta']], 13: [[0, 'wide', None]]}
-EXTRA = {7: .6, 5: .2, 11: .3}  # pausa extra tras la frase (deja respirar el inserto)
+EXTRA = {7: .6, 5: .3, 11: .3, 2: .2, 9: .2}  # pausa extra tras la frase (deja respirar el inserto)
 SFX = {'redes': [('pop', 0), ('pop', .35), ('pop', .7), ('ding', .95)], 'tiktok': [('whoosh', 0), ('pop', .15)], 'radar': [('scan', 0), ('pop', .3), ('pop', .6), ('pop', .9)],
        'fabrica': [('teclas', 0, .7), ('whoosh', .8), ('whoosh', 1.6), ('impact', 2.4)], 'aprobado': [('pop', 0), ('pop', .45), ('ding', .8)],
        'timer': [('reloj', 0, 1.5), ('ding', 1.45)], 'horario': [('whoosh', 0), ('whoosh', .5)], 'cta': [('impact', 0), ('rise', .1)]}
 voz = []; t = INTRO; lines = []
-for i, (w, txt) in enumerate(dlg):
+for i, l_ in enumerate(dlg):
+    w, txt = l_[0], l_[1]
     a, sr = sf.read(f'{VD}/{i:02d}.wav', always_2d=True); a = a.mean(1)
     if sr != SR: a = resample_poly(a, SR, sr)
     # recorta silencios de los extremos

@@ -1,0 +1,105 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:MS;src:url(Montserrat.woff2)}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:MS,"Noto Color Emoji",sans-serif;color:#fff}
+.abs{position:absolute}
+#cam{left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#sky{inset:0;background:linear-gradient(180deg,#2a1d5c 0%,#5b2f7d 22%,#b24a7e 40%,#ee7a62 54%,#ffb36b 62%,#ffd59a 66%)}
+#sun{left:640px;top:850px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0%,#ffd27a 45%,rgba(255,170,90,.0) 72%)}
+#glow{left:300px;top:600px;width:900px;height:700px;background:radial-gradient(ellipse at 60% 55%,rgba(255,190,120,.45),rgba(255,140,90,0) 65%)}
+#city{left:0;top:780px;width:1080px;height:330px}
+#wall{left:-40px;top:1080px;width:1160px;height:200px;background:
+ repeating-linear-gradient(0deg,#7a3a2a 0 4px,transparent 4px 40px),
+ repeating-linear-gradient(90deg,#7a3a2a 0 4px,transparent 4px 90px),
+ linear-gradient(180deg,#b65a3d,#9a4630);box-shadow:inset 0 -30px 40px rgba(0,0,0,.25)}
+#wall:before{content:"";position:absolute;left:0;right:0;top:-22px;height:26px;background:linear-gradient(180deg,#e7c3a0,#c99c78);box-shadow:0 6px 10px rgba(0,0,0,.25)}
+#floorw{left:-400px;top:1270px;width:1880px;height:700px;perspective:700px;overflow:hidden}
+#floor{left:0;top:-200px;width:1880px;height:1400px;transform:rotateX(62deg);transform-origin:50% 0;background:
+ repeating-linear-gradient(90deg,rgba(90,40,25,.55) 0 5px,transparent 5px 120px),
+ repeating-linear-gradient(0deg,rgba(90,40,25,.55) 0 5px,transparent 5px 120px),
+ linear-gradient(180deg,#c9714c,#a85638)}
+#shade{left:0;top:1270px;width:1080px;height:650px;background:linear-gradient(180deg,rgba(60,20,40,.0),rgba(40,10,30,.45))}
+#lights{left:0;top:0;width:1080px;height:700px}
+#plant{left:-60px;top:1180px;width:260px;height:420px}
+#table{left:600px;top:1330px;width:470px;height:380px}
+#chair{left:150px;top:1300px;width:400px;height:420px;opacity:0}
+.av{position:absolute;left:-30px;top:750px;width:760px;height:950px}
+#wolf{left:650px;top:830px;height:870px;transform-origin:50% 100%}
+#wolfg{left:650px;top:830px;width:400px;height:300px;pointer-events:none}
+#grade{inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 60%,rgba(20,0,30,.35) 100%);pointer-events:none}
+#bug{left:56px;top:110px;display:flex;align-items:center;gap:14px;z-index:20}
+#bug .b{width:64px;height:64px;border-radius:50%;background:#071426 url(lobo-real.png) center/118% no-repeat;border:3px solid #2EA8FF;box-shadow:0 0 18px #2EA8FF88}
+#bug .t{font-size:21px;font-weight:800;letter-spacing:4px;text-shadow:0 2px 10px rgba(0,0,0,.6)}#bug .t b{color:#2EA8FF}#bug small{display:block;font-size:15px;letter-spacing:3px;color:#ffe1c4}
+#serie{right:56px;top:124px;font-size:22px;font-weight:900;letter-spacing:3px;background:rgba(10,8,30,.55);border:2px solid rgba(255,255,255,.25);padding:10px 16px;border-radius:12px;z-index:20}
+#sub{left:60px;right:60px;top:1120px;text-align:center;font-size:84px;line-height:1.08;font-weight:900;letter-spacing:-1px;z-index:30;
+ -webkit-text-stroke:10px #120a1e;paint-order:stroke fill;text-shadow:0 8px 30px rgba(0,0,0,.6)}
+#sub .w{display:inline-block;margin:0 10px}
+#sub.L .k{color:#5fd0ff}#sub.A .k{color:#ffd36b}
+#ins{inset:0;z-index:15;display:none}
+#ins .bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(30,20,70,.72),rgba(8,6,20,.92))}
+.card{position:absolute;background:linear-gradient(160deg,rgba(28,30,60,.92),rgba(12,14,30,.95));border:2px solid rgba(120,180,255,.35);border-radius:34px;box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.phone{position:absolute;left:250px;top:300px;width:580px;height:1060px;border-radius:70px;background:#0b0d16;border:10px solid #1d2233;box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 3px #3a4260}
+.phone .scr{position:absolute;inset:18px;border-radius:52px;overflow:hidden;background:linear-gradient(180deg,#d9e6ff,#f5f7ff)}
+.nt{position:absolute;left:18px;right:18px;height:118px;border-radius:26px;background:rgba(255,255,255,.92);box-shadow:0 8px 24px rgba(30,40,90,.25);display:flex;align-items:center;gap:16px;padding:0 18px;color:#111}
+.nt i{font-style:normal;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:36px;flex:none}
+.nt b{display:block;font-size:24px}.nt span{font-size:21px;color:#444}
+.tile{position:absolute;width:280px;height:300px;border-radius:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-size:30px;font-weight:900}
+.tile .ic{width:150px;height:150px;border-radius:38px;display:grid;place-items:center;font-size:80px;color:#fff}
+.chk{position:absolute;right:-18px;top:-18px;width:80px;height:80px;border-radius:50%;background:#22c55e;display:grid;place-items:center;font-size:48px;border:6px solid #0c1020}
+.pill{display:inline-block;background:#2EA8FF;color:#04070d;font-weight:900;font-size:64px;padding:26px 56px;border-radius:999px;box-shadow:0 0 50px #2EA8FFaa}
+</style></head><body>
+<div id="cv" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+<div id="grade" class="abs"></div>
+<div id="ins" class="abs"><div class="bg"></div><div id="insc"></div></div>
+<div id="bug" class="abs"><div class="b"></div><div class="t">LOBOS VISIONARIOS <b>IA</b><small>LOBO, ¿QUÉ HICISTE?</small></div></div>
+<div id="sub" class="abs"></div>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type=module src="mundo3d.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let D=null;
+window.setup=(data)=>{D=data};
+const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
+const shots={wide:{s:1,fx:540,fy:960},A:{s:1.75,fx:335,fy:1000},L:{s:1.75,fx:865,fy:1010},A2:{s:1.45,fx:360,fy:1150},L2:{s:1.4,fx:850,fy:1150},sit:{s:1.3,fx:420,fy:1250}};
+function envAt(arr,t){if(!arr)return 0;const i=Math.floor(t*50);return arr[i]||0}
+function ins(kind,u,t){const c=$('insc');let h='';
+ if(kind=='phone'){const it=[['🟦','Lobos Publicador','✅ Publicado en Instagram'],['📘','Lobos Publicador','✅ Publicado en Facebook'],['▶️','Lobos Publicador','✅ Short subido a YouTube'],['🎵','Lobos Publicador','📥 TikTok: borrador listo'],['🛰️','Radar Lobo','5 tendencias nuevas hoy'],['🎬','Lobos Publicador','Reel de mañana listo para aprobar'],['✅','Lobos Publicador','4 historias publicadas']];
+  const n=Math.min(it.length,Math.floor(t/0.17)+1);h=`<div class="phone"><div class="scr"><div style="position:absolute;top:40px;width:100%;text-align:center;color:#223;font-size:96px;font-weight:900">19:40</div><div style="position:absolute;top:150px;width:100%;text-align:center;color:#556;font-size:26px;font-weight:700">sábado, 26 de diciembre</div>`;
+  for(let k=0;k<n;k++){const [i,a,b]=it[k];const age=t-k*0.17;const sc=Math.min(1,age/0.12);h+=`<div class="nt" style="top:${240+(n-1-k)*132}px;transform:scale(${.85+.15*sc});opacity:${sc}"><i style="background:#eef">${i}</i><div><b>${a}</b><span>${b}</span></div></div>`}
+  h+=`</div></div>`;const sh=(Math.sin(t*60)*6*(t<1.3?1:0));c.style.transform=`translate(${sh}px,0) rotate(${sh*.2}deg)`}
+ else c.style.transform='';
+ if(kind=='redes'){const R=[['Instagram','linear-gradient(135deg,#feda75,#d62976,#4f5bd5)','📷'],['Facebook','#1877f2','f'],['YouTube','#ff0000','▶']];
+  h=R.map(([n,bg,ic],k)=>{const a=ease((t-k*.35)/.3);return `<div class="tile card" style="left:${60+k*330}px;top:640px;transform:scale(${.6+.4*a});opacity:${a}"><div class="ic" style="background:${bg};font-family:Arial;font-weight:900">${ic}</div>${n}<div class="chk" style="transform:scale(${ease((t-k*.35-.25)/.2)})">✓</div></div>`}).join('')}
+ if(kind=='tiktok'){const a=ease(t/.3);h=`<div class="card" style="left:120px;top:560px;width:840px;height:420px;transform:scale(${.8+.2*a});opacity:${a};display:flex;align-items:center;gap:40px;padding:50px"><div class="ic" style="width:180px;height:180px;border-radius:44px;background:#000;display:grid;place-items:center;font-size:110px;flex:none;box-shadow:-6px -6px 0 #25F4EE,6px 6px 0 #FE2C55">♪</div><div style="font-size:56px;font-weight:900;line-height:1.1">Bandeja de TikTok<div style="font-size:38px;color:#9fd8ff;margin-top:14px">📥 Borrador listo para que tú le pongas el sonido de moda</div></div></div>`}
+ if(kind=='radar'){const ang=t*240;const chips=[['IA en WhatsApp',300,520],['Reyes 2027',640,470],['Stickers con audio',250,880],['Cursos gratis de IA',620,930]];
+  h=`<div style="position:absolute;left:190px;top:420px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#0b3a2a 0%,#04140e 70%);border:4px solid #2ef0a0;box-shadow:0 0 80px rgba(46,240,160,.35)">
+   ${[1,2,3].map(k=>`<div style="position:absolute;inset:${k*85}px;border-radius:50%;border:2px solid rgba(46,240,160,.35)"></div>`).join('')}
+   <div style="position:absolute;left:350px;top:0;width:2px;height:700px;background:rgba(46,240,160,.25)"></div><div style="position:absolute;top:350px;left:0;height:2px;width:700px;background:rgba(46,240,160,.25)"></div>
+   <div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(from ${ang}deg,rgba(46,240,160,.55),rgba(46,240,160,0) 60deg,transparent);"></div></div>
+   <div style="position:absolute;top:300px;width:100%;text-align:center;font-size:44px;font-weight:900;color:#2ef0a0;letter-spacing:6px">🛰️ RADAR DEL NICHO</div>`+
+   chips.map(([n,x,y],k)=>{const a=ease((t-.25-k*.3)/.25);return `<div style="position:absolute;left:${x}px;top:${y}px;transform:scale(${a});background:#0f2b22;border:2px solid #2ef0a0;border-radius:30px;padding:14px 24px;font-size:32px;font-weight:800;white-space:nowrap">🔥 ${n}</div>`}).join('')}
+ if(kind=='fabrica'){const st=[['📝','Guion','Gancho, valor y cierre'],['🎙️','Voz','Lobo con tono propio'],['🎵','Música','Hecha a medida'],['🎬','Reel','Montado y listo']];const k=Math.min(3,Math.floor(u*4));const [e,n,d]=st[k];const lt=(u*4-k);
+  h=`<div class="card" style="left:110px;top:430px;width:860px;height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transform:scale(${.92+.08*ease(lt/.2)})"><div style="font-size:170px">${e}</div><div style="font-size:84px;font-weight:900">${n}</div><div style="font-size:40px;color:#9fd8ff;font-weight:700">${d}</div>
+  <div style="display:flex;gap:16px;margin-top:10px">${st.map((_,j)=>`<div style="width:${j==k?60:20}px;height:20px;border-radius:10px;background:${j<=k?'#2EA8FF':'#ffffff30'}"></div>`).join('')}</div>`+
+  (k==1?`<div style="display:flex;gap:8px;align-items:center;height:90px">${Array.from({length:22},(_,j)=>`<div style="width:14px;border-radius:7px;background:#5fd0ff;height:${20+60*Math.abs(Math.sin(t*9+j*.7))}px"></div>`).join('')}</div>`:'')+
+  (k==0?`<div style="font-size:30px;color:#cfe;font-family:monospace;text-align:left;width:640px">${'«Lobo, ¿qué hiciste?» — escena 1: el móvil explota de avisos…'.slice(0,Math.floor(lt*60))}▌</div>`:'')+`</div>`}
+ if(kind=='aprobado'){const a=ease(t/.25),b=ease((t-.45)/.2);h=`<div class="phone" style="top:330px"><div class="scr" style="background:#e9e2d8"><div style="position:absolute;top:0;left:0;right:0;height:130px;background:#1f2c34;display:flex;align-items:center;gap:20px;padding:40px 30px 0;font-size:30px;font-weight:800"><div style="width:70px;height:70px;border-radius:50%;background:#071426 url(lobo-real.png) center/118%"></div>Lobo</div>
+  <div style="position:absolute;top:220px;left:30px;max-width:420px;background:#fff;color:#111;border-radius:22px;padding:20px 24px;font-size:30px;font-weight:600;opacity:${a}">Te dejo el reel de mañana. ¿Lo publico? 🐺</div>
+  <div style="position:absolute;top:380px;right:30px;background:#d9fdd3;color:#111;border-radius:22px;padding:20px 26px;font-size:40px;font-weight:900;transform:scale(${b});transform-origin:100% 0">aprobado ✅</div>
+  <div style="position:absolute;top:560px;left:60px;right:60px;text-align:center;transform:rotate(-8deg) scale(${ease((t-.8)/.2)});border:8px solid #16a34a;color:#16a34a;border-radius:20px;font-size:64px;font-weight:900;padding:14px">SIN TU OK, NO SALE</div></div></div>`}
+ if(kind=='timer'){const s=Math.min(480,Math.floor(ease(t/1.4)*480));const mm=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');
+  h=`<div style="position:absolute;left:240px;top:470px;width:600px;height:600px;border-radius:50%;background:#10142a;border:14px solid #2EA8FF;box-shadow:0 0 90px rgba(46,168,255,.45);display:grid;place-items:center"><div style="text-align:center"><div style="font-size:150px;font-weight:900;font-family:monospace">${mm}:${ss}</div><div style="font-size:40px;color:#9fd8ff;font-weight:800">por reel ⏱️</div></div></div>
+  <svg style="position:absolute;left:240px;top:470px" width="600" height="600"><circle cx="300" cy="300" r="286" fill="none" stroke="#ffd36b" stroke-width="14" stroke-dasharray="${1797*s/480} 1797" transform="rotate(-90 300 300)" stroke-linecap="round"/></svg>`}
+ if(kind=='horario'){h=[['13:40','☀️ Mediodía'],['19:40','🌙 Noche']].map(([hh,l],k)=>{const a=ease((t-k*.5)/.3);return `<div class="card" style="left:150px;top:${470+k*360}px;width:780px;height:300px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;transform:translateX(${(1-a)*300}px);opacity:${a}"><div style="font-size:140px;font-weight:900;font-family:monospace">${hh}</div><div style="font-size:44px;font-weight:800;color:#ffd36b;text-align:right">${l}<div style="font-size:28px;color:#9fd8ff">hora de España</div></div></div>`}).join('')}
+ if(kind=='cta'){const a=ease(t/.3);h=`<div style="position:absolute;left:0;right:0;top:420px;text-align:center;transform:scale(${.8+.2*a});opacity:${a}"><div style="width:240px;height:240px;margin:0 auto 40px;border-radius:50%;background:#071426 url(lobo-real.png) center/118%;border:6px solid #2EA8FF;box-shadow:0 0 70px #2EA8FF"></div><div class="pill">Comenta IA</div>
+  <div style="font-size:46px;font-weight:800;margin-top:40px;line-height:1.3">y te mando las <span style="color:#5fd0ff">3 IAs gratis</span><br>que uso para empezar</div></div>`}
+ c.innerHTML=h}
+window.frame=t=>{if(!D)return;
+ // plano actual
+ let sh=D.shots[0];for(const s of D.shots)if(t>=s.t)sh=s;const S=shots[sh.cam]||shots.wide;const lt=t-sh.t;
+ if(window.R3)R3(t,sh,D);
+ if(sh.ins){$('ins').style.display='block';const dd=(sh.d||1.5);ins(sh.ins,Math.min(.999,lt/dd),lt)}else $('ins').style.display='none';
+ // subtítulos
+ let su=null;for(const s of D.subs)if(t>=s.t0&&t<s.t1)su=s;const sb=$('sub');
+ if(su){const a=ease((t-su.t0)/.08);sb.className='abs '+su.who;sb.innerHTML=su.words.map((w,k)=>`<span class="w ${k==su.key?'k':''}">${w}</span>`).join(' ');sb.style.transform=`scale(${.9+.1*a})`;sb.style.opacity=1;sb.style.top=(sh.ins?1420:1120)+'px'}else sb.style.opacity=0;
+};
+</script></body></html>
