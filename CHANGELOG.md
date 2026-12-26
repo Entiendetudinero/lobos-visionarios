@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.33.0] · 2026-12-26 · Ficha de cualquier cuenta de referencia
+### Añadido
+- `analitica.py ficha USUARIO`: analiza una cuenta profesional de Instagram bajo demanda (cifras, últimas 50 piezas y pies completos de las 8 más destacadas) sin guardar nada. También desde el workflow, con `cuenta`.
+- @alamin.8020ai en la lista de referentes diarios.
+### Corregido
+- La palabra clave de los pies se cuenta también cuando va entre comillas y no está en mayúsculas («Christmas»).
+
 ## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
 ### Cambiado
 - LV-063 (reel, 26 dic 13:40) y LV-064 (carrusel, 27 dic 13:40) aprobados por Anderson el 25 dic a las 18:12.
