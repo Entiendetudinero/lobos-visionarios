@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.40.0] · 2026-12-26 · Shorts del vídeo largo
+### Añadido
+- El motor de vídeos largos también saca vídeos verticales. Tres Shorts de «¿Dónde está tu hora?» programados en YouTube el 27, 28 y 29 dic a las 17:00: monedas, fuego y lobo.
+- `youtube-largo.py` admite `publicar_en` para programar la hora.
+
 ## [1.39.0] · 2026-12-26 · Motor de vídeos largos
 ### Añadido
 - `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.

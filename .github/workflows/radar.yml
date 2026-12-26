@@ -41,8 +41,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # gratis: "lo más visto" del nicho en YouTube
         run: python3 07-radar/radar.py
-      - name: Aviso por WhatsApp (solo el barrido de la mañana)
+      - name: Aviso por WhatsApp (lunes y jueves por la mañana)
         if: github.event.schedule == '41 4 * * *' || github.event.schedule == '53 5 * * *' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch'
         env:
           WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
@@ -50,6 +51,9 @@ jobs:
         run: |
           if [ -z "$WHATSAPP_PHONE" ] || [ -z "$CALLMEBOT_APIKEY" ]; then echo "WhatsApp sin configurar (faltan WHATSAPP_PHONE y CALLMEBOT_APIKEY)"; exit 0; fi
           hoy=$(TZ=Europe/Madrid date +%F)
+          # Desde el 26 dic el radar propone noticias 2 veces por semana (lunes y jueves): el aviso solo sale esos días.
+          dia=$(TZ=Europe/Madrid date +%u)
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$dia" != "1" ] && [ "$dia" != "4" ]; then echo "Hoy no toca aviso (solo lunes y jueves)"; exit 0; fi
           if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$(cat 07-radar/whatsapp-enviado.txt 2>/dev/null)" = "$hoy" ]; then echo "El WhatsApp de hoy ya salió"; exit 0; fi
           curl -sS -G "https://api.callmebot.com/whatsapp.php" \
             --data-urlencode "phone=$WHATSAPP_PHONE" \
