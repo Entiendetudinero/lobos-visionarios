@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.33.0] · 2026-12-26 · YouTube Shorts
+### Añadido
+- `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*` y la variable `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
+- Página `/legal/`: mención a los servicios de la API de YouTube.
+
 ## [1.32.0] · 2026-12-25 · Móvil nuevo y Reyes aprobados
 ### Cambiado
 - LV-063 (reel, 26 dic 13:40) y LV-064 (carrusel, 27 dic 13:40) aprobados por Anderson el 25 dic a las 18:12.

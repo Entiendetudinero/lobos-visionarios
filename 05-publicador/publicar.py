@@ -12,8 +12,10 @@ Si la pieza lleva "facebook" o "tiktok" en "redes", justo después la sube tambi
     Te llega una notificación en la app y la publicas con un toque (y puedes
     ponerle un sonido en tendencia). Sin TikTok configurado queda como "manual"
     y aparece en la página del móvil: <MEDIA_BASE_URL>/movil/
-El resultado de cada red se guarda en "estado_redes". Un fallo en Facebook o
-TikTok nunca cambia el estado de Instagram.
+  - YouTube: si está conectado, cada reel sale también como Short público en el canal,
+    sin tener que poner "youtube" en "redes" ("youtube": false en la pieza lo evita).
+El resultado de cada red se guarda en "estado_redes". Un fallo en Facebook,
+TikTok o YouTube nunca cambia el estado de Instagram.
 
 Solo usa la librería estándar de Python 3.9+: no hay nada que instalar.
 
@@ -27,6 +29,12 @@ Variables de entorno:
   FB_PAGE_TOKEN  token de la página con pages_manage_posts (si falta, prueba con IG_TOKEN)
   TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN
                  app de TikTok con el permiso video.upload (opcional)
+  YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN
+                 cliente OAuth de Google con youtube.upload y youtube.readonly
+                 (opcional, ver 00-docs/guia-youtube.md)
+  YOUTUBE_CHANNEL_ID
+                 canal donde publicar. Sin él, YouTube solo se comprueba: es el
+                 seguro para no publicar en el canal equivocado
 
 Comandos:
   python3 05-publicador/publicar.py revisar        # qué toca publicar (no publica)
@@ -36,7 +44,7 @@ Comandos:
   python3 05-publicador/publicar.py renovar-token  # renueva el token (+60 días) y lo imprime
   python3 05-publicador/publicar.py limite         # cuántas publicaciones por API te quedan hoy
   python3 05-publicador/publicar.py csv            # regenera calendario.csv desde el JSON
-  python3 05-publicador/publicar.py redes          # comprueba Facebook y TikTok (no publica)
+  python3 05-publicador/publicar.py redes          # comprueba Facebook, TikTok y YouTube (no publica)
   python3 05-publicador/publicar.py redes --id LV-008 --red facebook   # reintenta una red
   python3 05-publicador/publicar.py tiktok-enlace            # enlace para autorizar TikTok (una vez)
   python3 05-publicador/publicar.py tiktok-conectar CODIGO   # cambia el código por el refresh token
@@ -303,7 +311,7 @@ ENLACE_IG = "@lobosvisionariosia"
 
 
 def pie_para(it, red):
-    """Texto para Facebook/TikTok. ManyChat solo responde en Instagram, así que
+    """Texto para Facebook/TikTok/YouTube. ManyChat solo responde en Instagram, así que
     "Comenta X" se cambia por una invitación a Instagram (salvo pie_<red> propio)."""
     if it.get(f"pie_{red}"):
         texto = it[f"pie_{red}"]
@@ -496,6 +504,89 @@ def publicar_tiktok(it):
     return pid, estado
 
 
+# YouTube (Shorts) -------------------------------------------------------------
+# Desde el 2 nov 2026 los vídeos subidos por un proyecto sin auditar ya no quedan
+# bloqueados en privado (developers.google.com/youtube/v3/revision_history).
+# Un vídeo vertical de hasta 3 min es un Short: no hay nada más que indicar.
+YT = "https://www.googleapis.com"
+
+
+def yt_listo():
+    return all(os.environ.get(k) for k in ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"))
+
+
+def yt_activo():
+    return yt_listo() and bool(os.environ.get("YOUTUBE_CHANNEL_ID"))
+
+
+def yt_abrir(req, que):
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            return r.headers, json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        cuerpo = e.read().decode(errors="replace")
+        pista = " (permiso caducado o revocado: repite el paso 4 de 00-docs/guia-youtube.md)" if "invalid_grant" in cuerpo else ""
+        raise RuntimeError(f"YouTube HTTP {e.code} en {que}{pista}: {cuerpo}") from None
+
+
+_yt_token = None
+
+
+def yt_token():
+    """El token de Google dura 1 h; el refresh token no rota, así que no hay que guardarlo de nuevo."""
+    global _yt_token
+    if not _yt_token:
+        datos = urllib.parse.urlencode({
+            "client_id": os.environ["YOUTUBE_CLIENT_ID"], "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
+            "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+        _yt_token = yt_abrir(urllib.request.Request("https://oauth2.googleapis.com/token", data=datos), "token")[1]["access_token"]
+    return _yt_token
+
+
+def yt_canal():
+    req = urllib.request.Request(f"{YT}/youtube/v3/channels?part=snippet&mine=true",
+                                 headers={"Authorization": f"Bearer {yt_token()}"})
+    canales = yt_abrir(req, "channels")[1].get("items", [])
+    if not canales:
+        raise RuntimeError("La cuenta de Google autorizada no tiene canal de YouTube")
+    return canales[0]["snippet"]["title"], canales[0]["id"]
+
+
+def yt_datos(it):
+    """Título, descripción y ajustes del Short. YouTube no admite < ni > y limita
+    el título a 100 caracteres y la descripción a 5000."""
+    limpio = lambda t: t.replace("<", "").replace(">", "").strip()  # noqa: E731
+    titulo = limpio(it.get("titulo_youtube") or it["titulo"])
+    if len(titulo) > 100:
+        titulo = titulo[:99].rsplit(" ", 1)[0] + "…"
+    return {
+        "snippet": {"title": titulo, "description": limpio(pie_para(it, "youtube"))[:5000],
+                    "tags": re.findall(r"#(\w+)", it.get("hashtags", ""))[:15],
+                    "categoryId": "27",  # Educación
+                    "defaultLanguage": "es", "defaultAudioLanguage": "es"},
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": bool(it.get("ia", True))},
+    }
+
+
+def publicar_youtube(it):
+    if it["formato"] != "reel":
+        raise RuntimeError("A YouTube solo se suben vídeos")
+    canal, canal_id = yt_canal()
+    if canal_id != os.environ["YOUTUBE_CHANNEL_ID"]:
+        raise RuntimeError(f"El permiso guardado es del canal «{canal}» ({canal_id}), no del de la marca: no subo nada")
+    ruta = RAIZ / it["archivos"][0]
+    tam = ruta.stat().st_size
+    cab, _ = yt_abrir(urllib.request.Request(
+        f"{YT}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(yt_datos(it)).encode(), method="POST",
+        headers={"Authorization": f"Bearer {yt_token()}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(tam)}), "inicio de subida")
+    _, v = yt_abrir(urllib.request.Request(cab["Location"], data=ruta.read_bytes(), method="PUT",
+                                           headers={"Content-Type": "video/mp4"}), "subida")
+    return v["id"], f"https://www.youtube.com/shorts/{v['id']}", v.get("status", {}).get("privacyStatus", "")
+
+
 TT_REDIRECT = os.environ.get("TIKTOK_REDIRECT_URI", "https://entiendetudinero.github.io/lobos-visionarios/tiktok/")
 
 
@@ -522,8 +613,11 @@ def cmd_tiktok_conectar(codigo):
 
 
 def otras_redes(it, solo=None):
-    """Sube la pieza ya publicada en Instagram a Facebook y TikTok. Nunca lanza errores."""
-    for red in it.get("redes", []):
+    """Sube la pieza ya publicada en Instagram a Facebook, TikTok y YouTube. Nunca lanza errores."""
+    redes = list(it.get("redes", []))
+    if yt_activo() and it["formato"] == "reel" and it.get("youtube", True) and "youtube" not in redes:
+        redes.append("youtube")
+    for red in redes:
         if red == "instagram" or (solo and red != solo):
             continue
         hecho = (it.get("estado_redes", {}).get(red) or {}).get("estado")
@@ -535,6 +629,9 @@ def otras_redes(it, solo=None):
         if red == "tiktok" and not tt_listo():
             marcar(it, red, "manual", texto="Súbelo desde el móvil: /movil/")
             continue
+        if red == "youtube" and not yt_activo():
+            marcar(it, red, "sin-configurar")
+            continue
         try:
             log(f"  → {red}")
             if red == "facebook":
@@ -545,6 +642,10 @@ def otras_redes(it, solo=None):
                 pid, st = publicar_tiktok(it)
                 marcar(it, red, "en-bandeja", id=pid, tiktok=st)
                 log("  ✅ tiktok: en tu bandeja de TikTok, ábrela y publica")
+            elif red == "youtube":
+                pid, enlace, privacidad = publicar_youtube(it)
+                marcar(it, red, "publicado", id=pid, enlace=enlace, privacidad=privacidad)
+                log("  ✅ youtube:", enlace, "" if privacidad == "public" else f"⚠️ quedó en «{privacidad}»")
             else:
                 marcar(it, red, "sin-soporte")
         except Exception as e:  # noqa: BLE001
@@ -594,6 +695,15 @@ def cmd_redes(forzar_id=None, red=None):
             # Sin dónde guardar el refresh token nuevo no se renueva: TikTok lo rota y el
             # secreto se quedaría con uno caducado (pasó el 18 dic con comprobar.yml).
             print("  no se renueva aquí para no invalidar el refresh token guardado")
+        print("YouTube:", "configurado" if yt_listo() else "sin configurar (ver 00-docs/guia-youtube.md)")
+        if yt_listo():
+            try:
+                canal, canal_id = yt_canal()
+                esperado = os.environ.get("YOUTUBE_CHANNEL_ID")
+                print(f"  canal: {canal} ({canal_id})", "· publicación activada" if canal_id == esperado
+                      else "· ⚠️ no es YOUTUBE_CHANNEL_ID" if esperado else "· falta YOUTUBE_CHANNEL_ID para activar la publicación")
+            except RuntimeError as e:
+                print("  ❌", e)
         return 0
     cal = cargar()
     it = next((x for x in cal["items"] if x["id"] == forzar_id), None)

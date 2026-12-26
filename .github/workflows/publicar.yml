@@ -1,5 +1,5 @@
 # Publica en Instagram lo que esté "aprobado" en 04-calendario/calendario.json
-# cuando llega su hora, y después lo sube a Facebook y a TikTok (si están configurados).
+# cuando llega su hora, y después lo sube a Facebook, TikTok y YouTube (si están configurados).
 # Gratis en repos públicos de GitHub.
 name: Publicar en Instagram
 
@@ -12,7 +12,7 @@ on:
         description: "Forzar una pieza aprobada (ej. LV-001). Vacío = lo que toque por hora."
         required: false
       red:
-        description: "Solo reintentar una red en una pieza ya publicada (facebook o tiktok; necesita id), diagnostico o metricas (solo lee)."
+        description: "Solo reintentar una red en una pieza ya publicada (facebook, tiktok o youtube; necesita id), diagnostico o metricas (solo lee)."
         required: false
 
 permissions:
@@ -41,6 +41,10 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
           TIKTOK_REFRESH_FILE: ${{ runner.temp }}/tiktok_refresh
         run: |
           if [ "${{ github.event.inputs.red }}" = "metricas" ]; then

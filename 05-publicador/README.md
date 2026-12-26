@@ -9,9 +9,9 @@ python3 05-publicador/publicar.py publicar       # publica lo que ya toca
 python3 05-publicador/publicar.py publicar --id LV-001
 python3 05-publicador/publicar.py limite         # cupo de publicaciones de hoy
 python3 05-publicador/publicar.py csv            # regenera el CSV y movil/piezas.json
-python3 05-publicador/publicar.py redes          # estado de Facebook y TikTok
+python3 05-publicador/publicar.py redes          # estado de Facebook, TikTok y YouTube
 ```
 
-Variables: `IG_TOKEN` (secreto) y `MEDIA_BASE_URL` (GitHub Pages del repo). Facebook y TikTok (opcionales): ver `00-docs/guia-facebook-tiktok.md`.
+Variables: `IG_TOKEN` (secreto) y `MEDIA_BASE_URL` (GitHub Pages del repo). Facebook y TikTok (opcionales): ver `00-docs/guia-facebook-tiktok.md`. YouTube (opcional): ver `00-docs/guia-youtube.md`.
 Se ejecuta solo con `.github/workflows/publicar.yml`, o en el Mac con `publicar-mac.sh` + el `.plist`.
 Guía completa: `00-docs/guia-publicacion-gratis.md`.
