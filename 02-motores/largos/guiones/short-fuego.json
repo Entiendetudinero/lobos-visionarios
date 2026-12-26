@@ -1,0 +1,9 @@
+[
+{"vertical": true, "clip": "hoguera-5", "entrada": 0.3, "tono": "intriga", "musica": "cine", "palabra": "¿TE SIENTES APAGADO?", "en": 0, "sfx": [["boom", 0.1]], "frases": ["¿Sientes que te estás apagando?", "Mira esto."], "cola": 0.3},
+{"escena": "fuego", "tono": "calma", "sfx": [["boom", 7.6]], "frases": ["Un fuego necesita tres cosas. Calor, leña y aire.", "Quítale una, la que quieras.", "{golpe}Se apaga.", "Y tú funcionas igual."], "cola": 0.6},
+{"clip": "lectura-3", "foco": 0.17, "tono": "cercano", "palabra": "MENTE", "en": 0, "frases": ["El calor es tu mente. Aprende algo pequeño cada día."]},
+{"clip": "caminar-6", "tono": "cercano", "palabra": "CUERPO", "en": 0, "frases": ["La leña es tu cuerpo. Camina. Y duerme."]},
+{"clip": "manos-1", "tono": "cercano", "palabra": "ESPÍRITU", "en": 0, "frases": ["El aire es tu espíritu. Saber para quién te levantas."]},
+{"clip": "hoguera-2", "tono": "intriga", "musica": "epico", "frases": ["¿Cuál de las tres tienes más olvidada? Te leo."], "cola": 0.6},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 3.2]], "cta": "Vídeo completo en el canal", "frases": ["Que la máquina haga lo repetitivo.", "{golpe}Y tú, vuelve a vivir."], "cola": 2.6}
+]

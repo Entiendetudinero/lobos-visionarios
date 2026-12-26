@@ -1,0 +1,6 @@
+[
+{"vertical": true, "escena": "monedas", "entrada": 0.35, "tono": "alerta", "musica": "lofi", "sfx": [["ding", 0.1]], "frases": ["Cada mañana te dan veinticuatro monedas.", "{cercano}Ocho se van en dormir. Con suerte.", "{cercano}Nueve, en trabajar, ir y volver.", "{cercano}Tres, en la casa, la comida y los pendientes.", "{cercano}Otras tres se te caen del bolsillo mirando una pantalla.", "{golpe}Te queda una."], "cola": 1.0},
+{"clip": "cansado-2", "tono": "calma", "palabra": "TE FALTAN MANOS", "en": 1, "sfx": [["boom", 2.6]], "frases": ["A ti no te faltan ganas.", "{golpe}Te faltan manos."], "cola": 0.8},
+{"escena": "hora", "tono": "ilusion", "sfx": [["ding", 3.6]], "musica": "cine", "frases": ["Para eso sirve la inteligencia artificial.", "Para devolverte monedas."], "cola": 0.7},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 3.2]], "cta": "Vídeo completo en el canal", "frases": ["Que la máquina haga lo repetitivo.", "{golpe}Y tú, vuelve a vivir."], "cola": 2.6}
+]
