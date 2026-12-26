@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{width:1280px;height:720px;background:radial-gradient(ellipse 560px 520px at 1010px 370px,rgba(46,168,255,.6),transparent 72%),linear-gradient(150deg,#0d2440,#070b10 60%)}
+.wolf{width:610px;left:705px;top:66px}
+#t{left:52px;top:52px;width:800px;height:600px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.pill{padding:11px 28px;font-size:32px;margin-bottom:24px;text-transform:uppercase}
+h1{font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-2px;white-space:nowrap;font-size:118px;text-shadow:0 6px 24px #000}
+h1 b{display:inline-block;margin-top:16px;background:#fff;color:#0a2b4a;padding:8px 22px 10px;border-radius:14px;text-shadow:none}
+.s{width:1080px;height:1920px;background:radial-gradient(ellipse 720px 640px at 540px 1130px,rgba(46,168,255,.55),transparent 72%),linear-gradient(170deg,#0d2440,#070b10 65%)}
+.s .wolf{width:830px;left:125px;top:800px}.s #t{left:70px;top:270px;width:940px;height:540px;align-items:center;text-align:center}.s .pill{font-size:38px}
+</style><div id="grid"></div><img class="wolf" src="../lobo-real/lobo-real.png"><div id="t"><div class="pill"></div><h1></h1></div>
+<script>const q=new URLSearchParams(location.search);if(q.get('short'))document.body.className='s';
+document.querySelector('.pill').textContent=q.get('k');const h=document.querySelector('h1');
+for(const l of q.get('a').split('|')){h.append(l,document.createElement('br'))}const b=document.createElement('b');b.textContent=q.get('b');h.append(b);
+document.fonts.load('900 100px MS').then(()=>{const max=q.get('short')?940:690;let s=170;do{h.style.fontSize=--s+'px'}while(h.offsetWidth>max||h.offsetHeight>420);document.title='ok'})</script>

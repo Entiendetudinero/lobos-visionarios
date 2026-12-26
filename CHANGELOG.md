@@ -6,6 +6,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 ### Añadido
 - `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*` y la variable `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
 - Página `/legal/`: mención a los servicios de la API de YouTube.
+- Imagen del canal en `perfiles/youtube/` (perfil, portada, marca de agua, ejemplos de miniatura y textos). Fuentes y plantilla de miniaturas en `01-marca/youtube/`.
 
 ## [1.34.0] · 2026-12-26 · Historias del safari aprobadas
 - 4 historias animadas con fotos reales del safari (LV-H052…055, 26 dic 20:41-20:44), aprobadas por Anderson a las 20:38. Motor de historias admite foto de fondo (campos foto/pos).

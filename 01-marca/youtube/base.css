@@ -1,0 +1,8 @@
+@font-face{font-family:MS;src:url(../kit-marca/Montserrat.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{overflow:hidden;font-family:MS,sans-serif;background:#070b10;position:relative;color:#fff}
+body>*{position:absolute}
+#grid{inset:0;background-image:linear-gradient(rgba(46,168,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(46,168,255,.08) 1px,transparent 1px);background-size:64px 64px}
+.az{color:transparent;background:linear-gradient(90deg,#2EA8FF,#8fd4ff 65%,#fff);-webkit-background-clip:text;background-clip:text}
+.wolf{filter:drop-shadow(0 0 40px rgba(46,168,255,.6)) drop-shadow(0 0 110px rgba(46,168,255,.35))}
+.pill{border-radius:99px;background:linear-gradient(90deg,#2EA8FF,#1a7cc9);font-weight:900;box-shadow:0 0 30px rgba(46,168,255,.55)}
