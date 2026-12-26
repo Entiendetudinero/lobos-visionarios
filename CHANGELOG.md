@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.41.0] · 2026-12-27 · «Lobo, ¿qué hiciste?» aprobado
+### Añadido
+- LV-067: primer reel del formato «Lobo, ¿qué hiciste?» (escena 3D con el avatar de Anderson y el Lobo), hoy 27 dic a las 19:40 como reel extra. Aprobado por Anderson.
+- Motor 3D en `02-motores/reels-pro/lobo-que-hiciste` (mundo3d.js, escena3d.html, render3d.js, hacer3d.sh). Las palabras en inglés se pronuncian bien.
+
 ## [1.40.0] · 2026-12-26 · Shorts del vídeo largo
 ### Añadido
 - El motor de vídeos largos también saca vídeos verticales. Tres Shorts de «¿Dónde está tu hora?» programados en YouTube el 27, 28 y 29 dic a las 17:00: monedas, fuego y lobo.
