@@ -2,10 +2,16 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.35.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
+## [1.36.0] · 2026-12-26 · Radar: lo más visto y 2 noticias por semana
 - `07-radar/radar.py`: nueva sección «👀 Lo más VISTO del nicho» (YouTube CO y ES, 72 h, ordenado por vistas por hora; se activa con el secreto gratuito `YOUTUBE_API_KEY`). Sale también en la web y en el WhatsApp.
 - `temas.json`: `busquedas_youtube`.
 - `radar.yml`: el aviso de WhatsApp sale solo lunes y jueves (noticias como contenido extra, máximo 2 por semana).
+
+## [1.35.0] · 2026-12-26 · YouTube Shorts
+### Añadido
+- `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*`; solo publica en el canal fijado en `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
+- Página `/legal/`: mención a los servicios de la API de YouTube.
+- Imagen del canal en `perfiles/youtube/` (perfil, portada, marca de agua, ejemplos de miniatura y textos). Fuentes y plantilla de miniaturas en `01-marca/youtube/`.
 
 ## [1.34.0] · 2026-12-26 · Historias del safari aprobadas
 - 4 historias animadas con fotos reales del safari (LV-H052…055, 26 dic 20:41-20:44), aprobadas por Anderson a las 20:38. Motor de historias admite foto de fondo (campos foto/pos).
