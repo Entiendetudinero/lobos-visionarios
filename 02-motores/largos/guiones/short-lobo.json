@@ -1,0 +1,8 @@
+[
+{"vertical": true, "clip": "lobo-1", "foco": 0.72, "entrada": 0.3, "tono": "intriga", "musica": "epico", "palabra": "NO CORRE TODO EL DÍA", "en": 0, "sfx": [["boom", 0.1]], "frases": ["Un lobo no corre todo el día."], "cola": 0.3},
+{"clip": "lobo-6", "tono": "calma", "frases": ["Corre cuando toca, y descansa cuando toca."]},
+{"clip": "lobo-5", "foco": 0.6, "tono": "ilusion", "palabra": "SOMOS MANADA", "en": 0, "frases": ["Y casi siempre vive en manada."]},
+{"clip": "cama-5", "tono": "intriga", "musica": "lofi", "sfx": [["pop", 0.6], ["pop", 1.3], ["pop", 1.8]], "frases": ["Tú, en cambio, contestas mensajes a medianoche.", "Y encima te sientes culpable cuando paras."]},
+{"clip": "familia-6", "tono": "ilusion", "musica": "cine", "palabra": "GUARDA TU FUERZA", "en": 1, "frases": ["Entrégale lo repetitivo a la inteligencia artificial.", "Y guarda tu fuerza para lo que importa."], "cola": 0.7},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 3.2]], "cta": "Vídeo completo en el canal", "frases": ["Que la máquina haga lo repetitivo.", "{golpe}Y tú, vuelve a vivir."], "cola": 2.6}
+]

@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.40.0] · 2026-12-26 · Shorts del vídeo largo
+### Añadido
+- El motor de vídeos largos también saca vídeos verticales. Tres Shorts de «¿Dónde está tu hora?» en borrador: monedas, fuego y lobo.
+
 ## [1.39.0] · 2026-12-26 · Motor de vídeos largos
 ### Añadido
 - `02-motores/largos/`: vídeos 16:9 hechos solo con IA (voz, escenas animadas, subtítulos palabra a palabra, música propia y archivo `.srt`). Muestra: `guiones/muestra-equilibrio.json`.

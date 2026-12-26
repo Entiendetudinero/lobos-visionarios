@@ -6,5 +6,6 @@
 - En cualquier escena: `palabra` grande desde la frase `en`, `musica` para abrir una parte con otro estilo, `mudo` para bajar la música antes de la primera frase, `sfx`, `entrada` y `cola`.
 - Fotos de prueba: `node render.js /tmp/largo foto 3.5 12`.
 - Clips de Pixabay: subir `clips/x.json` (`{"calle": "people walking city"}`). GitHub los busca con el secreto `PIXABAY_KEY` y escribe los candidatos en el registro. Con ese registro, `bajar-clips.py ver` hace las hojas de miniaturas y `bajar-clips.py elegir` baja los que use el guion (`"clip": "calle-2"`). `lento: 1.2` si el clip es más corto que la escena.
+- Vertical 9:16 para Shorts: `"vertical": true` en la primera escena; `foco` (0 a 1) elige qué parte del clip se ve. Ejemplos: `guiones/short-*.json`.
 - Medido el 26 dic 2026 (4 núcleos, sin GPU): 62 s de vídeo en unos 2 min 20 s.
 - Cada vídeo necesita guion y escenas propias: YouTube no monetiza plantillas repetidas en masa.
