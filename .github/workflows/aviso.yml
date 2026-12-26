@@ -1,0 +1,40 @@
+# Alerta por WhatsApp (CallMeBot) cuando a Anderson se le escapa una tarea. La lanza Claude:
+#   gh api -X POST repos/Entiendetudinero/lobos-visionarios/dispatches -f event_type=aviso -f 'client_payload[texto]=Mensaje'
+# El repo es público: el texto y la respuesta de CallMeBot (lleva el teléfono) nunca se imprimen en el log.
+name: Aviso al móvil
+
+on:
+  repository_dispatch:
+    types: [aviso]
+  push:                     # en una rama de prueba manda un mensaje de prueba
+    branches-ignore: [main]
+    paths: [".github/workflows/aviso.yml"]
+
+permissions: {}
+
+concurrency:
+  group: aviso
+  cancel-in-progress: false
+
+jobs:
+  aviso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Mandar el WhatsApp
+        env:
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: |
+          if [ -z "$WHATSAPP_PHONE" ] || [ -z "$CALLMEBOT_APIKEY" ]; then echo "::error::Faltan WHATSAPP_PHONE o CALLMEBOT_APIKEY"; exit 1; fi
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            echo "🐺 Prueba: así te llegarán las alertas cuando se te escape una tarea." > texto.txt
+          else
+            jq -r '.client_payload.texto // empty' "$GITHUB_EVENT_PATH" | head -c 900 > texto.txt
+          fi
+          if [ ! -s texto.txt ]; then echo "::error::El aviso llegó sin texto"; exit 1; fi
+          curl -sS --max-time 60 -G "https://api.callmebot.com/whatsapp.php" \
+            --data-urlencode "phone=$WHATSAPP_PHONE" \
+            --data-urlencode "text@texto.txt" \
+            --data-urlencode "apikey=$CALLMEBOT_APIKEY" -o respuesta.txt || { echo "::error::CallMeBot no respondió"; exit 1; }
+          if grep -qi "queued\|message sent" respuesta.txt; then echo "Aviso enviado"; else echo "::error::CallMeBot no aceptó el aviso"; exit 1; fi

@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "11 18 * * *"   # 19:11 en España en invierno; GitHub puede retrasarlo
   workflow_dispatch:
+    inputs:
+      cuenta:
+        description: "Analizar solo esta cuenta (usuario sin @). Vacío = informe completo."
+        required: false
   repository_dispatch:
     types: [analitica]      # la lanza Claude cada noche antes de escribir el informe
   push:                     # en otras ramas solo prueba: no guarda nada
@@ -39,7 +43,14 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-        run: python3 08-analitica/analitica.py
+          CUENTA: ${{ github.event.inputs.cuenta || github.event.client_payload.cuenta }}
+        run: |
+          if [ -n "$CUENTA" ]; then python3 08-analitica/analitica.py ficha "$CUENTA"; exit; fi
+          python3 08-analitica/analitica.py
+          # En una rama de prueba se imprime además la ficha de la última cuenta añadida
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            python3 08-analitica/analitica.py ficha "$(python3 -c 'import json; print(json.load(open("08-analitica/referentes.json"))["referentes"][-1]["usuario"])')"
+          fi
       - name: Guardar el informe
         if: github.ref == 'refs/heads/main'
         run: |
