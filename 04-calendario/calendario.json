@@ -3119,6 +3119,39 @@
       "formula": "Pertenencia"
     },
     {
+      "id": "LV-065",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Lejos de casa: uvas en Valencia, maleta en Colombia",
+      "gancho": "En España, 12 uvas. En Colombia, la maleta por la cuadra.",
+      "cta": "Mándaselo",
+      "archivos": [
+        "03-contenido/aprobado/2026-12-31_reel_lejos-nochevieja.mp4"
+      ],
+      "pie": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)",
+      "hashtags": "#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios",
+      "colaboradores": [
+        "andersonjaramillol"
+      ],
+      "estado": "borrador",
+      "notas": "26 dic: serie «Lejos de casa» (Anderson dijo «Si» a la propuesta del hilo de analítica; la videollamada de Nochebuena fue récord con 136 vistas). Historia ilustrativa, sin detalles personales de Anderson. Extra 31 dic 19:40 junto a LV-025. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PASTOR"
+    },
+    {
       "id": "LV-H037",
       "fecha": "2026-12-31",
       "hora": "19:40",

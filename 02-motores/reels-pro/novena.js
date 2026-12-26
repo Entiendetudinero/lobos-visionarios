@@ -146,6 +146,29 @@ T.novena=(c,lt,t)=>{const m=c.modo||'sala',z=1+(c.zoom??.05)*eio(lt/c.dur);let b
    </div><div style="position:absolute;left:0;right:0;top:-50px;left:-60px;right:-60px;white-space:nowrap;text-align:center;font-size:22px;font-weight:900;color:#ffd24d">● ${c.llamada||'Feliz Navidad desde Valencia 🎄'}</div></div>`;
   (c.burbujas||[]).forEach(b=>{ov+=burbuja(b[0],b[1],b[2],lt,b[3],{cola:b[4]||'izq',size:b[5]||40,w:b[6]||480,fin:b[7]})});
  }
+ if(m==='uvas'){const tu=c.tu??1.5,tg=c.tg??.42,n=Math.max(0,Math.min(12,Math.floor((lt-tu)/tg)+1));
+  bg=`<rect width="1080" height="1400" fill="#0b1020"/><rect width="1080" height="1400" fill="url(#nvW)" opacity=".55"/>
+   <g transform="translate(560,200)"><rect width="440" height="520" rx="10" fill="#081428"/>${[...Array(5)].map((_,i)=>{const k=((lt*.5+i*.23)%1),x=60+((i*97)%320),y=420-k*300,r=k*90;return `<g opacity="${(1-k)*.9}">${[...Array(10)].map((_,j)=>`<line x1="${x}" y1="${y}" x2="${x+r*Math.cos(j*.63)}" y2="${y+r*Math.sin(j*.63)}" stroke="${LUZ[(i+j)%5]}" stroke-width="4"/>`).join('')}</g>`}).join('')}
+   <rect x="0" y="0" width="12" height="520" fill="#3a2414"/><rect x="214" y="0" width="12" height="520" fill="#3a2414"/><rect x="428" y="0" width="12" height="520" fill="#3a2414"/><rect y="254" width="440" height="12" fill="#3a2414"/></g>
+   ${guirnalda(t,40)}<rect y="1080" width="1080" height="320" fill="url(#nvF)"/>
+   <g transform="translate(640,1080)"><rect x="-70" y="-230" width="150" height="230" rx="18" fill="#c8372d"/><rect x="-70" y="-230" width="150" height="230" rx="18" fill="none" stroke="#8a1f18" stroke-width="6"/><rect x="-20" y="-270" width="50" height="44" rx="10" fill="none" stroke="#333" stroke-width="10"/><rect x="-70" y="-130" width="150" height="10" fill="#8a1f18"/><circle cx="-45" cy="6" r="12" fill="#222"/><circle cx="55" cy="6" r="12" fill="#222"/></g>`;
+  fr=P('primo',{gorra:null,id:'yo2',x:360,y:1330,s:1.2,accion:'idle',mood:n>=12?'feliz':'',t})+`<g transform="translate(440,1060)"><ellipse rx="70" ry="26" fill="#e9e2d4"/>${[...Array(12-n)].map((_,i)=>`<circle cx="${-50+(i%6)*20}" cy="${-14-Math.floor(i/6)*16}" r="11" fill="#7a9a3a"/>`).join('')}</g>`;
+  lb=lobo('der',930,1340,720,t);fr+=sombra(930,1335,120);
+  const P2=c.pais2||'COLOMBIA',h1=c.hora1||'00:00',h2=c.hora2||'18:00';
+  ov=`<div class="abs glass" style="left:60px;top:260px;padding:20px 30px;border-radius:26px;text-align:center"><div style="font-size:24px;font-weight:900;letter-spacing:4px;color:#ffd24d">VALENCIA 🇪🇸</div><div style="font-size:96px;font-weight:900;letter-spacing:-2px">${h1}</div></div>
+   <div class="abs glass" style="left:60px;top:470px;padding:14px 26px;border-radius:22px;text-align:center;opacity:${ease((lt-(c.t2??.8))/.4)}"><div style="font-size:20px;font-weight:900;letter-spacing:4px;color:#7fd0ff">${P2} 🇨🇴</div><div style="font-size:56px;font-weight:900">${h2}</div></div>
+   <div class="abs" style="left:60px;right:60px;top:1180px;display:flex;gap:10px;justify-content:center">${[...Array(12)].map((_,i)=>`<div style="width:54px;height:54px;border-radius:50%;background:${i<n?'#7a9a3a':'#ffffff18'};border:3px solid ${i<n?'#b5e06a':'#ffffff30'};transform:scale(${i===n-1?1.25:1});font-size:22px;font-weight:900;display:flex;align-items:center;justify-content:center">${i<n?i+1:''}</div>`).join('')}</div>`;
+  if(c.burbuja)ov+=burbuja(c.burbuja,c.bx??480,c.by??620,lt,c.tb??.3,{cola:'izq',size:40,w:520});
+ }
+ if(m==='maleta'){const px=lerp(-150,1250,lt/c.dur),ph=t*6.4;
+  bg=`<defs><linearGradient id="amn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a55"/><stop offset=".6" stop-color="#c86a7a"/><stop offset="1" stop-color="#f2b27a"/></linearGradient></defs><rect width="1080" height="1400" fill="url(#amn)"/>
+   ${[...Array(9)].map((_,i)=>{const x=i*130-20,h=380+((i*137)%260),cs=['#f2d38a','#e8b59a','#9fc3e0','#f0e2c4','#d9a3b0'];return `<rect x="${x}" y="${1150-h}" width="124" height="${h}" fill="${cs[i%5]}" opacity=".9"/>${[...Array(Math.floor(h/90))].map((_,r)=>`<rect x="${x+18}" y="${1150-h+20+r*90}" width="34" height="46" fill="#2a3a5a" opacity=".6"/><rect x="${x+70}" y="${1150-h+20+r*90}" width="34" height="46" fill="#2a3a5a" opacity=".6"/>`).join('')}`}).join('')}
+   <rect y="1150" width="1080" height="250" fill="#8d8f96"/><rect y="1240" width="1080" height="160" fill="#4a4d55"/>${guirnalda(t,180)}`;
+  fr=P('primo',{gorra:null,id:'yo3',x:px,y:1260,s:1.05,accion:'walk',ph,mood:'feliz',t})+`<g transform="translate(${px-90},1262) rotate(-8)"><rect x="-40" y="-150" width="90" height="140" rx="14" fill="#c8372d"/><rect x="-4" y="-200" width="10" height="56" fill="#333"/><circle cx="-24" cy="0" r="10" fill="#222"/><circle cx="34" cy="0" r="10" fill="#222"/></g>`+sombra(900,1275,120);
+  lb=lobo('der',900,1280,700,t);
+  if(c.burbuja)ov=burbuja(c.burbuja,c.bx??80,c.by??300,lt,c.tb??.5,{cola:'izq',size:42,w:560});
+ }
+ if(m==='llamada'&&c.hora)ov+='';
  return `<div class="abs" style="left:0;top:0;width:1080px;height:1400px;overflow:hidden;transform-origin:540px 900px;transform:scale(${z})">${svgN(bg)}${lb}${svgN(fr)}</div>${fadeB}${ov}`};
 function svgMini(){let s='<svg width="426" height="220" viewBox="0 30 426 260"><ellipse cx="213" cy="230" rx="170" ry="40" fill="#f4f4f4"/>';
  [[150,200],[213,195],[276,200],[180,150],[246,150],[213,105]].forEach(([a,b])=>{s+=`<circle cx="${a}" cy="${b}" r="42" fill="url(#nvB)"/><circle cx="${a-12}" cy="${b-14}" r="9" fill="#fff4c8" opacity=".6"/>`});
@@ -157,5 +180,6 @@ window.EXTRA_EV=Object.assign(window.EXTRA_EV||{},{
   if(m==='primo'){ev.push({t:a+(c.tb??.3),k:'pop'});(c.anos||[]).forEach((_,i)=>ev.push({t:a+((c.tas||[])[i]??((c.ta??3)+i*.45)),k:'tick'}));if(c.remate)ev.push({t:a+(c.tr??5.2),k:'pop'})}
   if(m==='movil'){ev.push({t:a+.1,k:'whoosh'},{t:a+(c.tt??1.2),k:'teclas',d:Math.max(.5,(c.tp??4)-(c.tt??1.2)-.4)},{t:a+(c.tp??4),k:'ding'});(c.mensajes||[]).forEach(m2=>ev.push({t:a+m2[1],k:'pop'}))}
   if(m==='cierre')ev.push({t:a+(c.tv??.6),k:'ding'});
+  if(m==='uvas')for(let i=0;i<12;i++)ev.push({t:a+(c.tu??1.5)+i*(c.tg??.42),k:'ding'});
  }});
 })();

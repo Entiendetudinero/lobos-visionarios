@@ -1,0 +1,9 @@
+[
+{"tipo":"novena","modo":"uvas","dur":6,"musica":"novena","tu":99,"t2":1.2,"burbuja":"¿Uvas… o maleta? 🍇🧳","tb":0.3,"bx":250,"by":640,"text":"¿Uvas o maleta?","voz":"{intriga} En España, doce uvas. | En Colombia, la maleta por la cuadra. | {golpe} ¿Y si vives entre los dos?"},
+{"tipo":"novena","modo":"uvas","dur":9,"tono":"cercano","tu":0.8,"tg":0.42,"t2":5.5,"text":"Doce uvas en Valencia","voz":"A las doce, en Valencia, te comes las uvas con los amigos de aquí. | {cercano} Y mientras, en Colombia… todavía son las seis de la tarde."},
+{"tipo":"novena","modo":"llamada","dur":8,"tono":"ilusion","llamada":"06:00 · AÑO NUEVO EN COLOMBIA 🇨🇴","burbujas":[["¡Feliz año, mijo! 🎉",440,400,2.4,"der",42,520]],"text":"Celebras dos veces","voz":"Así que a las seis de la mañana, otra vez: | videollamada, abrazos por la pantalla… | {ilusion} y celebras el año nuevo dos veces."},
+{"tipo":"novena","modo":"maleta","dur":7,"tono":"cercano","burbuja":"Por si acaso 🧳","tb":3.0,"text":"La vuelta a la cuadra","voz":"Y sí: también das la vuelta a la cuadra con la maleta. | Por si acaso. | Que 2027 traiga viajes… y volver a casa."},
+{"tipo":"novena","modo":"cierre","dur":7,"tono":"calma","tv":0.5,"llamada":"VIDEOLLAMADA · COLOMBIA 🇨🇴","frase":"Dos países, una manada","tf":3.2,"text":"El doble de familia","voz":"Porque vivir entre dos países no es estar partido en dos. | Es tener el doble de familia."},
+{"tipo":"titulo","dur":5,"tono":"ilusion","tag":"TU PROPÓSITO 2027","big":"Algo tuyo","size":150,"sub":"que dependa de ti, desde el *móvil*","text":"Un propósito que dependa de ti","voz":"Y este año, pide un propósito que dependa de ti: | algo tuyo, desde el móvil."},
+{"tipo":"outro","dur":5,"tono":"cercano","pill":"Mándaselo 🐺","kicker":"🐺 Lejos de casa","text":"Mándaselo a quien celebra dos veces","voz":"Feliz año nuevo, manada. | Mándaselo a quien este año también celebra dos veces."}
+]
