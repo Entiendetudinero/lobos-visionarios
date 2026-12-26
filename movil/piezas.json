@@ -1727,15 +1727,15 @@
    "hora": "20:41",
    "formato": "historia",
    "titulo": "Safari: 🌄 Buenas tardes, manada: hoy el plan fue otro",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-26_safari_1.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-26_safari_1.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4060876898040075549",
    "textos": {
     "tiktok": "",
     "facebook": ""
