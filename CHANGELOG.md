@@ -4,7 +4,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 
 ## [1.35.0] · 2026-12-26 · YouTube Shorts
 ### Añadido
-- `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*` y la variable `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
+- `publicar.py` sube cada reel también a YouTube como Short público, después de Instagram, Facebook y TikTok. Queda apagado hasta poner los secretos `YOUTUBE_*`; solo publica en el canal fijado en `YOUTUBE_CHANNEL_ID`. Guía: `00-docs/guia-youtube.md`.
 - Página `/legal/`: mención a los servicios de la API de YouTube.
 - Imagen del canal en `perfiles/youtube/` (perfil, portada, marca de agua, ejemplos de miniatura y textos). Fuentes y plantilla de miniaturas en `01-marca/youtube/`.
 

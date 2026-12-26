@@ -27,7 +27,7 @@ Nunca pegues estas claves en el chat.
 
 ## Activar
 
-*Actions → Comprobar conexión → Run workflow* muestra el nombre y el ID del canal conectado. Si es el correcto, se pone ese ID en la variable `YOUTUBE_CHANNEL_ID` y desde ahí el robot publica. Sin esa variable no sube nada, y si el permiso es de otro canal, tampoco.
+El canal de la marca (`UC-jmLKFAlWxua0BdXJEFn0Q`) está fijado en los workflows. *Actions → Comprobar conexión → Run workflow* debe decir "publicación activada" con el nombre del canal. Si el permiso guardado es de otro canal, el robot no sube nada.
 
 ## Uso
 
