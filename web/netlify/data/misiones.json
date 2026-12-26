@@ -78,7 +78,7 @@
       "prompts": [
         {
           "titulo": "CRAFT: tu oferta en una frase",
-          "texto": "Contexto: vivo en [tu país] y quiero vender por internet. Sé de [lo que sabes hacer o te apasiona] y tengo [tiempo al día] al día.\nRol: actúa como un estratega de negocios digitales con 10 años de experiencia en Latinoamérica y España.\nAcción: propónme 5 ofertas posibles. Cada una en una frase con la forma «Ayudo a [quién] a [resultado] sin [miedo o problema]».\nFormato: una tabla con la frase, el público, un precio de entrada entre 5 y 30 € y por qué se vendería.\nTono: claro, directo, como si me hablara un amigo que sabe del tema."
+          "texto": "Contexto: vivo en [tu país] y quiero vender por internet. Sé de [lo que sabes hacer o te apasiona] y tengo [tiempo al día] al día.\nRol: actúa como un estratega de negocios digitales con 10 años de experiencia en Latinoamérica y España.\nAcción: propónme 5 ofertas posibles. Cada una en una frase con la forma «Ayudo a [quién] a [resultado] sin [miedo o problema]».\nFormato: una tabla con la frase, el público, un precio de entrada entre 5 y 30 USD y por qué se vendería.\nTono: claro, directo, como si me hablara un amigo que sabe del tema."
         },
         {
           "titulo": "Afina la ganadora",
@@ -300,7 +300,7 @@
         "Último día, y es el que más importa: hoy pones algo a la venta.",
         "No hace falta un curso enorme. Puede ser una guía, una plantilla, una sesión o un servicio. Lo que salió en tu misión 1.",
         "Para cobrar por internet desde Colombia o España, Hotmart te lo pone fácil: subes el producto, pones el precio y te da un enlace de pago.",
-        "El precio: empieza bajo, para que comprar sea fácil. Entre 5 y 20 euros, o su equivalente en pesos.",
+        "El precio: empieza bajo, para que comprar sea fácil. Entre 5 y 20 USD, o su equivalente en tu moneda.",
         "Y para venderlo, un post en cuatro partes: el problema, lo que cambia con tu producto, qué incluye y la llamada a la acción.",
         "Tu primera venta no te hará rico. Te demostrará que funciona, y eso lo cambia todo.",
         "Bienvenido de verdad a la manada. Ahora a repetir cada semana."
@@ -312,7 +312,7 @@
       "prompts": [
         {
           "titulo": "Tu producto en una página",
-          "texto": "Mi oferta es: [tu frase de la misión 1]. Diseña un producto digital sencillo que pueda crear en 3 días: nombre, qué incluye (máximo 5 partes), formato (PDF, vídeos, plantillas o sesión) y precio de entrada en euros y en pesos colombianos. Dame también la descripción para Hotmart en 5 líneas."
+          "texto": "Mi oferta es: [tu frase de la misión 1]. Diseña un producto digital sencillo que pueda crear en 3 días: nombre, qué incluye (máximo 5 partes), formato (PDF, vídeos, plantillas o sesión) y precio de entrada en USD (y su equivalente en pesos colombianos). Dame también la descripción para Hotmart en 5 líneas."
         },
         {
           "titulo": "Post de venta en 4 partes",
