@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.47.0] · 2026-12-27 · Guía gratis «La mina de oro digital» (borrador)
+### Añadido
+- `web/gratis/` (lobosvisionarios.es/gratis): infoproductos, dropshipping, productos inteligentes y canales de YouTube automatizados, con test, calculadora, prompts para copiar y las 3 llaves que llevan al curso.
+
 ## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
 ### Añadido
 - 3.er reel del día a las 22:40 del 2, 3 y 4 de enero (LV-069 a LV-071): plan de 15 minutos, WhatsApp sin sonar a robot y 3 preguntas antes de tu producto digital.
