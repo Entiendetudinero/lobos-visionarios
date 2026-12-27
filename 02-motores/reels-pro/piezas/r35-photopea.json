@@ -1,0 +1,84 @@
+[
+{
+"tipo": "ultimahora",
+"dur": 6,
+"musica": "trap",
+"fondoTodo": "prisma",
+"tonoTodo": "valor",
+"tono": "alerta",
+"clip": "clips/diseno-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"big": "¿ESTO ES LEGAL?",
+"bigSize": 100,
+"hora": "DOMINGO 10",
+"titular": "Una web gratis abre *archivos* *de* *Photoshop* en tu navegador",
+"size": 72,
+"faldon": "Sin instalar nada. *Sin pagar*",
+"ticker": "PÁGINAS QUE DEBERÍAN ESTAR PROHIBIDAS",
+"text": "Sin instalar nada",
+"voz": "Una página abre archivos de Photoshop… en tu navegador. | {golpe} Gratis. Y sin instalar nada. | {intriga} ¿Y eso es legal? | {cercano} Sí. Tranquilo."
+},
+{
+"tipo": "titulo",
+"dur": 5.5,
+"tono": "ilusion",
+"clip": "clips/pincel-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.5,
+"tag": "SE LLAMA",
+"big": "Photopea",
+"size": 190,
+"sub": "La creó un desarrollador: *Ivan Kutskir*",
+"text": "Photopea",
+"voz": "Se llama Fotopía. | {cercano} Y la creó un desarrollador: Iván Kutskir. Se mantiene con anuncios."
+},
+{
+"tipo": "lista",
+"dur": 12,
+"tono": "cercano",
+"clip": "clips/pincel-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.88,
+"h": "PARA TU NEGOCIO",
+"icons": [
+"🖼️",
+"✂️",
+"🔤"
+],
+"items": [
+"Abre esa plantilla que no podías|Los archivos .PSD",
+"Recorta tu producto|Capas y selección, como en los programas caros",
+"Cambia el texto del cartel|Y guárdalo en JPG"
+],
+"text": "Tres usos",
+"voz": "¿Para qué te sirve? | Para abrir esa plantilla que te mandaron, y no podías. | Para recortar tu producto. | Y para cambiar el precio de un cartel, sin pedírselo a nadie."
+},
+{
+"tipo": "mito",
+"dur": 7.5,
+"tono": "intriga",
+"clip": "clips/oficina-2",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"mito": "Necesito programas caros",
+"verdad": "Necesitas *una idea clara* y saber dónde buscar",
+"size": 92,
+"t2": 2.6,
+"text": "No era el programa",
+"voz": "Muchos no empiezan porque les faltan programas. | {golpe} No era el programa. | {cercano} Era que nadie les dijo dónde buscar."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Sígueme, hay más 🔓",
+"kicker": "🐺 Páginas prohibidas",
+"text": "Mándaselo a quien diseña",
+"voz": "Tengo más páginas así. Sígueme, y las vas viendo. | Y mándaselo a quien sigue pagando por recortar una foto."
+}
+]

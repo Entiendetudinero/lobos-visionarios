@@ -1,0 +1,119 @@
+[
+{
+"tipo": "phone",
+"dur": 8.5,
+"musica": "cine",
+"fondoTodo": "tunel",
+"tonoTodo": "noticia",
+"tono": "susurro",
+"clip": "clips/llamadanoche-6",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.75,
+"sfx": [
+{
+"t": 0,
+"k": "telefono",
+"d": 2.4
+},
+{
+"t": 3.6,
+"k": "tension",
+"d": 4.5
+}
+],
+"titulo": "Número desconocido",
+"subt": "Llamada · 02:47",
+"msgs": [
+{
+"de": "bot",
+"t": 2.9,
+"txt": "Mamá, soy yo 😢"
+},
+{
+"de": "bot",
+"t": 5.0,
+"txt": "He tenido un accidente. Necesito dinero ya"
+}
+],
+"ph": "02:47",
+"text": "Mamá, soy yo",
+"voz": "Son las tres de la mañana. | [ef_dora] {prisa} ¡Mamá! ¡Mamá, soy yo! | He tenido un accidente. | ¡Necesito dinero, por favor!"
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "golpe",
+"clip": "clips/domingo-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"sfx": [
+{
+"t": 3.0,
+"k": "bomba"
+}
+],
+"tag": "ES SU VOZ. LA RECONOCES",
+"big": "Pero no es ella",
+"size": 140,
+"sub": "Tu hija está *durmiendo*",
+"text": "No es ella",
+"voz": "Es su voz. La reconocerías entre mil. | {intriga} Pero tu hija… está durmiendo. | {golpe} No es ella."
+},
+{
+"tipo": "presentador",
+"dur": 9,
+"etiqueta": "ALERTA REAL",
+"titular": "Clonan una voz con *unos pocos segundos* de audio",
+"text": "Avisa el Banco de España",
+"voz": "{alerta} Buenas noches, manada. Esto ya está pasando. | {normal} El Banco de España avisa: con unos pocos segundos de audio, la inteligencia artificial puede copiar una voz. | {intriga} También la de los tuyos."
+},
+{
+"tipo": "lista",
+"dur": 14,
+"tono": "cercano",
+"clip": "clips/llamadanoche-4",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"h": "SI TE LLAMAN ASÍ",
+"icons": [
+"🧊",
+"📞",
+"🔑"
+],
+"items": [
+"Respira y cuelga|La prisa es el truco",
+"Llama tú|A su número de siempre",
+"Pide la palabra clave|La que solo sabe tu familia"
+],
+"text": "Tres cosas",
+"voz": "Si te llaman así, tres cosas. | Una: respira, y cuelga. La prisa es el truco. | Dos: llama tú, a su número de siempre. | {golpe} Y tres: pide la palabra clave."
+},
+{
+"tipo": "titulo",
+"dur": 7,
+"tono": "cercano",
+"clip": "clips/domingo-4",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.9,
+"tag": "HAZLO ESTA NOCHE",
+"big": "Elegid una palabra",
+"size": 130,
+"sub": "Rara, fácil y *solo vuestra*",
+"text": "Una palabra vuestra",
+"voz": "¿No tenéis palabra clave? | Elegidla hoy, en la cena. | {ilusion} Una rara, fácil de recordar… y solo vuestra."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Mándaselo a tu madre ❤️",
+"kicker": "🐺 La manada se cuida",
+"text": "Hoy, no mañana",
+"voz": "Mándaselo a tu madre. | {golpe} Hoy. No mañana.",
+"nota": "Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España"
+}
+]

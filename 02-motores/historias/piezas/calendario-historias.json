@@ -362,7 +362,7 @@
   "tag": "14,99 USD",
   "h2": "Menos que una *cena fuera*",
   "p": [
-   "Y te llevas un sistema que trabaja para ti todo el año."
+   "7 misiones para montar tu sistema. El trabajo lo pones tú."
   ],
   "pill": "Escríbeme *CURSO* por DM"
  },
@@ -598,7 +598,7 @@
   "hora": "19:40",
   "tag": "PROMPT DEL DÍA",
   "h2": "Tu meta en *números*",
-  "box": "«Quiero ganar [X] USD al mes vendiendo [Y]. ¿Cuántas ventas al día necesito?»",
+  "box": "«Quiero vender [X] unidades al mes de [Y]. ¿Cuántas ventas al día necesito?»",
   "esquina": "🐺",
   "pie": "Haz captura 📸"
  },
