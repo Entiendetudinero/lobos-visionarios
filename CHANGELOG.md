@@ -2,10 +2,20 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.46.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts (borrador)
+## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts (borrador)
 ### Añadido
 - `02-motores/largos`: siete escenas nuevas (negro, onda, codigo, capas, pistas, tira, puertas) y palabras inglesas leídas como suenan.
 - Guion del vídeo largo del 3 de enero y de 5 Shorts del 30 dic al 3 ene, en borrador.
+
+## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
+### Añadido
+- 3.er reel del día a las 22:40 del 2, 3 y 4 de enero (LV-069 a LV-071): plan de 15 minutos, WhatsApp sin sonar a robot y 3 preguntas antes de tu producto digital.
+- 16 historias (LV-H056 a LV-H071) a las 08:40, 11:40, 16:40, 21:40 y 22:40 para llegar a 8 al día.
+- `voz.py`: las palabras en inglés suenan como en inglés (WhatsApp, YouTube, Instagram…).
+
+## [1.45.0] · 2026-12-27 · Un reel al día en YouTube desde el 2 ene
+### Cambiado
+- LV-028 (3 ene) y LV-029 (4 ene) con `"youtube": false`: desde el 2 ene, solo el mejor reel de cada día sale también como Short. El otro Short lo saca el hilo de YouTube del vídeo largo, a las 17:00.
 
 ## [1.44.0] · 2026-12-27 · Norma de espacio y copias
 ### Cambiado
