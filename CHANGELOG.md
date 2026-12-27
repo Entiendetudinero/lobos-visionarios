@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.47.0] · 2026-12-27 · Ritmo de enero, tanda 2 (borrador)
+### Añadido
+- 9 reels en borrador del 4 al 7 de enero (LV-029, 053, 030 y LV-072 a LV-077): con ellos hay 3 reels al día del 3 al 7. Sustituyen a tres piezas que estaban sin producir.
+- 22 historias en borrador (LV-H072 a LV-H093) para llegar a 8 al día del 5 al 7 de enero, por primera vez con vídeo real de fondo.
+- Historias: campo `clip` (fotogramas de `reels-pro/clips`) en `historia.html`. Créditos de Pixabay en `largos/clips/ritmo-enero-t2.creditos.txt`.
+### Corregido
+- LV-H056 y LV-H061 decían mal el día: el 2 de enero es sábado y el 3, domingo.
+
 ## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
 ### Añadido
 - 3.er reel del día a las 22:40 del 2, 3 y 4 de enero (LV-069 a LV-071): plan de 15 minutos, WhatsApp sin sonar a robot y 3 preguntas antes de tu producto digital.
