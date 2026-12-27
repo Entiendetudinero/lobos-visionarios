@@ -49,13 +49,31 @@ TONOS = {"normal": (1, 0, 1, 1), "intriga": (.86, -1.6, .78, 1.7), "alerta": (1.
          "ilusion": (1.05, 1.3, 1, .9), "calma": (.94, -.7, .88, 1.25), "golpe": (.88, -1.2, 1, 2.1),
          "cercano": (.98, .4, .92, 1.1)}
 
+# Palabras inglesas con su sonido real (no "españolizadas"), en fonemas IPA. Pedido de Anderson (27 dic 2026).
+FON = {"instagram": "ˈinstaɡɾam", "facebook": "fˈeisbuk", "youtube": "jutˈub", "tiktok": "tˈiktok", "reel": "rˈil", "reels": "rˈils",
+       "whatsapp": "ɡwˈasap", "business": "bˈisnes", "shorts": "ʃˈoɾts", "online": "onlˈain", "chatgpt": "tʃˌat dʒˌi pi tˈi", "canva": "kˈanba"}
+
+def kcrear(k, txt, voz, v):
+    import re
+    if not any(re.sub(r"[^a-z]", "", w.lower()) in FON for w in txt.split()):
+        return k.create(txt, voice=voz, speed=v, lang="es")
+    out, buf = [], []
+    for w in re.split(r"(\s+)", txt):
+        key = re.sub(r"[^a-z]", "", w.lower())
+        if key in FON:
+            if "".join(buf).strip(): out.append(k.tokenizer.phonemize("".join(buf), "es"))
+            buf = []; out.append(re.match(r"^\W*", w).group() + FON[key] + re.search(r"\W*$", w).group())
+        else: buf.append(w)
+    if "".join(buf).strip(): out.append(k.tokenizer.phonemize("".join(buf), "es"))
+    return k.create(" ".join(out), voice=voz, speed=v, is_phonemes=True)
+
 def tono_audio(k, txt, voz, v, semi, SR):
     """Cambia el tono sin cambiar la velocidad final: genera más lento/rápido y remuestrea."""
     if not semi:
-        return k.create(txt, voice=voz, speed=v, lang="es")
+        return kcrear(k, txt, voz, v)
     from scipy.signal import resample_poly
     r = 2 ** (semi / 12)
-    a, SR = k.create(txt, voice=voz, speed=v / r, lang="es")
+    a, SR = kcrear(k, txt, voz, v / r)
     p, q = int(round(1000 / r)), 1000
     return resample_poly(a, p, q).astype(np.float32), SR
 
