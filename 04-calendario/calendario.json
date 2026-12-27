@@ -4091,6 +4091,37 @@
       ],
       "estado_redes": {},
       "formula": "AIDA"
+    },
+    {
+      "id": "LV-068",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "educar",
+      "titulo": "5 palabras para la foto de tu producto",
+      "gancho": "¿Misma taza?",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/borradores/foto-prompt-5-palabras/reel_foto-prompt-5-palabras_v1.mp4"
+      ],
+      "pie": "Tu producto no es feo: la foto sí 📸\nNo le digas a la IA «hazme una foto bonita». Súbele la foto de tu móvil y pégale este prompt:\n«Mejora esta foto de producto: luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.»\nPruébalo en la IA de imágenes que uses y cuéntame cómo te quedó 👇\nGuárdalo para tu próxima foto, y mándaselo a ese amigo que vende con fotos oscuras 🐺\n(Fotos del vídeo generadas con IA, SDXL Turbo; la «de móvil» también es simulada)",
+      "hashtags": "#fotografiadeproducto #inteligenciaartificial #emprendedores #ventasporinternet #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "27 dic: idea del radar (estructura del Short en hindi de 1 M de vistas, sin copiar imágenes ni guion; Anderson: «me gusta dale fuego»). Cada paso es una imagen REAL generada con ese prompt (SDXL Turbo, misma semilla, img2img desde la foto «de móvil», también de IA). Reel extra junto al carrusel LV-023. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
     }
   ],
   "franjas": {

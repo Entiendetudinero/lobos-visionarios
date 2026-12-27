@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(Montserrat.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;font-family:M,sans-serif;color:#fff;background:#040915}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(ellipse at 50% 30%,#123a6e 0%,#071630 45%,#030812 100%)}
+#glow{left:-200px;top:200px;width:1480px;height:1480px;border-radius:50%;background:radial-gradient(circle,rgba(46,168,255,.22),rgba(46,168,255,0) 60%)}
+#seal{left:54px;top:60px;display:flex;align-items:center;gap:18px}
+#seal img{width:86px;height:86px;border-radius:50%;border:3px solid #2EA8FF;box-shadow:0 0 24px rgba(46,168,255,.6)}
+#seal b{font-size:30px;letter-spacing:2px;display:block}#seal i{font-style:normal;font-size:22px;color:#7fcbff;letter-spacing:3px}
+#top{left:60px;right:60px;top:200px;text-align:center;font-weight:800;font-size:76px;line-height:1.08;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#top .c{color:#5fd0ff}
+#dots{left:0;right:0;top:330px;display:flex;justify-content:center;gap:22px}
+#dots span{width:34px;height:34px;border-radius:50%;border:4px solid rgba(255,255,255,.35)}#dots span.on{background:#2EA8FF;border-color:#2EA8FF;box-shadow:0 0 18px #2EA8FF}
+#card{left:130px;top:410px;width:820px;height:1025px;border-radius:38px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 4px rgba(255,255,255,.08)}
+#card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#scan{top:0;bottom:0;width:10px;background:linear-gradient(90deg,rgba(95,208,255,0),#bff0ff,rgba(95,208,255,0));box-shadow:0 0 40px 12px rgba(95,208,255,.7)}
+#tag{left:50%;bottom:40px;transform:translateX(-50%);background:rgba(4,12,28,.78);border:2px solid #2EA8FF;border-radius:60px;padding:16px 34px;font-size:40px;font-weight:800;white-space:nowrap}
+#split{left:40px;right:40px;top:470px;height:1000px;display:flex;gap:24px}
+#split div{flex:1;position:relative;border-radius:30px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#split img{width:100%;height:100%;object-fit:cover}#split b{position:absolute;left:0;right:0;bottom:26px;text-align:center;font-size:44px;text-shadow:0 3px 14px #000}
+#bar{left:70px;right:70px;top:1480px;min-height:190px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.18);border-radius:30px;padding:26px 34px 26px 96px;font-size:36px;line-height:1.35;color:#d7e9ff}
+#bar:before{content:'✦';position:absolute;left:30px;top:24px;font-size:44px;color:#5fd0ff}
+#bar .n{color:#5fd0ff;font-weight:800}#bar .cur{display:inline-block;width:4px;height:38px;background:#5fd0ff;vertical-align:-6px;margin-left:3px}
+#cap{left:60px;right:60px;top:1710px;text-align:center;font-size:46px;font-weight:800;text-shadow:0 4px 18px #000}
+#note{left:0;right:0;bottom:26px;text-align:center;font-size:20px;color:rgba(255,255,255,.55)}
+#save{left:50%;top:1180px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;background:#2EA8FF;border-radius:80px;padding:24px 54px;font-size:52px;font-weight:800;box-shadow:0 0 40px rgba(46,168,255,.8)}
+#save svg{width:58px;height:58px}
+#pc{left:90px;right:90px;top:470px;background:rgba(255,255,255,.95);color:#0b1830;border-radius:34px;padding:50px 54px;font-size:44px;line-height:1.4;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#pc small{display:block;font-size:28px;color:#2b6cb0;font-weight:800;letter-spacing:2px;margin-bottom:18px}
+#wolf{left:190px;top:470px;width:700px;height:700px;border-radius:50%;background:url(lobo-real.png) center/cover;box-shadow:0 0 90px rgba(46,168,255,.8);border:6px solid #2EA8FF}
+#handle{left:0;right:0;top:1250px;text-align:center;font-size:44px;color:#7fcbff;font-weight:800}
+#flash{inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div id="bg" class="abs"></div><div id="glow" class="abs"></div>
+<div id="card" class="abs"><img id="ia"><img id="ib"><div id="scan" class="abs"></div><div id="tag" class="abs"></div></div>
+<div id="split" class="abs"><div><img src="f0.jpg"><b>0 palabras</b></div><div><img src="f5.jpg"><b>5 palabras</b></div></div>
+<div id="pc" class="abs"><small>PROMPT · GUÁRDALO</small>Mejora esta foto de producto: <b>luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.</b></div>
+<div id="save" class="abs"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg>GUÁRDALO</div>
+<div id="wolf" class="abs"></div><div id="handle" class="abs">@lobosvisionariosia</div>
+<div id="top" class="abs"></div><div id="dots" class="abs"><span></span><span></span><span></span><span></span><span></span></div>
+<div id="bar" class="abs"></div><div id="cap" class="abs"></div>
+<div id="seal" class="abs"><img src="lobo-real.png"><div><b>LOBOS VISIONARIOS IA</b><i>FOTO PRO CON IA</i></div></div>
+<div id="note" class="abs">Fotos generadas con IA (SDXL Turbo) con este prompt · la foto «de móvil» también es simulada</div>
+<div id="flash" class="abs"></div>
+<script>
+const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let D=null;window.setup=d=>{D=d};
+const W=['luz de estudio suave','fondo neutro','sombra de contacto','lente 85 mm, fondo desenfocado','tono cálido de catálogo'];
+const show=(id,o,ty=0,sc=1)=>{const e=$(id);e.style.display=o>0.001?'':'none';e.style.opacity=o;e.style.transform=(id==='save'?'translateX(-50%) ':'')+`translateY(${ty}px) scale(${sc})`};
+function card(a,b,mix,sweep){$('ia').src=`f${a}.jpg`;$('ib').src=`f${b}.jpg`;$('ib').style.clipPath=`inset(0 ${100-mix*100}% 0 0)`;const s=$('scan');s.style.display=sweep?'':'none';s.style.left=(mix*820-5)+'px'}
+window.frame=t=>{if(!D)return;let tr=D.tramos[0];for(const x of D.tramos)if(t>=x.t0-.25)tr=x;const lt=t-tr.t0,K=tr.k;
+ ['split','pc','save','wolf','handle'].forEach(i=>show(i,0));show('card',0);show('dots',0);show('bar',0);$('tag').style.display='none';$('flash').style.opacity=0;
+ let top='';const zoom=1+.02*Math.sin(t*.6);
+ if(K==='hook'){show('card',1,0,(t<1?1.04-.04*t:1)*zoom);if(t<1)card(5,5,1,0);else card(0,0,1,0);$('flash').style.opacity=t>1&&t<1.12?(1.12-t)*6:0;
+  if(t>1)$('card').style.transform+=` translateX(${t<1.2?Math.sin(t*90)*14:0}px)`;top='¿Misma <span class="c">taza</span>?'}
+ else if(K==='regla'){show('card',1,0,zoom);card(0,0,1,0);show('bar',ease(lt/.4));const s='Hazme una foto bonita';const n=Math.floor(cl((lt-.2)/1.2)*s.length);
+  const x=lt>tr.frases[2]?.t0-tr.t0;$('bar').innerHTML=x?'Mejora esta foto de producto: <span class="cur"></span>':`<s style="opacity:${lt>1.9?.5:1}">${s.slice(0,n)}</s><span class="cur"></span>`;
+  top=x?'Di estas <span class="c">5 palabras</span>':'No le digas<br>«hazme una foto bonita»';show('dots',1)}
+ else if(K[0]==='p'&&K.length===2){const n=+K[1];show('card',1,0,zoom);const m=ease((lt-1.0)/.9);card(n-1,n,m,m>0&&m<1);
+  const tg=$('tag');tg.style.display=lt>1.6?'':'none';tg.textContent=tr.sub;tg.style.opacity=ease((lt-1.6)/.3);
+  show('bar',1);const nw=W[n-1],k=Math.floor(cl((lt-.25)/.9)*nw.length);$('bar').innerHTML='Mejora esta foto de producto: '+W.slice(0,n-1).join(', ')+(n>1?', ':'')+`<span class="n">${nw.slice(0,k)}</span><span class="cur"></span>`;
+  show('dots',1);top=`PALABRA <span class="c">${n}/5</span>`}
+ else if(K==='split'){const a=back(lt/.5);show('split',cl(lt/.2),0,.9+.1*a);top=lt>tr.frases[2]?.t0-tr.t0?'Mismo producto.<br><span class="c">5 palabras.</span>':'<span class="c">0</span> vs <span class="c">5</span>'}
+ else if(K==='cta'){show('pc',ease(lt/.4),40*(1-ease(lt/.4)));const sv=tr.frases[1].t0-tr.t0;show('save',lt>sv?1:0,0,lt>sv?back((lt-sv)/.4)*(1+.03*Math.sin(t*8)):0);top='El prompt está<br>en el <span class="c">pie</span>'}
+ else if(K==='outro'){const a=back(lt/.7);show('wolf',cl(lt/.3),0,.6+.4*a);show('handle',ease((lt-.5)/.4));top='Mándaselo a ese amigo<br>que vende con <span class="c">fotos oscuras</span>'}
+ for(let i=0;i<5;i++)$('dots').children[i].className=(K[0]==='p'&&K.length===2&&i<+K[1])?'on':'';
+ $('top').innerHTML=top;$('top').style.fontSize=K==='regla'?'60px':'';$('top').style.top=(K==='regla'?190:K==='hook'?240:K[0]==='p'&&K.length===2?200:K==='outro'?230:250)+'px';
+ const tin=ease((t-tr.t0+.25)/.3);$('top').style.opacity=tin;$('top').style.transform=`translateY(${(1-tin)*30}px)`;
+ let fr=null;for(const f of tr.frases)if(t>=f.t0-.05&&t<=f.t1+.25)fr=f;$('cap').textContent=fr&&K!=='outro'?fr.txt.replace(/[«»]/g,'"'):'';$('cap').style.top=(K==='outro'?1380:1730)+'px';
+ $('note').style.display=K==='outro'?'none':'';
+};
+</script></body></html>

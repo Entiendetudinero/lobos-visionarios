@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.42.0] · 2026-12-27 · Reel «5 palabras para la foto de tu producto» (borrador)
+### Añadido
+- LV-068 en borrador para el 29 dic a las 19:40: foto de producto mejorada palabra a palabra, con imágenes reales generadas con IA.
+- Motor `02-motores/reels-pro/foto-prompt` (guion.json, build.py, escena.html, render.js, generar-fotos.py).
+
 ## [1.41.0] · 2026-12-27 · «Lobo, ¿qué hiciste?» aprobado
 ### Añadido
 - LV-067: primer reel del formato «Lobo, ¿qué hiciste?» (escena 3D con el avatar de Anderson y el Lobo), hoy 27 dic a las 19:40 como reel extra. Aprobado por Anderson.
