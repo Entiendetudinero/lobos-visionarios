@@ -14,6 +14,11 @@ CACHE = Path.home() / ".cache/voz-larga"; CACHE.mkdir(parents=True, exist_ok=Tru
 # Palabras inglesas escritas como suenan (los subtítulos conservan la forma original)
 SUENA = {"YouTube": "yutúb", "Instagram": "ínstagram", "Facebook": "féisbuk", "TikTok": "tíktok", "WhatsApp": "guásap", "Shorts": "chorts", "Short": "chort", "reels": "rils", "reel": "ril", "online": "onláin", "prompt": "prómt", "prompts": "prómts", "ChatGPT": "chat yipití", "Gemini": "yémini", "Google": "gúguel", "NotebookLM": "Notebook ele eme"}
 suena = lambda s: re.sub(r"\w+", lambda m: SUENA.get(m.group(0), m.group(0)), s)
+NIVEL = {"intriga": .72, "calma": .8, "golpe": 1.18, "alerta": 1.15, "ilusion": 1.08}  # el volumen también cuenta la historia
+def sala(a, mezcla):  # eco de sala corto: da peso a las frases clave
+    n = int(.9 * SR); ir = np.random.default_rng(3).standard_normal(n) * np.exp(-np.arange(n) / SR * 6.5); ir /= np.sqrt((ir ** 2).sum())
+    b = np.concatenate([a, np.zeros(int(.35 * SR))]); w = np.fft.irfft(np.fft.rfft(b, len(b) + n) * np.fft.rfft(ir, len(b) + n))[:len(b)]
+    w[-2400:] *= np.linspace(1, 0, 2400); return b + w * mezcla
 k, SR, t, pista, esc, subs = None, 24000, 0.0, [], [], []
 def silencio(s):
     global t
@@ -24,7 +29,11 @@ for e in guion:
         m = re.match(r"\{(\w+)\}", fr); tono = m.group(1) if m else e.get("tono", "normal"); txt = re.sub(r"\{\w+\}", "", fr).strip()
         otra = re.match(r"\[(\w+)\]", txt); voz = otra.group(1) if otra else VOZ; txt = re.sub(r"^\[\w+\]\s*", "", txt)  # "[ef_dora] ..." = segunda voz
         vel = e.get("vel", .97); f = CACHE / (hashlib.md5(f"{voz}|{vel}|{tono}|{suena(txt)}".encode()).hexdigest() + ".npy")  # solo se genera lo que cambia
-        if f.exists(): a = np.load(f)
+        viva = Path.home() / ".cache/voz-viva" / (hashlib.md5(f"{voz}|{tono}|{txt}".encode()).hexdigest() + ".wav")  # toma con más emoción (voz-viva.py), si existe
+        if viva.exists():
+            a, sr = sf.read(viva); assert sr == SR; a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * .1 * NIVEL.get(tono, 1)
+            if tono in ("golpe", "intriga"): a = sala(a, .22 if tono == "golpe" else .12)
+        elif f.exists(): a = np.load(f)
         else:
             k = k or V.modelo(); a, SR = V.decir(k, suena(txt), voz, vel, tono=tono); np.save(f, a)
         frases.append({"t": round(t, 3), "d": round(len(a) / SR, 3), "txt": txt, **({"v": voz} if otra else {})}); pista.append(a); t += len(a) / SR

@@ -66,7 +66,14 @@
   ],
   "cola": 0.35,
   "nota": "Escena de ficción",
-  "foco": 0.6
+  "foco": 0.6,
+  "sfx": [
+   [
+    "impact",
+    "f0",
+    0.45
+   ]
+  ]
  },
  {
   "clip": "brindis-2",
@@ -93,7 +100,25 @@
   ],
   "cola": 0.8,
   "nota": "Escena de ficción",
-  "foco": 0.45
+  "foco": 0.45,
+  "sfx": [
+   [
+    "latido",
+    "f0",
+    0.6
+   ],
+   [
+    "subida",
+    "f2",
+    -1.0,
+    1.0
+   ],
+   [
+    "impact",
+    "f2",
+    0.05
+   ]
+  ]
  },
  {
   "escena": "ficha",
@@ -125,15 +150,18 @@
   "sfx": [
    [
     "pop",
-    0.5
+    "f0",
+    0
    ],
    [
     "pop",
-    2.0
+    "f1",
+    0
    ],
    [
     "pop",
-    3.8
+    "f2",
+    0
    ]
   ]
  },
