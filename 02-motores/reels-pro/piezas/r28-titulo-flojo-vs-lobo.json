@@ -1,6 +1,84 @@
 [
-{"tipo": "versus", "dur": 14, "musica": "trap", "fondoTodo": "prisma", "tonoTodo": "valor", "tono": "cercano", "tb": 4.2, "tg": 12, "gana": "b", "a": {"n": "Título flojo", "icono": "😴", "fs": 54, "txt": "«Vendo pan casero»\n\nDice lo que es.\nNo dice *por qué hoy*."}, "b": {"n": "Título Lobo", "icono": "🐺", "fs": 54, "txt": "«El pan que se acaba antes de las 10»\n\nDan ganas de *llegar a tiempo*."}, "text": "Mismo pan, 2 títulos", "voz": "El mismo pan, dos títulos. | Arriba: vendo pan casero. Dice lo que es, y ya. | {intriga} Abajo: el pan que se acaba… antes de las diez. | {ilusion} ¿A cuál le haces caso?"},
-{"tipo": "lista", "dur": 12, "tono": "cercano", "clip": "clips/panadero-3", "clipN": 240, "clipColor": false, "clipOscuro": 0.8, "h": "3 TÍTULOS QUE PARAN EL DEDO", "icons": ["⏰", "🎯", "❓"], "items": ["Con hora o límite real|«Se acaba antes de las 10»", "Con nombre de persona|«Para mamás que no desayunan»", "Con pregunta|«¿Cuánto hace que no hueles pan?»"], "text": "Tres fórmulas", "voz": "Tienes tres fórmulas. | Una: pon una hora o un límite, pero que sea verdad. | Dos: di para quién es. | Tres: haz una pregunta que se pueda oler."},
-{"tipo": "app", "app": "claude", "home": false, "dur": 13, "tono": "cercano", "clip": "clips/panadero-1", "clipN": 240, "clipColor": false, "clipOscuro": 0.8, "paso": "PRUÉBALO", "pasoTxt": "Pega el prompt", "cps": 38, "wps": 9, "prompt": "Dame 3 títulos para mi publicación sobre arepas caseras en Valencia: uno con un límite real (hago 30 al día), uno que diga para quién es y uno con pregunta.", "respuesta": "**1.** Hago 30 arepas al día. La última sale antes de comer.\n**2.** Para el colombiano que lleva meses sin una arepa de verdad.\n**3.** ¿Cuánto hace que no desayunas como en casa?", "text": "Tres en un minuto", "voz": "Pídeselos a tu I A con un dato tuyo, uno de verdad. | {ilusion} Mira el segundo: para el colombiano que lleva meses sin una arepa de verdad. | Ese… no lo olvidas."},
-{"tipo": "outro", "dur": 5, "tono": "cercano", "pill": "¿Título 1, 2 o 3? 👇", "kicker": "🐺 Título Lobo", "text": "¿Con cuál te quedas?", "voz": "¿Tú con cuál te quedas: uno, dos, o tres? | Y mándaselo a quien vende cosas ricas.", "nota": "Ejemplos ilustrativos"}
+{
+"tipo": "versus",
+"dur": 14,
+"musica": "trap",
+"fondoTodo": "prisma",
+"tonoTodo": "valor",
+"tono": "cercano",
+"tb": 4.2,
+"tg": 12,
+"gana": "b",
+"a": {
+"n": "Título flojo",
+"icono": "😴",
+"fs": 54,
+"txt": "«Vendo pan casero»\n\nDice lo que es.\nNo dice *por qué hoy*."
+},
+"b": {
+"n": "Título Lobo",
+"icono": "🐺",
+"fs": 54,
+"txt": "«El pan que se acaba antes de las 10»\n\nDan ganas de *llegar a tiempo*."
+},
+"text": "Mismo pan, 2 títulos",
+"voz": "El mismo pan, dos títulos. | Arriba: vendo pan casero. Dice lo que es, y ya. | {intriga} Abajo: el pan que se acaba… antes de las diez. | {ilusion} ¿A cuál le haces caso?",
+"sfx": [
+{
+"t": 0,
+"k": "rasga"
+}
+]
+},
+{
+"tipo": "lista",
+"dur": 12,
+"tono": "cercano",
+"clip": "clips/panadero-3",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.8,
+"h": "3 TÍTULOS QUE PARAN EL DEDO",
+"icons": [
+"⏰",
+"🎯",
+"❓"
+],
+"items": [
+"Con hora o límite real|«Se acaba antes de las 10»",
+"Con nombre de persona|«Para mamás que no desayunan»",
+"Con pregunta|«¿Cuánto hace que no hueles pan?»"
+],
+"text": "Tres fórmulas",
+"voz": "Tienes tres fórmulas. | Una: pon una hora o un límite, pero que sea verdad. | Dos: di para quién es. | Tres: haz una pregunta que se pueda oler."
+},
+{
+"tipo": "app",
+"app": "claude",
+"home": false,
+"dur": 13,
+"tono": "cercano",
+"clip": "clips/panadero-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.8,
+"paso": "PRUÉBALO",
+"pasoTxt": "Pega el prompt",
+"cps": 38,
+"wps": 9,
+"prompt": "Dame 3 títulos para mi publicación sobre arepas caseras en Valencia: uno con un límite real (hago 30 al día), uno que diga para quién es y uno con pregunta.",
+"respuesta": "**1.** Hago 30 arepas al día. La última sale antes de comer.\n**2.** Para el colombiano que lleva meses sin una arepa de verdad.\n**3.** ¿Cuánto hace que no desayunas como en casa?",
+"text": "Tres en un minuto",
+"voz": "Pídeselos a tu I A con un dato tuyo, uno de verdad. | {ilusion} Mira el segundo: para el colombiano que lleva meses sin una arepa de verdad. | Ese… no lo olvidas."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "¿Título 1, 2 o 3? 👇",
+"kicker": "🐺 Título Lobo",
+"text": "¿Con cuál te quedas?",
+"voz": "¿Tú con cuál te quedas: uno, dos, o tres? | Y mándaselo a quien vende cosas ricas.",
+"nota": "Ejemplos ilustrativos"
+}
 ]

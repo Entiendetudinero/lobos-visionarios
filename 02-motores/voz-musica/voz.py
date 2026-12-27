@@ -47,12 +47,11 @@ def trozos_frase(t):
 # (velocidad, semitonos, volumen, pausas): intriga = más lento, grave, más bajo y con silencios largos.
 TONOS = {"normal": (1, 0, 1, 1), "intriga": (.86, -1.6, .78, 1.7), "alerta": (1.1, .8, 1, .7),
          "ilusion": (1.05, 1.3, 1, .9), "calma": (.94, -.7, .88, 1.25), "golpe": (.88, -1.2, 1, 2.1),
-         "cercano": (.98, .4, .92, 1.1)}
+         "cercano": (.98, .4, .92, 1.1), "susurro": (.82, -.8, .62, 1.9), "epico": (.9, -2.4, 1, 1.5), "prisa": (1.18, 1.2, 1, .45)}
 
 # Palabras inglesas con su sonido real (no "españolizadas"), en fonemas IPA. Pedido de Anderson (27 dic 2026).
 FON = {"instagram": "ˈinstaɡɾam", "facebook": "fˈeisbuk", "youtube": "jutˈub", "tiktok": "tˈiktok", "reel": "rˈil", "reels": "rˈils",
-       "whatsapp": "ɡwˈasap", "business": "bˈisnes", "shorts": "ʃˈoɾts", "online": "onlˈain", "chatgpt": "tʃˌat dʒˌi pi tˈi", "canva": "kˈanba",
-       "dropshipping": "dɾopʃˈipin", "notebook": "nˈoutbuk"}
+       "whatsapp": "ɡwˈasap", "business": "bˈisnes", "shorts": "ʃˈoɾts", "online": "onlˈain", "chatgpt": "tʃˌat dʒˌi pi tˈi", "canva": "kˈanba", "canvas": "kˈanbas", "photoshop": "fˈotoʃop", "github": "ɡˈitxab", "gemini": "dʒˈeminai", "claude": "klˈod", "dropshipping": "dɾopʃˈipin", "notebook": "nˈoutbuk"}
 
 def kcrear(k, txt, voz, v):
     import re
@@ -78,22 +77,26 @@ def tono_audio(k, txt, voz, v, semi, SR):
     p, q = int(round(1000 / r)), 1000
     return resample_poly(a, p, q).astype(np.float32), SR
 
-def trozos_tono(texto, tono):
+def trozos_tono(texto, tono, voz):
+    """{tono} cambia la forma de hablar y [voz] cambia de locutor desde ahí ([ef_dora], [em_santa]…; [yo] vuelve al de siempre)."""
     import re
-    for parte in re.split(r"(\{\w+\})", texto):
+    base = voz
+    for parte in re.split(r"(\{\w+\}|\[\w+\])", texto):
         m = re.fullmatch(r"\{(\w+)\}", parte)
         if m: tono = m.group(1) if m.group(1) in TONOS else tono; continue
-        for fr in trozos_frase(parte): yield fr, tono
+        m = re.fullmatch(r"\[(\w+)\]", parte)
+        if m: voz = base if m.group(1) == "yo" else m.group(1); continue
+        for fr in trozos_frase(parte): yield fr, tono, voz
 
 def decir(k, texto, voz, vel, SR=24000, tono="normal"):
     sal = []
-    for fr, tn in trozos_tono(texto, tono):
+    for fr, tn, vz in trozos_tono(texto, tono, voz):
         sv, semi, vol, pm = TONOS[tn]
         signo = fr[-1] if fr[-1] in PAUSAS else ","
         limpio = fr.rstrip("|").strip()
         if not limpio: continue
         v = vel * sv * (1.04 if limpio.endswith("?") else 1.0)  # las preguntas, un pelín más vivas
-        a, SR = tono_audio(k, fonetica(limpio), voz, v, semi, SR)
+        a, SR = tono_audio(k, fonetica(limpio), vz, v, semi, SR)
         a = a * vol
         on = np.abs(a) > 0.008
         if on.any(): a = a[np.argmax(on): len(a) - np.argmax(on[::-1])]  # recorta silencios

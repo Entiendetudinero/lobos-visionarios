@@ -1,0 +1,142 @@
+[
+{
+"tipo": "titulo",
+"dur": 5,
+"musica": "cine",
+"fondoTodo": "tunel",
+"tonoTodo": "noticia",
+"tono": "susurro",
+"clip": "clips/camarero-4",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.75,
+"sfx": [
+{
+"t": 0,
+"k": "latido"
+},
+{
+"t": 1.1,
+"k": "latido"
+},
+{
+"t": 2.2,
+"k": "subida"
+}
+],
+"tag": "EN PLENO TURNO",
+"big": "Casi me muero",
+"size": 160,
+"sub": "Y no fue por el *trabajo*",
+"text": "Casi me muero",
+"voz": "Aquel día… | casi me muero. | {cercano} En pleno turno."
+},
+{
+"tipo": "avisos",
+"dur": 8,
+"tono": "intriga",
+"clip": "clips/cocina-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"reloj": "21:47",
+"dia": "viernes",
+"recreacion": "RECREACIÓN",
+"avisos": [
+{
+"t": 2.9,
+"h": "Nueva venta",
+"b": "1 pedido confirmado"
+},
+{
+"t": 4.7,
+"h": "Nueva venta",
+"b": "1 pedido confirmado"
+},
+{
+"t": 6.3,
+"h": "Nueva venta",
+"b": "1 pedido confirmado"
+}
+],
+"text": "Una. Otra. Y otra.",
+"voz": "Bandeja en la mano, y el móvil vibrando en el bolsillo. | Una venta. | {ilusion} Y otra. | {golpe} Y otra más."
+},
+{
+"tipo": "titulo",
+"dur": 7,
+"tono": "cercano",
+"clip": "clips/ciudad-3",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"tag": "Y NO FUE SOLO ESE DÍA",
+"big": "Conduciendo. Sirviendo mesas.",
+"size": 104,
+"sub": "El móvil *vibraba* igual",
+"text": "Mientras yo trabajaba",
+"voz": "Me pasó conduciendo un úber. | Me pasó sirviendo mesas. | {ilusion} Yo trabajaba en una cosa… y el móvil, en otra."
+},
+{
+"tipo": "lista",
+"dur": 13,
+"tono": "cercano",
+"clip": "clips/calculadora-2",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.88,
+"h": "HAGAMOS LA CUENTA",
+"icons": [
+"✖️",
+"👀",
+"🗓️"
+],
+"items": [
+"3 × 14,99 = 44,97 USD|Antes de comisiones e impuestos",
+"Si compra 1 de cada 100…|3 ventas son 300 personas mirando",
+"300 personas|son días publicando, no suerte"
+],
+"text": "Las matemáticas no fallan",
+"voz": "¿Me hice rico? | {golpe} No. | {cercano} Haz la cuenta: tres ventas de catorce con noventa y nueve, son casi cuarenta y cinco dólares, antes de comisiones. | Y si compra uno de cada cien, necesitas trescientas personas mirando. | {intriga} Eso no es suerte. Son días publicando."
+},
+{
+"tipo": "titulo",
+"dur": 8,
+"tono": "calma",
+"clip": "clips/camino-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"tag": "LO QUE SENTÍ",
+"big": "Decido yo",
+"size": 190,
+"sub": "Dónde estar. Y adónde *quiero llegar*",
+"text": "Es mi decisión",
+"voz": "Entonces, ¿por qué me temblaban las manos? | {ilusion} Porque entendí que la vida no me obliga a nada. | {epico} Dónde estoy, y adónde voy… lo decido yo."
+},
+{
+"tipo": "titulo",
+"dur": 8,
+"tono": "intriga",
+"clip": "clips/metro-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"tag": "PERO HAY ALGO QUE ME DUELE",
+"big": "Ya había visto este vídeo",
+"size": 118,
+"sub": "Años antes. Y *pasé de largo*",
+"text": "Y pasé de largo",
+"voz": "¿Sabes qué me duele? | Que años antes vi un vídeo como este… | {golpe} y pasé de largo. | {cercano} Hasta que se lo vi a alguien cercano."
+},
+{
+"tipo": "outro",
+"dur": 7,
+"tono": "cercano",
+"pill": "Enlace en el perfil 🔓",
+"kicker": "🐺 No importa de dónde vienes",
+"text": "Solo importa adónde vas",
+"voz": "No importa de dónde vienes. | {epico} Solo importa… adónde quieres ir. | {cercano} Entra al enlace del perfil, y míralo con tus propios ojos.",
+"nota": "Historia real, imágenes recreadas"
+}
+]
