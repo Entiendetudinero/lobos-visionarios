@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.45.0] · 2026-12-27 · Un reel al día en YouTube desde el 2 ene
+### Cambiado
+- LV-028 (3 ene) y LV-029 (4 ene) con `"youtube": false`: desde el 2 ene, solo el mejor reel de cada día sale también como Short. El otro Short lo saca el hilo de YouTube del vídeo largo, a las 17:00.
+
 ## [1.44.0] · 2026-12-27 · Norma de espacio y copias
 ### Cambiado
 - `00-docs/convenciones.md`: al aprobar una pieza se borra su borrador idéntico, y los originales pesados se guardan en el PC tras comprobar la copia por SHA-256.

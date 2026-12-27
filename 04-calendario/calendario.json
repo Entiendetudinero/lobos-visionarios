@@ -3643,7 +3643,7 @@
       "hashtags": "#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "20 dic: idea 2 del radar del 19 dic, aprobada para producir por Anderson. Fuente: Meta vía Madridactual 19 dic 2026. Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson.",
+      "notas": "20 dic: idea 2 del radar del 19 dic, aprobada para producir por Anderson. Fuente: Meta vía Madridactual 19 dic 2026. Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson. 27 dic: \"youtube\": false (desde el 2 ene, a YouTube solo va el mejor reel del día; decisión de Anderson en el hilo de YouTube).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -3653,7 +3653,8 @@
         "tiktok"
       ],
       "estado_redes": {},
-      "formula": "PAS"
+      "formula": "PAS",
+      "youtube": false
     },
     {
       "id": "LV-H045",
@@ -3787,7 +3788,7 @@
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
       "estado": "por-producir",
-      "notas": "",
+      "notas": " 27 dic: \"youtube\": false (desde el 2 ene, a YouTube solo va el mejor reel del día; decisión de Anderson en el hilo de YouTube).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -3796,7 +3797,8 @@
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {},
+      "youtube": false
     },
     {
       "id": "LV-H048",
