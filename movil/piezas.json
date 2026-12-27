@@ -2179,6 +2179,28 @@
    }
   },
   {
+   "id": "LV-068",
+   "fecha": "2026-12-29",
+   "hora": "19:40",
+   "formato": "reel",
+   "titulo": "5 palabras para la foto de tu producto",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-29_reel_foto-prompt-5-palabras.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu producto no es feo: la foto sí 📸\nNo le digas a la IA «hazme una foto bonita». Súbele la foto de tu móvil y pégale este prompt:\n«Mejora esta foto de producto: luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.»\nPruébalo en la IA de imágenes que uses y cuéntame cómo te quedó 👇\nGuárdalo para tu próxima foto, y mándaselo a ese amigo que vende con fotos oscuras 🐺\n(Fotos del vídeo generadas con IA, SDXL Turbo; la «de móvil» también es simulada)\n\n#fotografiadeproducto #inteligenciaartificial #emprendedores #ventasporinternet #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu producto no es feo: la foto sí 📸\nNo le digas a la IA «hazme una foto bonita». Súbele la foto de tu móvil y pégale este prompt:\n«Mejora esta foto de producto: luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.»\nPruébalo en la IA de imágenes que uses y cuéntame cómo te quedó 👇\nGuárdalo para tu próxima foto, y mándaselo a ese amigo que vende con fotos oscuras 🐺\n(Fotos del vídeo generadas con IA, SDXL Turbo; la «de móvil» también es simulada)\n\n#fotografiadeproducto #inteligenciaartificial #emprendedores #ventasporinternet #lobosvisionarios"
+   }
+  },
+  {
    "id": "LV-047",
    "fecha": "2026-12-30",
    "hora": "13:40",
