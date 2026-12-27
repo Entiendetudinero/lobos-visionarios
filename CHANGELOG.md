@@ -2,13 +2,17 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.47.0] · 2026-12-27 · Ritmo de enero, tanda 2 (borrador)
+## [1.48.0] · 2026-12-27 · Ritmo de enero, tanda 2 (borrador)
 ### Añadido
 - 9 reels en borrador del 4 al 7 de enero (LV-029, 053, 030 y LV-072 a LV-077): con ellos hay 3 reels al día del 3 al 7, uno de ellos con titular de impacto («La voz que estás oyendo no existe»). Sustituyen a tres piezas que estaban sin producir.
 - 22 historias en borrador (LV-H072 a LV-H093) para llegar a 8 al día del 5 al 7 de enero, por primera vez con vídeo real de fondo.
 - Historias: campo `clip` (fotogramas de `reels-pro/clips`) en `historia.html`. Créditos de Pixabay en `largos/clips/ritmo-enero-t2.creditos.txt`.
 ### Corregido
 - LV-H056 y LV-H061 decían mal el día: el 2 de enero es sábado y el 3, domingo.
+
+## [1.47.0] · 2026-12-27 · Guía gratis «La mina de oro digital» (borrador)
+### Añadido
+- `web/gratis/` (lobosvisionarios.es/gratis): infoproductos, dropshipping, productos inteligentes y canales de YouTube automatizados, con test, calculadora, prompts para copiar y las 3 llaves que llevan al curso.
 
 ## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
 ### Añadido
