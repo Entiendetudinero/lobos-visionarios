@@ -113,3 +113,6 @@ footer p{margin:8px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .comp dd::first-letter{text-transform:uppercase}
+.claro{margin-top:30px;border-color:var(--azul)}
+.claro h2{font-size:1.35rem}
+.trabajo{border:1px solid var(--linea);border-radius:14px;padding:16px 18px;margin-top:24px}
