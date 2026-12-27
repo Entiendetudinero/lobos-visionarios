@@ -1,0 +1,12 @@
+[
+ {"k":"hook","voz":"¿Misma taza? | Sí. | Misma taza, | misma IA."},
+ {"k":"regla","voz":"No le digas a la IA: | «hazme una foto bonita». | Súbele la foto de tu móvil, | y dile estas cinco palabras."},
+ {"k":"p1","voz":"Uno: | luz de estudio suave.","w":"luz de estudio suave","sub":"Adiós a la luz amarilla"},
+ {"k":"p2","voz":"Dos: | fondo neutro. | Fuera la cocina.","w":"fondo neutro","sub":"Fuera la cocina"},
+ {"k":"p3","voz":"Tres: | sombra de contacto. | La taza se apoya de verdad.","w":"sombra de contacto","sub":"Ya no flota"},
+ {"k":"p4","voz":"Cuatro: | lente de ochenta y cinco milímetros, | con el fondo desenfocado.","w":"lente 85 mm, fondo desenfocado","sub":"Como cámara profesional"},
+ {"k":"p5","voz":"Cinco: | tono cálido de catálogo. | Lista para vender.","w":"tono cálido de catálogo","sub":"Lista para vender"},
+ {"k":"split","voz":"Cero palabras, | contra cinco. | Mismo producto."},
+ {"k":"cta","voz":"El prompt completo está en el pie. | Guárdalo, | y pruébalo hoy con tu producto."},
+ {"k":"outro","voz":"Y mándaselo a ese amigo | que vende con fotos oscuras."}
+]
