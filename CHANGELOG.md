@@ -2,9 +2,19 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.50.0] · 2026-12-27 · Diseño de sonido por escenas (muestra)
+## [1.51.0] · 2026-12-27 · Diseño de sonido por escenas (muestra)
 ### Añadido
 - `voz-musica/sonido-cine.py`: 9 arranques, 6 ambientes, silencios, música que cambia con la historia y firma del lobo. Solo se activa con `"sonido"` en el guion; los reels aprobados no cambian. Guía en `00-docs/sonido-reels.md`.
+
+## [1.50.0] · 2026-12-27 · Sin promesas de ingresos
+### Cambiado
+- Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y el pie de LV-048.
+### Añadido
+- `voz.py`: `[ef_dora]` o `[em_santa]` cambia de locutor a mitad de frase; tonos `susurro`, `epico` y `prisa`.
+- `sfx.py`: teléfono, aullido y tensión. Campo `sfx` por escena; si la primera lo lleva, sustituye al golpe y al latido de serie.
+- Escena `avisos` (notificaciones recreadas, siempre rotuladas) y guiones de la tanda 3 (r30 a r38).
+### Corregido
+- `clips.yml` ya no falla cuando se sube un archivo de créditos.
 
 ## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
 ### Cambiado

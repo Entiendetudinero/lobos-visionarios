@@ -1,0 +1,138 @@
+[
+{
+"tipo": "titulo",
+"dur": 6,
+"musica": "cine",
+"fondoTodo": "aurora",
+"tonoTodo": "noticia",
+"tono": "susurro",
+"clip": "clips/luna-6",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.45,
+"sfx": [
+{
+"t": 0,
+"k": "viento",
+"d": 7
+},
+{
+"t": 2.4,
+"k": "aullido"
+}
+],
+"tag": "SHHH…",
+"big": "La manada sale de noche",
+"size": 118,
+"sub": "Son *cinco*. Y no duermen",
+"text": "Son cinco",
+"voz": "Baja la voz… | Cuando tú te acuestas… | {epico} la manada sale a trabajar."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "intriga",
+"clip": "clips/loboojos-4",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.45,
+"tag": "LOBO 1",
+"big": "Rastro",
+"size": 230,
+"sub": "Huele las *tendencias* antes que nadie",
+"text": "El que busca",
+"voz": "[em_santa] Yo soy Rastro. | Recorro internet, y traigo de qué está hablando la gente."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "cercano",
+"clip": "clips/bosque-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"tag": "LOBA 2",
+"big": "Tinta",
+"size": 230,
+"sub": "Escribe los *guiones*",
+"text": "La que escribe",
+"voz": "[ef_dora] Yo soy Tinta. | Escribo. | {ilusion} Y si tu titular no engancha… lo rompo, y empiezo otra vez."
+},
+{
+"tipo": "titulo",
+"dur": 5,
+"tono": "epico",
+"clip": "clips/lobonoche-2",
+"clipN": 205,
+"clipColor": false,
+"clipOscuro": 0.45,
+"tag": "LOBO 3",
+"big": "Eco",
+"size": 260,
+"sub": "Pone la *voz*. Y la *música*",
+"text": "El que habla",
+"voz": "Yo soy Eco. | {cercano} Me conoces: soy la voz que estás oyendo."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "intriga",
+"clip": "clips/relojes-2",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.9,
+"sfx": [
+{
+"t": 0.2,
+"k": "reloj",
+"d": 4
+}
+],
+"tag": "LOBO 4",
+"big": "Colmillo",
+"size": 180,
+"sub": "Publica *a su hora*. Ni antes, ni después",
+"text": "El que publica",
+"voz": "[em_santa] {prisa} Colmillo. Publico. A mi hora. | {golpe} Ni un minuto antes."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "cercano",
+"clip": "clips/estrellas-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.5,
+"tag": "LOBA 5",
+"big": "Luna",
+"size": 240,
+"sub": "Cada noche *cuenta* qué funcionó",
+"text": "La que cuenta",
+"voz": "[ef_dora] {calma} Y yo soy Luna. | Cada noche miro qué funcionó… y qué no. | Y se lo cuento a Tinta."
+},
+{
+"tipo": "intriga",
+"dur": 7.5,
+"tono": "intriga",
+"clip": "clips/manada-6",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.6,
+"tag": "⚠️ PERO HAY UNA REGLA",
+"pregunta": "Ninguno muerde sin permiso",
+"oculto": "Si *Anderson* no dice *aprobado*, no sale *nada*",
+"rev": 4.2,
+"text": "El jefe es humano",
+"voz": "Pero hay una regla. | {golpe} Ninguno muerde sin permiso. | {cercano} Si el humano no dice: aprobado… no sale nada."
+},
+{
+"tipo": "outro",
+"dur": 6,
+"tono": "cercano",
+"pill": "Comenta IA 🐺",
+"kicker": "🐺 Tu primera pieza",
+"text": "¿A cuál ficharías tú?",
+"voz": "¿A cuál ficharías para tu negocio? Dímelo. | Y si quieres empezar, comenta I A, y te mando la guía gratis.",
+"nota": "Los nombres son un cuento. Los cinco programas son reales"
+}
+]

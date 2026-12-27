@@ -1,0 +1,110 @@
+[
+{
+"tipo": "titulo",
+"dur": 5.5,
+"musica": "lofi",
+"fondoTodo": "ondas",
+"tonoTodo": "valor",
+"tono": "susurro",
+"clip": "clips/domingo-1",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.55,
+"sfx": [
+{
+"t": 0,
+"k": "reloj",
+"d": 4
+}
+],
+"tag": "DOMINGO · 22:40",
+"big": "Ya lo estás sintiendo",
+"size": 126,
+"sub": "Ese *nudo* antes del lunes",
+"text": "El nudo del domingo",
+"voz": "Domingo, once menos veinte de la noche. | {intriga} Ya lo estás sintiendo, ¿verdad? | Ese nudo, antes del lunes."
+},
+{
+"tipo": "stat",
+"dur": 6,
+"tono": "golpe",
+"clip": "clips/calendario-3",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.7,
+"n": 51,
+"from": 0,
+"size": 380,
+"sub": "lunes le quedan a *2027*",
+"text": "Cincuenta y un lunes",
+"voz": "Desde mañana, a este año le quedan… cincuenta y un lunes. | {intriga} Puedes repetir el mismo, cincuenta y una veces."
+},
+{
+"tipo": "antesdespues",
+"dur": 10,
+"tono": "cercano",
+"clip": "clips/lunes-2",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"h": "MAÑANA",
+"t2": 4.2,
+"la": "LUNES Nº 1",
+"lb": "TU LUNES Nº 1",
+"antes": "Alarma, prisa, trabajo, sofá… y «el lunes empiezo»",
+"despues": "Lo mismo… y *15 minutos tuyos* antes de dormir",
+"suave": true,
+"text": "15 minutos tuyos",
+"voz": "No te voy a pedir que dejes tu trabajo. | Ni que madrugues a las cinco. | {ilusion} Solo quince minutos tuyos, antes de dormir."
+},
+{
+"tipo": "lista",
+"dur": 13,
+"tono": "calma",
+"clip": "clips/estrellas-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"h": "ESTA SEMANA, 15 MIN",
+"icons": [
+"L",
+"M",
+"X",
+"J",
+"V"
+],
+"items": [
+"Escribe qué sabes hacer",
+"¿Quién te lo pagaría?",
+"Dilo en una frase",
+"Mándaselo a 3 personas",
+"Escucha qué te dicen"
+],
+"text": "Un paso cada noche",
+"voz": "Lunes: escribe qué sabes hacer. | Martes: quién te lo pagaría. | Miércoles: dilo en una frase. | Jueves: mándaselo a tres personas. | Viernes… | {golpe} solo escucha."
+},
+{
+"tipo": "titulo",
+"dur": 7,
+"tono": "ilusion",
+"clip": "clips/escalera-6",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.6,
+"tag": "SI QUIERES COMPAÑÍA",
+"big": "7 misiones",
+"size": 180,
+"sub": "Domina la IA PRO, Edición Lobo · *14,99 USD*, pago único",
+"text": "Desde tu móvil",
+"voz": "Y si quieres hacerlo acompañado, | {cercano} tenemos siete misiones cortas, desde el móvil. | Catorce dólares con noventa y nueve, una sola vez."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Comenta CURSO 🐺",
+"kicker": "🐺 El lunes nº 1",
+"text": "Descansa. Mañana empezamos",
+"voz": "Comenta CURSO, y te mando el enlace. | {calma} Y ahora… descansa. | {epico} Mañana, cazamos."
+}
+]
