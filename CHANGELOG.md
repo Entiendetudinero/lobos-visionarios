@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
+### Cambiado
+- Aprobadas por Anderson las tandas 1 y 2: 12 reels (LV-029, 030, 053 y LV-069 a LV-077) y 38 historias (LV-H056 a LV-H093). Vídeos en `03-contenido/aprobado/`.
+
 ## [1.48.0] · 2026-12-27 · Ritmo de enero, tanda 2 (borrador)
 ### Añadido
 - 9 reels en borrador del 4 al 7 de enero (LV-029, 053, 030 y LV-072 a LV-077): con ellos hay 3 reels al día del 3 al 7, uno de ellos con titular de impacto («La voz que estás oyendo no existe»). Sustituyen a tres piezas que estaban sin producir.
