@@ -3,25 +3,25 @@
 ## Nuestras cuentas
 | Cuenta | Seguidores | Desde ayer | 7 días | Mediana vistas | Posts/sem |
 |---|---|---|---|---|---|
-| instagram | 15 | +9 | – | 30 | 22,5 |
-| facebook | 6 | +6 | – | 6 | 16,8 |
+| instagram | 15 | +9 | – | 32 | 22,4 |
+| facebook | 6 | +6 | – | 7 | 16,8 |
 | principal | 4.784 | 0 | – | 658 | 0,1 |
 
 ### Últimas piezas · instagram
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
-| 2026-12-27 | 6 | 0 | 0 | [¡Lobo! ¿Qué hiciste? 😳🐺 Mientras yo miraba el atardecer, mi ](https://www.instagram.com/reel/Dhdm1KQRrmh/) |
-| 2026-12-27 | 2 | 0 | 0 | [No necesitas una idea nueva cada día. Necesitas una fábrica ](https://www.instagram.com/reel/DhdmKaftrGg/) |
-| 2026-12-27 | – | 0 | 1 | [Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, ](https://www.instagram.com/p/Dhc9Qt-DkhP/) |
-| 2026-12-27 | 16 | 0 | 0 | [4 noticias de IA de diciembre que te tocan si vendes por int](https://www.instagram.com/reel/Dhc85N7SANv/) |
-| 2026-12-26 | – | 0 | 0 | [7 IAs gratis que tengo en el móvil y que hacen el trabajo de](https://www.instagram.com/p/DhbBje8DZPt/) |
-| 2026-12-26 | 9 | 0 | 0 | [¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta sem](https://www.instagram.com/reel/DhaYbGJxdfa/) |
-| 2026-12-26 | 16 | 1 | 0 | [Este lobo lo hicimos con IA. Gratis 🎨 Si tu negocio aún no t](https://www.instagram.com/reel/DhaYKE5An2C/) |
-| 2026-12-25 | 31 | 0 | 0 | [El CEO de Shopify lo dejó por escrito 👇 En su memo del 7 de ](https://www.instagram.com/reel/DhYcjh2BoCq/) |
-| 2026-12-25 | 37 | 1 | 0 | [Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ](https://www.instagram.com/reel/DhXzyXks-Jr/) |
-| 2026-12-25 | 30 | 0 | 0 | ["Me gusta viajar ✈️ / Amante del café ☕" no vende nada 😅 Tu ](https://www.instagram.com/reel/DhXzbK5OD88/) |
-| 2026-12-25 | 151 | 1 | 2 | [Hay una Navidad que solo entienden los que viven lejos: la q](https://www.instagram.com/reel/DhWu3K6hqkn/) |
-| 2026-12-25 | 75 | 3 | 0 | [¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA. El](https://www.instagram.com/reel/DhWuQitgH1S/) |
+| 2026-12-27 | 9 | 1 | 0 | [¡Lobo! ¿Qué hiciste? 😳🐺 Mientras yo miraba el atardecer, mi ](https://www.instagram.com/reel/Dhdm1KQRrmh/) |
+| 2026-12-27 | 4 | 1 | 0 | [No necesitas una idea nueva cada día. Necesitas una fábrica ](https://www.instagram.com/reel/DhdmKaftrGg/) |
+| 2026-12-27 | – | 1 | 1 | [Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, ](https://www.instagram.com/p/Dhc9Qt-DkhP/) |
+| 2026-12-27 | 18 | 1 | 0 | [4 noticias de IA de diciembre que te tocan si vendes por int](https://www.instagram.com/reel/Dhc85N7SANv/) |
+| 2026-12-26 | – | 1 | 0 | [7 IAs gratis que tengo en el móvil y que hacen el trabajo de](https://www.instagram.com/p/DhbBje8DZPt/) |
+| 2026-12-26 | 10 | 0 | 0 | [¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta sem](https://www.instagram.com/reel/DhaYbGJxdfa/) |
+| 2026-12-26 | 47 | 2 | 0 | [Este lobo lo hicimos con IA. Gratis 🎨 Si tu negocio aún no t](https://www.instagram.com/reel/DhaYKE5An2C/) |
+| 2026-12-25 | 34 | 0 | 0 | [El CEO de Shopify lo dejó por escrito 👇 En su memo del 7 de ](https://www.instagram.com/reel/DhYcjh2BoCq/) |
+| 2026-12-25 | 40 | 1 | 0 | [Hoy te llegan veinte stickers de Feliz Navidad 🎄🔊 Uno puede ](https://www.instagram.com/reel/DhXzyXks-Jr/) |
+| 2026-12-25 | 32 | 0 | 0 | ["Me gusta viajar ✈️ / Amante del café ☕" no vende nada 😅 Tu ](https://www.instagram.com/reel/DhXzbK5OD88/) |
+| 2026-12-25 | 157 | 2 | 2 | [Hay una Navidad que solo entienden los que viven lejos: la q](https://www.instagram.com/reel/DhWu3K6hqkn/) |
+| 2026-12-25 | 79 | 3 | 0 | [¿Se te olvidó un regalo? 🎁 Lo haces en 10 minutos con IA. El](https://www.instagram.com/reel/DhWuQitgH1S/) |
 | 2026-12-24 | 31 | 0 | 0 | [«¿Y tú de qué vives? ¿De mirar el celular?» 🍗📱 Mito: vender ](https://www.instagram.com/reel/DhV3wGMNWHt/) |
 | 2026-12-24 | – | 1 | 0 | [Esta noche, estés en Colombia, en España o en cualquier rinc](https://www.instagram.com/p/DhV3tkXGhez/) |
 
@@ -29,8 +29,8 @@
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
 | 2026-12-27 | 0 | 0 | 0 | [¡Lobo! ¿Qué hiciste? 😳🐺 Mientras yo miraba el atardecer, mi ](https://www.facebook.com/reel/2232164370990161/) |
-| 2026-12-27 | 3 | 0 | 0 | [No necesitas una idea nueva cada día. Necesitas una fábrica ](https://www.facebook.com/reel/1014301604696895/) |
-| 2026-12-27 | 220 | 3 | 0 | [4 noticias de IA de diciembre que te tocan si vendes por int](https://www.facebook.com/reel/1164771983203660/) |
+| 2026-12-27 | 24 | 0 | 0 | [No necesitas una idea nueva cada día. Necesitas una fábrica ](https://www.facebook.com/reel/1014301604696895/) |
+| 2026-12-27 | 221 | 3 | 0 | [4 noticias de IA de diciembre que te tocan si vendes por int](https://www.facebook.com/reel/1164771983203660/) |
 | 2026-12-26 | 14 | 0 | 0 | [¿Te regalaron un móvil nuevo? 🎁 Lo que hagas con él esta sem](https://www.facebook.com/reel/4792498134408048/) |
 | 2026-12-26 | 77 | 0 | 0 | [Este lobo lo hicimos con IA. Gratis 🎨 Si tu negocio aún no t](https://www.facebook.com/reel/2686072165188061/) |
 | 2026-12-25 | 31 | 0 | 0 | [El CEO de Shopify lo dejó por escrito 👇 En su memo del 7 de ](https://www.facebook.com/reel/1526995629527092/) |
@@ -54,32 +54,32 @@
 ## Referentes
 | Cuenta | Seguidores | 7 días | Mediana vistas | Interacción | Posts/sem | Palabra clave | Pide enviar |
 |---|---|---|---|---|---|---|---|
-| @maxmaxdata | 2.623.114 | – | 1.580.808 | 1,83 % | 1,1 | 16 % | 96 % |
+| @maxmaxdata | 2.623.162 | – | 1.580.855 | 1,83 % | 1,1 | 16 % | 96 % |
 | @dotcsv | 108.020 | – | 38.462 | 0,96 % | 0,5 | 0 % | 0 % |
-| @davidg.o | 47.861 | – | 17.147 | 0,77 % | 11,9 | 76 % | 0 % |
-| @claudeai | 3.089.629 | – | 321.292 | 0,23 % | 13,2 | 0 % | 0 % |
-| @jurgenklaric | 2.208.663 | – | 128.462 | 0,21 % | 0,5 | 20 % | 0 % |
-| @danielmarote | 176.991 | – | 26.513 | 0,15 % | 9,1 | 96 % | 4 % |
-| @melisaescobarta | 563.220 | – | 12.864 | 0,08 % | 9,6 | 12 % | 0 % |
-| @awakpenn | 251.820 | – | 13.192 | 0,05 % | 9,1 | 92 % | 0 % |
-| @alamin.8020ai | 116.818 | – | 2.092 | 0,04 % | 23,9 | 96 % | 0 % |
-| @jonhernandezia | 267.547 | – | 7.204 | 0,01 % | 16,9 | 100 % | 0 % |
-| @handlytech | 991.528 | – | 4.130 | 0,01 % | 13,1 | 96 % | 8 % |
-| @jeremyjamesco | 645.441 | – | 39.746 | 0 % | 1,7 | 4 % | 0 % |
-| @sabrina_ramonov | 1.228.722 | – | 1.200 | 0 % | 56,5 | 92 % | 16 % |
-| @danmartell | 3.323.211 | – | 9.000 | 0 % | 58,5 | 16 % | 0 % |
-| @mavgpt | 1.684.571 | – | 1.311 | 0 % | 76,1 | 84 % | 0 % |
+| @davidg.o | 48.196 | – | 17.381 | 0,77 % | 11,9 | 76 % | 0 % |
+| @claudeai | 3.090.708 | – | 321.781 | 0,23 % | 13,2 | 0 % | 0 % |
+| @jurgenklaric | 2.208.652 | – | 128.463 | 0,21 % | 0,5 | 20 % | 0 % |
+| @danielmarote | 177.038 | – | 26.516 | 0,15 % | 9,1 | 96 % | 4 % |
+| @melisaescobarta | 563.285 | – | 11.409 | 0,07 % | 10,1 | 12 % | 0 % |
+| @awakpenn | 251.825 | – | 13.208 | 0,05 % | 9,1 | 92 % | 0 % |
+| @alamin.8020ai | 116.833 | – | 2.093 | 0,04 % | 23,7 | 96 % | 0 % |
+| @jonhernandezia | 267.572 | – | 7.256 | 0,01 % | 16,8 | 100 % | 0 % |
+| @handlytech | 991.516 | – | 4.159 | 0,01 % | 13 | 96 % | 8 % |
+| @jeremyjamesco | 645.439 | – | 39.749 | 0 % | 1,7 | 4 % | 0 % |
+| @sabrina_ramonov | 1.228.777 | – | 1.229 | 0 % | 55,6 | 92 % | 16 % |
+| @danmartell | 3.323.326 | – | 9.952 | 0 % | 58,2 | 16 % | 0 % |
+| @mavgpt | 1.684.774 | – | 1.314 | 0 % | 74,3 | 84 % | 0 % |
 
 ## Piezas que se salen (≥2 veces la mediana de su cuenta, últimos 14 días)
-- **1.274x** · @mavgpt · 1.670.010 vistas · 2026-12-25 · [Comment “Chat” and I’ll send you the full guide 👇 Being polite to ChatGPT doesn’t even get](https://www.instagram.com/reel/DhX48T8ByjF/)
-- **313x** · @davidg.o · 5.363.335 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
-- **272x** · @mavgpt · 356.150 vistas · 2026-12-26 · [Comment “Job” and I’ll send you all 4 links 👇 4 free AI certifications you need on your re](https://www.instagram.com/reel/DhavFF9hTW1/)
-- **130x** · @sabrina_ramonov · 155.839 vistas · 2026-12-25 · [send this to a friend who's locked in Comment “MARKETING” and I’ll send you everything 👇 I](https://www.instagram.com/reel/DhYqpiTtVdo/)
-- **109x** · @sabrina_ramonov · 130.575 vistas · 2026-12-25 · [Day 1 learning to dj… hubbys xmas gift 🎁 #sabrinaramonov #dj #ai](https://www.instagram.com/reel/DhYcZGnTc4L/)
-- **65,5x** · @davidg.o · 1.123.842 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
-- **51,7x** · @mavgpt · 67.787 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
-- **45,5x** · @davidg.o · 780.948 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
-- **40,4x** · @danmartell · 363.240 vistas · 2026-12-25 · [I asked ChatGPT how it would destroy young men ㅤ Comment "AI" to register for my AI FREEDO](https://www.instagram.com/reel/DhYsY3Jpc76/)
-- **37,9x** · @mavgpt · 49.654 vistas · 2026-12-25 · [Comment “Travel” and I’ll send you 200 more 👇 #ai #chatgpt #travel](https://www.instagram.com/reel/DhY-jtRyydX/)
-- **30,2x** · @sabrina_ramonov · 36.281 vistas · 2026-12-24 · [send this to a friend who needs it Comment “EDIT” and I’ll send you everything 👇 Put your ](https://www.instagram.com/reel/DhWF6kxPCj1/)
-- **22,8x** · @awakpenn · 300.176 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
+- **1.281x** · @mavgpt · 1.683.235 vistas · 2026-12-25 · [Comment “Chat” and I’ll send you the full guide 👇 Being polite to ChatGPT doesn’t even get](https://www.instagram.com/reel/DhX48T8ByjF/)
+- **316x** · @davidg.o · 5.492.753 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
+- **274x** · @mavgpt · 360.426 vistas · 2026-12-26 · [Comment “Job” and I’ll send you all 4 links 👇 4 free AI certifications you need on your re](https://www.instagram.com/reel/DhavFF9hTW1/)
+- **128x** · @sabrina_ramonov · 156.818 vistas · 2026-12-25 · [send this to a friend who's locked in Comment “MARKETING” and I’ll send you everything 👇 I](https://www.instagram.com/reel/DhYqpiTtVdo/)
+- **106x** · @sabrina_ramonov · 130.914 vistas · 2026-12-25 · [Day 1 learning to dj… hubbys xmas gift 🎁 #sabrinaramonov #dj #ai](https://www.instagram.com/reel/DhYcZGnTc4L/)
+- **64,9x** · @davidg.o · 1.128.335 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
+- **55,6x** · @mavgpt · 73.107 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
+- **45x** · @davidg.o · 781.686 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
+- **38x** · @mavgpt · 49.950 vistas · 2026-12-25 · [Comment “Travel” and I’ll send you 200 more 👇 #ai #chatgpt #travel](https://www.instagram.com/reel/DhY-jtRyydX/)
+- **36,7x** · @danmartell · 365.130 vistas · 2026-12-25 · [I asked ChatGPT how it would destroy young men ㅤ Comment "AI" to register for my AI FREEDO](https://www.instagram.com/reel/DhYsY3Jpc76/)
+- **29,7x** · @sabrina_ramonov · 36.448 vistas · 2026-12-24 · [send this to a friend who needs it Comment “EDIT” and I’ll send you everything 👇 Put your ](https://www.instagram.com/reel/DhWF6kxPCj1/)
+- **22,8x** · @awakpenn · 300.908 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
