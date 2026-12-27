@@ -77,7 +77,30 @@ def timbre():  # ding-dong de puerta
     for f0,t0 in ((659,0),(523,.45)):
         i=int(t0*SR); tm=t[:n-i]; x[i:]+=(np.sin(2*np.pi*f0*tm)+.4*np.sin(2*np.pi*f0*2.76*tm)*np.exp(-tm*6))*np.exp(-tm*2.2)
     return x*.6
-lib={'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
+def vibra():  # móvil vibrando sobre una mesa: dos zumbidos
+    n=int(.75*SR); t=tt(n); e=((t<.28)|((t>.4)&(t<.68))).astype(float); e=sosfilt(butter(1,60,'low',fs=SR,output='sos'),e)
+    return (np.tanh(3*np.sin(2*np.pi*155*t))*.5+bp(rng.standard_normal(n),200,900)*.35)*e
+def zarpa():  # cuatro garras rasgando
+    n=int(.6*SR); x=np.zeros(n)
+    for k in range(4):
+        i=int(k*.035*SR); m=int(.32*SR); tm=tt(m); x[i:i+m]+=bp(rng.standard_normal(m),900+k*500,7000)*np.exp(-tm*11)*np.minimum(1,tm*60)
+    return x*.8
+def grunido():  # gruñido grave de lobo
+    n=int(2.2*SR); t=tt(n); f=62+14*np.sin(2*np.pi*.7*t)+3*rng.standard_normal(n).cumsum()/np.sqrt(n); ph=2*np.pi*np.cumsum(f)/SR
+    src=sum(np.sin(k*ph)/k**.7 for k in range(1,22)); am=.55+.45*np.sin(2*np.pi*(23+3*np.sin(2*np.pi*.9*t))*t)
+    x=bp(src,90,700)*am+bp(src,900,2200)*am*.25+bp(rng.standard_normal(n),300,1800)*am*.35
+    return np.tanh(x*1.2)*np.sin(np.pi*np.minimum(1,t/2.2))**.8*.7
+def viento(d=5.0):  # aire frío de fondo
+    n=int(d*SR); t=tt(n); g=.5+.5*np.sin(2*np.pi*.17*t+1)*np.sin(2*np.pi*.31*t)
+    return (bp(rng.standard_normal(n),180,700)*(.4+g)+bp(rng.standard_normal(n),900,1600)*g*.4)*np.minimum(1,np.minimum(t/.8,(d-t)/.8))*.6
+def rasga():  # papel que se rompe
+    n=int(.95*SR); t=tt(n); g=np.repeat(rng.uniform(.1,1,n//220+1),220)[:n]
+    return bp(rng.standard_normal(n),1200,9000)*g*np.minimum(1,t*25)*np.exp(-np.maximum(0,t-.55)*9)*.9
+def sello():  # sello de goma contra la mesa
+    n=int(.6*SR); t=tt(n); return np.tanh((np.sin(2*np.pi*np.cumsum(70+120*np.exp(-t*40))/SR)*np.exp(-t*11)+bp(rng.standard_normal(n),400,3500)*np.exp(-t*60)*1.3)*1.8)
+def subida(d=1.6):  # tensión que crece y se corta de golpe
+    n=int(d*SR); t=tt(n); return (bp(rng.standard_normal(n),800,7000)*(t/d)**3+np.sin(2*np.pi*np.cumsum(110+330*(t/d)**2)/SR)*(t/d)**2*.35)*.8
+lib={'grunido':(grunido,0,.75),'viento':(viento,0,.3),'rasga':(rasga,0,.7),'sello':(sello,0,.9),'subida':(subida,0,.45),'vibra':(vibra,0,.5),'zarpa':(zarpa,-.03,.8),'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
 for e in ev['ev']:
     f,off,g=lib[e['k']]; add(f(e['d']) if 'd' in e else f(),e['t']+off,g,rng.uniform(-.2,.2))
 out=np.stack([L,R],1)[:int(SR*ev['tot'])]; out/=max(1,np.abs(out).max()*1.05); sf.write(sys.argv[2],out,SR); print(sys.argv[2])

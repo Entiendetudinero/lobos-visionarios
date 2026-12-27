@@ -1,0 +1,187 @@
+[
+ {
+  "vertical": true,
+  "clip": "brindis-1",
+  "entrada": 1.15,
+  "velo": 0.25,
+  "noti": [
+   [
+    "Lobo Robot",
+    "Tu vídeo ya está publicado",
+    0.12
+   ],
+   [
+    "Lobo Robot",
+    "3 mensajes respondidos",
+    0.75
+   ],
+   [
+    "Lobo Robot",
+    "Mañana: todo programado",
+    1.4
+   ]
+  ],
+  "tono": "cercano",
+  "musica": "lofi",
+  "sfx": [
+   [
+    "vibra",
+    0.1
+   ],
+   [
+    "ding",
+    0.15
+   ],
+   [
+    "vibra",
+    0.75
+   ],
+   [
+    "ding",
+    0.8
+   ],
+   [
+    "vibra",
+    1.4
+   ],
+   [
+    "ding",
+    1.45
+   ]
+  ],
+  "frases": [
+   "[ef_dora] Oye, ¿te está escribiendo el banco?"
+  ],
+  "cola": 0.35,
+  "nota": "Escena de ficción",
+  "foco": 0.45
+ },
+ {
+  "clip": "movilmesa-2",
+  "tono": "normal",
+  "palabra": "MI ROBOT",
+  "en": 0,
+  "frases": [
+   "No. Es mi robot."
+  ],
+  "cola": 0.35,
+  "nota": "Escena de ficción",
+  "foco": 0.6,
+  "sfx": [
+   [
+    "impact",
+    "f0",
+    0.45
+   ]
+  ]
+ },
+ {
+  "clip": "brindis-2",
+  "tono": "cercano",
+  "frases": [
+   "[ef_dora] ¿Y qué hace?",
+   "Publica mis vídeos y contesta mensajes, mientras yo ceno contigo.",
+   "[ef_dora] ¿Y con eso ya eres rico?"
+  ],
+  "cola": 0.55,
+  "nota": "Escena de ficción",
+  "foco": 0.75
+ },
+ {
+  "clip": "brindis-3",
+  "tono": "calma",
+  "musica": "epico",
+  "palabra": "ESTA CENA",
+  "en": 1,
+  "frases": [
+   "No. Pero antes, a esta hora, estaba en casa, editando.",
+   "{golpe}De momento, me ha devuelto esta cena."
+  ],
+  "cola": 0.8,
+  "nota": "Escena de ficción",
+  "foco": 0.45,
+  "sfx": [
+   [
+    "latido",
+    "f0",
+    0.7
+   ],
+   [
+    "subida",
+    "f1",
+    -1.0,
+    1.0
+   ],
+   [
+    "impact",
+    "f1",
+    0.05
+   ]
+  ]
+ },
+ {
+  "escena": "ficha",
+  "k": "#e08a1e",
+  "t": "ASÍ TRABAJA",
+  "desde": 0,
+  "items": [
+   [
+    "Crea",
+    "la IA prepara el borrador"
+   ],
+   [
+    "Espera",
+    "tú das el visto bueno"
+   ],
+   [
+    "Publica",
+    "sale solo, a su hora"
+   ]
+  ],
+  "tono": "ilusion",
+  "musica": "house",
+  "frases": [
+   "La máquina prepara.",
+   "Tú das el visto bueno.",
+   "Y sale solo, a su hora."
+  ],
+  "cola": 0.4,
+  "sfx": [
+   [
+    "pop",
+    "f0",
+    0
+   ],
+   [
+    "pop",
+    "f1",
+    0
+   ],
+   [
+    "pop",
+    "f2",
+    0
+   ]
+  ]
+ },
+ {
+  "escena": "perfil",
+  "k": "#ffcf5c",
+  "tono": "cercano",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "Las primeras piezas para montarlo están en la guía gratis de mi perfil.",
+   "[ef_dora] Pásamela. ¿Y tú, de qué país nos ves?"
+  ],
+  "cola": 0.9
+ }
+]

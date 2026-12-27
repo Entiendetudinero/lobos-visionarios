@@ -1,0 +1,275 @@
+[
+ {
+  "vertical": true,
+  "escena": "navegador",
+  "sello": "PROHIBIDA",
+  "selloT": 0.55,
+  "entrada": 0.25,
+  "tono": "alerta",
+  "musica": "dembow",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "bomba",
+    0.05
+   ],
+   [
+    "sello",
+    0.58
+   ],
+   [
+    "tick",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "Esta página debería estar prohibida.",
+   "Y es gratis."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "modo": "sube",
+  "url": "tu-documento.pdf",
+  "t": "100 páginas",
+  "tono": "cercano",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "whoosh",
+    0.3
+   ],
+   [
+    "pop",
+    0.95
+   ],
+   [
+    "scan",
+    1.5
+   ]
+  ],
+  "frases": [
+   "Le subes un documento de cien páginas."
+  ],
+  "cola": 0.35
+ },
+ {
+  "escena": "navegador",
+  "modo": "salidas",
+  "url": "Gemini Notebook",
+  "desde": 0,
+  "paso": 0.95,
+  "items": [
+   [
+    "Un audio",
+    "dos voces lo comentan"
+   ],
+   [
+    "Un mapa",
+    "todas las ideas, conectadas"
+   ],
+   [
+    "Un examen",
+    "para ver si lo entendiste"
+   ],
+   [
+    "Respuestas",
+    "con la página de donde salen"
+   ]
+  ],
+  "tono": "ilusion",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "pop",
+    "f0",
+    0.0
+   ],
+   [
+    "pop",
+    "f0",
+    0.95
+   ],
+   [
+    "pop",
+    "f0",
+    1.9
+   ],
+   [
+    "pop",
+    "f0",
+    2.85
+   ]
+  ],
+  "frases": [
+   "Y te lo devuelve como un programa de radio, como un mapa o como un examen.",
+   "Y te enseña de dónde sale cada respuesta."
+  ],
+  "cola": 0.4
+ },
+ {
+  "escena": "gritos",
+  "tono": "alerta",
+  "sub": "#ff6b7d",
+  "gritos": [
+   [
+    [
+     "GEMINI",
+     "NOTEBOOK"
+    ],
+    "#e8304a",
+    "#fff"
+   ],
+   [
+    [
+     "ANTES:",
+     "NotebookLM"
+    ],
+    "#12060a",
+    "#ff6b7d"
+   ]
+  ],
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    -0.05
+   ],
+   [
+    "glitch",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "Se llama Gemini Notebook.",
+   "Antes era NotebookLM."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "modo": "salidas",
+  "url": "Uso número 1",
+  "desde": 0,
+  "paso": 1.5,
+  "items": [
+   [
+    "Tus apuntes",
+    "de lo que sabes hacer"
+   ],
+   [
+    "El índice",
+    "de tu primera guía"
+   ],
+   [
+    "Revísalo tú",
+    "a veces se equivoca"
+   ]
+  ],
+  "tono": "cercano",
+  "musica": "house",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "tick",
+    "f0",
+    0
+   ],
+   [
+    "tick",
+    "f0",
+    1.5
+   ],
+   [
+    "tick",
+    "f0",
+    3.0
+   ]
+  ],
+  "frases": [
+   "Uso número uno. Mete los apuntes de tu oficio, y pídele el índice de tu primera guía.",
+   "Eso sí, revísalo, que a veces se equivoca."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "modo": "salidas",
+  "url": "Uso número 2",
+  "desde": 0,
+  "paso": 1.6,
+  "items": [
+   [
+    "Las preguntas",
+    "que te hacen tus clientes"
+   ],
+   [
+    "Un producto",
+    "el que ya te están pidiendo"
+   ],
+   [
+    "El prompt exacto",
+    "guardado bajo llave"
+   ]
+  ],
+  "tono": "intriga",
+  "musica": "cine",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "latido",
+    0.1
+   ],
+   [
+    "tick",
+    "f0",
+    0
+   ],
+   [
+    "tick",
+    "f0",
+    1.6
+   ],
+   [
+    "sello",
+    "f0",
+    3.2
+   ],
+   [
+    "subida",
+    "f1",
+    -1.0,
+    1.0
+   ]
+  ],
+  "frases": [
+   "Uso número dos. Sube las preguntas de tus clientes, y saca de ahí tu próximo producto.",
+   "{golpe}Pero hay que pedírselo bien."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "perfil",
+  "k": "#ff5f7a",
+  "tono": "cercano",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "El prompt exacto está en la guía gratis, en el enlace de mi perfil.",
+   "Dame un like y dime tu país. ¿Prohibimos la número dos?"
+  ],
+  "cola": 0.9
+ }
+]

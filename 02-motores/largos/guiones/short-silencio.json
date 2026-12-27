@@ -1,0 +1,8 @@
+[
+{"vertical": true, "clip": "arena-1", "entrada": 0.3, "tono": "intriga", "musica": "cine", "palabra": "NO DESLICES", "en": 0, "sfx": [["boom", 0.1]], "frases": ["No deslices todavía.", "Te propongo algo raro."], "cola": 0.3},
+{"clip": "silencio-5", "tono": "calma", "lento": 1.15, "palabra": "5 SEGUNDOS", "en": 0, "frases": ["Cinco segundos, tú y yo, sin hacer nada.", "Suelta los hombros. Respira."], "cola": 0.4},
+{"clip": "lago-6", "tono": "calma", "entrada": 5.2, "mudo": true, "frases": ["¿Ves? El mundo siguió girando."], "cola": 0.8},
+{"clip": "estrellas-4", "tono": "calma", "frases": ["Una cabeza llena de ruido no inventa nada.", "Regálale silencio, aunque sea un minuto al día."]},
+{"clip": "mar-1", "tono": "cercano", "musica": "epico", "frases": ["Y si este año fue largo, dale las gracias y suéltalo."], "cola": 0.6},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 2.6]], "cta": "Vídeo completo en el canal", "cta2": "Instagram: @lobosvisionariosia", "frases": ["Que la máquina haga lo repetitivo.", "{golpe}Y tú, vuelve a vivir."], "cola": 2.6}
+]
