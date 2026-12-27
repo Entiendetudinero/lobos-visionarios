@@ -76,7 +76,7 @@ const cl=x=>Math.min(Math.max(x,0),1),ease=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl
  back=x=>{x=cl(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},lerp=(a,b,k)=>a+(b-a)*k;
 let SC=[],TOT=0,META={};
 // events = momentos para efectos de sonido (whoosh en cortes, impacto, pops de mensajes)
-window.setup=(s,meta)=>{SC=s;META=meta||{};if(SC[0]){META.fondo=META.fondo||SC[0].fondoTodo;META.tono=META.tono||SC[0].tonoTodo}let a=0;const ev=[];
+window.setup=(s,meta)=>{SC=s;META=meta||{};if(SC[0]){META.fondo=META.fondo||SC[0].fondoTodo;META.tono=META.tono||SC[0].tonoTodo;META.limpio=META.limpio||SC[0].limpio}let a=0;const ev=[];
  for(const [i,c] of SC.entries()){c.start=a;const pr=i===0&&c.sfx;/* arranque propio: la 1ª escena con "sfx" no lleva golpe ni latido de serie */if(!pr)ev.push({t:a,k:i===0?'impact':'whoosh'});(c.sfx||[]).forEach(e=>ev.push({...e,t:a+e.t}));
   if(c.tipo==='lista')(c.items||[]).forEach((_,j)=>ev.push({t:a+itemT(c,j),k:'tick'}));
   if(c.tipo==='phone')(c.msgs||[]).forEach(m=>ev.push({t:a+m.t,k:'pop'}));
@@ -189,15 +189,21 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  const st=document.getElementById('stage');st.innerHTML=(T[c.tipo]||T.hook)(c,lt,t);
  st.style.transform=`translateX(${out*-220}px) scale(${1+out*.08})`;st.style.filter=`blur(${out*14}px) brightness(${1+out*.8})`;
  document.getElementById('flash').style.opacity=out*.55;const sk=document.getElementById('streak');sk.style.opacity=out;sk.style.transform=`translateX(${(1-out)*-800}px) scaleY(${1+out*3})`;sk.style.top=(700+(i*313)%600)+'px';
+ // modo limpio ("limpio": true en la 1ª escena): con vídeo real de fondo se quitan rejilla, luces y partículas, y el título baja para no tapar caras
+ const limpio=!!(META.limpio&&c.clip);document.getElementById('floor').style.display=limpio?'none':'block';if(limpio){sk.style.opacity=0;if(c.tipo==='titulo')st.style.transform+=` translateY(${c.baja??420}px)`}
  document.getElementById('floor').style.backgroundPosition=`0 ${t*60}px`;
  const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='novena'||c.tipo==='presentador'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
  // clip real de fondo (Pixabay/Pexels): fotogramas en c.clip/00001.jpg…, c.clipN fotogramas a 30 fps
  const cv=document.getElementById('clip'),ct=document.getElementById('clipTint'),cc=document.getElementById('clipCol');let bgp=null;
- if(c.clip){const n=c.clipN||150,f=Math.floor((lt*(c.clipVel||1)+(c.clipIni||0))*30),k=Math.floor(f/n)%2?n-1-(f%n):f%n;const src=c.clip+'/'+String(k+1).padStart(5,'0')+'.jpg';
+ // varios planos en una escena: c.cortes=[{t:0,clip:'clips/x',ini:2},{t:2.5,clip:'clips/y',luz:'calida'}]. luz: 'fria' (dolor) o 'calida' (logro)
+ const K=(c.cortes||[]).filter(k=>lt>=k.t).pop()||{},ck=K.clip||c.clip,kt=lt-(K.t||0);
+ if(c.clip){const n=K.n||c.clipN||150,f=Math.floor((kt*(c.clipVel||1)+(K.ini??c.clipIni??0))*30),k=Math.floor(f/n)%2?n-1-(f%n):f%n;const src=ck+'/'+String(k+1).padStart(5,'0')+'.jpg';
   if(cv.getAttribute('src')!==src){cv.src=src;bgp=cv.decode().catch(()=>{})}cv.style.display=ct.style.display='block';cc.style.display=c.clipColor===false?'none':'block';
-  ct.style.opacity=c.clipOscuro??1;cv.style.transform=`scale(${1.04+.04*lt/c.dur})`;}
+  ct.style.opacity=c.clipOscuro??1;cv.style.transform=`scale(${1.04+.04*lt/c.dur+(K.t?.05*(1-ease(kt/.35)):0)})`;const lz=K.luz||c.luz;
+  cv.style.filter=lz==='fria'?'saturate(.5) brightness(1) contrast(1.06) hue-rotate(-8deg)':lz==='calida'?'saturate(1.12) brightness(1.04) sepia(.14)':limpio?'saturate(.95) brightness(1)':'';
+  ct.style.background=limpio&&(c.tipo==='titulo'||c.tipo==='avisos')?'linear-gradient(180deg,rgba(4,8,20,.72),rgba(4,8,20,.12) 20%,rgba(4,8,20,.05) 42%,rgba(4,8,20,.72) 58%,rgba(4,8,20,.93))':'linear-gradient(180deg,rgba(4,10,24,.55),rgba(6,26,60,.35) 45%,rgba(4,8,20,.85))';if(limpio&&c.tipo==='titulo')ct.style.opacity=1;}
  else cv.style.display=ct.style.display=cc.style.display='none';
- particles(t,c);grain(t);
+ if(limpio)fx.clearRect(0,0,1080,1920);else particles(t,c);grain(t);
  const bug=document.getElementById('bug');document.getElementById('serie').style.opacity=c.tipo==='outro'?1-ease(lt/.3):1;bug.style.opacity=c.tipo==='outro'?1-ease(lt/.3):ease((t-.3)/.5);bug.style.transform=`translateX(${(1-ease((t-.3)/.6))*-300}px)`;
  // subtítulos palabra a palabra sincronizados con la voz
  const words=(c.text||'').split(' ').filter(Boolean),v0=c.v0??0.25,vd=c.vd??Math.max(.6,c.dur-0.7),cur=Math.floor(cl((lt-v0)/vd)*words.length);

@@ -1,133 +1,165 @@
 [
-{
-"tipo": "intriga",
-"dur": 5.5,
-"musica": "house",
-"fondoTodo": "prisma",
-"tonoTodo": "valor",
-"tono": "golpe",
-"clip": "clips/candado-6",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "⛔ ACCESO RESTRINGIDO",
-"pregunta": "Esta página debería estar prohibida",
-"oculto": "Crea *apps* sin *saber* *programar*",
-"rev": 3.6,
-"text": "Debería estar prohibida",
-"voz": "Esta página… debería estar prohibida. | {intriga} Le escribes una frase… | {ilusion} y te devuelve una aplicación.",
-"sfx": [
-{
-"t": 0,
-"k": "sello"
-},
-{
-"t": 0.5,
-"k": "tension",
-"d": 3
-}
-]
-},
-{
-"tipo": "titulo",
-"dur": 6,
-"tono": "intriga",
-"clip": "clips/codigo-2",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "ANTES",
-"big": "Semanas",
-"size": 190,
-"sub": "y un *programador*, para algo así",
-"text": "Antes hacía falta esto",
-"voz": "Antes, para tener una así, necesitabas a alguien que supiera programar. | {prisa} Reuniones, pruebas, y semanas esperando."
-},
-{
-"tipo": "pantalla",
-"dur": 11,
-"tono": "cercano",
-"clip": "clips/teclado-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.8,
-"img": "capturas/miniapp-presupuesto.png",
-"focos": [
-{
-"t": 3.2,
-"x": 50,
-"y": 30,
-"z": 1.35,
-"txt": "Tu cliente *elige*",
-"ty": 1330
-},
-{
-"t": 6.6,
-"x": 50,
-"y": 68,
-"z": 1.4,
-"txt": "y ve su precio *al momento*",
-"ty": 1330
-}
-],
-"sfx": [
-{
-"t": 3.2,
-"k": "pop"
-},
-{
-"t": 6.8,
-"k": "caja"
-}
-],
-"text": "Tu propia calculadora",
-"voz": "Mira esta: una calculadora para una pastelería. | Tu cliente elige cuántas personas, y el relleno… | {ilusion} y ve el precio al momento. Sin escribirte."
-},
-{
-"tipo": "titulo",
-"dur": 5,
-"tono": "golpe",
-"clip": "clips/puerta-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "🔓 SE LLAMA",
-"big": "Gemini Canvas",
-"size": 136,
-"sub": "Entra con tu cuenta de Google",
-"text": "Gemini Canvas",
-"voz": "Se llama: Gemini Canvas. | {cercano} Entras con tu cuenta de Google."
-},
-{
-"tipo": "lista",
-"dur": 13,
-"tono": "cercano",
-"clip": "clips/calculadora-2",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.85,
-"h": "HAZ LA TUYA",
-"icons": [
-"1️⃣",
-"2️⃣",
-"3️⃣"
-],
-"items": [
-"Abre gemini.google.com|En «Añadir archivos», elige Canvas",
-"Pide tu miniapp|«Haz una calculadora de presupuestos para mi pastelería»",
-"Compártela con un enlace|Sin datos privados: quien lo tenga puede verla"
-],
-"text": "Tres pasos",
-"voz": "Uno: abre Gemini, y elige Canvas. | Y dos: pídele tu calculadora, con tus precios. | Tres: compártela con un enlace. | {alerta} Ojo: no pongas ahí datos de tus clientes."
-},
-{
-"tipo": "outro",
-"dur": 5,
-"tono": "cercano",
-"pill": "Guárdalo 📌",
-"kicker": "🐺 Páginas prohibidas",
-"text": "¿Qué app le pedirías?",
-"voz": "Guárdalo antes de que se te olvide el nombre. | Y dime: ¿tú qué app le pedirías?",
-"nota": "Miniapp de ejemplo, hecha con IA"
-}
+ {
+  "tipo": "intriga",
+  "dur": 5.5,
+  "musica": "house",
+  "fondoTodo": "prisma",
+  "tonoTodo": "valor",
+  "tono": "golpe",
+  "clip": "clips/ppreocupado-2",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.9,
+  "tag": "⛔ ACCESO RESTRINGIDO",
+  "pregunta": "Esta página debería estar prohibida",
+  "oculto": "Crea *apps* sin *saber* *programar*",
+  "rev": 3.6,
+  "text": "Debería estar prohibida",
+  "voz": "Esta página… debería estar prohibida. | {intriga} Le escribes una frase… | {ilusion} y te devuelve una aplicación.",
+  "sfx": [
+   {
+    "t": 0,
+    "k": "sello"
+   },
+   {
+    "t": 0.5,
+    "k": "tension",
+    "d": 3
+   }
+  ],
+  "limpio": true,
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/ppreocupado-2",
+    "n": 240
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 6,
+  "tono": "intriga",
+  "clip": "clips/pestres-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "ANTES",
+  "big": "Semanas",
+  "size": 190,
+  "sub": "y un *programador*, para algo así",
+  "text": "Antes hacía falta esto",
+  "voz": "Antes, para tener una así, necesitabas a alguien que supiera programar. | {prisa} Reuniones, pruebas, y semanas esperando.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pestres-1",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 11,
+  "tono": "cercano",
+  "clip": "clips/teclado-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.8,
+  "img": "capturas/miniapp-presupuesto.png",
+  "focos": [
+   {
+    "t": 3.2,
+    "x": 50,
+    "y": 30,
+    "z": 1.35,
+    "txt": "Tu cliente *elige*",
+    "ty": 1330
+   },
+   {
+    "t": 6.6,
+    "x": 50,
+    "y": 68,
+    "z": 1.4,
+    "txt": "y ve su precio *al momento*",
+    "ty": 1330
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.2,
+    "k": "pop"
+   },
+   {
+    "t": 6.8,
+    "k": "caja"
+   }
+  ],
+  "text": "Tu propia calculadora",
+  "voz": "Mira esta: una calculadora para una pastelería. | Tu cliente elige cuántas personas, y el relleno… | {ilusion} y ve el precio al momento. Sin escribirte."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tono": "golpe",
+  "clip": "clips/pcelebra-4",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "🔓 SE LLAMA",
+  "big": "Gemini Canvas",
+  "size": 136,
+  "sub": "Entra con tu cuenta de Google",
+  "text": "Gemini Canvas",
+  "voz": "Se llama: Gemini Canvas. | {cercano} Entras con tu cuenta de Google.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pcelebra-4",
+    "n": 240,
+    "luz": "calida"
+   }
+  ]
+ },
+ {
+  "tipo": "lista",
+  "dur": 13,
+  "tono": "cercano",
+  "clip": "clips/pcansado-3",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "h": "HAZ LA TUYA",
+  "icons": [
+   "1️⃣",
+   "2️⃣",
+   "3️⃣"
+  ],
+  "items": [
+   "Abre gemini.google.com|En «Añadir archivos», elige Canvas",
+   "Pide tu miniapp|«Haz una calculadora de presupuestos para mi pastelería»",
+   "Compártela con un enlace|Sin datos privados: quien lo tenga puede verla"
+  ],
+  "text": "Tres pasos",
+  "voz": "Uno: abre Gemini, y elige Canvas. | Y dos: pídele tu calculadora, con tus precios. | Tres: compártela con un enlace. | {alerta} Ojo: no pongas ahí datos de tus clientes.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pcansado-3",
+    "n": 240
+   }
+  ],
+  "top": 770
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "tono": "cercano",
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Páginas prohibidas",
+  "text": "¿Qué app le pedirías?",
+  "voz": "Guárdalo antes de que se te olvide el nombre. | Y dime: ¿tú qué app le pedirías?",
+  "nota": "Miniapp de ejemplo, hecha con IA"
+ }
 ]

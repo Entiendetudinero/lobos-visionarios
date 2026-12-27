@@ -86,11 +86,14 @@ def trozos_tono(texto, tono, voz):
         if m: tono = m.group(1) if m.group(1) in TONOS else tono; continue
         m = re.fullmatch(r"\[(\w+)\]", parte)
         if m: voz = base if m.group(1) == "yo" else m.group(1); continue
-        for fr in trozos_frase(parte): yield fr, tono, voz
+        for i, p in enumerate(parte.split("|")):
+            if i: yield "|", tono, voz
+            for fr in trozos_frase(p): yield fr, tono, voz
 
 def decir(k, texto, voz, vel, SR=24000, tono="normal"):
-    sal = []
+    sal = []; marcas = [0.0]; decir.marcas = marcas  # segundo en que empieza cada frase separada por «|»
     for fr, tn, vz in trozos_tono(texto, tono, voz):
+        if fr == "|": marcas.append(sum(map(len, sal)) / SR); continue
         sv, semi, vol, pm = TONOS[tn]
         signo = fr[-1] if fr[-1] in PAUSAS else ","
         limpio = fr.rstrip("|").strip()
@@ -118,6 +121,8 @@ def main():
         entrada = 0.25  # la voz entra un poco después del corte, como un editor humano
         c["dur"] = round(max(c["dur"], entrada + len(a) / SR + 0.45), 2)
         c["v0"], c["vd"] = entrada, round(max(0.5, len(a) / SR), 2)  # para subtítulos sincronizados
+        for x in c.get("cortes", []) + c.get("avisos", []) + c.get("sfx", []):  # "f": 2 -> al empezar la 3ª frase
+            if "f" in x: x["t"] = round(entrada + decir.marcas[min(x["f"], len(decir.marcas) - 1)] + x.get("mas", 0), 2)
         pista = np.zeros(int(c["dur"] * SR)); i = int(entrada * SR)
         pista[i:i + len(a)] = a[: len(pista) - i]
         trozos.append(pista)
