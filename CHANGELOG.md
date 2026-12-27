@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.50.0] · 2026-12-27 · Diseño de sonido por escenas (muestra)
+### Añadido
+- `voz-musica/sonido-cine.py`: 9 arranques, 6 ambientes, silencios, música que cambia con la historia y firma del lobo. Solo se activa con `"sonido"` en el guion; los reels aprobados no cambian. Guía en `00-docs/sonido-reels.md`.
+
 ## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
 ### Cambiado
 - Aprobadas por Anderson las tandas 1 y 2: 12 reels (LV-029, 030, 053 y LV-069 a LV-077) y 38 historias (LV-H056 a LV-H093). Vídeos en `03-contenido/aprobado/`.
