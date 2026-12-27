@@ -3780,15 +3780,17 @@
       "cuenta": "lobosvisionariosia",
       "formato": "reel",
       "pilar": "valor",
-      "titulo": "Vender como afiliado en Hotmart",
-      "gancho": "Vende sin tener producto propio",
-      "cta": "Comenta HOTMART",
-      "archivos": [],
-      "pie": "¡Hola familia! 💸\n¿No tienes producto propio? Puedes vender como afiliado en Hotmart. Te explico el paso a paso.\nComenta HOTMART 👇",
-      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "titulo": "El caso del cliente que desapareció",
+      "gancho": "Preguntó el precio… y desapareció",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-04_reel_caso-cliente.mp4"
+      ],
+      "pie": "Preguntó el precio… y desapareció 🕵️\nCaso cerrado: no fue el precio, fue el silencio. Mientras tú trabajabas, le escribió a otro.\nPega esto en tu IA: «Escribe un mensaje automático de WhatsApp para cuando no puedo contestar: cercano, que diga a qué hora respondo y que pregunte qué necesita.»\nPonlo en WhatsApp Business, en «Mensaje de ausencia».\nGuárdalo 📌 y mándaselo a ese amigo que siempre contesta al día siguiente 🐺",
+      "hashtags": "#whatsappbusiness #ventas #emprendedores #inteligenciaartificial #lobosvisionarios",
       "colaboradores": [],
-      "estado": "por-producir",
-      "notas": " 27 dic: \"youtube\": false (desde el 2 ene, a YouTube solo va el mejor reel del día; decisión de Anderson en el hilo de YouTube).",
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Antes: «Vender como afiliado en Hotmart» (reel), sin producir y con CTA sin flujo de ManyChat. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -3798,7 +3800,8 @@
         "tiktok"
       ],
       "estado_redes": {},
-      "youtube": false
+      "youtube": false,
+      "formula": "PAS"
     },
     {
       "id": "LV-H048",
@@ -3864,16 +3867,18 @@
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
       "formato": "reel",
-      "pilar": "comunidad",
-      "titulo": "Reyes para la manada",
-      "gancho": "Mañana llegan los Reyes y tú tienes regalo",
-      "cta": "Comenta REYES",
-      "archivos": [],
-      "pie": "¡Hola familia! 👑\nMañana llegan los Reyes y la manada tiene regalo.\nComenta REYES 👇",
-      "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
+      "pilar": "valor",
+      "titulo": "3 regalos sin caja: vende hoy, 5 de enero",
+      "gancho": "Quedan horas para Reyes y hay gente sin regalo",
+      "cta": "Mándaselo",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-05_reel_vender-5-enero.mp4"
+      ],
+      "pie": "Quedan horas para Reyes y hay gente sin regalo 👑\nYa es tarde para lo que va en una caja. Para esto no:\n🎟️ Una tarjeta regalo de lo que ya haces\n📅 Un encargo con fecha: lo reservan hoy, lo entregas el viernes\n📲 Algo digital, que llega al instante\nPublícalo hoy en tu estado de WhatsApp.\nMándaselo a ese amigo que tiene un negocio y cree que ya es tarde 🐺",
+      "hashtags": "#reyesmagos #emprendedores #ventas #negociolocal #lobosvisionarios",
       "colaboradores": [],
-      "estado": "por-producir",
-      "notas": "Franja del mediodía (2 al día desde el 15 dic). Reel corto 15-25 s.",
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Antes: «Reyes para la manada» (reel), sin producir y con CTA sin flujo de ManyChat. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -3882,7 +3887,9 @@
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {},
+      "formula": "AIDA",
+      "youtube": false
     },
     {
       "id": "LV-030",
@@ -3891,25 +3898,30 @@
       "zona": "Europe/Madrid",
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
-      "formato": "carrusel",
-      "pilar": "venta",
-      "titulo": "Tu regalo de Reyes",
-      "gancho": "Los Reyes llegan a la manada",
-      "cta": "Comenta REYES",
-      "archivos": [],
-      "pie": "¡Hola familia! 👑\nLos Reyes llegan a la manada: este regalo es para empezar 2027 vendiendo.\nComenta REYES 👇",
-      "hashtags": "#vender #ventasonline #marketingdigital #productosdigitales #lobosvisionarios",
+      "formato": "reel",
+      "pilar": "comunidad",
+      "titulo": "Carta a los Reyes de un emprendedor",
+      "gancho": "Queridos Reyes: este año no pido cosas",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-05_reel_carta-a-los-reyes.mp4"
+      ],
+      "pie": "Queridos Reyes: este año no les pido cosas ✉️\nLes pido tiempo, clientes que contesten y saber por dónde empezar.\nLo tercero ya está: una guía gratis para empezar desde tu móvil 🎁\nComenta IA y te la mando gratis por mensaje 🐺",
+      "hashtags": "#reyesmagos #emprendedores #inteligenciaartificial #ventasporinternet #lobosvisionarios",
       "colaboradores": [],
-      "estado": "por-producir",
-      "notas": "Definir regalo/oferta.",
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Antes: «Tu regalo de Reyes» (carrusel), sin producir y con CTA sin flujo de ManyChat. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
       "redes": [
         "instagram",
-        "facebook"
+        "facebook",
+        "tiktok"
       ],
-      "estado_redes": {}
+      "estado_redes": {},
+      "formula": "PASTOR",
+      "youtube": false
     },
     {
       "id": "LV-H050",
@@ -4209,13 +4221,13 @@
       "gancho": "¿Ya abandonaste tus propósitos?",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r17-plan-15-minutos.mp4"
+        "03-contenido/aprobado/2027-01-02_reel_plan-15-minutos.mp4"
       ],
       "pie": "¿Ya abandonaste tus propósitos? No eres tú: es el método 🗓️\nEn enero no hay que cambiarlo todo. Bastan 15 minutos al día y un solo paso.\nPega esto en tu IA: «Tengo 15 minutos al día y quiero empezar a vender por internet desde el móvil. Hazme un plan de 7 días: un solo paso por día, que se pueda hacer en 15 minutos.»\nGuárdalo y empieza mañana con el día 1 📌\nMándaselo a ese amigo que también hizo la lista de propósitos 🐺",
       "hashtags": "#propositos2027 #emprendedores #inteligenciaartificial #ventasporinternet #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4241,13 +4253,13 @@
       "gancho": "«Precio: 25 USD. Saludos.»",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r18-whatsapp-sin-robot.mp4"
+        "03-contenido/aprobado/2027-01-03_reel_whatsapp-sin-robot.mp4"
       ],
       "pie": "«Precio: 25 USD. Saludos.» Así se pierde una venta 💬\nQuien pregunta un precio quiere sentir que le habla una persona: saluda por su nombre, da el precio, un beneficio… y termina con una pregunta.\nPrompt: «Me preguntaron por WhatsApp el precio de [tu producto] ([precio]). Escribe una respuesta corta y cercana: saluda por su nombre, da el precio, un beneficio y termina con una pregunta.»\nGuárdalo para tu próximo cliente 📌\nMándaselo a ese amigo que todavía responde «precio» y punto 🐺",
       "hashtags": "#whatsappbusiness #ventas #emprendedores #inteligenciaartificial #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4273,13 +4285,13 @@
       "gancho": "¿Vas a crear tu primer producto digital?",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r19-3-preguntas-producto.mp4"
+        "03-contenido/aprobado/2027-01-04_reel_3-preguntas-producto.mp4"
       ],
       "pie": "¿Vas a crear tu primer producto digital este año? Antes, 3 preguntas 💡\n1. ¿Para quién es? Una persona concreta.\n2. ¿Qué problema le quita?\n3. ¿Ya te lo han preguntado? Si te lo preguntan, hay demanda.\nSi no sabes responder, pídele a tu IA que te entreviste pregunta por pregunta.\nGuárdalo antes de empezar 📌 y mándaselo a ese amigo que lleva un año diciendo «tengo una idea» 🐺",
       "hashtags": "#productodigital #emprendedores #inteligenciaartificial #negociodigital #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: 3.er reel del día (ritmo de 3 reels + 8 historias desde el 2 ene, elegido por Anderson). \"youtube\": false: a YouTube solo va el mejor reel del día. Respuesta mostrada en Claude, escrita por Claude. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4301,17 +4313,17 @@
       "cuenta": "lobosvisionariosia",
       "formato": "historia",
       "pilar": "valor",
-      "titulo": "☀️ BUENOS DÍAS, MANADA: Viernes 2: el año empieza hoy",
+      "titulo": "☀️ BUENOS DÍAS, MANADA: Sábado 2: el año empieza hoy",
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-02_0840_buenosdias.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-02_0840_buenosdias.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4333,13 +4345,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-02_1140_noterindas.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-02_1140_noterindas.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4361,13 +4373,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-02_1640_tip.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-02_1640_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4389,13 +4401,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-02_2140_curso.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-02_2140_curso.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4417,13 +4429,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-02_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-02_2240_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4441,17 +4453,17 @@
       "cuenta": "lobosvisionariosia",
       "formato": "historia",
       "pilar": "valor",
-      "titulo": "☀️ BUENOS DÍAS, MANADA: Sábado: 15 minutos para tu negocio",
+      "titulo": "☀️ BUENOS DÍAS, MANADA: Domingo: 15 minutos para tu negocio",
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_0840_buenosdias.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_0840_buenosdias.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4473,13 +4485,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_1140_pregunta.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_1140_pregunta.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4501,13 +4513,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_1340_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4529,13 +4541,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_1640_tip.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_1640_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4557,13 +4569,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_2140_curso.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_2140_curso.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4585,13 +4597,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-03_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-03_2240_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4613,13 +4625,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-04_0840_buenosdias.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-04_0840_buenosdias.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4641,13 +4653,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-04_1140_noterindas.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-04_1140_noterindas.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4669,13 +4681,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-04_1640_robot.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-04_1640_robot.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4697,13 +4709,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-04_2140_curso.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-04_2140_curso.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4725,13 +4737,819 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-04_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-04_2240_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "27 dic: historias extra para llegar a 8 al día desde el 2 ene (ritmo elegido por Anderson). Animada 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-072",
+      "fecha": "2027-01-05",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "historia",
+      "titulo": "Lejos de casa: ¿Niño Dios o Reyes Magos?",
+      "gancho": "¿Quién trae los regalos?",
+      "cta": "¿Niño Dios o Reyes?",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-05_reel_lejos-reyes.mp4"
+      ],
+      "pie": "¿Quién trae los regalos? Depende de en qué lado del mar crezcas 🌙\n🇨🇴 El Niño Dios, el 24 a medianoche, con la familia despierta\n🇪🇸 Los Reyes, la madrugada del 6, con zapatos en la ventana y agua para los camellos\nVivir lejos no es cambiar unas costumbres por otras. Es sumarlas.\n¿Niño Dios o Reyes? Te leo 👇\nMándaselo a quien vive entre dos países 🐺",
+      "hashtags": "#colombianosenespaña #reyesmagos #niñodios #emigrantes #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "BAB"
+    },
+    {
+      "id": "LV-073",
+      "fecha": "2027-01-06",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "El regalo que no usas puede ser tu primera venta",
+      "gancho": "Sonreíste… pero no te gustó",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-06_reel_regalo-que-no-usas.mp4"
+      ],
+      "pie": "Abriste el regalo, sonreíste… y no lo vas a usar nunca 🎁\nAhí tienes tu primera venta:\n📷 3 fotos: entero, de cerca y con su caja\n✍️ Un anuncio honesto: qué es, cómo está y por qué lo vendes (te lo escribe tu IA)\nParece poca cosa, pero estás practicando la foto, el texto, el cliente y el cobro.\nGuárdalo 📌 y mándaselo a quien este año recibió tres pijamas 🐺",
+      "hashtags": "#segundamano #emprendedores #ventas #reyesmagos #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA",
+      "youtube": false
+    },
+    {
+      "id": "LV-074",
+      "fecha": "2027-01-06",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Vuelve la rutina: 40 minutos para lo tuyo",
+      "gancho": "Mañana vuelve a sonar la alarma",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-06_reel_vuelve-la-rutina.mp4"
+      ],
+      "pie": "Mañana vuelve a sonar la alarma ⏰\n20 minutos de ida y 20 de vuelta son 3 h 20 min a la semana. Úsalos así:\nL · una idea\nM · un texto con ayuda de la IA\nX · una foto\nJ · publicas, aunque no esté perfecto\nV · contestas a quien te escribió\nGuárdalo para mañana 📌 y mándaselo a quien hace ese trayecto contigo 🐺",
+      "hashtags": "#emprendedores #productividad #inteligenciaartificial #rutina #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "BAB",
+      "youtube": false
+    },
+    {
+      "id": "LV-075",
+      "fecha": "2027-01-07",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Cómo vender en la cuesta de enero",
+      "gancho": "Todos miran dos veces antes de gastar",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-07_reel_cuesta-de-enero.mp4"
+      ],
+      "pie": "En enero todos miran dos veces antes de gastar 📉\nY aun así, hay quien sigue vendiendo. No baja el precio: hace más fácil decir que sí.\n🤏 Una versión pequeña: la porción en vez de la tarta\n🔧 El arreglo en vez de lo nuevo\n🗓️ Reserva hoy con una señal, el resto en febrero\nPídele a tu IA 3 versiones pequeñas de lo que vendes.\nGuárdalo 📌 y mándaselo a quien dice que enero está muerto 🐺",
+      "hashtags": "#cuestadeenero #emprendedores #ventas #negociolocal #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PAS",
+      "youtube": false
+    },
+    {
+      "id": "LV-076",
+      "fecha": "2027-01-07",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "venta",
+      "titulo": "¿Qué vendes, en una frase? (misión 1 del curso)",
+      "gancho": "Tienes 5 segundos: ¿qué vendes y a quién?",
+      "cta": "Comenta CURSO",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-07_reel_curso-una-frase.mp4"
+      ],
+      "pie": "Tienes 5 segundos: ¿qué vendes y a quién? ⏱️\nSi tú dudas, tu cliente también.\nLa nuestra: «Te enseño a vender con el celular y la IA, aunque empieces de cero».\nEs la misión 1 de Domina la IA PRO, Edición Lobo: 7 misiones desde el móvil, 14,99 USD, pago único.\nComenta CURSO y te mando el enlace 🐺\n¿Ya tienes tu frase? Escríbela aquí abajo 👇",
+      "hashtags": "#emprendedores #inteligenciaartificial #cursoonline #ventasporinternet #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PAS",
+      "youtube": false
+    },
+    {
+      "id": "LV-077",
+      "fecha": "2027-01-07",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "La voz que estás oyendo no existe (3 herramientas gratis)",
+      "gancho": "La voz que estás oyendo no existe",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-07_reel_voz-que-no-existe.mp4"
+      ],
+      "pie": "La voz que estás oyendo no existe 👀 Ni la cámara. Ni el actor.\nDetrás de esta cuenta hay 3 herramientas gratis:\n1. Kokoro: escribes el texto y lo lee con intención\n2. Pixabay: vídeos reales, sin salir a grabar\n3. ManyChat: contesta los comentarios mientras duermes\nFalta una cuarta, la que lo publica todo sola. Esa, en la parte 2 🔒\nAntes necesitas saber qué vender: comenta IA y te mando gratis la guía.\n¿Desde qué país me escuchas? 👇",
+      "hashtags": "#herramientasia #inteligenciaartificial #emprendedores #automatizacion #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
+    },
+    {
+      "id": "LV-H072",
+      "fecha": "2027-01-05",
+      "hora": "08:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "☀️ BUENOS DÍAS, MANADA: Hoy es 5 de enero",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_0840_buenosdias.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H073",
+      "fecha": "2027-01-05",
+      "hora": "11:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NO TE RINDAS: Los Reyes también van paso a paso",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_1140_noterindas.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H074",
+      "fecha": "2027-01-05",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: 3 regalos que no necesitan caja",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_1340_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H075",
+      "fecha": "2027-01-05",
+      "hora": "16:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "TIP DEL LOBO: Vende una tarjeta regalo",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_1640_tip.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H076",
+      "fecha": "2027-01-05",
+      "hora": "21:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "DOMINA LA IA PRO: Regálate empezar",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_2140_curso.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H077",
+      "fecha": "2027-01-05",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: ¿Niño Dios o Reyes Magos?",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-05_2240_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H078",
+      "fecha": "2027-01-06",
+      "hora": "08:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "👑 FELICES REYES, MANADA: ¿Qué te trajeron?",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_0840_buenosdias.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H079",
+      "fecha": "2027-01-06",
+      "hora": "11:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NO TE RINDAS: Hoy se descansa. Y está bien",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_1140_noterindas.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H080",
+      "fecha": "2027-01-06",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: WhatsApp se abre a otras IAs",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_1340_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H081",
+      "fecha": "2027-01-06",
+      "hora": "16:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "TIP DEL LOBO: ¿Regalo que no usas? 3 fotos",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_1640_tip.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H082",
+      "fecha": "2027-01-06",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: Tu primera venta puede ser un regalo",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_1940_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H083",
+      "fecha": "2027-01-06",
+      "hora": "20:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "PREGUNTA A LA MANADA: ¿Qué le pides a 2027?",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_2040_pregunta.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H084",
+      "fecha": "2027-01-06",
+      "hora": "21:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "DOMINA LA IA PRO: Mañana, misión 1",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_2140_curso.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H085",
+      "fecha": "2027-01-06",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: Mañana vuelve la rutina",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-06_2240_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H086",
+      "fecha": "2027-01-07",
+      "hora": "08:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "☀️ BUENOS DÍAS, MANADA: Jueves: una tarea en el trayecto",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_0840_buenosdias.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H087",
+      "fecha": "2027-01-07",
+      "hora": "11:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NO TE RINDAS: Primero parece que no pasa nada",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_1140_noterindas.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H088",
+      "fecha": "2027-01-07",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: Cómo vender en la cuesta de enero",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_1340_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H089",
+      "fecha": "2027-01-07",
+      "hora": "16:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "DETRÁS DEL ROBOT: Esta historia ya estaba lista",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_1640_robot.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H090",
+      "fecha": "2027-01-07",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: ¿Qué vendes, en una frase?",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_1940_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H091",
+      "fecha": "2027-01-07",
+      "hora": "20:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "PREGUNTA A LA MANADA: ¿Qué te frena hoy?",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_2040_pregunta.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H092",
+      "fecha": "2027-01-07",
+      "hora": "21:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "DOMINA LA IA PRO: No necesitas salir a cámara",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_2140_curso.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H093",
+      "fecha": "2027-01-07",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: La voz que oyes no existe",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-animadas/2027-01-07_2240_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "27 dic: tanda 2, para llegar a 8 historias al día. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 27 dic 2026 (22:12).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,

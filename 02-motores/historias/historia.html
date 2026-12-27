@@ -44,14 +44,16 @@ p{font-size:46px;line-height:1.38;color:#d3deea;margin:0 0 26px;font-weight:600}
 .anim.foto #ph{animation:kb 8s linear forwards}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14)}}
 </style></head><body>
-<div id="bg" class="abs"></div><div id="ph" class="abs"></div><div id="phv" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
+<div id="bg" class="abs"></div><div id="ph" class="abs"></div><img id="vid" class="abs" style="inset:0;width:1080px;height:1920px;object-fit:cover;display:none"><div id="phv" class="abs"></div><div id="grid" class="abs"></div><img id="ghost" class="abs" src="lobo-real.png">
 <div id="bug" class="abs"><div class="b"></div><div class="t">LOBOS VISIONARIOS <b>IA</b><small>LA MANADA DIGITAL</small></div></div>
 <div id="num" class="abs"></div><div id="c" class="abs"></div>
 <div id="foot" class="abs"><span>@lobosvisionariosia</span><div class="dots" id="dots"></div><span id="sw">Desliza →</span></div>
 <script>
 const hl=s=>(s||'').replace(/\*(.+?)\*/g,'<span class="a">$1</span>');
-window.seek=t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
-window.slide=(S,i)=>{const s=S[i],n=S.length;document.body.classList.toggle('foto',!!s.foto);const ph=document.getElementById('ph');ph.style.backgroundImage=s.foto?`url(${s.foto})`:'';ph.style.backgroundPosition=s.pos||'center';document.getElementById('num').textContent=s.esquina||'';
+// "clip": vídeo real de fondo (carpeta de fotogramas de reels-pro/clips, hecha con clip.sh), "clipN" fotogramas a 30 fps
+let CL=null;window.seek=async t=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
+ if(CL){const v=document.getElementById('vid'),n=CL.clipN||210,f=Math.floor(t*30),k=Math.floor(f/n)%2?n-1-f%n:f%n;v.src=`../reels-pro/clips/${CL.clip}/${String(k+1).padStart(5,'0')}.jpg`;await v.decode().catch(()=>{})}};
+window.slide=(S,i)=>{const s=S[i],n=S.length;CL=s.clip?s:null;document.getElementById('vid').style.display=CL?'block':'none';document.body.classList.toggle('foto',!!(s.foto||s.clip));const ph=document.getElementById('ph');ph.style.backgroundImage=s.foto?`url(${s.foto})`:'';ph.style.backgroundPosition=s.pos||'center';document.getElementById('num').textContent=s.esquina||'';
  document.getElementById('dots').innerHTML='';document.getElementById('sw').textContent=s.pie||'';
  const g=document.getElementById('ghost');g.style.opacity=s.portada||s.final?.55:.22;g.style.width=s.portada||s.final?'1000px':'900px';g.style.filter=s.portada||s.final?'drop-shadow(0 0 40px rgba(46,168,255,.5))':'none';
  let h='';if(s.emoji)h+=`<div class="emo">${s.emoji}</div>`;if(s.tag)h+=`<div class="tag">${s.tag}</div>`;

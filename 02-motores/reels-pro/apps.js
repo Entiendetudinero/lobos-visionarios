@@ -2,7 +2,7 @@
 // titular de noticia, referente del nicho y pantalla (captura con zoom y foco).
 (function(){
 const esc=s=>(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*\*/g,'').replace(/\n/g,'<br>');
 const APPS={
  chatgpt:{n:'ChatGPT',bg:'#212121',fg:'#ececec',ic:'#0f0f0f',icf:'#fff',glyph:'✺',inp:'Pregunta lo que quieras',hola:'¿En qué puedo ayudarte?',bub:'#303030',acc:'#fff'},
  gemini:{n:'Gemini',bg:'#131314',fg:'#e3e3e3',ic:'linear-gradient(135deg,#4f8cff,#a46bff 60%,#ff7aa8)',icf:'#fff',glyph:'✦',inp:'Pregúntale a Gemini',hola:'Hola, ¿qué hacemos hoy?',bub:'#2a2b2e',acc:'#8ab4ff'},
