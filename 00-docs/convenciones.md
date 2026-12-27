@@ -24,6 +24,12 @@ Ejemplos: `2026-12-07_reel_quien-esta-detras.mp4` · `2026-12-09_carrusel_empiez
 - `03-contenido/aprobado/`: listo para salir (el publicador lo toma de aquí).
 - `03-contenido/publicado/`: lo mueve el publicador tras subirlo.
 
+## Espacio y copias (norma desde el 27 dic 2026, aprobada por Anderson)
+- **Una sola copia por pieza.** Al aprobar un vídeo, imagen o carrusel: se copia a `aprobado/`, se comprueba que las dos copias son idénticas (`sha256sum`) y se borra la de `borradores/`. Manda siempre la de `aprobado/` o `publicado/`.
+- **Los originales pesados viven en el PC**, no en la carpeta del proyecto: grabaciones de cámara, modelos 3D sin aligerar y copias de seguridad en zip. Van a `C:\Lobos\respaldo-proyecto\<AAAA-MM-DD>\`, y aquí solo se queda la versión ligera que se usa.
+- **Antes de quitar un original de aquí** se comprueba por SHA-256 que la copia del PC es idéntica. Si no se puede comprobar, no se borra.
+- Un borrador sin otra copia no se borra sin preguntar a Anderson.
+
 ## Especificaciones técnicas (API de Instagram, dic 2026)
 - Imágenes: **solo JPEG**. Carrusel 4:5 (1080×1350) o 1:1; máximo 20 láminas; todas se recortan a la proporción de la primera.
 - Reels: MP4 H.264 + AAC, 9:16 (1080×1920). El audio va dentro del MP4: la API no añade sonidos en tendencia.
@@ -31,7 +37,7 @@ Ejemplos: `2026-12-07_reel_quien-esta-detras.mp4` · `2026-12-09_carrusel_empiez
 - `redes`: dónde sale cada pieza (`instagram`, `facebook`, `tiktok` solo vídeo). `estado_redes` lo rellena el publicador. Ver `00-docs/guia-facebook-tiktok.md`.
 
 ## Versiones y archivo
-- Nunca se borra: lo que se sustituye va a `99-archivo/<versión>/`.
+- Lo que se sustituye va a `99-archivo/<versión>/`, no se borra. Excepción: las copias repetidas y los originales ya guardados en el PC (ver «Espacio y copias»).
 - Cada cambio relevante se anota en `CHANGELOG.md`.
 
 ## Pilares de contenido (mezcla semanal)

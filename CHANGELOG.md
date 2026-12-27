@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.44.0] · 2026-12-27 · Norma de espacio y copias
+### Cambiado
+- `00-docs/convenciones.md`: al aprobar una pieza se borra su borrador idéntico, y los originales pesados se guardan en el PC tras comprobar la copia por SHA-256.
+
 ## [1.43.0] · 2026-12-27 · «5 palabras para la foto de tu producto» aprobado
 ### Cambiado
 - LV-068 aprobado por Anderson: sale el 29 dic a las 19:40.
