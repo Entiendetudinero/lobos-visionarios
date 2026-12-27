@@ -1,160 +1,174 @@
 [
  {
-  "vertical": true,
-  "escena": "etiqueta",
-  "entrada": 0.12,
-  "tono": "cercano",
-  "musica": "cine",
-  "sub": "#ff6a6a",
+  "clip": "agotado-3",
+  "foco": 0.62,
+  "frases": [
+   "Crees que tu hora vale ocho dólares."
+  ],
   "nota": "Ejemplo: pon tus números",
-  "precios": [
+  "vertical": true,
+  "entrada": 0.15,
+  "tono": "alerta",
+  "musica": "cine",
+  "velo": 0.15,
+  "sub": "#ff5f6d",
+  "cifras": [
    [
     "8 USD",
-    "64 al día ÷ 8 horas"
-   ],
-   [
-    "6,40 USD",
-    "64 ÷ 10 horas, con el camino",
-    1,
-    1.6
-   ],
-   [
-    "5,60 USD",
-    "menos 8 de transporte y comida",
-    2,
-    1.4
+    "la hora, dice tu nómina",
+    0,
+    0.2
    ]
   ],
   "sfx": [
    [
     "bomba",
-    0.03
+    0.05
+   ]
+  ],
+  "cola": 0.5
+ },
+ {
+  "clip": "autobus-4",
+  "foco": 0.76,
+  "frases": [
+   "Suma el camino y prepararte, y ya son diez horas, no ocho."
+  ],
+  "nota": "Ejemplo: pon tus números",
+  "tono": "intriga",
+  "velo": 0.15,
+  "sub": "#ff5f6d",
+  "cifras": [
+   [
+    "10 HORAS",
+    "con el camino",
+    0,
+    1.4
+   ],
+   [
+    "6,40 USD",
+    "64 al día ÷ 10 horas",
+    0,
+    2.7,
+    "#ff5f6d"
+   ]
+  ],
+  "sfx": [
+   [
+    "whoosh",
+    0.05
    ],
    [
     "latido",
-    "f1",
-    0.2
-   ],
-   [
-    "rasga",
-    "f1",
-    1.6
-   ],
-   [
-    "impact",
-    "f1",
-    1.65
-   ],
-   [
-    "latido",
-    "f2",
-    0.1
-   ],
-   [
-    "rasga",
-    "f2",
+    "f0",
     1.4
    ],
    [
     "impact",
-    "f2",
-    1.45
+    "f0",
+    2.7
    ]
-  ],
-  "frases": [
-   "{alerta}Crees que tu hora vale ocho dólares.",
-   "{intriga}Suma el camino y prepararte, y ya son diez horas, no ocho.",
-   "{intriga}Resta el transporte y la comida de fuera.",
-   "{golpe}Tu hora vale cinco con sesenta."
   ],
   "cola": 0.9
  },
  {
-  "escena": "calcu",
-  "tono": "cercano",
-  "musica": "lofi",
-  "sub": "#ffcf5c",
+  "clip": "cartera-1",
+  "foco": 0.35,
+  "frases": [
+   "{intriga}Resta el transporte y la comida de fuera.",
+   "Tu hora vale cinco con sesenta."
+  ],
   "nota": "Ejemplo: pon tus números",
-  "total": true,
-  "lineas": [
+  "tono": "golpe",
+  "velo": 0.2,
+  "sub": "#ff5f6d",
+  "cifras": [
    [
-    "«Es gratis»",
-    "0 USD"
+    "− 8 USD",
+    "transporte y comida",
+    0,
+    0.4
    ],
    [
-    "Te lleva",
-    "3 horas"
-   ],
-   [
-    "3 × 5,60",
-    "16,80 USD"
+    "5,60 USD",
+    "tu hora, de verdad",
+    1,
+    0,
+    "#ff5f6d"
    ]
   ],
   "sfx": [
    [
-    "ding",
-    "f0",
-    0.2
-   ],
-   [
     "teclas",
-    "f1",
-    0,
-    0.8
+    "f0",
+    0.2,
+    1.2
    ],
    [
     "subida",
-    "f2",
-    -0.7,
+    "f1",
+    -0.8,
     0.8
    ],
    [
     "impact",
-    "f2",
-    0.1
+    "f1",
+    0
    ]
   ],
+  "cola": 1.0
+ },
+ {
+  "clip": "padre-4",
+  "foco": 0.28,
   "frases": [
-   "No es para deprimirte. Es para cuando alguien te diga: es gratis.",
-   "Solo te lleva tres horas.",
-   "{golpe}Ya sabes que cuesta dieciséis con ochenta."
+   "Pero hay una hora que no cabe en ninguna cuenta."
+  ],
+  "tono": "calma",
+  "musica": "epico",
+  "sub": "#ffcf5c",
+  "sfx": [
+   [
+    "ding",
+    0.4
+   ]
+  ],
+  "cola": 0.5
+ },
+ {
+  "clip": "padre-2",
+  "foco": 0.4,
+  "frases": [
+   "La de llegar a tiempo.",
+   "La de estar de verdad."
+  ],
+  "tono": "ilusion",
+  "sub": "#ffcf5c",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ]
   ],
   "cola": 0.8
  },
  {
-  "escena": "gritos",
-  "tono": "golpe",
-  "musica": "cine",
-  "sub": "#ff6a6a",
-  "gritos": [
-   [
-    [
-     "TU TIEMPO",
-     "TIENE PRECIO"
-    ],
-    "#460e14",
-    "#fff"
-   ],
-   [
-    [
-     "ELIGE EN QUÉ",
-     "LO GASTAS"
-    ],
-    "#ffcf5c",
-    "#14100a"
-   ]
+  "clip": "bici-1",
+  "foco": 0.45,
+  "frases": [
+   "Esa no se cobra.",
+   "{golpe}Esa se recupera."
   ],
+  "tono": "cercano",
+  "sub": "#ffcf5c",
+  "palabra": "SE RECUPERA",
+  "en": 1,
   "sfx": [
-   [
-    "sello",
-    "f0",
-    0
-   ],
    [
     "subida",
     "f1",
-    -0.7,
-    0.7
+    -0.8,
+    0.8
    ],
    [
     "impact",
@@ -162,16 +176,12 @@
     0
    ]
   ],
-  "frases": [
-   "Tu tiempo tiene precio.",
-   "Elige tú en qué lo gastas."
-  ],
-  "cola": 0.6
+  "cola": 1.0
  },
  {
   "escena": "perfil",
-  "k": "#ff6a6a",
-  "sub": "#ff6a6a",
+  "k": "#ffcf5c",
+  "sub": "#ffcf5c",
   "tono": "cercano",
   "sfx": [
    [
@@ -184,8 +194,8 @@
    ]
   ],
   "frases": [
-   "En la guía gratis de mi perfil hay cuatro formas de usar esas horas.",
-   "¿Cuánto vale tu hora de verdad? Dime el número y tu país."
+   "¿Qué harías hoy con una hora más? Dímelo, con tu país.",
+   "Y la guía gratis te espera en mi perfil."
   ],
   "cola": 1.0
  }
