@@ -19,5 +19,5 @@ jobs:
           PEDIDO: ${{ inputs.pedido }}
         run: |
           cd 02-motores/largos
-          if [ -n "$PEDIDO" ]; then L="clips/$PEDIDO.json"; else L=$(git diff --name-only --diff-filter=AM --relative HEAD~1 -- clips); fi
+          if [ -n "$PEDIDO" ]; then L="clips/$PEDIDO.json"; else L=$(git diff --name-only --diff-filter=AM --relative HEAD~1 -- clips | grep '\.json$' || true); fi
           for f in $L; do python3 buscar-clips.py "$f"; done

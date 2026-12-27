@@ -143,6 +143,16 @@ T.pantalla=(c,lt,t)=>{const fs=c.focos||[];let cur=null;for(const f of fs)if(lt>
   ${cur&&cur.r?`<div class="abs" style="left:${cur.x}%;top:${cur.y}%;width:${cur.r*2}px;height:${cur.r*2}px;margin:-${cur.r}px 0 0 -${cur.r}px;border-radius:50%;box-shadow:0 0 0 3000px rgba(0,0,0,${.55*ease((lt-cur.t)/.4)}),0 0 0 6px #2EA8FF"></div>`:''}
  </div><div class="isl"></div></div></div>
  ${cur&&cur.txt?`<div class="abs glass" style="left:60px;right:60px;top:${cur.ty||1190}px;padding:22px 30px;font-size:38px;font-weight:800;z-index:12;opacity:${ease((lt-cur.t-.2)/.3)}">${hl(cur.txt)}</div>`:''}`};
+// AVISOS: pantalla de bloqueo con notificaciones que caen una a una (c.avisos=[{t,h,b}], c.reloj, c.recreacion=texto pequeño). Siempre rotulado si no es una captura real.
+T.avisos=(c,lt,t)=>{const A=c.avisos||[],e=ease(lt/.5);let sh=0;for(const a of A)if(lt>a.t&&lt<a.t+.7)sh=Math.sin(lt*110)*9*(1-(lt-a.t)/.7);
+ const vis=A.filter(a=>lt>=a.t),bloque=vis.map((a,i)=>{const p=back((lt-a.t)/.45),y=(vis.length-1-i)*190,up=vis.slice(i+1).reduce((s,b)=>s+190*(ease((lt-b.t)/.35)-1),0);
+  return `<div class="abs" style="left:26px;right:26px;top:${430+y+up}px;height:170px;border-radius:36px;background:rgba(235,243,255,.93);color:#0a1424;padding:24px 28px;display:flex;gap:22px;align-items:center;transform:scale(${lerp(.6,1,p)});opacity:${cl((lt-a.t)/.12)};box-shadow:0 14px 40px rgba(0,0,0,.45)">
+   <div style="flex:none;width:92px;height:92px;border-radius:24px;background:linear-gradient(140deg,#2EA8FF,#1356c9);display:flex;align-items:center;justify-content:center;font-size:52px">${a.i||'🔔'}</div>
+   <div style="flex:1"><div style="font-size:32px;font-weight:900">${a.h}</div><div style="font-size:27px;font-weight:600;color:#33455e;margin-top:6px">${a.b||''}</div></div></div>`}).join('');
+ return `<div class="abs" style="left:190px;top:${c.top||270}px;width:700px;height:1130px;transform:translate(${sh}px,${(1-e)*500}px) rotate(${sh*.12}deg)"><div class="phone" style="width:700px;height:1130px;position:relative"><div class="scr" style="inset:20px;border-radius:66px;background:linear-gradient(170deg,#0b2347,#050a14 65%)">
+  <div class="abs" style="left:0;right:0;top:110px;text-align:center;font-size:34px;font-weight:700;color:#cfe6ff">${c.dia||''}</div><div class="abs" style="left:0;right:0;top:150px;text-align:center;font-size:180px;font-weight:800;letter-spacing:-4px;color:#fff">${c.reloj||'21:47'}</div>${bloque}
+  <div class="abs" style="left:0;right:0;bottom:34px;text-align:center;font-size:24px;font-weight:700;letter-spacing:3px;color:#8fb2d3">${c.recreacion||''}</div></div><div class="isl"></div></div></div>`};
+window.EXTRA_EV.avisos=(c,a,ev)=>(c.avisos||[]).forEach(x=>ev.push({t:a+x.t,k:'vibra'},{t:a+x.t+.05,k:'ding'}));
 // Comparación en pantalla partida: mismo prompt, dos IAs (arriba vs abajo). Cada lado: {n, icono, img | clip+clipN | txt}
 const vsPanel=(d,top,h,lt,t0,lado,gana,tg)=>{const e=ease((lt-t0)/.45),win=gana&&lt>=tg,lose=win&&gana!==lado,isW=win&&gana===lado;
  let body='';if(d.clip){const n=d.clipN||150,f=Math.floor(Math.max(0,lt-t0)*30)%n;body=`<img src="${d.clip}/${String(f+1).padStart(5,'0')}.jpg" style="width:100%;height:100%;object-fit:cover">`}

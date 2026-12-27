@@ -2,6 +2,16 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.50.0] · 2026-12-27 · Sin promesas de ingresos
+### Cambiado
+- Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y el pie de LV-048.
+### Añadido
+- `voz.py`: `[ef_dora]` o `[em_santa]` cambia de locutor a mitad de frase; tonos `susurro`, `epico` y `prisa`.
+- `sfx.py`: teléfono, aullido y tensión. Campo `sfx` por escena; si la primera lo lleva, sustituye al golpe y al latido de serie.
+- Escena `avisos` (notificaciones recreadas, siempre rotuladas) y guiones de la tanda 3 (r30 a r38).
+### Corregido
+- `clips.yml` ya no falla cuando se sube un archivo de créditos.
+
 ## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
 ### Cambiado
 - Aprobadas por Anderson las tandas 1 y 2: 12 reels (LV-029, 030, 053 y LV-069 a LV-077) y 38 historias (LV-H056 a LV-H093). Vídeos en `03-contenido/aprobado/`.

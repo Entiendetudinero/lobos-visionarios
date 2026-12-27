@@ -1,0 +1,126 @@
+[
+{
+"tipo": "titulo",
+"dur": 5,
+"musica": "cine",
+"fondoTodo": "tunel",
+"tonoTodo": "noticia",
+"tono": "intriga",
+"clip": "clips/servidor-6",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"sfx": [
+{
+"t": 0,
+"k": "tension",
+"d": 4
+}
+],
+"tag": "🔒 PARTE 2",
+"big": "Nadie le dio a publicar",
+"size": 122,
+"sub": "Y aun así, este vídeo *salió*",
+"text": "Nadie pulsó el botón",
+"voz": "Nadie le ha dado a publicar este vídeo. | {golpe} Nadie. | {intriga} Y aun así, lo estás viendo."
+},
+{
+"tipo": "titulo",
+"dur": 6,
+"tono": "cercano",
+"clip": "clips/neon-3",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.8,
+"tag": "TE LO DEBÍA",
+"big": "La cuarta herramienta",
+"size": 120,
+"sub": "La que lo publica *todo sola*",
+"text": "La cuarta",
+"voz": "Te debía la cuarta herramienta. | La que lo publica todo… sola."
+},
+{
+"tipo": "lista",
+"dur": 14,
+"tono": "intriga",
+"clip": "clips/relojes-5",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.8,
+"h": "CADA 30 MINUTOS",
+"icons": [
+"⏰",
+"🗓️",
+"✅",
+"🚀"
+],
+"items": [
+"Se despierta|Aunque tu móvil esté apagado",
+"Mira el calendario|¿Toca algo ahora?",
+"Comprueba el permiso|Si no pone «aprobado», no sale",
+"Publica|Y vuelve a dormirse"
+],
+"text": "Así trabaja",
+"voz": "Cada media hora, se despierta. | Mira el calendario: ¿toca algo ahora? | {alerta} Si no pone aprobado, no sale. | {golpe} Y si lo pone… publica. | {calma} Y se vuelve a dormir."
+},
+{
+"tipo": "titulo",
+"dur": 7,
+"tono": "ilusion",
+"clip": "clips/codigo-2",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.65,
+"sfx": [
+{
+"t": 0.3,
+"k": "bomba"
+}
+],
+"tag": "SE LLAMA",
+"big": "GitHub Actions",
+"size": 128,
+"sub": "Tareas programadas. *Gratis* si tu proyecto es público",
+"text": "Gratis en proyectos públicos",
+"voz": "Se llama GitHub Actions. | Son tareas programadas, | y es gratis si tu proyecto es público."
+},
+{
+"tipo": "mito",
+"dur": 8,
+"tono": "cercano",
+"clip": "clips/laptop-4",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.85,
+"mito": "Eso es para informáticos",
+"verdad": "El código lo escribió *la IA*. La idea la pusimos *nosotros*",
+"size": 88,
+"t2": 2.4,
+"text": "Lo escribió la IA",
+"voz": "Dirás: eso es para informáticos. | {golpe} El código lo escribió la I A. | {cercano} Nosotros pusimos la idea… y muchas pruebas."
+},
+{
+"tipo": "intriga",
+"dur": 6,
+"tono": "intriga",
+"clip": "clips/ciudad-3",
+"clipN": 240,
+"clipColor": false,
+"clipOscuro": 0.7,
+"tag": "⚠️ PERO CUIDADO",
+"pregunta": "Automatizar no arregla una mala oferta",
+"oculto": "Primero, *qué* *vendes*. Luego, el robot",
+"rev": 3.6,
+"text": "Primero, qué vendes",
+"voz": "Pero cuidado: un robot que publica algo que nadie quiere… | {golpe} solo lo publica más rápido. | {cercano} Primero, qué vendes. Luego, el robot."
+},
+{
+"tipo": "outro",
+"dur": 5,
+"tono": "cercano",
+"pill": "Comenta IA 📘",
+"kicker": "🐺 Guía gratis",
+"text": "Empieza por el principio",
+"voz": "Comenta I A, y te mando gratis la guía para empezar por el principio."
+}
+]

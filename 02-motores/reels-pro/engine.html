@@ -77,13 +77,13 @@ const cl=x=>Math.min(Math.max(x,0),1),ease=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl
 let SC=[],TOT=0,META={};
 // events = momentos para efectos de sonido (whoosh en cortes, impacto, pops de mensajes)
 window.setup=(s,meta)=>{SC=s;META=meta||{};if(SC[0]){META.fondo=META.fondo||SC[0].fondoTodo;META.tono=META.tono||SC[0].tonoTodo}let a=0;const ev=[];
- for(const [i,c] of SC.entries()){c.start=a;ev.push({t:a,k:i===0?'impact':'whoosh'});
+ for(const [i,c] of SC.entries()){c.start=a;const pr=i===0&&c.sfx;/* arranque propio: la 1ª escena con "sfx" no lleva golpe ni latido de serie */if(!pr)ev.push({t:a,k:i===0?'impact':'whoosh'});(c.sfx||[]).forEach(e=>ev.push({...e,t:a+e.t}));
   if(c.tipo==='lista')(c.items||[]).forEach((_,j)=>ev.push({t:a+itemT(c,j),k:'tick'}));
   if(c.tipo==='phone')(c.msgs||[]).forEach(m=>ev.push({t:a+m.t,k:'pop'}));
   if(c.tipo==='demo')ev.push({t:a+(c.scan||1.2),k:'scan'});
-  if(c.tipo==='titulo')ev.push({t:a+.15,k:'boom'});
+  if(c.tipo==='titulo'&&!pr)ev.push({t:a+.15,k:'boom'});
   if(c.tipo==='titulo'&&/€|\$/.test(c.big||''))ev.push({t:a+.35,k:'caja'});
-  if(i===0&&!c.sinLatido)ev.push({t:a+.05,k:'latido'});
+  if(i===0&&!c.sinLatido&&!pr)ev.push({t:a+.05,k:'latido'});
   if(c.tipo==='outro')ev.push({t:a+.1,k:'rise'},{t:a+.9,k:'boom'});
   if(window.EXTRA_EV&&EXTRA_EV[c.tipo])EXTRA_EV[c.tipo](c,a,ev);
   a+=c.dur}
@@ -122,7 +122,7 @@ const T={
  titulo(c,lt){const L=[...(c.big||'')];const tag=c.tag?`<div class="tag" style="opacity:${ease(lt/.3)};transform:translateX(${(1-ease(lt/.4))*-60}px)">${c.tag}</div>`:'';
   return `<div class="abs" style="left:80px;right:80px;top:470px">${tag}
    <div style="font-size:${c.size||150}px;margin-top:40px;font-weight:900;letter-spacing:-3px;line-height:.98">${(()=>{let g=0;return (c.big||'').split(' ').map(w=>`<span style="display:inline-block;white-space:nowrap;margin-right:.25em">${[...w].map(ch=>{const i=g++;return `<span class="big" style="display:inline-block;opacity:${ease((lt-.15-i*.04)/.25)};transform:translateY(${(1-back((lt-.15-i*.04)/.45))*120}px)">${ch}</span>`}).join('')}</span>`).join('')})()}</div>
-   <div style="font-size:50px;font-weight:700;color:#bcd8f3;margin-top:36px;opacity:${ease((lt-.7)/.4)}">${hl(c.sub)}</div>
+   <div style="font-size:50px;font-weight:700;color:#bcd8f3;margin-top:36px;text-shadow:0 2px 16px rgba(2,8,20,.9),0 0 3px rgba(2,8,20,.8);opacity:${ease((lt-.7)/.4)}">${hl(c.sub)}</div>
    <div style="height:6px;width:${ease((lt-.4)/.8)*420}px;margin-top:40px;background:linear-gradient(90deg,#2EA8FF,transparent);box-shadow:0 0 20px #2EA8FF"></div></div>`},
  lista(c,lt){return `<div class="abs" style="left:70px;right:70px;top:${c.top||330}px">
    ${c.h?`<div style="font-size:34px;font-weight:800;letter-spacing:6px;color:#2EA8FF;margin:0 0 34px 10px;opacity:${ease(lt/.3)}">${c.h}</div>`:''}
