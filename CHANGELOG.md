@@ -2,10 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts (borrador)
+## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts
 ### Añadido
 - `02-motores/largos`: siete escenas nuevas (negro, onda, codigo, capas, pistas, tira, puertas) y palabras inglesas leídas como suenan.
-- Guion del vídeo largo del 3 de enero y de 5 Shorts del 30 dic al 3 ene, en borrador.
+- Guion del vídeo largo del 3 de enero y de 5 Shorts del 30 dic al 3 ene, aprobados y programados en YouTube.
+- `subir_desde` en las fichas: reparte las subidas, porque YouTube limita los vídeos por día.
 
 ## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
 ### Añadido

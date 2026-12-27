@@ -20,6 +20,8 @@ if f.get("youtube_id"):
     print("Ya publicado:", f["youtube_id"])
     if f.get("miniatura") and not f.get("miniatura_puesta"): miniatura(f["youtube_id"])
     sys.exit()
+if f.get("subir_desde") and datetime.now(timezone.utc) < datetime.fromisoformat(f["subir_desde"]):  # reparte las subidas: YouTube limita los vídeos por día
+    sys.exit(print("En espera hasta", f["subir_desde"]))
 if not f.get("aprobado"): sys.exit("La ficha no está aprobada")
 aut = {"Authorization": f"Bearer {P.yt_token()}"}
 canal, cid = P.yt_canal()
