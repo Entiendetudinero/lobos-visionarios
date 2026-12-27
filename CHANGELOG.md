@@ -2,22 +2,56 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.49.0] · 2026-12-27 · 3 Shorts de matemáticas (borrador)
+## [1.54.0] · 2026-12-27 · 3 Shorts de matemáticas (borrador)
 ### Añadido
+- Versión 2 con personas: `cifras` pone números grandes sobre clips reales. Los guiones ya no usan estas escenas.
 - Escenas `calcu`, `personas`, `comanda` y `etiqueta` en `escenas-short.js`, y guiones «5 ventas», «camarero» y «tu hora», con los supuestos en pantalla.
 - `voz-viva.py` compara los números aunque Whisper los escriba en cifras.
 
-## [1.48.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato
+## [1.53.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato
 - Escenas propias en `02-motores/largos/escenas-short.js`: navegador, deudas, gritos, cartas, adivina, ficha y perfil; notificaciones y zarpazo encima de cualquier escena.
 - Segunda voz en una frase: `[ef_dora] texto`. Efectos nuevos: vibra, zarpa, grunido, viento, rasga, sello y subida.
 - Voz con más emoción: `voz-viva.py` (Chatterbox en local, gratis) graba cada frase y `voz-larga.py` la usa si existe. `mezclar-viva.sh` conserva los cambios de volumen.
 - Aprobados y en cola para el 4 al 8 de enero a las 17:00, con enlace a la guía gratis.
 
-## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts
+## [1.52.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts
 ### Añadido
 - `02-motores/largos`: siete escenas nuevas (negro, onda, codigo, capas, pistas, tira, puertas) y palabras inglesas leídas como suenan.
 - Guion del vídeo largo del 3 de enero y de 5 Shorts del 30 dic al 3 ene, aprobados y programados en YouTube.
 - `subir_desde` en las fichas: reparte las subidas, porque YouTube limita los vídeos por día.
+
+## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
+### Añadido
+- Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.
+- `largos/escenas-midas.js`: onda que convierte en oro cualquier clip (`"oro": {"en": "f1", "x": .5, "y": .5}`) y escenas `tesoro`, `polvo`, `mensaje` y `eltoque`.
+- `render.js`: `vf` (encuadre propio), `luz` (color propio) y copia en oro del clip. `sfx.py`: efecto `dorado`.
+- `voz-larga.py`: `vol` por escena. `voz-lobo.py`: voz grave del lobo para `voz-viva.py`.
+
+## [1.50.0] · 2026-12-27 · Sin promesas de ingresos
+### Cambiado
+- Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y los reels LV-048 y LV-052 con la frase cambiada.
+### Añadido
+- `voz.py`: `[ef_dora]` o `[em_santa]` cambia de locutor a mitad de frase; tonos `susurro`, `epico` y `prisa`.
+- `sfx.py`: teléfono, aullido y tensión. Campo `sfx` por escena; si la primera lo lleva, sustituye al golpe y al latido de serie.
+- Escena `avisos` (notificaciones recreadas, siempre rotuladas) y guiones de la tanda 3 (r30 a r38), con 9 reels y 24 historias en borrador en el calendario (LV-078 a LV-086, LV-H094 a LV-H117).
+### Corregido
+- `clips.yml` ya no falla cuando se sube un archivo de créditos.
+
+## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
+### Cambiado
+- Aprobadas por Anderson las tandas 1 y 2: 12 reels (LV-029, 030, 053 y LV-069 a LV-077) y 38 historias (LV-H056 a LV-H093). Vídeos en `03-contenido/aprobado/`.
+
+## [1.48.0] · 2026-12-27 · Ritmo de enero, tanda 2 (borrador)
+### Añadido
+- 9 reels en borrador del 4 al 7 de enero (LV-029, 053, 030 y LV-072 a LV-077): con ellos hay 3 reels al día del 3 al 7, uno de ellos con titular de impacto («La voz que estás oyendo no existe»). Sustituyen a tres piezas que estaban sin producir.
+- 22 historias en borrador (LV-H072 a LV-H093) para llegar a 8 al día del 5 al 7 de enero, por primera vez con vídeo real de fondo.
+- Historias: campo `clip` (fotogramas de `reels-pro/clips`) en `historia.html`. Créditos de Pixabay en `largos/clips/ritmo-enero-t2.creditos.txt`.
+### Corregido
+- LV-H056 y LV-H061 decían mal el día: el 2 de enero es sábado y el 3, domingo.
+
+## [1.47.0] · 2026-12-27 · Guía gratis «La mina de oro digital» (borrador)
+### Añadido
+- `web/gratis/` (lobosvisionarios.es/gratis): infoproductos, dropshipping, productos inteligentes y canales de YouTube automatizados, con test, calculadora, prompts para copiar y las 3 llaves que llevan al curso.
 
 ## [1.46.0] · 2026-12-27 · Ritmo de enero, tanda 1 (borrador)
 ### Añadido
