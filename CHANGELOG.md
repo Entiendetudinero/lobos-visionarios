@@ -2,7 +2,7 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.54.0] · 2026-12-27 · 3 Shorts de matemáticas (borrador)
+## [1.54.0] · 2026-12-27 · 3 Shorts de matemáticas, aprobados para el 9, 11 y 12 de enero
 ### Añadido
 - Versión 2 con personas: `cifras` pone números grandes sobre clips reales. Los guiones ya no usan estas escenas.
 - Escenas `calcu`, `personas`, `comanda` y `etiqueta` en `escenas-short.js`, y guiones «5 ventas», «camarero» y «tu hora», con los supuestos en pantalla.
