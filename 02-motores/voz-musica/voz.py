@@ -18,7 +18,7 @@ from kokoro_onnx import Kokoro
 CACHE = Path.home() / ".cache" / "kokoro"
 URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 # Palabras que la voz pronuncia mejor escritas "como suenan"
-FONETICA = {"ChatGPT": "Chat G P T", "NotebookLM": "Notebook L M", " IA ": " I A ", "IAs": "I As", "Canva": "Canva"}
+FONETICA = {"ChatGPT": "Chat G P T", " IA ": " I A ", "IAs": "I As", "Canva": "Canva"}
 
 def modelo():
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -51,7 +51,8 @@ TONOS = {"normal": (1, 0, 1, 1), "intriga": (.86, -1.6, .78, 1.7), "alerta": (1.
 
 # Palabras inglesas con su sonido real (no "españolizadas"), en fonemas IPA. Pedido de Anderson (27 dic 2026).
 FON = {"instagram": "ˈinstaɡɾam", "facebook": "fˈeisbuk", "youtube": "jutˈub", "tiktok": "tˈiktok", "reel": "rˈil", "reels": "rˈils",
-       "whatsapp": "ɡwˈasap", "business": "bˈisnes", "shorts": "ʃˈoɾts", "online": "onlˈain", "chatgpt": "tʃˌat dʒˌi pi tˈi", "canva": "kˈanba"}
+       "whatsapp": "ɡwˈasap", "business": "bˈisnes", "shorts": "ʃˈoɾts", "online": "onlˈain", "chatgpt": "tʃˌat dʒˌi pi tˈi", "canva": "kˈanba",
+       "dropshipping": "dɾopʃˈipin", "notebook": "nˈoutbuk"}
 
 def kcrear(k, txt, voz, v):
     import re

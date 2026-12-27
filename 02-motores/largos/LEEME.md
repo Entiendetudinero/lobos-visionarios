@@ -11,3 +11,4 @@
 - Cada vídeo necesita guion y escenas propias: YouTube no monetiza plantillas repetidas en masa.
 - Palabras inglesas: se escriben normal en el guion; `SUENA` en `voz-larga.py` las lee como suenan y el subtítulo no cambia.
 - `cta2` en la escena final: segunda línea, por ejemplo el Instagram.
+- Shorts con formato propio (`escenas-short.js`): navegador (`modo` sello, sube o salidas), deudas, gritos, cartas, adivina, ficha y perfil (cierre). En cualquier escena: `noti`, `zarpa`, `nota`, `velo` y `sub` (color del subtítulo). Otra voz en una frase: `[ef_dora] texto`. Ejemplos: `guiones/short-prohibida-1.json`, `short-cena.json`.

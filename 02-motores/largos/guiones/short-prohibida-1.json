@@ -1,0 +1,225 @@
+[
+ {
+  "vertical": true,
+  "escena": "navegador",
+  "sello": "PROHIBIDA",
+  "selloT": 0.55,
+  "entrada": 0.25,
+  "tono": "alerta",
+  "musica": "dembow",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "bomba",
+    0.1
+   ],
+   [
+    "impact",
+    0.6
+   ]
+  ],
+  "frases": [
+   "Esta página debería estar prohibida.",
+   "Y es gratis."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "modo": "sube",
+  "url": "tu-documento.pdf",
+  "t": "100 páginas",
+  "tono": "cercano",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "pop",
+    0.9
+   ],
+   [
+    "scan",
+    1.5
+   ]
+  ],
+  "frases": [
+   "Le subes un documento de cien páginas."
+  ],
+  "cola": 0.35
+ },
+ {
+  "escena": "navegador",
+  "modo": "salidas",
+  "url": "Gemini Notebook",
+  "desde": 0,
+  "paso": 0.95,
+  "items": [
+   [
+    "Un audio",
+    "dos voces lo comentan"
+   ],
+   [
+    "Un mapa",
+    "todas las ideas, conectadas"
+   ],
+   [
+    "Un examen",
+    "para ver si lo entendiste"
+   ],
+   [
+    "Respuestas",
+    "con la página de donde salen"
+   ]
+  ],
+  "tono": "ilusion",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "pop",
+    0.6
+   ],
+   [
+    "pop",
+    1.55
+   ],
+   [
+    "pop",
+    2.5
+   ],
+   [
+    "pop",
+    3.45
+   ]
+  ],
+  "frases": [
+   "Y te lo devuelve como un programa de radio, como un mapa o como un examen.",
+   "Y te enseña de dónde sale cada respuesta."
+  ],
+  "cola": 0.4
+ },
+ {
+  "escena": "gritos",
+  "tono": "alerta",
+  "sub": "#ff6b7d",
+  "gritos": [
+   [
+    [
+     "GEMINI",
+     "NOTEBOOK"
+    ],
+    "#e8304a",
+    "#fff"
+   ],
+   [
+    [
+     "ANTES:",
+     "NotebookLM"
+    ],
+    "#12060a",
+    "#ff6b7d"
+   ]
+  ],
+  "sfx": [
+   [
+    "impact",
+    0.45
+   ],
+   [
+    "glitch",
+    2.3
+   ]
+  ],
+  "frases": [
+   "Se llama Gemini Notebook.",
+   "Antes era NotebookLM."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "modo": "salidas",
+  "url": "Uso número 1",
+  "desde": 0,
+  "paso": 1.5,
+  "items": [
+   [
+    "Tus apuntes",
+    "de lo que sabes hacer"
+   ],
+   [
+    "El índice",
+    "de tu primera guía"
+   ],
+   [
+    "Revísalo tú",
+    "a veces se equivoca"
+   ]
+  ],
+  "tono": "cercano",
+  "musica": "house",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "tick",
+    0.6
+   ],
+   [
+    "tick",
+    2.1
+   ],
+   [
+    "tick",
+    3.6
+   ]
+  ],
+  "frases": [
+   "Uso número uno. Mete los apuntes de tu oficio, y pídele el índice de tu primera guía.",
+   "Eso sí, revísalo, que a veces se equivoca."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "navegador",
+  "url": "Uso número 2",
+  "sello": "USO N.º 2",
+  "selloT": 0.9,
+  "tono": "intriga",
+  "mudo": true,
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "latido",
+    0.2
+   ],
+   [
+    "impact",
+    0.95
+   ]
+  ],
+  "frases": [
+   "El uso número dos convierte las dudas de tus clientes en un producto.",
+   "{golpe}Ese no lo cuento aquí."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "perfil",
+  "k": "#ff5f7a",
+  "tono": "cercano",
+  "sub": "#ff6b7d",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "Está en la guía gratis, en el enlace de mi perfil.",
+   "Dame un like y dime tu país. ¿Prohibimos la número dos?"
+  ],
+  "cola": 0.9
+ }
+]

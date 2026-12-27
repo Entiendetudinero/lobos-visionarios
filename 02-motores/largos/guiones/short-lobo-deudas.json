@@ -1,0 +1,159 @@
+[
+ {
+  "vertical": true,
+  "clip": "lobo-1",
+  "entrada": 0.35,
+  "tono": "intriga",
+  "musica": "cine",
+  "palabra": "ME ENFRENTÉ CON UN LOBO",
+  "en": 0,
+  "sfx": [
+   [
+    "bomba",
+    0.15
+   ],
+   [
+    "latido",
+    2.2
+   ]
+  ],
+  "sub": "#ff8a94",
+  "frases": [
+   "Me enfrenté con un lobo."
+  ],
+  "cola": 0.5,
+  "nota": "Fábula",
+  "foco": 0.62
+ },
+ {
+  "clip": "lobocara-6",
+  "tono": "golpe",
+  "mudo": "todo",
+  "zarpa": 2.3,
+  "sfx": [
+   [
+    "latido",
+    0.1
+   ],
+   [
+    "zarpa",
+    2.3
+   ],
+   [
+    "impact",
+    2.35
+   ]
+  ],
+  "sub": "#ff8a94",
+  "frases": [
+   "Y no me mordió a mí."
+  ],
+  "cola": 0.9,
+  "foco": 0.6,
+  "ini": 1.3
+ },
+ {
+  "escena": "deudas",
+  "items": [
+   "Tarjeta",
+   "Préstamo",
+   "Lo que no uso",
+   "El miedo"
+  ],
+  "rompe": 2,
+  "tono": "intriga",
+  "sub": "#ff8a94",
+  "sfx": [
+   [
+    "teclas",
+    0.6,
+    2.2
+   ],
+   [
+    "zarpa",
+    6.95
+   ],
+   [
+    "zarpa",
+    10.5
+   ],
+   [
+    "impact",
+    10.55
+   ]
+  ],
+  "frases": [
+   "Primero me obligó a mirar. Todo lo que debía, en una hoja.",
+   "Lo que no usaba, fuera. Ese mismo día.",
+   "{golpe}Mordió mis deudas."
+  ],
+  "cola": 1.0,
+  "tacha": [
+   2,
+   1
+  ]
+ },
+ {
+  "clip": "lobocara-3",
+  "tono": "calma",
+  "musica": "epico",
+  "sub": "#ff8a94",
+  "frases": [
+   "Después me enseñó a cazar.",
+   "Vender algo que yo ya sabía hacer."
+  ],
+  "cola": 0.4,
+  "foco": 0.35
+ },
+ {
+  "clip": "calle-1",
+  "tono": "cercano",
+  "sub": "#ff8a94",
+  "frases": [
+   "Con un móvil, y una inteligencia artificial haciendo el trabajo pesado."
+  ],
+  "cola": 0.3,
+  "foco": 0.45,
+  "ini": 11
+ },
+ {
+  "clip": "lobonoche-6",
+  "tono": "golpe",
+  "palabra": "ERA EL DÍA QUE DIJE BASTA",
+  "en": 1,
+  "sfx": [
+   [
+    "impact",
+    3
+   ]
+  ],
+  "sub": "#ff8a94",
+  "frases": [
+   "Aquel lobo no era un animal.",
+   "Era el día en que dije basta."
+  ],
+  "cola": 0.6,
+  "foco": 0.45
+ },
+ {
+  "escena": "perfil",
+  "k": "#C9D3DD",
+  "tono": "cercano",
+  "sub": "#ff8a94",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "El mapa de la cacería es gratis. Está en mi perfil.",
+   "¿Y tú, desde qué país aúllas?"
+  ],
+  "cola": 0.9
+ }
+]

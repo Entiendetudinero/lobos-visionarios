@@ -12,7 +12,7 @@ guion, sal = json.load(open(sys.argv[1])), Path(sys.argv[2]); sal.mkdir(parents=
 VOZ = sys.argv[3] if len(sys.argv) > 3 else "em_alex"
 CACHE = Path.home() / ".cache/voz-larga"; CACHE.mkdir(parents=True, exist_ok=True)
 # Palabras inglesas escritas como suenan (los subtítulos conservan la forma original)
-SUENA = {"YouTube": "yutúb", "Instagram": "ínstagram", "Facebook": "féisbuk", "TikTok": "tíktok", "WhatsApp": "guásap", "Shorts": "chorts", "Short": "chort", "reels": "rils", "reel": "ril", "online": "onláin", "prompt": "prómt", "prompts": "prómts", "ChatGPT": "chat yipití", "Gemini": "yémini", "Google": "gúguel"}
+SUENA = {"YouTube": "yutúb", "Instagram": "ínstagram", "Facebook": "féisbuk", "TikTok": "tíktok", "WhatsApp": "guásap", "Shorts": "chorts", "Short": "chort", "reels": "rils", "reel": "ril", "online": "onláin", "prompt": "prómt", "prompts": "prómts", "ChatGPT": "chat yipití", "Gemini": "yémini", "Google": "gúguel", "NotebookLM": "Notebook ele eme"}
 suena = lambda s: re.sub(r"\w+", lambda m: SUENA.get(m.group(0), m.group(0)), s)
 k, SR, t, pista, esc, subs = None, 24000, 0.0, [], [], []
 def silencio(s):
@@ -22,11 +22,12 @@ for e in guion:
     t0 = t; silencio(e.get("entrada", .5)); frases = []
     for fr in e["frases"]:
         m = re.match(r"\{(\w+)\}", fr); tono = m.group(1) if m else e.get("tono", "normal"); txt = re.sub(r"\{\w+\}", "", fr).strip()
-        vel = e.get("vel", .97); f = CACHE / (hashlib.md5(f"{VOZ}|{vel}|{tono}|{suena(txt)}".encode()).hexdigest() + ".npy")  # solo se genera lo que cambia
+        otra = re.match(r"\[(\w+)\]", txt); voz = otra.group(1) if otra else VOZ; txt = re.sub(r"^\[\w+\]\s*", "", txt)  # "[ef_dora] ..." = segunda voz
+        vel = e.get("vel", .97); f = CACHE / (hashlib.md5(f"{voz}|{vel}|{tono}|{suena(txt)}".encode()).hexdigest() + ".npy")  # solo se genera lo que cambia
         if f.exists(): a = np.load(f)
         else:
-            k = k or V.modelo(); a, SR = V.decir(k, suena(txt), VOZ, vel, tono=tono); np.save(f, a)
-        frases.append({"t": round(t, 3), "d": round(len(a) / SR, 3), "txt": txt}); pista.append(a); t += len(a) / SR
+            k = k or V.modelo(); a, SR = V.decir(k, suena(txt), voz, vel, tono=tono); np.save(f, a)
+        frases.append({"t": round(t, 3), "d": round(len(a) / SR, 3), "txt": txt, **({"v": voz} if otra else {})}); pista.append(a); t += len(a) / SR
         silencio(.42 * V.TONOS[tono][3])
     silencio(e.get("cola", .5))
     esc.append({**{c: v for c, v in e.items() if c != "frases"}, "t0": round(t0, 3), "t1": round(t, 3), "frases": frases}); subs += frases

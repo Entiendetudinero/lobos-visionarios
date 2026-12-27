@@ -77,7 +77,15 @@ def timbre():  # ding-dong de puerta
     for f0,t0 in ((659,0),(523,.45)):
         i=int(t0*SR); tm=t[:n-i]; x[i:]+=(np.sin(2*np.pi*f0*tm)+.4*np.sin(2*np.pi*f0*2.76*tm)*np.exp(-tm*6))*np.exp(-tm*2.2)
     return x*.6
-lib={'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
+def vibra():  # móvil vibrando sobre una mesa: dos zumbidos
+    n=int(.75*SR); t=tt(n); e=((t<.28)|((t>.4)&(t<.68))).astype(float); e=sosfilt(butter(1,60,'low',fs=SR,output='sos'),e)
+    return (np.tanh(3*np.sin(2*np.pi*155*t))*.5+bp(rng.standard_normal(n),200,900)*.35)*e
+def zarpa():  # cuatro garras rasgando
+    n=int(.6*SR); x=np.zeros(n)
+    for k in range(4):
+        i=int(k*.035*SR); m=int(.32*SR); tm=tt(m); x[i:i+m]+=bp(rng.standard_normal(m),900+k*500,7000)*np.exp(-tm*11)*np.minimum(1,tm*60)
+    return x*.8
+lib={'vibra':(vibra,0,.5),'zarpa':(zarpa,-.03,.8),'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
 for e in ev['ev']:
     f,off,g=lib[e['k']]; add(f(e['d']) if 'd' in e else f(),e['t']+off,g,rng.uniform(-.2,.2))
 out=np.stack([L,R],1)[:int(SR*ev['tot'])]; out/=max(1,np.abs(out).max()*1.05); sf.write(sys.argv[2],out,SR); print(sys.argv[2])

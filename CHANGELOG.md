@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.48.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato (borrador)
+- Escenas propias en `02-motores/largos/escenas-short.js`: navegador, deudas, gritos, cartas, adivina, ficha y perfil; notificaciones y zarpazo encima de cualquier escena.
+- Segunda voz en una frase: `[ef_dora] texto`. Efectos nuevos: vibra y zarpa.
+
 ## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts
 ### Añadido
 - `02-motores/largos`: siete escenas nuevas (negro, onda, codigo, capas, pistas, tira, puertas) y palabras inglesas leídas como suenan.
