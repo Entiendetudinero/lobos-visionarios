@@ -3906,7 +3906,7 @@
       "archivos": [
         "03-contenido/borradores/ritmo-enero/r22-carta-a-los-reyes.mp4"
       ],
-      "pie": "Queridos Reyes: este año no les pido cosas ✉️\nLes pido tiempo, clientes que contesten y saber por dónde empezar.\nLo tercero ya está: la Guía del Lobo, con 3 IAs gratis y 10 prompts para vender con tu móvil 🎁\nComenta IA y te la mando gratis por mensaje 🐺",
+      "pie": "Queridos Reyes: este año no les pido cosas ✉️\nLes pido tiempo, clientes que contesten y saber por dónde empezar.\nLo tercero ya está: una guía gratis para empezar desde tu móvil 🎁\nComenta IA y te la mando gratis por mensaje 🐺",
       "hashtags": "#reyesmagos #emprendedores #inteligenciaartificial #ventasporinternet #lobosvisionarios",
       "colaboradores": [],
       "estado": "borrador",
@@ -4866,7 +4866,7 @@
       "hashtags": "#cuestadeenero #emprendedores #ventas #negociolocal #lobosvisionarios",
       "colaboradores": [],
       "estado": "borrador",
-      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. Borrador pendiente de su aprobado. A YouTube va este: el mejor reel del día.",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. Borrador pendiente de su aprobado. \"youtube\": false: a YouTube solo va el mejor reel del día.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4876,7 +4876,8 @@
         "tiktok"
       ],
       "estado_redes": {},
-      "formula": "PAS"
+      "formula": "PAS",
+      "youtube": false
     },
     {
       "id": "LV-076",
@@ -4919,17 +4920,17 @@
       "cuenta": "lobosvisionariosia",
       "formato": "reel",
       "pilar": "valor",
-      "titulo": "Mismo pan, 2 títulos: flojo vs Lobo",
-      "gancho": "«Vendo pan casero» o «El pan que se acaba antes de las 10»",
-      "cta": "¿1, 2 o 3?",
+      "titulo": "La voz que estás oyendo no existe (3 herramientas gratis)",
+      "gancho": "La voz que estás oyendo no existe",
+      "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r28-titulo-flojo-vs-lobo.mp4"
+        "03-contenido/borradores/ritmo-enero/r29-voz-que-no-existe.mp4"
       ],
-      "pie": "El mismo pan, dos títulos 🥖\n😴 «Vendo pan casero»\n🐺 «El pan que se acaba antes de las 10»\nTres fórmulas:\n1. Una hora o un límite, pero de verdad\n2. Di para quién es\n3. Una pregunta que se pueda oler\n¿Con cuál te quedas: 1, 2 o 3? 👇\nMándaselo a quien vende cosas ricas",
-      "hashtags": "#copywriting #emprendedores #ventas #negociolocal #lobosvisionarios",
+      "pie": "La voz que estás oyendo no existe 👀 Ni la cámara. Ni el actor.\nDetrás de esta cuenta hay 3 herramientas gratis:\n1. Kokoro: escribes el texto y lo lee con intención\n2. Pixabay: vídeos reales, sin salir a grabar\n3. ManyChat: contesta los comentarios mientras duermes\nFalta una cuarta, la que lo publica todo sola. Esa, en la parte 2 🔒\nAntes necesitas saber qué vender: comenta IA y te mando gratis la guía.\n¿Desde qué país me escuchas? 👇",
+      "hashtags": "#herramientasia #inteligenciaartificial #emprendedores #automatizacion #lobosvisionarios",
       "colaboradores": [],
       "estado": "borrador",
-      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. Borrador pendiente de su aprobado. \"youtube\": false: a YouTube solo va el mejor reel del día.",
+      "notas": "27 dic: tanda 2 del ritmo de enero (3 reels al día). Clips reales de Pixabay de fondo. Respuestas de IA mostradas en Claude, escritas por Claude. Borrador pendiente de su aprobado. A YouTube va este: el mejor reel del día.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -4939,8 +4940,7 @@
         "tiktok"
       ],
       "estado_redes": {},
-      "formula": "AIDA",
-      "youtube": false
+      "formula": "AIDA"
     },
     {
       "id": "LV-H072",
@@ -5539,7 +5539,7 @@
       "cuenta": "lobosvisionariosia",
       "formato": "historia",
       "pilar": "valor",
-      "titulo": "NUEVO EN EL PERFIL: Mismo pan, 2 títulos",
+      "titulo": "NUEVO EN EL PERFIL: La voz que oyes no existe",
       "gancho": "",
       "cta": "",
       "archivos": [
