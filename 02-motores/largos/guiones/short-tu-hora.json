@@ -1,7 +1,7 @@
 [
  {
   "clip": "agotado-3",
-  "foco": 0.62,
+  "foco": 0.74,
   "frases": [
    "Crees que tu hora vale ocho dólares."
   ],
@@ -72,15 +72,15 @@
   "cola": 0.9
  },
  {
-  "clip": "cartera-1",
-  "foco": 0.35,
+  "clip": "agobio-2",
+  "foco": 0.42,
   "frases": [
    "{intriga}Resta el transporte y la comida de fuera.",
    "Tu hora vale cinco con sesenta."
   ],
   "nota": "Ejemplo: pon tus números",
   "tono": "golpe",
-  "velo": 0.2,
+  "velo": 0,
   "sub": "#ff5f6d",
   "cifras": [
    [
@@ -120,7 +120,7 @@
  },
  {
   "clip": "padre-4",
-  "foco": 0.28,
+  "foco": 0.36,
   "frases": [
    "Pero hay una hora que no cabe en ninguna cuenta."
   ],
@@ -133,11 +133,12 @@
     0.4
    ]
   ],
-  "cola": 0.5
+  "cola": 0.5,
+  "ini": 1.6
  },
  {
   "clip": "padre-2",
-  "foco": 0.4,
+  "foco": 0.6,
   "frases": [
    "La de llegar a tiempo.",
    "La de estar de verdad."

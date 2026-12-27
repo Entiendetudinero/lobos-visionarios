@@ -166,7 +166,7 @@
  },
  {
   "clip": "celebra-3",
-  "foco": 0.25,
+  "foco": 0.46,
   "frases": [
    "Pero esto nunca fue de ocho dólares."
   ],
@@ -184,7 +184,8 @@
     1.4
    ]
   ],
-  "cola": 0.4
+  "cola": 0.4,
+  "ini": 1.5
  },
  {
   "clip": "regalo-2",
