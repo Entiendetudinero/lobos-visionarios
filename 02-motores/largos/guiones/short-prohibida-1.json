@@ -179,11 +179,26 @@
  },
  {
   "escena": "navegador",
+  "modo": "salidas",
   "url": "Uso número 2",
-  "sello": "USO N.º 2",
-  "selloT": 0.9,
+  "desde": 0,
+  "paso": 1.6,
+  "items": [
+   [
+    "Las preguntas",
+    "que te hacen tus clientes"
+   ],
+   [
+    "Un producto",
+    "el que ya te están pidiendo"
+   ],
+   [
+    "El prompt exacto",
+    "guardado bajo llave"
+   ]
+  ],
   "tono": "intriga",
-  "mudo": true,
+  "musica": "cine",
   "sub": "#ff6b7d",
   "sfx": [
    [
@@ -191,13 +206,21 @@
     0.2
    ],
    [
+    "tick",
+    0.6
+   ],
+   [
+    "tick",
+    2.2
+   ],
+   [
     "impact",
-    0.95
+    3.75
    ]
   ],
   "frases": [
-   "El uso número dos convierte las dudas de tus clientes en un producto.",
-   "{golpe}Ese no lo cuento aquí."
+   "Uso número dos. Sube las preguntas de tus clientes, y saca de ahí tu próximo producto.",
+   "{golpe}Pero hay que pedírselo bien."
   ],
   "cola": 0.3
  },
@@ -217,7 +240,7 @@
    ]
   ],
   "frases": [
-   "Está en la guía gratis, en el enlace de mi perfil.",
+   "El prompt exacto está en la guía gratis, en el enlace de mi perfil.",
    "Dame un like y dime tu país. ¿Prohibimos la número dos?"
   ],
   "cola": 0.9
