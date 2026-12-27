@@ -2,9 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.48.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato (borrador)
+## [1.48.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato
 - Escenas propias en `02-motores/largos/escenas-short.js`: navegador, deudas, gritos, cartas, adivina, ficha y perfil; notificaciones y zarpazo encima de cualquier escena.
-- Segunda voz en una frase: `[ef_dora] texto`. Efectos nuevos: vibra y zarpa.
+- Segunda voz en una frase: `[ef_dora] texto`. Efectos nuevos: vibra, zarpa, grunido, viento, rasga, sello y subida.
+- Voz con más emoción: `voz-viva.py` (Chatterbox en local, gratis) graba cada frase y `voz-larga.py` la usa si existe. `mezclar-viva.sh` conserva los cambios de volumen.
+- Aprobados y en cola para el 4 al 8 de enero a las 17:00, con enlace a la guía gratis.
 
 ## [1.47.0] · 2026-12-27 · Vídeo largo «Cómo crear vídeos con IA» y 5 Shorts
 ### Añadido

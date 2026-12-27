@@ -92,10 +92,9 @@
   "tono": "calma",
   "musica": "epico",
   "palabra": "ESTA CENA",
-  "en": 2,
+  "en": 1,
   "frases": [
-   "No.",
-   "Pero antes, a esta hora, estaba en casa, editando.",
+   "No. Pero antes, a esta hora, estaba en casa, editando.",
    "{golpe}De momento, me ha devuelto esta cena."
   ],
   "cola": 0.8,
@@ -105,17 +104,17 @@
    [
     "latido",
     "f0",
-    0.6
+    0.7
    ],
    [
     "subida",
-    "f2",
+    "f1",
     -1.0,
     1.0
    ],
    [
     "impact",
-    "f2",
+    "f1",
     0.05
    ]
   ]

@@ -12,3 +12,4 @@
 - Palabras inglesas: se escriben normal en el guion; `SUENA` en `voz-larga.py` las lee como suenan y el subtítulo no cambia.
 - `cta2` en la escena final: segunda línea, por ejemplo el Instagram.
 - Shorts con formato propio (`escenas-short.js`): navegador (`modo` sello, sube o salidas), deudas, gritos, cartas, adivina, ficha y perfil (cierre). En cualquier escena: `noti`, `zarpa`, `nota`, `velo` y `sub` (color del subtítulo). Otra voz en una frase: `[ef_dora] texto`. Ejemplos: `guiones/short-prohibida-1.json`, `short-cena.json`.
+- Voz con más emoción (opcional): `voz-viva.py guion.json` graba cada frase en `~/.cache/voz-viva` y `hacer.sh` la usa sola. Tarda unos 40 s por frase con 4 núcleos. Los efectos pueden ir pegados a una frase: `["sello", "f1", 0]`, o a su final: `["reloj", "f1+", 0.15, 4]`.
