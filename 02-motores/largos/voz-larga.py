@@ -36,6 +36,7 @@ for e in guion:
         elif f.exists(): a = np.load(f)
         else:
             k = k or V.modelo(); a, SR = V.decir(k, suena(txt), voz, vel, tono=tono); np.save(f, a)
+        a = a * e.get("vol", 1)  # para una voz que queda tapada en la mezcla
         frases.append({"t": round(t, 3), "d": round(len(a) / SR, 3), "txt": txt, **({"v": voz} if otra else {})}); pista.append(a); t += len(a) / SR
         silencio(.42 * V.TONOS[tono][3])
     silencio(e.get("cola", .5))

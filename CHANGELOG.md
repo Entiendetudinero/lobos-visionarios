@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.50.0] · 2026-12-27 · Serie «El toque» (borrador)
+### Añadido
+- Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, sin fecha en el calendario hasta que Anderson lo apruebe.
+- `largos/escenas-midas.js`: onda que convierte en oro cualquier clip (`"oro": {"en": "f1", "x": .5, "y": .5}`) y escenas `tesoro`, `polvo`, `mensaje` y `eltoque`.
+- `render.js`: `vf` (encuadre propio), `luz` (color propio) y copia en oro del clip. `sfx.py`: efecto `dorado`.
+- `voz-larga.py`: `vol` por escena. `voz-lobo.py`: voz grave del lobo para `voz-viva.py`.
+
 ## [1.49.0] · 2026-12-27 · Ritmo de enero aprobado (2 al 7 ene)
 ### Cambiado
 - Aprobadas por Anderson las tandas 1 y 2: 12 reels (LV-029, 030, 053 y LV-069 a LV-077) y 38 historias (LV-H056 a LV-H093). Vídeos en `03-contenido/aprobado/`.

@@ -20,5 +20,5 @@ for i, a in enumerate(ThreadPoolExecutor(3).map(hace, range(len(P)))):
     j = int(P[i][0] * SR); a = a[:len(out) - j]; out[j:j + len(a)] += a
 for e in d["escenas"]:
     if e.get("mudo"):  # true: silencio hasta la primera frase; "todo": toda la escena sin música
-        a, b, r = int(e["t0"] * SR), int((e["t1"] if e["mudo"] == "todo" else e["frases"][0]["t"]) * SR), SR // 2; g = np.ones(b - a); g[:] = .12; g[:r] = np.linspace(1, .12, r); g[-r:] = np.linspace(.12, 1, r); out[a:b] *= g[:, None]
+        a, b, r = int(e["t0"] * SR), int((e["t1"] if e["mudo"] == "todo" else e["frases"][0]["t"]) * SR), SR // 2; r = min(r, (b - a) // 2); g = np.ones(b - a); g[:] = .12; g[:r] = np.linspace(1, .12, r); g[-r:] = np.linspace(.12, 1, r); out[a:b] *= g[:, None]
 out *= .9 / np.abs(out).max(); sf.write(sys.argv[2], out[:int(d["tot"] * SR)], SR); print([p[1] for p in P])
