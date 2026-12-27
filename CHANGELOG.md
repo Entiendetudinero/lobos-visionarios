@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.42.0] · 2026-12-27 · Norma de espacio y copias
+### Cambiado
+- `00-docs/convenciones.md`: al aprobar una pieza se borra su borrador idéntico, y los originales pesados se guardan en el PC tras comprobar la copia por SHA-256.
+
 ## [1.41.0] · 2026-12-27 · «Lobo, ¿qué hiciste?» aprobado
 ### Añadido
 - LV-067: primer reel del formato «Lobo, ¿qué hiciste?» (escena 3D con el avatar de Anderson y el Lobo), hoy 27 dic a las 19:40 como reel extra. Aprobado por Anderson.
