@@ -118,7 +118,7 @@
 "Compártela con un enlace|Sin datos privados: quien lo tenga puede verla"
 ],
 "text": "Tres pasos",
-"voz": "Uno: abre Gemini, y elige Canvas. | Dos: pídele tu calculadora, con tus precios. | Tres: compártela con un enlace. | {alerta} Ojo: no pongas ahí datos de tus clientes."
+"voz": "Uno: abre Gemini, y elige Canvas. | Y dos: pídele tu calculadora, con tus precios. | Tres: compártela con un enlace. | {alerta} Ojo: no pongas ahí datos de tus clientes."
 },
 {
 "tipo": "outro",

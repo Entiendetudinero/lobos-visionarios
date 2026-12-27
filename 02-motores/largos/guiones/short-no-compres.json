@@ -1,0 +1,271 @@
+[
+ {
+  "vertical": true,
+  "escena": "gritos",
+  "entrada": 0.12,
+  "sub": "#ffe08a",
+  "gritos": [
+   [
+    [
+     "NO",
+     "COMPRES",
+     "MI CURSO"
+    ],
+    "#ffd400",
+    "#111"
+   ],
+   [
+    [
+     "EN",
+     "SERIO"
+    ],
+    "#111",
+    "#ffd400"
+   ],
+   [
+    [
+     "TODAVÍA",
+     "NO"
+    ],
+    "#e8102e",
+    "#fff"
+   ]
+  ],
+  "tono": "alerta",
+  "musica": "noticiero",
+  "sfx": [
+   [
+    "bomba",
+    0.03
+   ],
+   [
+    "sello",
+    "f1",
+    0
+   ],
+   [
+    "impact",
+    "f2",
+    0
+   ]
+  ],
+  "frases": [
+   "No compres mi curso.",
+   "En serio.",
+   "{golpe}Todavía no."
+  ],
+  "cola": 0.25
+ },
+ {
+  "escena": "cartas",
+  "desde": 1,
+  "cartas": [
+   [
+    "INFO|PRODUCTOS",
+    "vendes lo que|ya sabes"
+   ],
+   [
+    "DROP|SHIPPING",
+    "vendes sin|tener almacén"
+   ],
+   [
+    "PRODUCTOS|INTELIGENTES",
+    "herramientas|hechas con IA"
+   ],
+   [
+    "CANALES|AUTOMÁTICOS",
+    "vídeos con|ayuda de IA"
+   ]
+  ],
+  "tono": "cercano",
+  "musica": "house",
+  "sub": "#ffe08a",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "whoosh",
+    "f1",
+    0.05
+   ],
+   [
+    "pop",
+    "f1",
+    0.2
+   ],
+   [
+    "whoosh",
+    "f2",
+    0.05
+   ],
+   [
+    "pop",
+    "f2",
+    0.2
+   ],
+   [
+    "whoosh",
+    "f3",
+    0.05
+   ],
+   [
+    "pop",
+    "f3",
+    0.2
+   ],
+   [
+    "whoosh",
+    "f4",
+    0.05
+   ],
+   [
+    "pop",
+    "f4",
+    0.2
+   ]
+  ],
+  "frases": [
+   "Primero, mira estas cuatro cartas.",
+   "Infoproductos.",
+   "Dropshipping.",
+   "Productos inteligentes.",
+   "Y canales de YouTube automatizados."
+  ],
+  "cola": 0.4
+ },
+ {
+  "escena": "cartas",
+  "desde": -1,
+  "aviso": 0,
+  "paso": 0,
+  "cartas": [
+   [
+    "INFO|PRODUCTOS",
+    "vendes lo que|ya sabes"
+   ],
+   [
+    "DROP|SHIPPING",
+    "vendes sin|tener almacén"
+   ],
+   [
+    "PRODUCTOS|INTELIGENTES",
+    "herramientas|hechas con IA"
+   ],
+   [
+    "CANALES|AUTOMÁTICOS",
+    "vídeos con|ayuda de IA"
+   ]
+  ],
+  "tono": "intriga",
+  "musica": "cine",
+  "sub": "#ff8a94",
+  "sfx": [
+   [
+    "bomba",
+    0.4
+   ],
+   [
+    "latido",
+    "f1",
+    -0.8
+   ],
+   [
+    "latido",
+    "f1",
+    0.6
+   ]
+  ],
+  "frases": [
+   "Con una de las cuatro, mucha gente pierde dinero antes de vender nada.",
+   "¿Sabes cuál es?"
+  ],
+  "cola": 0.9
+ },
+ {
+  "escena": "gritos",
+  "sub": "#ffe08a",
+  "gritos": [
+   [
+    [
+     "CUÁL ES"
+    ],
+    "#111",
+    "#ffd400"
+   ],
+   [
+    [
+     "POR DÓNDE",
+     "EMPEZAR"
+    ],
+    "#ffd400",
+    "#111"
+   ],
+   [
+    [
+     "GRATIS"
+    ],
+    "#0f9d58",
+    "#fff"
+   ]
+  ],
+  "tono": "alerta",
+  "musica": "house",
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    0
+   ],
+   [
+    "sello",
+    "f1",
+    0
+   ],
+   [
+    "subida",
+    "f2",
+    -1.0,
+    1.0
+   ],
+   [
+    "impact",
+    "f2",
+    0
+   ],
+   [
+    "ding",
+    "f2",
+    0.1
+   ]
+  ],
+  "frases": [
+   "En mi guía te digo cuál.",
+   "Y por dónde empezar con las otras tres.",
+   "{ilusion}Gratis."
+  ],
+  "cola": 0.3
+ },
+ {
+  "escena": "perfil",
+  "k": "#ffd400",
+  "tono": "cercano",
+  "sub": "#ffe08a",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "Está en el enlace de mi perfil. Si con eso te basta, no me debes nada.",
+   "Dime tu país y cuál elegirías tú."
+  ],
+  "cola": 0.9
+ }
+]

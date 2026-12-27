@@ -2,17 +2,20 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.51.0] · 2026-12-27 · Diseño de sonido por escenas (muestra)
+## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
 ### Añadido
-- `voz-musica/sonido-cine.py`: 9 arranques, 6 ambientes, silencios, música que cambia con la historia y firma del lobo. Solo se activa con `"sonido"` en el guion; los reels aprobados no cambian. Guía en `00-docs/sonido-reels.md`.
+- Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.
+- `largos/escenas-midas.js`: onda que convierte en oro cualquier clip (`"oro": {"en": "f1", "x": .5, "y": .5}`) y escenas `tesoro`, `polvo`, `mensaje` y `eltoque`.
+- `render.js`: `vf` (encuadre propio), `luz` (color propio) y copia en oro del clip. `sfx.py`: efecto `dorado`.
+- `voz-larga.py`: `vol` por escena. `voz-lobo.py`: voz grave del lobo para `voz-viva.py`.
 
 ## [1.50.0] · 2026-12-27 · Sin promesas de ingresos
 ### Cambiado
-- Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y el pie de LV-048.
+- Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y los reels LV-048 y LV-052 con la frase cambiada.
 ### Añadido
 - `voz.py`: `[ef_dora]` o `[em_santa]` cambia de locutor a mitad de frase; tonos `susurro`, `epico` y `prisa`.
 - `sfx.py`: teléfono, aullido y tensión. Campo `sfx` por escena; si la primera lo lleva, sustituye al golpe y al latido de serie.
-- Escena `avisos` (notificaciones recreadas, siempre rotuladas) y guiones de la tanda 3 (r30 a r38).
+- Escena `avisos` (notificaciones recreadas, siempre rotuladas) y guiones de la tanda 3 (r30 a r38), con 9 reels y 24 historias en borrador en el calendario (LV-078 a LV-086, LV-H094 a LV-H117).
 ### Corregido
 - `clips.yml` ya no falla cuando se sube un archivo de créditos.
 

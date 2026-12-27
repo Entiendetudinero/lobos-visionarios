@@ -59,8 +59,8 @@
 "b": "1 pedido confirmado"
 }
 ],
-"text": "Una. Dos. Tres.",
-"voz": "Bandeja en la mano, y el móvil vibrando en el bolsillo. | Una venta. | {ilusion} Dos. | {golpe} Tres."
+"text": "Una. Otra. Y otra.",
+"voz": "Bandeja en la mano, y el móvil vibrando en el bolsillo. | Una venta. | {ilusion} Y otra. | {golpe} Y otra más."
 },
 {
 "tipo": "titulo",
