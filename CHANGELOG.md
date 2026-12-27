@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
+### Añadido
+- Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.
+- `largos/escenas-midas.js`: onda que convierte en oro cualquier clip (`"oro": {"en": "f1", "x": .5, "y": .5}`) y escenas `tesoro`, `polvo`, `mensaje` y `eltoque`.
+- `render.js`: `vf` (encuadre propio), `luz` (color propio) y copia en oro del clip. `sfx.py`: efecto `dorado`.
+- `voz-larga.py`: `vol` por escena. `voz-lobo.py`: voz grave del lobo para `voz-viva.py`.
+
 ## [1.50.0] · 2026-12-27 · Sin promesas de ingresos
 ### Cambiado
 - Por decisión de Anderson, nada de lo programado suena a ingreso asegurado: LV-H030, LV-023 (precio también en USD) y LV-H050 rehechas, y los reels LV-048 y LV-052 con la frase cambiada.

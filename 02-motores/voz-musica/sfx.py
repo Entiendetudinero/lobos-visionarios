@@ -100,6 +100,11 @@ def sello():  # sello de goma contra la mesa
     n=int(.6*SR); t=tt(n); return np.tanh((np.sin(2*np.pi*np.cumsum(70+120*np.exp(-t*40))/SR)*np.exp(-t*11)+bp(rng.standard_normal(n),400,3500)*np.exp(-t*60)*1.3)*1.8)
 def subida(d=1.6):  # tensión que crece y se corta de golpe
     n=int(d*SR); t=tt(n); return (bp(rng.standard_normal(n),800,7000)*(t/d)**3+np.sin(2*np.pi*np.cumsum(110+330*(t/d)**2)/SR)*(t/d)**2*.35)*.8
+def dorado():  # algo se vuelve de oro: campanas metálicas que suben en cascada y dejan brillo
+    n=int(2.4*SR); x=np.zeros(n); fr=[523,659,784,988,1175,1568,1976,2637,3136,3951]
+    for k,f in enumerate(fr):
+        i=int(k*.055*SR); tm=tt(n-i); x[i:]+=sum(np.sin(2*np.pi*f*r*tm)*g*np.exp(-tm*d) for r,g,d in ((1,1,2.2),(2.76,.35,4),(5.4,.12,7)))*.16
+    t=tt(n); return x+bp(rng.standard_normal(n),6000,12000)*np.exp(-t*2.2)*np.minimum(1,t*8)*(.6+.4*np.sin(2*np.pi*11*t))*.22
 def telefono(d=3.0):  # móvil sonando: tono + vibración sobre la mesa
     n=int(d*SR); t=tt(n); on=((t%1.5)<.8).astype(float); on=sosfilt(butter(1,60,'low',fs=SR,output='sos'),on)
     mel=np.where((t*8).astype(int)%2,np.sin(2*np.pi*1047*t),np.sin(2*np.pi*1319*t))
@@ -113,7 +118,7 @@ def aullido():
 def tension(d=4.0):  # zumbido grave que crece
     n=int(d*SR); t=tt(n); x=sum(np.sin(2*np.pi*f*t+p) for f,p in ((55,0),(58.3,1),(82.4,2),(110.7,.5)))*.3
     return (x+bp(rng.standard_normal(n),60,300)*.3)*(t/d)**1.5
-lib={'telefono':(telefono,0,.4),'aullido':(aullido,0,.4),'tension':(tension,0,.55),'grunido':(grunido,0,.75),'viento':(viento,0,.3),'rasga':(rasga,0,.7),'sello':(sello,0,.9),'subida':(subida,0,.45),'vibra':(vibra,0,.5),'zarpa':(zarpa,-.03,.8),'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
+lib={'dorado':(dorado,0,.6),'telefono':(telefono,0,.4),'aullido':(aullido,0,.4),'tension':(tension,0,.55),'grunido':(grunido,0,.75),'viento':(viento,0,.3),'rasga':(rasga,0,.7),'sello':(sello,0,.9),'subida':(subida,0,.45),'vibra':(vibra,0,.5),'zarpa':(zarpa,-.03,.8),'timbre':(timbre,0,.45),'bomba':(bomba,-.45,.9),'noticiero':(noticiero,0,.5),'reloj':(reloj,0,.35),'glitch':(glitch,0,.45),'whoosh':(whoosh,-.12,.55),'impact':(boom,0,.8),'boom':(boom,0,.55),'pop':(pop,0,.35),'tick':(tick,0,.3),'rise':(rise,-.9,.4),'scan':(scan,0,.35),'teclas':(teclas,0,.22),'ding':(ding,0,.3),'caja':(caja,0,.45),'latido':(latido,0,.6)}
 for e in ev['ev']:
     f,off,g=lib[e['k']]; add(f(e['d']) if 'd' in e else f(),e['t']+off,g,rng.uniform(-.2,.2))
 out=np.stack([L,R],1)[:int(SR*ev['tot'])]; out/=max(1,np.abs(out).max()*1.05); sf.write(sys.argv[2],out,SR); print(sys.argv[2])
