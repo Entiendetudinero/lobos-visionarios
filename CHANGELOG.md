@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.52.0] · 2026-12-28 · Serie «El toque», capítulo 2 en borrador
+### Añadido
+- Guion `largos/guiones/midas-2.json` («No toques a nadie»), pendiente del aprobado de Anderson.
+- `largos/persona.py`: el oro cubre solo a la persona (`"oro": {"persona": true}`). `"vuelve": true` hace que el oro se caiga y la persona vuelva a su color.
+- Escenas con clip: `toma` (repetir un clip con otro corte), `congela` y `acerca`. Avisos: icono propio y altura con `notiY`.
+### Cambiado
+- Texto de los avisos más grande y la nota al pie con fondo, para que se lean en el móvil.
+
 ## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
 ### Añadido
 - Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.

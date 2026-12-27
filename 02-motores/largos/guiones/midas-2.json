@@ -1,0 +1,435 @@
+[
+ {
+  "vertical": true,
+  "clip": "cafe-3",
+  "ini": 9.5,
+  "foco": 0.52,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.2,
+  "tono": "alerta",
+  "musica": "cine",
+  "nota": "Ficción",
+  "frases": [
+   "Convertí en oro a mi mejor amigo."
+  ],
+  "cola": 1.5,
+  "palabra": "CONVERTÍ A MI AMIGO EN ORO",
+  "en": 0,
+  "palabraY": 1190,
+  "brillo": "#ffb02e",
+  "congela": 2.6,
+  "acerca": 0.1,
+  "oro": {
+   "persona": true,
+   "tono": "0/0 .1/.14 .3/.5 .5/.8 1/1",
+   "en": "f0",
+   "mas": 0.5,
+   "x": 0.72,
+   "y": 0.62,
+   "dur": 1.7
+  },
+  "sfx": [
+   [
+    "latido",
+    0.05
+   ],
+   [
+    "subida",
+    "f0",
+    -0.1,
+    0.7
+   ],
+   [
+    "impact",
+    "f0",
+    0.55
+   ],
+   [
+    "dorado",
+    "f0",
+    0.55
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "movilmesa2-3",
+  "foco": 0.5,
+  "entrada": 0.25,
+  "tono": "intriga",
+  "frases": [
+   "El mensaje lo decía claro. No toques a nadie."
+  ],
+  "cola": 0.1,
+  "noti": [
+   [
+    "Número desconocido",
+    "No toques a nadie.",
+    0.35,
+    "?"
+   ]
+  ],
+  "sfx": [
+   [
+    "vibra",
+    0.35
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "cafe-2",
+  "ini": 4,
+  "foco": 0.42,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.2,
+  "tono": "cercano",
+  "frases": [
+   "Pero yo tenía algo que vender. Y él siempre me decía que sí a todo."
+  ],
+  "cola": 0.1,
+  "sfx": [],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "cafe-3",
+  "toma": "b",
+  "ini": 12.6,
+  "foco": 0.52,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.2,
+  "tono": "alerta",
+  "frases": [
+   "Le puse la mano en el hombro y empecé a hablar. De mí. De lo mío."
+  ],
+  "cola": 0.2,
+  "congela": 4.4,
+  "acerca": 0.08,
+  "oro": {
+   "persona": true,
+   "tono": "0/0 .1/.14 .3/.5 .5/.8 1/1",
+   "en": "f0",
+   "mas": 1.0,
+   "x": 0.72,
+   "y": 0.62,
+   "dur": 5.2
+  },
+  "sfx": [
+   [
+    "dorado",
+    "f0",
+    1.0
+   ],
+   [
+    "tension",
+    0.6,
+    4.6
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "cafe-3",
+  "toma": "c",
+  "ini": 17,
+  "foco": 0.52,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.6,
+  "tono": "golpe",
+  "mudo": true,
+  "frases": [
+   "No me dijo que no. Dejó de contestarme."
+  ],
+  "cola": 0.7,
+  "congela": 0.03,
+  "acerca": 0.22,
+  "oro": {
+   "persona": true,
+   "tono": "0/0 .1/.14 .3/.5 .5/.8 1/1",
+   "en": -9,
+   "x": 0.5,
+   "y": 0.5,
+   "dur": 1
+  },
+  "sfx": [
+   [
+    "impact",
+    0.05
+   ],
+   [
+    "viento",
+    0.1,
+    4.5
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "movilnoche-4",
+  "foco": 0.25,
+  "luz": "curves=all='0/0 .5/.26 1/.72',colorbalance=bs=.12:bm=.10",
+  "entrada": 0.25,
+  "tono": "calma",
+  "frases": [
+   "Tres días mirando el móvil."
+  ],
+  "cola": 0.3,
+  "sfx": [
+   [
+    "reloj",
+    0.1,
+    2.4
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "solo-2",
+  "foco": 0.42,
+  "ini": 0,
+  "entrada": 0.3,
+  "tono": "calma",
+  "frases": [
+   "Un amigo pesa más que todo el oro."
+  ],
+  "cola": 0.7,
+  "sfx": [
+   [
+    "viento",
+    0,
+    3.8
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "lobooscuro-5",
+  "foco": 0.5,
+  "ini": 0,
+  "luz": "curves=all='0/0 .5/.26 1/.82',colorbalance=bs=.08",
+  "entrada": 1.5,
+  "tono": "intriga",
+  "mudo": true,
+  "vol": 1.7,
+  "frases": [
+   "[lobo] Nadie quiere que le vendan. Todos quieren que los escuchen."
+  ],
+  "cola": 0.5,
+  "sfx": [
+   [
+    "bomba",
+    0.45
+   ],
+   [
+    "grunido",
+    0.05
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "solo-6",
+  "vf": "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:'(iw-1080)*(0.0+0.05*t)':0",
+  "entrada": 0.3,
+  "tono": "cercano",
+  "musica": "epico",
+  "frases": [
+   "Volví. Esta vez no le enseñé nada."
+  ],
+  "cola": 0.1,
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "cafe-3",
+  "toma": "d",
+  "ini": 17,
+  "foco": 0.52,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.2,
+  "tono": "cercano",
+  "frases": [
+   "Solo le pregunté: ¿qué es lo que más te pesa?"
+  ],
+  "cola": 0.5,
+  "congela": 0.03,
+  "acerca": 0.12,
+  "oro": {
+   "persona": true,
+   "tono": "0/0 .1/.14 .3/.5 .5/.8 1/1",
+   "en": -9,
+   "x": 0.5,
+   "y": 0.5,
+   "dur": 1
+  },
+  "sfx": [
+   [
+    "latido",
+    "f0+",
+    -0.2
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "cafe-2",
+  "toma": "b",
+  "ini": 1.6,
+  "foco": 0.42,
+  "luz": "eq=saturation=.55,curves=all='0/0 .5/.42 1/.95'",
+  "entrada": 0.3,
+  "tono": "ilusion",
+  "frases": [
+   "Habló una hora entera. Y el oro empezó a caerse."
+  ],
+  "cola": 1.2,
+  "oro": {
+   "vuelve": true,
+   "tono": "0/0 .1/.14 .3/.5 .5/.8 1/1",
+   "en": "f0",
+   "mas": 1.9,
+   "x": 0.42,
+   "y": 0.45,
+   "dur": 2.2
+  },
+  "sfx": [
+   [
+    "subida",
+    "f0",
+    1.0,
+    0.9
+   ],
+   [
+    "rasga",
+    "f0",
+    1.9
+   ],
+   [
+    "dorado",
+    "f0",
+    1.95
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "abrazo-1",
+  "ini": 1.6,
+  "foco": 0.5,
+  "entrada": 0.15,
+  "tono": "ilusion",
+  "frases": [
+   "Ese día no vendí nada."
+  ],
+  "cola": 0.3,
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "bicitaller-1",
+  "ini": 9,
+  "foco": 0.62,
+  "luz": "eq=saturation=.8",
+  "entrada": 0.15,
+  "tono": "ilusion",
+  "frases": [
+   "Le regalé mi guía."
+  ],
+  "cola": 0.1,
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "ninabici-2",
+  "ini": 0,
+  "foco": 0.47,
+  "entrada": 0.15,
+  "tono": "ilusion",
+  "frases": [
+   "Y arregló la bici de su hija."
+  ],
+  "cola": 1.4,
+  "sfx": [
+   [
+    "ding",
+    "f0+",
+    0.1
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "clip": "mujersombra-2",
+  "ini": 1.9,
+  "lento": 2.9,
+  "foco": 0.45,
+  "notiY": 760,
+  "luz": "curves=all='0/0 .25/.42 .6/.85 1/1',colorbalance=rs=-.1:rm=-.15:bm=.05,eq=saturation=.6",
+  "entrada": 0.9,
+  "tono": "intriga",
+  "mudo": "todo",
+  "frases": [
+   "Esa noche, otro mensaje.",
+   "Ya sabes cómo se rompe. Ven al callejón. Trae una pregunta."
+  ],
+  "cola": 0.7,
+  "noti": [
+   [
+    "Número desconocido",
+    "Ya sabes cómo se rompe.",
+    2.3,
+    "?"
+   ],
+   [
+    "Número desconocido",
+    "Ven al callejón. Trae una pregunta.",
+    4.0,
+    "?"
+   ]
+  ],
+  "sfx": [
+   [
+    "bomba",
+    0.45
+   ],
+   [
+    "vibra",
+    2.3
+   ],
+   [
+    "vibra",
+    4.0
+   ],
+   [
+    "latido",
+    5.4
+   ]
+  ],
+  "sub": "#ffcf5c"
+ },
+ {
+  "escena": "eltoque",
+  "cap": 2,
+  "sigue": "Capítulo 3: «La pregunta»",
+  "tono": "cercano",
+  "musica": "epico",
+  "entrada": 0.7,
+  "frases": [
+   "¿A quién tienes que escuchar tú hoy? Mándale este vídeo."
+  ],
+  "cola": 1.2,
+  "sfx": [
+   [
+    "impact",
+    0.05
+   ],
+   [
+    "dorado",
+    0.1
+   ],
+   [
+    "ding",
+    "f0",
+    2.0
+   ]
+  ],
+  "sub": "#ffcf5c"
+ }
+]
