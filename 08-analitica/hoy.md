@@ -54,32 +54,32 @@
 ## Referentes
 | Cuenta | Seguidores | 7 días | Mediana vistas | Interacción | Posts/sem | Palabra clave | Pide enviar |
 |---|---|---|---|---|---|---|---|
-| @maxmaxdata | 2.623.109 | – | 1.580.807 | 1,83 % | 1,1 | 16 % | 96 % |
+| @maxmaxdata | 2.623.114 | – | 1.580.808 | 1,83 % | 1,1 | 16 % | 96 % |
 | @dotcsv | 108.020 | – | 38.462 | 0,96 % | 0,5 | 0 % | 0 % |
-| @davidg.o | 47.844 | – | 17.136 | 0,77 % | 11,9 | 76 % | 0 % |
-| @claudeai | 3.089.563 | – | 321.260 | 0,23 % | 13,2 | 0 % | 0 % |
-| @jurgenklaric | 2.208.662 | – | 128.462 | 0,21 % | 0,5 | 20 % | 0 % |
-| @danielmarote | 176.989 | – | 26.513 | 0,15 % | 9,1 | 96 % | 4 % |
-| @melisaescobarta | 563.213 | – | 12.862 | 0,08 % | 9,6 | 12 % | 0 % |
+| @davidg.o | 47.861 | – | 17.147 | 0,77 % | 11,9 | 76 % | 0 % |
+| @claudeai | 3.089.629 | – | 321.292 | 0,23 % | 13,2 | 0 % | 0 % |
+| @jurgenklaric | 2.208.663 | – | 128.462 | 0,21 % | 0,5 | 20 % | 0 % |
+| @danielmarote | 176.991 | – | 26.513 | 0,15 % | 9,1 | 96 % | 4 % |
+| @melisaescobarta | 563.220 | – | 12.864 | 0,08 % | 9,6 | 12 % | 0 % |
 | @awakpenn | 251.820 | – | 13.192 | 0,05 % | 9,1 | 92 % | 0 % |
-| @alamin.8020ai | 116.816 | – | 2.092 | 0,04 % | 23,9 | 96 % | 0 % |
-| @jonhernandezia | 267.546 | – | 7.200 | 0,01 % | 16,9 | 100 % | 0 % |
-| @handlytech | 991.529 | – | 4.121 | 0,01 % | 13,1 | 96 % | 8 % |
+| @alamin.8020ai | 116.818 | – | 2.092 | 0,04 % | 23,9 | 96 % | 0 % |
+| @jonhernandezia | 267.547 | – | 7.204 | 0,01 % | 16,9 | 100 % | 0 % |
+| @handlytech | 991.528 | – | 4.130 | 0,01 % | 13,1 | 96 % | 8 % |
 | @jeremyjamesco | 645.441 | – | 39.746 | 0 % | 1,7 | 4 % | 0 % |
-| @sabrina_ramonov | 1.228.718 | – | 1.229 | 0 % | 55,3 | 88 % | 16 % |
-| @danmartell | 3.323.215 | – | 8.946 | 0 % | 58,5 | 16 % | 0 % |
-| @mavgpt | 1.684.563 | – | 1.311 | 0 % | 76,2 | 84 % | 0 % |
+| @sabrina_ramonov | 1.228.722 | – | 1.200 | 0 % | 56,5 | 92 % | 16 % |
+| @danmartell | 3.323.211 | – | 9.000 | 0 % | 58,5 | 16 % | 0 % |
+| @mavgpt | 1.684.571 | – | 1.311 | 0 % | 76,1 | 84 % | 0 % |
 
 ## Piezas que se salen (≥2 veces la mediana de su cuenta, últimos 14 días)
-- **1.273x** · @mavgpt · 1.669.191 vistas · 2026-12-25 · [Comment “Chat” and I’ll send you the full guide 👇 Being polite to ChatGPT doesn’t even get](https://www.instagram.com/reel/DhX48T8ByjF/)
-- **313x** · @davidg.o · 5.356.778 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
-- **272x** · @mavgpt · 355.887 vistas · 2026-12-26 · [Comment “Job” and I’ll send you all 4 links 👇 4 free AI certifications you need on your re](https://www.instagram.com/reel/DhavFF9hTW1/)
-- **127x** · @sabrina_ramonov · 155.769 vistas · 2026-12-25 · [send this to a friend who's locked in Comment “MARKETING” and I’ll send you everything 👇 I](https://www.instagram.com/reel/DhYqpiTtVdo/)
-- **106x** · @sabrina_ramonov · 130.548 vistas · 2026-12-25 · [Day 1 learning to dj… hubbys xmas gift 🎁 #sabrinaramonov #dj #ai](https://www.instagram.com/reel/DhYcZGnTc4L/)
-- **65,6x** · @davidg.o · 1.123.586 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
-- **51,4x** · @mavgpt · 67.419 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
-- **45,6x** · @davidg.o · 780.917 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
-- **40,6x** · @danmartell · 363.131 vistas · 2026-12-25 · [I asked ChatGPT how it would destroy young men ㅤ Comment "AI" to register for my AI FREEDO](https://www.instagram.com/reel/DhYsY3Jpc76/)
-- **37,9x** · @mavgpt · 49.639 vistas · 2026-12-25 · [Comment “Travel” and I’ll send you 200 more 👇 #ai #chatgpt #travel](https://www.instagram.com/reel/DhY-jtRyydX/)
-- **29,5x** · @sabrina_ramonov · 36.257 vistas · 2026-12-24 · [send this to a friend who needs it Comment “EDIT” and I’ll send you everything 👇 Put your ](https://www.instagram.com/reel/DhWF6kxPCj1/)
-- **22,8x** · @awakpenn · 300.134 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
+- **1.274x** · @mavgpt · 1.670.010 vistas · 2026-12-25 · [Comment “Chat” and I’ll send you the full guide 👇 Being polite to ChatGPT doesn’t even get](https://www.instagram.com/reel/DhX48T8ByjF/)
+- **313x** · @davidg.o · 5.363.335 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
+- **272x** · @mavgpt · 356.150 vistas · 2026-12-26 · [Comment “Job” and I’ll send you all 4 links 👇 4 free AI certifications you need on your re](https://www.instagram.com/reel/DhavFF9hTW1/)
+- **130x** · @sabrina_ramonov · 155.839 vistas · 2026-12-25 · [send this to a friend who's locked in Comment “MARKETING” and I’ll send you everything 👇 I](https://www.instagram.com/reel/DhYqpiTtVdo/)
+- **109x** · @sabrina_ramonov · 130.575 vistas · 2026-12-25 · [Day 1 learning to dj… hubbys xmas gift 🎁 #sabrinaramonov #dj #ai](https://www.instagram.com/reel/DhYcZGnTc4L/)
+- **65,5x** · @davidg.o · 1.123.842 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
+- **51,7x** · @mavgpt · 67.787 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
+- **45,5x** · @davidg.o · 780.948 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
+- **40,4x** · @danmartell · 363.240 vistas · 2026-12-25 · [I asked ChatGPT how it would destroy young men ㅤ Comment "AI" to register for my AI FREEDO](https://www.instagram.com/reel/DhYsY3Jpc76/)
+- **37,9x** · @mavgpt · 49.654 vistas · 2026-12-25 · [Comment “Travel” and I’ll send you 200 more 👇 #ai #chatgpt #travel](https://www.instagram.com/reel/DhY-jtRyydX/)
+- **30,2x** · @sabrina_ramonov · 36.281 vistas · 2026-12-24 · [send this to a friend who needs it Comment “EDIT” and I’ll send you everything 👇 Put your ](https://www.instagram.com/reel/DhWF6kxPCj1/)
+- **22,8x** · @awakpenn · 300.176 vistas · 2026-12-15 · [Comment ‘light’ for the full Guide and Prompts](https://www.instagram.com/reel/Dg-kttBI6uO/)
