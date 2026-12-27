@@ -11,6 +11,9 @@ import voz as V
 guion, sal = json.load(open(sys.argv[1])), Path(sys.argv[2]); sal.mkdir(parents=True, exist_ok=True)
 VOZ = sys.argv[3] if len(sys.argv) > 3 else "em_alex"
 CACHE = Path.home() / ".cache/voz-larga"; CACHE.mkdir(parents=True, exist_ok=True)
+# Palabras inglesas escritas como suenan (los subtítulos conservan la forma original)
+SUENA = {"YouTube": "yutúb", "Instagram": "ínstagram", "Facebook": "féisbuk", "TikTok": "tíktok", "WhatsApp": "guásap", "Shorts": "chorts", "Short": "chort", "reels": "rils", "reel": "ril", "online": "onláin", "prompt": "prómt", "prompts": "prómts", "ChatGPT": "chat yipití", "Gemini": "yémini", "Google": "gúguel"}
+suena = lambda s: re.sub(r"\w+", lambda m: SUENA.get(m.group(0), m.group(0)), s)
 k, SR, t, pista, esc, subs = None, 24000, 0.0, [], [], []
 def silencio(s):
     global t
@@ -19,15 +22,19 @@ for e in guion:
     t0 = t; silencio(e.get("entrada", .5)); frases = []
     for fr in e["frases"]:
         m = re.match(r"\{(\w+)\}", fr); tono = m.group(1) if m else e.get("tono", "normal"); txt = re.sub(r"\{\w+\}", "", fr).strip()
-        vel = e.get("vel", .97); f = CACHE / (hashlib.md5(f"{VOZ}|{vel}|{tono}|{txt}".encode()).hexdigest() + ".npy")  # solo se genera lo que cambia
+        vel = e.get("vel", .97); f = CACHE / (hashlib.md5(f"{VOZ}|{vel}|{tono}|{suena(txt)}".encode()).hexdigest() + ".npy")  # solo se genera lo que cambia
         if f.exists(): a = np.load(f)
         else:
-            k = k or V.modelo(); a, SR = V.decir(k, txt, VOZ, vel, tono=tono); np.save(f, a)
+            k = k or V.modelo(); a, SR = V.decir(k, suena(txt), VOZ, vel, tono=tono); np.save(f, a)
         frases.append({"t": round(t, 3), "d": round(len(a) / SR, 3), "txt": txt}); pista.append(a); t += len(a) / SR
         silencio(.42 * V.TONOS[tono][3])
     silencio(e.get("cola", .5))
     esc.append({**{c: v for c, v in e.items() if c != "frases"}, "t0": round(t0, 3), "t1": round(t, 3), "frases": frases}); subs += frases
-w = np.concatenate(pista); w *= .9 / np.abs(w).max(); sf.write(sal / "voz.wav", w, SR)
+w = np.concatenate(pista); w *= .9 / np.abs(w).max()
+h = SR // 30; env = np.sqrt([np.mean(w[i:i + h] ** 2) for i in range(0, len(w), h)]); env /= env.max()
+for e in esc:  # volumen de la voz a 30 fps, para las escenas que se mueven con ella
+    if e.get("escena") in ("negro", "onda"): e["env"] = [round(float(q), 2) for q in env[round(e["t0"] * 30):round(e["t1"] * 30) + 1]]
+sf.write(sal / "voz.wav", w, SR)
 json.dump({"tot": round(t, 3), "escenas": esc}, open(sal / "tiempos.json", "w"), ensure_ascii=False, indent=1)
 f = lambda s: "%02d:%02d:%02d,%03d" % (s // 3600, s // 60 % 60, s % 60, s * 1000 % 1000)
 (sal / "subtitulos.srt").write_text("\n".join(f"{i}\n{f(s['t'])} --> {f(s['t'] + s['d'])}\n{s['txt']}\n" for i, s in enumerate(subs, 1)), encoding="utf-8")

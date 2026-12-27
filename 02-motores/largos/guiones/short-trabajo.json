@@ -1,0 +1,8 @@
+[
+{"vertical": true, "escena": "titular", "l1": "¿Y SI ME QUITA", "l2": "EL TRABAJO?", "entrada": 0.3, "tono": "intriga", "musica": "cine", "sfx": [["bomba", 0.1], ["latido", 1.6]], "frases": ["¿Y si la inteligencia artificial me quita el trabajo?", "Es una pregunta justa. Y no te voy a mentir."], "cola": 0.4},
+{"clip": "metro-4", "tono": "intriga", "frases": ["Muchos trabajos van a cambiar."], "cola": 0.6},
+{"clip": "mapa-1", "tono": "alerta", "palabra": "APRENDER TE DA SITIO", "en": 1, "sfx": [["impact", 3]], "frases": ["Pero esconderse nunca paró un cambio.", "{golpe}Aprender te da sitio en él."], "cola": 0.6},
+{"clip": "estudiar-1", "foco": 0.8, "tono": "cercano", "musica": "house", "frases": ["Empieza por una sola cosa. La tarea más pesada de tu semana.", "Aprende a hacerla con ayuda, y habrás dado el primer paso."]},
+{"clip": "camino-2", "tono": "ilusion", "frases": ["No la veas como una opción más. Mírala como un camino."], "cola": 0.5},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 2.6]], "cta": "Vídeo completo en el canal", "cta2": "Instagram: @lobosvisionariosia", "frases": ["¿En qué trabajas tú?", "{cercano}Cuéntamelo, y pensamos juntos por dónde empezar."], "cola": 2.6}
+]
