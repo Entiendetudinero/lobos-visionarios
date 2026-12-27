@@ -206,7 +206,7 @@ def youtube_vistos(cfg):
             try:
                 url = "https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode({
                     "part": "id", "type": "video", "q": q, "order": "viewCount", "publishedAfter": desde,
-                    "regionCode": pais, "relevanceLanguage": idioma, "maxResults": 15, "key": clave})
+                    "regionCode": pais, "relevanceLanguage": idioma, "maxResults": 30, "key": clave})
                 r = bajar(url)
                 if not r:
                     continue
@@ -228,6 +228,8 @@ def youtube_vistos(cfg):
                 continue
             for v in json.loads(r).get("items", []):
                 st, sn = v.get("statistics", {}), v["snippet"]
+                if not en_espanol(sn):
+                    continue
                 vistas = int(st.get("viewCount", 0))
                 pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
                 horas = max(1.0, (dt.datetime.now(dt.timezone.utc) - pub).total_seconds() / 3600)
@@ -241,7 +243,29 @@ def youtube_vistos(cfg):
         except Exception as ex:  # noqa: BLE001
             LOG.append(f"youtube vídeos: {str(ex).replace(clave, '***')[:120]}")
     vids.sort(key=lambda x: x["por_hora"], reverse=True)
-    return vids[:12]
+    unicos, vistos = [], set()
+    for v in vids:  # el mismo vídeo resubido con el mismo título cuenta una vez
+        k = norm(v["titulo"])[:60]
+        if k not in vistos:
+            vistos.add(k)
+            unicos.append(v)
+    return unicos[:12]
+
+
+ES_PALABRAS = re.compile(r"\b(de|que|el|la|los|las|con|para|como|tu|tus|por|una|uno|esto|asi|gratis|dinero|negocio|vender|celular|movil|aprende|cuanto|hacer|ganar|nadie|nunca)\b")
+
+
+def en_espanol(sn):
+    """YouTube no filtra bien por país: nos quedamos con lo que está en español."""
+    idioma = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if idioma.startswith("es"):
+        return True
+    if idioma and not idioma.startswith("es"):
+        return False
+    texto = sn.get("title", "") + " " + sn.get("description", "")[:300]
+    if re.search(r"[\u0400-\u04FF\u0900-\u0DFF\u0600-\u06FF\u3040-\u30ff\u4e00-\u9fff]", texto):
+        return False
+    return len(ES_PALABRAS.findall(norm(texto))) >= 3 or bool(re.search(r"[ñ¿¡]", texto))
 
 
 def miles(n):
