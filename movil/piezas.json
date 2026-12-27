@@ -1815,17 +1815,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Resumen IA de diciembre",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-27_reel_noticias-diciembre.mp4"
+    "03-contenido/publicado/2026-12-27_reel_noticias-diciembre.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-27T13:43+01:00",
+     "id": "1164771983203660",
+     "enlace": "https://www.facebook.com/reel/1164771983203660/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-27T13:44+01:00",
+     "id": "v_inbox_file~v2.7723963194968066049",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-27T13:44+01:00",
+     "id": "mHl3vkr2pC8",
+     "enlace": "https://www.youtube.com/shorts/mHl3vkr2pC8",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhc85N7SANv/",
    "textos": {
     "tiktok": "4 noticias de IA de diciembre que te tocan si vendes por internet ⚡\n1. Gemini traduce tu voz en directo a más de 70 idiomas (2 dic).\n2. FLUX 3.1 cambia el texto dentro de tus imágenes (3 dic).\n3. OpenAI retiró los GPTs personalizados: ahora son complementos (11 dic).\n4. El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs (15 dic).\nGuárdalo y sígueme para el resumen de enero 🐺\n\n#noticiasia #inteligenciaartificial #gemini #chatgpt #lobosvisionarios #aprendeentiktok",
     "facebook": "4 noticias de IA de diciembre que te tocan si vendes por internet ⚡\n1. Gemini traduce tu voz en directo a más de 70 idiomas (2 dic).\n2. FLUX 3.1 cambia el texto dentro de tus imágenes (3 dic).\n3. OpenAI retiró los GPTs personalizados: ahora son complementos (11 dic).\n4. El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs (15 dic).\nGuárdalo y sígueme para el resumen de enero 🐺\n\n#noticiasia #inteligenciaartificial #gemini #chatgpt #lobosvisionarios"
@@ -1837,23 +1857,35 @@
    "hora": "13:40",
    "formato": "carrusel",
    "titulo": "Faltan 10 días para Reyes: el que se prepara hoy, vende",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/01.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/02.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/03.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/04.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/05.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/06.jpg",
-    "03-contenido/aprobado/2026-12-27_carrusel_reyes-10-dias/07.jpg"
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/01.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/02.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/03.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/04.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/05.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/06.jpg",
+    "03-contenido/publicado/2026-12-27_carrusel_reyes-10-dias/07.jpg"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-27T13:45+01:00",
+     "id": "1527975407061901_122110797153578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122110797153578854"
+    },
+    "tiktok": {
+     "estado": "error",
+     "en": "2026-12-27T13:45+01:00",
+     "error": "A TikTok solo se suben vídeos"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/Dhc9Qt-DkhP/",
    "textos": {
     "tiktok": "Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, tú puedes tener listo tu plan hoy.\nEl que publica tarde llega cuando el cliente ya compró.\nPlan con IA en 3 prompts:\n1️⃣ «Dame 5 ideas de pack de regalo para Reyes con [tu producto]»\n2️⃣ «Escribe 3 publicaciones de cuenta atrás para Reyes»\n3️⃣ «Redacta un mensaje de WhatsApp para avisar a mis clientes, sin sonar pesado»\nTu calendario: 27 dic anuncia · 2 ene recuerda · 4 ene último día de envío.\nGuárdalo y mándaselo a alguien que vende 🐺\n\n#reyesmagos #vendereninternet #emprendedores #españa #lobosvisionarios #aprendeentiktok",
     "facebook": "Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, tú puedes tener listo tu plan hoy.\nEl que publica tarde llega cuando el cliente ya compró.\nPlan con IA en 3 prompts:\n1️⃣ «Dame 5 ideas de pack de regalo para Reyes con [tu producto]»\n2️⃣ «Escribe 3 publicaciones de cuenta atrás para Reyes»\n3️⃣ «Redacta un mensaje de WhatsApp para avisar a mis clientes, sin sonar pesado»\nTu calendario: 27 dic anuncia · 2 ene recuerda · 4 ene último día de envío.\nGuárdalo y mándaselo a alguien que vende 🐺\n\n#reyesmagos #vendereninternet #emprendedores #españa #lobosvisionarios"
