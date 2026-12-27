@@ -2542,9 +2542,8 @@
           "enlace": "https://www.facebook.com/1527975407061901_122110797153578854"
         },
         "tiktok": {
-          "estado": "error",
-          "en": "2026-12-27T13:45+01:00",
-          "error": "A TikTok solo se suben vídeos"
+          "estado": "no-aplica",
+          "en": "2026-12-27T13:45+01:00"
         }
       },
       "id": "LV-064",

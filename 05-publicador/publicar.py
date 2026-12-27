@@ -626,6 +626,9 @@ def otras_redes(it, solo=None):
         if red == "facebook" and not fb_listo():
             marcar(it, red, "sin-configurar")
             continue
+        if red in ("tiktok", "youtube") and not any(a.endswith(".mp4") for a in it.get("archivos", [])):
+            marcar(it, red, "no-aplica")  # carrusel o imagen: estas redes solo aceptan vídeo
+            continue
         if red == "tiktok" and not tt_listo():
             marcar(it, red, "manual", texto="Súbelo desde el móvil: /movil/")
             continue
