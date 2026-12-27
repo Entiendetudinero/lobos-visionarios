@@ -2581,22 +2581,42 @@
       "gancho": "No necesitas ideas nuevas cada día",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-27_reel_curso-fabrica-contenido.mp4"
+        "03-contenido/publicado/2026-12-27_reel_curso-fabrica-contenido.mp4"
       ],
       "pie": "No necesitas una idea nueva cada día. Necesitas una fábrica 🏭\nAsí es por dentro la misión 3 del curso: rellenas 3 huecos (qué vendes, a quién y su problema), copias el prompt y ChatGPT te da 30 ideas en 5 cajones: enseñar, tu historia, detrás de cámaras, objeciones y venta.\nEs 1 de las 7 misiones de Domina la IA PRO: Edición Lobo, 14,99 USD pago único.\nComenta CURSO y te paso el acceso 👇",
       "hashtags": "#dominalaiapro #contenido #ia #ventasporinternet #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "18 dic: hueco rellenado con los 4 pilares (Anderson eligió 'rellenar huecos, 2 al día'). Aprobado por Anderson el 18 dic 22:07. https://www.instagram.com/reel/DhdmKaftrGg/",
+      "publicado_id": "18150004984572923",
+      "publicado_en": "2026-12-27T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-27T19:43+01:00",
+          "id": "1014301604696895",
+          "enlace": "https://www.facebook.com/reel/1014301604696895/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-27T19:44+01:00",
+          "id": "v_inbox_file~v2.7724056114974803975",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-27T19:44+01:00",
+          "id": "mdudd942Faw",
+          "enlace": "https://www.youtube.com/shorts/mdudd942Faw",
+          "privacidad": "public"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -2612,15 +2632,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-27_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-27_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4061571617439188346",
+      "publicado_id": "18085076033403671",
+      "publicado_en": "2026-12-27T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2640,15 +2660,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-27_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-27_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4061572512918603743",
+      "publicado_id": "18103494719542483",
+      "publicado_en": "2026-12-27T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -4105,22 +4125,42 @@
       "gancho": "¡Lobo! ¿Qué hiciste?",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-27_reel_lobo-que-hiciste.mp4"
+        "03-contenido/publicado/2026-12-27_reel_lobo-que-hiciste.mp4"
       ],
       "pie": "¡Lobo! ¿Qué hiciste? 😳🐺\nMientras yo miraba el atardecer, mi Lobo ya había publicado el ril en Instagram, Facebook y YouTube… y dejado el de TikTok listo en la bandeja.\nCada mañana revisa lo que se mueve en el nicho, escribe el guion, pone voz y música, y en unos 8 minutos lo tiene montado. Pero nada sale sin mi «aprobado».\n¿Quieres empezar con tu propio lobo? Comenta IA y te mando las 3 IAs gratis que uso 👇\nY mándaselo a ese amigo que todavía publica a mano 😅",
       "hashtags": "#inteligenciaartificial #automatizacion #creadoresdecontenido #ia #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "27 dic: formato nuevo «Lobo, ¿qué hiciste?» (avatar de Anderson + Lobo, 3D), v3. Reel extra junto a LV-021. Aprobado por Anderson el 27 dic 00:36 (tarjeta: «Aprobado: hoy domingo 19:40»).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "27 dic: formato nuevo «Lobo, ¿qué hiciste?» (avatar de Anderson + Lobo, 3D), v3. Reel extra junto a LV-021. Aprobado por Anderson el 27 dic 00:36 (tarjeta: «Aprobado: hoy domingo 19:40»). https://www.instagram.com/reel/Dhdm1KQRrmh/",
+      "publicado_id": "18136792984829743",
+      "publicado_en": "2026-12-27T19:49+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-27T19:50+01:00",
+          "id": "2232164370990161",
+          "enlace": "https://www.facebook.com/reel/2232164370990161/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-27T19:50+01:00",
+          "id": "v_inbox_file~v2.7724057393348528134",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-27T19:50+01:00",
+          "id": "9U9YvVid-2o",
+          "enlace": "https://www.youtube.com/shorts/9U9YvVid-2o",
+          "privacidad": "public"
+        }
+      },
       "formula": "AIDA"
     },
     {

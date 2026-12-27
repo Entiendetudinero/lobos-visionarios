@@ -1880,9 +1880,8 @@
      "enlace": "https://www.facebook.com/1527975407061901_122110797153578854"
     },
     "tiktok": {
-     "estado": "error",
-     "en": "2026-12-27T13:45+01:00",
-     "error": "A TikTok solo se suben vídeos"
+     "estado": "no-aplica",
+     "en": "2026-12-27T13:45+01:00"
     }
    },
    "instagram": "https://www.instagram.com/p/Dhc9Qt-DkhP/",
@@ -1897,17 +1896,37 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Un mes de contenido en 20 minutos",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-27_reel_curso-fabrica-contenido.mp4"
+    "03-contenido/publicado/2026-12-27_reel_curso-fabrica-contenido.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-27T19:43+01:00",
+     "id": "1014301604696895",
+     "enlace": "https://www.facebook.com/reel/1014301604696895/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-27T19:44+01:00",
+     "id": "v_inbox_file~v2.7724056114974803975",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-27T19:44+01:00",
+     "id": "mdudd942Faw",
+     "enlace": "https://www.youtube.com/shorts/mdudd942Faw",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhdmKaftrGg/",
    "textos": {
     "tiktok": "No necesitas una idea nueva cada día. Necesitas una fábrica 🏭\nAsí es por dentro la misión 3 del curso: rellenas 3 huecos (qué vendes, a quién y su problema), copias el prompt y ChatGPT te da 30 ideas en 5 cajones: enseñar, tu historia, detrás de cámaras, objeciones y venta.\nEs 1 de las 7 misiones de Domina la IA PRO: Edición Lobo, 14,99 USD pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #contenido #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
     "facebook": "No necesitas una idea nueva cada día. Necesitas una fábrica 🏭\nAsí es por dentro la misión 3 del curso: rellenas 3 huecos (qué vendes, a quién y su problema), copias el prompt y ChatGPT te da 30 ideas en 5 cajones: enseñar, tu historia, detrás de cámaras, objeciones y venta.\nEs 1 de las 7 misiones de Domina la IA PRO: Edición Lobo, 14,99 USD pago único.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#dominalaiapro #contenido #ia #ventasporinternet #lobosvisionarios"
@@ -1919,15 +1938,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: La palabra porque",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-27_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-27_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4061571617439188346",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1939,15 +1958,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DETRÁS DEL ROBOT: Así sale cada post",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-27_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-27_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4061572512918603743",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -1959,17 +1978,37 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Lobo, ¿qué hiciste?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-27_reel_lobo-que-hiciste.mp4"
+    "03-contenido/publicado/2026-12-27_reel_lobo-que-hiciste.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-27T19:50+01:00",
+     "id": "2232164370990161",
+     "enlace": "https://www.facebook.com/reel/2232164370990161/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-27T19:50+01:00",
+     "id": "v_inbox_file~v2.7724057393348528134",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-27T19:50+01:00",
+     "id": "9U9YvVid-2o",
+     "enlace": "https://www.youtube.com/shorts/9U9YvVid-2o",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhdm1KQRrmh/",
    "textos": {
     "tiktok": "¡Lobo! ¿Qué hiciste? 😳🐺\nMientras yo miraba el atardecer, mi Lobo ya había publicado el ril en Instagram, Facebook y YouTube… y dejado el de TikTok listo en la bandeja.\nCada mañana revisa lo que se mueve en el nicho, escribe el guion, pone voz y música, y en unos 8 minutos lo tiene montado. Pero nada sale sin mi «aprobado».\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nY mándaselo a ese amigo que todavía publica a mano 😅\n\n#inteligenciaartificial #automatizacion #creadoresdecontenido #ia #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Lobo! ¿Qué hiciste? 😳🐺\nMientras yo miraba el atardecer, mi Lobo ya había publicado el ril en Instagram, Facebook y YouTube… y dejado el de TikTok listo en la bandeja.\nCada mañana revisa lo que se mueve en el nicho, escribe el guion, pone voz y música, y en unos 8 minutos lo tiene montado. Pero nada sale sin mi «aprobado».\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nY mándaselo a ese amigo que todavía publica a mano 😅\n\n#inteligenciaartificial #automatizacion #creadoresdecontenido #ia #lobosvisionarios"
