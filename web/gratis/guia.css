@@ -1,0 +1,115 @@
+/* Guía gratis «La mina de oro digital» */
+:root{--azul:#2EA8FF;--hondo:#125f9e;--acento:#C9D3DD;--negro:#0B0E10;--carta:#121820;--linea:#233140;--texto:#e9eef4;--suave:#a9b8c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--negro);color:var(--texto);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--azul)}
+.w{width:min(720px,100% - 40px);margin-inline:auto}
+section{margin-top:72px}
+p{margin:14px 0}
+h1{font-size:clamp(2.5rem,11vw,4.4rem);line-height:1;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(1.65rem,6vw,2.3rem);line-height:1.12;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:1.15rem;font-weight:800;margin-top:30px}
+h4{font-size:1.02rem;font-weight:800}
+.mini{font-size:.86rem;color:var(--suave)}
+.sub{color:var(--suave)}
+.btn{display:inline-block;background:var(--azul);color:#04121f;font-weight:800;text-decoration:none;border:0;border-radius:14px;padding:16px 26px;font-size:1.05rem;font-family:inherit;cursor:pointer;text-align:center}
+.btn.sec{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--azul)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.hero{background:radial-gradient(90% 70% at 50% 0,#15456f 0,#0a1c30 55%,var(--negro) 100%);padding:44px 0 34px;text-align:center}
+.hero img{margin:0 auto 18px}
+.hero .lead{font-size:1.15rem;color:var(--acento);max-width:540px;margin:20px auto 26px}
+.carta-abierta{margin-top:30px;font-size:1.05rem}
+.firma{font-weight:800;color:var(--azul)}
+
+.caja{background:var(--carta);border:1px solid var(--linea);border-radius:18px;padding:22px;margin-top:20px}
+#caja-test{min-height:330px}
+.paso{color:var(--suave);font-size:.9rem;margin:0}
+.preg{font-size:1.25rem;font-weight:800;line-height:1.3;margin:6px 0 16px}
+.op{display:block;width:100%;text-align:left;background:#0b1219;border:1px solid var(--linea);color:var(--texto);border-radius:12px;padding:15px 16px;margin-top:10px;font:600 1rem/1.35 inherit;font-family:inherit;cursor:pointer}
+.op:hover{border-color:var(--azul)}
+.res b.g{display:block;font-size:1.7rem;line-height:1.15;color:var(--azul);margin:4px 0 10px}
+.otra{background:none;border:0;color:var(--suave);font:600 .92rem inherit;font-family:inherit;text-decoration:underline;padding:14px 0 0;cursor:pointer;display:block}
+
+.mina{background:var(--carta);border:1px solid var(--linea);border-radius:18px;margin-top:14px;scroll-margin-top:14px}
+.mina[open]{border-color:var(--hondo)}
+.mina summary{list-style:none;display:flex;align-items:center;gap:16px;padding:20px;cursor:pointer;border-radius:18px}
+.mina summary::-webkit-details-marker{display:none}
+.mina summary::after{content:"";margin-left:auto;flex:none;width:11px;height:11px;border:solid var(--azul);border-width:0 3px 3px 0;transform:rotate(45deg);margin-right:4px}
+.mina[open] summary::after{transform:rotate(-135deg)}
+.mina .n{flex:none;font-size:2.4rem;font-weight:900;line-height:1;color:var(--azul);width:32px}
+.mina strong{display:block;font-size:1.2rem;font-weight:800;line-height:1.2}
+.mina em{font-style:normal;color:var(--suave);font-size:.95rem;line-height:1.35;display:block;margin-top:4px}
+.dentro{padding:0 20px 24px}
+.dentro .caja,.dentro .pr{background:#0b1219}
+ol{padding-left:1.4em}
+ol li{margin:12px 0;padding-left:4px}
+ol li::marker{color:var(--azul);font-weight:800}
+.trampa{background:#2b1d12;border-radius:14px;padding:16px 18px;margin-top:24px}
+.trampa b:first-child{color:#ffb77a}
+.llave{background:#0e2a42;border-radius:14px;padding:16px 18px}
+.llave b{color:#8fd0ff}
+
+.pr{border:1px solid var(--linea);border-radius:16px;padding:18px;margin-top:24px}
+.pr pre{white-space:pre-wrap;font-family:inherit;font-size:.95rem;color:#dce6f0;margin-top:10px}
+.pr button{margin-top:16px;width:100%;border:0;border-radius:12px;padding:14px;font:800 1rem Montserrat,system-ui;background:var(--azul);color:#04121f;cursor:pointer}
+.pr button.ok{background:#1f9d55;color:#fff}
+
+label{display:block;margin-top:16px}
+input[type=range]{width:100%;height:36px;accent-color:var(--azul)}
+.gran{font-size:2.3rem;line-height:1;margin:18px 0 8px;color:var(--azul)}
+.dato b{font-size:2rem;color:var(--azul);line-height:1.1}
+.dato p{margin:6px 0 0}
+.compara{display:grid;gap:18px}
+.compara small{color:var(--suave);font-size:.88rem}
+.compara p{margin:2px 0 0;font-weight:700}
+.compara div+div p{color:#8fd0ff}
+
+.tabla{overflow-x:auto;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.35}
+caption{text-align:left;color:var(--suave);font-size:.88rem;padding-bottom:8px}
+th,td{text-align:left;padding:12px 10px 12px 0;border-bottom:1px solid var(--linea);vertical-align:top}
+th{color:var(--suave);font-weight:600;font-size:.88rem}
+td:first-child{font-weight:700}
+.dentro th:not(:first-child),.dentro td:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tot td{font-weight:800;color:var(--azul);border:0}
+
+.comp{display:grid;gap:12px;margin:20px 0}
+.comp>div{background:var(--carta);border:1px solid var(--linea);border-radius:18px;padding:20px}
+.comp h3{margin:0 0 10px;color:var(--azul)}
+.comp dt{color:var(--suave);font-size:.88rem;margin-top:8px}
+.comp dd{line-height:1.4;font-weight:600}
+.hero .lead b{color:#fff}
+@media(min-width:680px){.comp{grid-template-columns:1fr 1fr}}
+.llaves{margin:36px 0 0}
+.llaves div{display:grid;grid-template-columns:52px 1fr;align-items:start}
+.llaves span{grid-row:1/3;font-size:2.6rem;font-weight:900;line-height:1;color:var(--azul)}
+.llaves h3{margin:4px 0 0}
+.llaves p{margin:6px 0 0}
+.dias{margin-top:18px}
+
+.manada{background:linear-gradient(160deg,#15517f,#0a2138);border-radius:24px;padding:30px 24px 32px;display:grid;gap:14px}
+.manada img{width:190px;margin:0 auto}
+.manada .btn{display:block;margin-top:20px;background:#fff}
+.curso{margin-top:20px;padding:28px 24px}
+.curso ul{list-style:none;margin:16px 0}
+.curso li{padding:11px 0;border-bottom:1px solid var(--linea)}
+.precio{font-size:1.9rem;font-weight:900;line-height:1.2}
+.precio small{display:block;font-size:.92rem;font-weight:500;color:var(--suave)}
+.curso .btn{display:block}
+.ig{margin-bottom:22px}
+.fuentes{margin-top:24px;color:var(--suave);font-size:.92rem}
+.fuentes summary{cursor:pointer;padding:10px 0}
+.fuentes ul{padding-left:1.2em}
+.fuentes li{margin:8px 0}
+footer{text-align:center;color:var(--suave);font-size:.84rem;padding:50px 20px 110px}
+footer p{margin:8px 0}
+@media(min-width:680px){
+  .manada{grid-template-columns:230px 1fr;align-items:center;padding:36px}
+  .manada img{width:230px}
+  .compara{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.comp dd::first-letter{text-transform:uppercase}
