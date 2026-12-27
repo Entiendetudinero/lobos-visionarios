@@ -92,7 +92,7 @@ td:first-child{font-weight:700}
 .precio{font-size:1.9rem;font-weight:900;line-height:1.2}
 .precio small{display:block;font-size:.92rem;font-weight:500;color:var(--suave)}
 .curso .btn{display:block}
-.extra{margin-top:44px}
+.ig{margin-bottom:22px}
 .fuentes{margin-top:24px;color:var(--suave);font-size:.92rem}
 .fuentes summary{cursor:pointer;padding:10px 0}
 .fuentes ul{padding-left:1.2em}
