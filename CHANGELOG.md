@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.43.0] · 2026-12-27 · «5 palabras para la foto de tu producto» aprobado
+### Cambiado
+- LV-068 aprobado por Anderson: sale el 29 dic a las 19:40.
+
 ## [1.42.0] · 2026-12-27 · Reel «5 palabras para la foto de tu producto» (borrador)
 ### Añadido
 - LV-068 en borrador para el 29 dic a las 19:40: foto de producto mejorada palabra a palabra, con imágenes reales generadas con IA.
