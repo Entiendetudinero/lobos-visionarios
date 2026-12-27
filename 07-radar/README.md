@@ -11,6 +11,7 @@ Cada mañana (06:15 España) y cada tarde (18:15) un robot de GitHub Actions mir
 | 🔎 Google Trends Colombia y España | Lo que la gente busca HOY (newsjacking: 🎯 si se conecta con el nicho) |
 | 📰 Google Noticias CO y ES (14 búsquedas del nicho, últimas 24 h) | Qué cuentan los medios de IA, ventas online, Instagram, TikTok, WhatsApp… |
 | 👀 YouTube Colombia y España (7 búsquedas, últimas 72 h) | Lo más VISTO del nicho, ordenado por vistas por hora: lo que se hace viral ahora. Necesita el secreto gratuito `YOUTUBE_API_KEY` |
+| 🌍 YouTube en otros idiomas (5 búsquedas en inglés, EE. UU.) | Lo que arrasa fuera y aún no ha llegado en español: Claude traduce los títulos los lunes y jueves y lo cuenta con guion y datos propios (nunca se traduce ni se resube el vídeo de otro) |
 | 💬 Reddit · 🧑‍💻 Hacker News · 🚀 Product Hunt · 🤗 Hugging Face · ⭐ GitHub | Herramientas nuevas que despegan en EE. UU. antes de llegar a habla hispana (**llegar antes**) |
 
 ## Cómo puntúa

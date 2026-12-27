@@ -265,7 +265,7 @@
    "peso": 2
   }
  ],
- "_youtube_nota": "Búsquedas en YouTube para 'lo más visto' (solo con el secreto YOUTUBE_API_KEY). Cada búsqueda gasta 200 unidades de 10.000 gratis al día (100 por país).",
+ "_youtube_nota": "Búsquedas en YouTube para 'lo más visto' (solo con el secreto YOUTUBE_API_KEY). Cada búsqueda en español gasta 200 unidades (CO + ES) y cada una de 'fuera' 100 (EE. UU., inglés), de 10.000 gratis al día.",
  "busquedas_youtube": [
   "inteligencia artificial",
   "chatgpt",
@@ -274,5 +274,12 @@
   "ganar dinero con IA",
   "whatsapp business",
   "emprender desde el celular"
+ ],
+ "busquedas_youtube_fuera": [
+  "AI tools",
+  "ChatGPT",
+  "make money online with AI",
+  "AI business ideas",
+  "sell online with AI"
  ]
 }
