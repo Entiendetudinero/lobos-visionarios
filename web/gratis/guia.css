@@ -112,3 +112,4 @@ footer p{margin:8px 0}
   .compara{grid-template-columns:1fr 1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.comp dd::first-letter{text-transform:uppercase}
