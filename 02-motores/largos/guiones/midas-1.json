@@ -1,0 +1,347 @@
+[
+ {
+  "vertical": true,
+  "clip": "movilnoche-1",
+  "entrada": 0.2,
+  "tono": "alerta",
+  "musica": "cine",
+  "sub": "#ffcf5c",
+  "oro": {
+   "en": "f1",
+   "mas": -0.15,
+   "x": 0.67,
+   "y": 0.45,
+   "tono": "0/0 .08/.12 .2/.36 .34/.5 .5/.97 1/1"
+  },
+  "nota": "Ficción",
+  "frases": [
+   "Anoche toqué mi móvil.",
+   "Y se volvió de oro."
+  ],
+  "cola": 1.0,
+  "palabra": "SE VOLVIÓ DE ORO",
+  "en": 1,
+  "sfx": [
+   [
+    "latido",
+    0.05
+   ],
+   [
+    "subida",
+    "f1",
+    -0.9,
+    0.9
+   ],
+   [
+    "impact",
+    "f1",
+    -0.1
+   ],
+   [
+    "dorado",
+    "f1",
+    -0.1
+   ]
+  ],
+  "ini": 4.7,
+  "palabraY": 470,
+  "brillo": "#ffb02e",
+  "vf": "crop=iw*.58:ih:iw*.115:0,scale=1080:-2,setsar=1,curves=all='0/0 .45/.10 .8/.42 1/.72',pad=1080:1920:0:250:black",
+  "luz": "colorbalance=bs=.10:bm=.05",
+  "banda": [
+   250,
+   1296
+  ]
+ },
+ {
+  "clip": "cocina-4",
+  "tono": "cercano",
+  "sub": "#ffcf5c",
+  "foco": 0.2,
+  "ini": 6,
+  "frases": [
+   "Hasta ayer, yo no era nadie especial. Turno de noche, y mil ideas que nunca empezaba."
+  ],
+  "cola": 0.05,
+  "sfx": [
+   [
+    "glitch",
+    0.02
+   ]
+  ],
+  "luz": "curves=all='0/0 .5/.28 1/.8'",
+  "entrada": 0.2
+ },
+ {
+  "clip": "callejon-2",
+  "tono": "intriga",
+  "sub": "#ffcf5c",
+  "foco": 0.38,
+  "frases": [
+   "Pero volviendo a casa, en un callejón, alguien me estaba esperando."
+  ],
+  "cola": 0.35,
+  "sfx": [
+   [
+    "viento",
+    0,
+    5
+   ],
+   [
+    "latido",
+    "f0+",
+    -1.2
+   ]
+  ],
+  "entrada": 0.3
+ },
+ {
+  "clip": "loboojos-1",
+  "tono": "intriga",
+  "sub": "#ffcf5c",
+  "mudo": true,
+  "entrada": 1.5,
+  "frases": [
+   "[lobo] Lo que a ti te sale fácil, a otro le quita el sueño.",
+   "[lobo] Da igual de dónde vengas. Importa dónde quieres llegar."
+  ],
+  "cola": 0.45,
+  "sfx": [
+   [
+    "bomba",
+    0.45
+   ],
+   [
+    "grunido",
+    0.05
+   ]
+  ],
+  "ini": 3,
+  "lento": 1.8,
+  "luz": "curves=all='0/0 .5/.24 1/.88',colorbalance=bs=.08",
+  "vf": "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:'(iw-1080)*(0.64-0.06*t)':0",
+  "vol": 1.7
+ },
+ {
+  "clip": "escribir-1",
+  "tono": "normal",
+  "musica": "epico",
+  "sub": "#ffcf5c",
+  "foco": 0.28,
+  "frases": [
+   "Esa noche escribí tres cosas que la gente siempre me pide."
+  ],
+  "cola": 0.1,
+  "sfx": [
+   [
+    "teclas",
+    0.3,
+    2.2
+   ]
+  ],
+  "entrada": 0.25
+ },
+ {
+  "escena": "tesoro",
+  "tono": "ilusion",
+  "sub": "#ffcf5c",
+  "items": [
+   "Arreglar bicis",
+   "Cocinar con poco",
+   "Ordenar papeles"
+  ],
+  "guia": [
+   "TU BICI,",
+   "COMO NUEVA",
+   "Guía en 5 pasos"
+  ],
+  "frases": [
+   "Toqué la primera.",
+   "La inteligencia artificial le dio forma. Lo que sabía, lo puse yo.",
+   "{golpe}Y mi idea se convirtió en una guía."
+  ],
+  "cola": 0.9,
+  "sfx": [
+   [
+    "subida",
+    "f0",
+    -0.45,
+    0.9
+   ],
+   [
+    "dorado",
+    "f0",
+    0.45
+   ],
+   [
+    "scan",
+    "f1",
+    0.3
+   ],
+   [
+    "teclas",
+    "f1",
+    0.6,
+    2.4
+   ],
+   [
+    "subida",
+    "f2",
+    -0.9,
+    0.9
+   ],
+   [
+    "impact",
+    "f2",
+    0.05
+   ],
+   [
+    "dorado",
+    "f2",
+    0.1
+   ]
+  ],
+  "entrada": 1.3
+ },
+ {
+  "escena": "polvo",
+  "tono": "intriga",
+  "sub": "#ffcf5c",
+  "guia": [
+   "TU BICI,",
+   "COMO NUEVA",
+   "Guía en 5 pasos"
+  ],
+  "mudo": true,
+  "entrada": 0.3,
+  "frases": [
+   "Pero el toque tiene un precio. Una hora de trabajo, cada noche.",
+   "{golpe}La noche que no la pagas, el oro se hace polvo."
+  ],
+  "cola": 0.7,
+  "sfx": [
+   [
+    "reloj",
+    0.2,
+    4.0
+   ],
+   [
+    "impact",
+    "f1",
+    1.3
+   ],
+   [
+    "viento",
+    "f1",
+    1.2,
+    3.0
+   ]
+  ]
+ },
+ {
+  "escena": "mensaje",
+  "tono": "intriga",
+  "sub": "#ffcf5c",
+  "mudo": "todo",
+  "frases": [
+   "A las tres de la mañana, me escribió un desconocido.",
+   "Yo también lo tengo.",
+   "{alerta}No toques a nadie."
+  ],
+  "cola": 0.4,
+  "entrada": 0.7,
+  "sfx": [
+   [
+    "vibra",
+    0.1
+   ],
+   [
+    "latido",
+    1.6
+   ],
+   [
+    "vibra",
+    "f1",
+    -0.3
+   ],
+   [
+    "latido",
+    "f1",
+    1.0
+   ],
+   [
+    "vibra",
+    "f2",
+    -0.3
+   ],
+   [
+    "bomba",
+    "f2",
+    0.6
+   ]
+  ]
+ },
+ {
+  "clip": "capucha-4",
+  "tono": "intriga",
+  "sub": "#ffcf5c",
+  "foco": 0.95,
+  "palabra": "NO SOY EL ÚNICO",
+  "en": 0,
+  "frases": [
+   "No soy el único."
+  ],
+  "cola": 0.9,
+  "entrada": 0.3,
+  "sfx": [
+   [
+    "glitch",
+    0.02
+   ],
+   [
+    "subida",
+    0.4,
+    1.4
+   ]
+  ],
+  "ini": 3.8,
+  "brillo": "#ffb02e",
+  "luz": "curves=all='0/0 .5/.3 1/.85'",
+  "oro": {
+   "en": "f0",
+   "mas": 0.1,
+   "x": 0.6,
+   "y": 0.97,
+   "dur": 2.6,
+   "tono": "0/0 .05/.1 .15/.4 .3/.68 .5/.95 1/1"
+  },
+  "palabraY": 1180
+ },
+ {
+  "escena": "eltoque",
+  "tono": "cercano",
+  "musica": "epico",
+  "sub": "#ffcf5c",
+  "frases": [
+   "¿Qué tocarías tú primero?",
+   "Escríbelo aquí abajo. La manada te lee."
+  ],
+  "cola": 1.2,
+  "entrada": 0.7,
+  "sfx": [
+   [
+    "impact",
+    0.05
+   ],
+   [
+    "dorado",
+    0.1
+   ],
+   [
+    "ding",
+    "f1",
+    0.1
+   ]
+  ]
+ }
+]

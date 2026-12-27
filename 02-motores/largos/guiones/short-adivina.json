@@ -1,0 +1,194 @@
+[
+ {
+  "vertical": true,
+  "escena": "adivina",
+  "msj": [
+   "Hola, Marta. Te guardé la talla que me pediste. ¿Te la llevo mañana?",
+   "¡Marta! Llegó tu vestido. Pásate cuando salgas del trabajo y te lo pruebas sin prisa.",
+   "Marta, me acordé de ti: ya está aquí el azul. ¿Te mando una foto?"
+  ],
+  "paso": 0.25,
+  "cuenta": 1,
+  "seg": 4,
+  "entrada": 0.15,
+  "tono": "intriga",
+  "musica": "lofi",
+  "sub": "#25d366",
+  "sfx": [
+   [
+    "impact",
+    0.05
+   ],
+   [
+    "pop",
+    0.15
+   ],
+   [
+    "pop",
+    0.4
+   ],
+   [
+    "pop",
+    0.65
+   ],
+   [
+    "reloj",
+    "f1+",
+    0.15,
+    4.0
+   ]
+  ],
+  "frases": [
+   "Uno de estos mensajes lo escribió una máquina.",
+   "¿Cuál? Tienes cuatro segundos."
+  ],
+  "cola": 4.3
+ },
+ {
+  "escena": "adivina",
+  "quietas": true,
+  "msj": [
+   "Hola, Marta. Te guardé la talla que me pediste. ¿Te la llevo mañana?",
+   "¡Marta! Llegó tu vestido. Pásate cuando salgas del trabajo y te lo pruebas sin prisa.",
+   "Marta, me acordé de ti: ya está aquí el azul. ¿Te mando una foto?"
+  ],
+  "solucion": 0,
+  "entrada": 0.1,
+  "tono": "golpe",
+  "mudo": "todo",
+  "sub": "#25d366",
+  "sfx": [
+   [
+    "bomba",
+    0.25
+   ],
+   [
+    "sello",
+    "f0",
+    0.05
+   ],
+   [
+    "sello",
+    "f0",
+    0.23
+   ],
+   [
+    "sello",
+    "f0",
+    0.41
+   ]
+  ],
+  "frases": [
+   "Los tres."
+  ],
+  "cola": 1.1
+ },
+ {
+  "escena": "gritos",
+  "sub": "#ffcf5c",
+  "gritos": [
+   [
+    [
+     "¿SUENAN",
+     "A ROBOT?"
+    ],
+    "#25d366",
+    "#06251d"
+   ],
+   [
+    [
+     "TRES",
+     "DATOS"
+    ],
+    "#06251d",
+    "#25d366"
+   ]
+  ],
+  "tono": "alerta",
+  "musica": "house",
+  "frases": [
+   "Y no suenan a robot.",
+   "Porque antes le di tres datos."
+  ],
+  "cola": 0.25,
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    0
+   ],
+   [
+    "impact",
+    "f1",
+    0
+   ]
+  ]
+ },
+ {
+  "escena": "ficha",
+  "t": "LO QUE LE CONTÉ",
+  "desde": 0,
+  "items": [
+   [
+    "Qué vendo",
+    "ropa, en un barrio donde me conocen"
+   ],
+   [
+    "A quién",
+    "a Marta, que nunca tiene tiempo"
+   ],
+   [
+    "Cómo hablo",
+    "cerca, corto y sin presionar"
+   ]
+  ],
+  "tono": "cercano",
+  "sub": "#25d366",
+  "sfx": [
+   [
+    "pop",
+    "f0",
+    0
+   ],
+   [
+    "pop",
+    "f1",
+    0
+   ],
+   [
+    "pop",
+    "f2",
+    0
+   ]
+  ],
+  "frases": [
+   "Qué vendo.",
+   "A quién se lo vendo.",
+   "Y cómo hablo yo.",
+   "El secreto no es la máquina. Es lo que le cuentas de ti."
+  ],
+  "cola": 0.4,
+  "nota": "Ejemplo inventado"
+ },
+ {
+  "escena": "perfil",
+  "k": "#25d366",
+  "tono": "cercano",
+  "sub": "#25d366",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "La plantilla para copiar está en la guía gratis, en mi perfil.",
+   "¿Tú cuál elegiste? Dime la letra y tu país."
+  ],
+  "cola": 0.9
+ }
+]

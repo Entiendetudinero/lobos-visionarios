@@ -1,0 +1,7 @@
+[
+{"vertical": true, "clip": "amanecer-1", "entrada": 0.3, "tono": "ilusion", "musica": "epico", "palabra": "7 DÍAS", "en": 1, "sfx": [["impact", 0.1]], "frases": ["No te hagas otra lista de propósitos.", "{golpe}Haz solo siete días."], "cola": 0.4},
+{"escena": "lista", "t": "Tu reto", "items": ["1 tarea para la máquina", "20 minutos para tu mente", "20 minutos para tu cuerpo", "20 minutos para los tuyos"], "tono": "cercano", "musica": "house", "frases": ["Entrégale una tarea a la inteligencia artificial. Una sola.", "Y el tiempo que recuperes lo repartes así.", "Veinte minutos para tu mente, veinte para tu cuerpo y veinte para los tuyos."], "cola": 0.6},
+{"clip": "correr-1", "tono": "ilusion", "frases": ["Habrá días en que corras, y días en que apenas salgas a la puerta. Los dos cuentan."]},
+{"clip": "amigos-3", "tono": "cercano", "palabra": "TODAVÍA ES TUYA", "en": 1, "frases": ["No te va a cambiar la vida en una semana.", "Pero te va a recordar que todavía es tuya."], "cola": 0.6},
+{"escena": "final", "tono": "ilusion", "sfx": [["boom", 2.6]], "cta": "Vídeo completo en el canal", "cta2": "Instagram: @lobosvisionariosia", "frases": ["Escribe «empiezo» en los comentarios.", "{golpe}Y empieza hoy."], "cola": 2.6}
+]
