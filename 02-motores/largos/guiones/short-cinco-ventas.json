@@ -1,0 +1,245 @@
+[
+ {
+  "vertical": true,
+  "escena": "gritos",
+  "entrada": 0.12,
+  "tono": "alerta",
+  "musica": "house",
+  "sub": "#2EA8FF",
+  "gritos": [
+   [
+    [
+     "TU FACTURA",
+     "DEL MÓVIL"
+    ],
+    "#2EA8FF",
+    "#04121f"
+   ],
+   [
+    [
+     "5",
+     "VENTAS"
+    ],
+    "#04121f",
+    "#ffcf5c"
+   ],
+   [
+    [
+     "HAZ",
+     "LA CUENTA"
+    ],
+    "#ffcf5c",
+    "#14100a"
+   ]
+  ],
+  "sfx": [
+   [
+    "bomba",
+    0.03
+   ],
+   [
+    "sello",
+    "f1",
+    0
+   ],
+   [
+    "impact",
+    "f2",
+    0
+   ]
+  ],
+  "frases": [
+   "¿La factura de tu móvil?",
+   "{golpe}Se paga con cinco ventas.",
+   "No me creas. Haz la cuenta conmigo."
+  ],
+  "cola": 0.5
+ },
+ {
+  "escena": "calcu",
+  "tono": "cercano",
+  "sub": "#2EA8FF",
+  "nota": "Ejemplo: pon tus números",
+  "total": true,
+  "lineas": [
+   [
+    "Precio de tu guía",
+    "10 USD"
+   ],
+   [
+    "Te quedan",
+    "8 USD"
+   ],
+   [
+    "Factura del móvil",
+    "40 USD"
+   ],
+   [
+    "40 ÷ 8",
+    "5"
+   ]
+  ],
+  "sfx": [
+   [
+    "teclas",
+    "f0",
+    0,
+    0.8
+   ],
+   [
+    "teclas",
+    "f1",
+    0.2,
+    0.8
+   ],
+   [
+    "teclas",
+    "f2",
+    0,
+    0.8
+   ],
+   [
+    "subida",
+    "f3",
+    -0.6,
+    0.8
+   ],
+   [
+    "ding",
+    "f3",
+    0.05
+   ]
+  ],
+  "frases": [
+   "Vendes una guía de diez dólares.",
+   "Quitas la comisión, y te quedan unos ocho.",
+   "La factura, cuarenta.",
+   "{golpe}Cuarenta entre ocho, cinco."
+  ],
+  "cola": 0.8
+ },
+ {
+  "escena": "personas",
+  "tono": "intriga",
+  "musica": "cine",
+  "sub": "#ffcf5c",
+  "nota": "Ejemplo: pon tus números",
+  "quien": 56,
+  "compra": 1,
+  "rot": [
+   [
+    "¿QUIÉN COMPRA?",
+    0
+   ],
+   [
+    "1 DE CADA 100",
+    1
+   ],
+   [
+    "500 VISITAS",
+    2
+   ],
+   [
+    "17 AL DÍA",
+    3
+   ]
+  ],
+  "sfx": [
+   [
+    "latido",
+    "f0",
+    0.4
+   ],
+   [
+    "pop",
+    "f1",
+    0
+   ],
+   [
+    "impact",
+    "f2",
+    0.1
+   ],
+   [
+    "sello",
+    "f3",
+    0.1
+   ]
+  ],
+  "frases": [
+   "Fácil, ¿no? Pues ahora viene lo que casi nadie te cuenta.",
+   "Supón que compra una de cada cien personas.",
+   "{alerta}Para cinco ventas necesitas quinientas visitas.",
+   "{golpe}Diecisiete al día, durante un mes."
+  ],
+  "cola": 0.8
+ },
+ {
+  "escena": "gritos",
+  "tono": "golpe",
+  "musica": "cine",
+  "sub": "#2EA8FF",
+  "gritos": [
+   [
+    [
+     "NO ES",
+     "SUERTE"
+    ],
+    "#1b0f36",
+    "#fff"
+   ],
+   [
+    [
+     "ES",
+     "MATEMÁTICA"
+    ],
+    "#ffcf5c",
+    "#14100a"
+   ]
+  ],
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    0
+   ],
+   [
+    "subida",
+    "f1",
+    -0.7,
+    0.7
+   ],
+   [
+    "impact",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "Eso no es suerte.",
+   "Es matemática."
+  ],
+  "cola": 0.6
+ },
+ {
+  "escena": "perfil",
+  "k": "#2EA8FF",
+  "sub": "#2EA8FF",
+  "tono": "cercano",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "Los cuatro negocios para hacer tu propia cuenta están en la guía gratis de mi perfil.",
+   "¿Cuánto pagas tú de móvil? Dime el número y tu país."
+  ],
+  "cola": 1.0
+ }
+]

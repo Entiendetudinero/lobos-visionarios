@@ -13,7 +13,8 @@ TONO = {"normal": (.55, .4, .75), "intriga": (.6, .3, .75), "alerta": (.95, .35,
 SUENA = {"YouTube": "Yutúb", "Instagram": "Ínstagram", "NotebookLM": "Nóutbuk ele eme", "Notebook": "Nóutbuk", "Gemini": "Yéminai", "Dropshipping": "Dropshípin", "prompt": "prómt", "like": "laik", "PDF": "pe de efe"}
 SEMILLAS = [int(x) for x in os.environ.get("SEMILLAS", "7,21,33,45").split(",")]; MINIMO = float(os.environ.get("MINIMO", ".9"))  # para repetir una frase: borrar su wav y cambiar las semillas
 TMP = f"/tmp/_vv{os.getpid()}.wav"
-norm = lambda s: re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
+from num2words import num2words
+norm = lambda s: re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", re.sub(r"\d+", lambda n: num2words(int(n.group()), lang="es"), s.lower())).encode("ascii", "ignore").decode())
 m = ChatterboxMultilingualTTS.from_pretrained(device="cpu"); W = WhisperModel("small", device="cpu", compute_type="int8")
 for g in sys.argv[1:]:
     for e in json.load(open(g)):

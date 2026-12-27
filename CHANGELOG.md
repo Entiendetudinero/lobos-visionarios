@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.49.0] · 2026-12-27 · 3 Shorts de matemáticas (borrador)
+### Añadido
+- Escenas `calcu`, `personas`, `comanda` y `etiqueta` en `escenas-short.js`, y guiones «5 ventas», «camarero» y «tu hora», con los supuestos en pantalla.
+- `voz-viva.py` compara los números aunque Whisper los escriba en cifras.
+
 ## [1.48.0] · 2026-12-27 · 5 Shorts de impacto, cada uno con su formato
 - Escenas propias en `02-motores/largos/escenas-short.js`: navegador, deudas, gritos, cartas, adivina, ficha y perfil; notificaciones y zarpazo encima de cualquier escena.
 - Segunda voz en una frase: `[ef_dora] texto`. Efectos nuevos: vibra, zarpa, grunido, viento, rasga, sello y subida.

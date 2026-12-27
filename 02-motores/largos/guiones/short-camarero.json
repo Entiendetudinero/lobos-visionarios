@@ -1,0 +1,203 @@
+[
+ {
+  "vertical": true,
+  "escena": "comanda",
+  "entrada": 0.12,
+  "tono": "cercano",
+  "musica": "lofi",
+  "sub": "#ff9a4d",
+  "nota": "Ejemplo: pon tus números",
+  "t": "¿LLEVA GLUTEN?",
+  "lineas": [
+   [
+    "Veces al día",
+    "20"
+   ],
+   [
+    "Minutos",
+    "× 1"
+   ],
+   [
+    "Días de trabajo",
+    "× 220"
+   ],
+   [
+    "Al año",
+    "73 h"
+   ],
+   [
+    "ESO SON",
+    "9 JORNADAS",
+    1
+   ]
+  ],
+  "arranca": 4,
+  "sfx": [
+   [
+    "timbre",
+    0.05
+   ],
+   [
+    "teclas",
+    "f0",
+    0.1,
+    1.0
+   ],
+   [
+    "teclas",
+    "f1",
+    0,
+    0.8
+   ],
+   [
+    "teclas",
+    "f2",
+    0,
+    0.9
+   ],
+   [
+    "teclas",
+    "f3",
+    0,
+    0.8
+   ],
+   [
+    "subida",
+    "f4",
+    -0.8,
+    0.8
+   ],
+   [
+    "impact",
+    "f4",
+    0.05
+   ],
+   [
+    "rasga",
+    "f4",
+    0.5
+   ]
+  ],
+  "frases": [
+   "{alerta}¿Esto lleva gluten? Supón que te lo preguntan veinte veces al día.",
+   "Un minuto cada una.",
+   "Por doscientos veinte días de trabajo.",
+   "{intriga}Son setenta y tres horas al año.",
+   "{golpe}Nueve jornadas enteras, contestando lo mismo."
+  ],
+  "cola": 1.2
+ },
+ {
+  "escena": "ficha",
+  "k": "#e8662a",
+  "tono": "ilusion",
+  "musica": "house",
+  "sub": "#ff9a4d",
+  "t": "PÍDELE ESTO A LA IA",
+  "items": [
+   [
+    "Pásale tu carta",
+    "una foto o el texto, plato por plato"
+   ],
+   [
+    "Pídele una hoja",
+    "plato, ingredientes y dudas típicas"
+   ],
+   [
+    "Que la revise cocina",
+    "con las alergias no se juega"
+   ]
+  ],
+  "sfx": [
+   [
+    "pop",
+    "f0",
+    0
+   ],
+   [
+    "pop",
+    "f1",
+    0
+   ],
+   [
+    "sello",
+    "f2",
+    0
+   ]
+  ],
+  "frases": [
+   "Pásale la carta a la inteligencia artificial.",
+   "Y pídele una hoja con cada plato y sus dudas más comunes.",
+   "{alerta}Que la revise la cocina. Con las alergias no se juega."
+  ],
+  "cola": 0.7
+ },
+ {
+  "escena": "gritos",
+  "tono": "alerta",
+  "musica": "cine",
+  "sub": "#ff9a4d",
+  "gritos": [
+   [
+    [
+     "NO TE QUITA",
+     "EL TRABAJO"
+    ],
+    "#3a1710",
+    "#fff"
+   ],
+   [
+    [
+     "TE QUITA",
+     "LA PREGUNTA"
+    ],
+    "#ff9a4d",
+    "#1d0b04"
+   ]
+  ],
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    0
+   ],
+   [
+    "subida",
+    "f1",
+    -0.7,
+    0.7
+   ],
+   [
+    "impact",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "No te quita el trabajo.",
+   "{golpe}Te quita la pregunta."
+  ],
+  "cola": 0.6
+ },
+ {
+  "escena": "perfil",
+  "k": "#ff9a4d",
+  "sub": "#ff9a4d",
+  "tono": "cercano",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "¿Tú en qué trabajas? Dime tu oficio y tu país, y hago la cuenta del tuyo.",
+   "Y la guía gratis te espera en mi perfil."
+  ],
+  "cola": 1.0
+ }
+]
