@@ -193,7 +193,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  // modo limpio ("limpio": true en la 1ª escena): con vídeo real de fondo se quitan rejilla, luces y partículas, y el título baja para no tapar caras
  const limpio=!!(META.limpio&&c.clip);document.getElementById('floor').style.display=limpio?'none':'block';if(limpio){sk.style.opacity=0;if(c.tipo==='titulo')st.style.transform+=` translateY(${c.baja??420}px)`}
  document.getElementById('floor').style.backgroundPosition=`0 ${t*60}px`;
- const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='novena'||c.tipo==='presentador'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
+ const g=document.getElementById('ghost');g.style.display=(c.tipo==='hook'||c.tipo==='outro'||c.sinFantasma||c.fondo||c.clip||c.tipo==='app'||c.tipo==='pantalla'||c.tipo==='versus'||c.tipo==='intriga'||c.tipo==='novena'||c.tipo==='presentador'||c.tipo==='ultimahora')?'none':'block';g.style.transform=`scale(${1.05+.04*Math.sin(t*.3)}) translateX(${Math.sin(t*.2)*30}px)`;
  // clip real de fondo (Pixabay/Pexels): fotogramas en c.clip/00001.jpg…, c.clipN fotogramas a 30 fps
  const cv=document.getElementById('clip'),ct=document.getElementById('clipTint'),cc=document.getElementById('clipCol');let bgp=null;
  // varios planos en una escena: c.cortes=[{t:0,clip:'clips/x',ini:2},{t:2.5,clip:'clips/y',luz:'calida'}]. luz: 'fria' (dolor) o 'calida' (logro)
@@ -202,7 +202,7 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
   if(cv.getAttribute('src')!==src){cv.src=src;bgp=cv.decode().catch(()=>{})}cv.style.display=ct.style.display='block';cc.style.display=c.clipColor===false?'none':'block';
   ct.style.opacity=c.clipOscuro??1;cv.style.transform=`scale(${1.04+.04*lt/c.dur+(K.t?.05*(1-ease(kt/.35)):0)})`;const lz=K.luz||c.luz;
   cv.style.filter=lz==='fria'?'saturate(.5) brightness(1) contrast(1.06) hue-rotate(-8deg)':lz==='calida'?'saturate(1.12) brightness(1.04) sepia(.14)':limpio?'saturate(.95) brightness(1)':'';
-  ct.style.background=limpio&&(c.tipo==='titulo'||c.tipo==='avisos')?'linear-gradient(180deg,rgba(4,8,20,.72),rgba(4,8,20,.12) 20%,rgba(4,8,20,.05) 42%,rgba(4,8,20,.72) 58%,rgba(4,8,20,.93))':limpio?'linear-gradient(180deg,rgba(4,8,20,.78),rgba(4,8,20,.62) 45%,rgba(4,8,20,.94) 78%)':'linear-gradient(180deg,rgba(4,10,24,.55),rgba(6,26,60,.35) 45%,rgba(4,8,20,.85))';if(limpio&&c.tipo==='titulo')ct.style.opacity=1;else if(limpio)ct.style.opacity=Math.max(.85,c.clipOscuro??1);}
+  ct.style.background=limpio&&(c.tipo==='titulo'||c.tipo==='avisos'||c.claro)?'linear-gradient(180deg,rgba(4,8,20,.72),rgba(4,8,20,.12) 20%,rgba(4,8,20,.05) 42%,rgba(4,8,20,.72) 58%,rgba(4,8,20,.93))':limpio?'linear-gradient(180deg,rgba(4,8,20,.78),rgba(4,8,20,.62) 45%,rgba(4,8,20,.94) 78%)':'linear-gradient(180deg,rgba(4,10,24,.55),rgba(6,26,60,.35) 45%,rgba(4,8,20,.85))';if(limpio&&c.tipo==='titulo')ct.style.opacity=1;else if(limpio)ct.style.opacity=Math.max(.85,c.clipOscuro??1);}
  else cv.style.display=ct.style.display=cc.style.display='none';
  if(limpio)fx.clearRect(0,0,1080,1920);else particles(t,c);grain(t);
  const bug=document.getElementById('bug');document.getElementById('serie').style.opacity=c.tipo==='outro'?1-ease(lt/.3):1;bug.style.opacity=c.tipo==='outro'?1-ease(lt/.3):ease((t-.3)/.5);bug.style.transform=`translateX(${(1-ease((t-.3)/.6))*-300}px)`;
@@ -213,4 +213,4 @@ window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=S
  const kk=document.getElementById('kick');kk.textContent=c.kicker||'';kk.style.opacity=ease(lt/.4);kk.style.top=(cT-60)+'px';kk.style.display=big?'none':'block';
  document.querySelector('#bar i').style.width=(t/TOT*100)+'%';return bgp;};
 </script>
-<script src="personas.js"></script><script src="historia.js"></script><script src="apps.js"></script><script src="novena.js"></script></body></html>
+<script src="personas.js"></script><script src="historia.js"></script><script src="apps.js"></script><script src="novena.js"></script><script src="guardia.js"></script></body></html>
