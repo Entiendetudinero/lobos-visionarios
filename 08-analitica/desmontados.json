@@ -16,5 +16,23 @@
   "pct_con_voz": 0,
   "palabras_por_minuto": 0,
   "pulso_musica": 123
+ },
+ {
+  "codigo": "DhavFF9hTW1",
+  "usuario": "mavgpt",
+  "enlace": "https://www.instagram.com/reel/DhavFF9hTW1/",
+  "publicado": "2026-12-26",
+  "desmontado": "2026-12-28",
+  "vistas": 433345,
+  "likes": 5313,
+  "comentarios": 8166,
+  "duracion": 63.4,
+  "cortes": 26,
+  "segundos_por_plano": 2.3,
+  "cortes_primeros_3s": 0,
+  "idioma": "en",
+  "pct_con_voz": 101,
+  "palabras_por_minuto": 251,
+  "pulso_musica": 117
  }
 ]
