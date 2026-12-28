@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.54.0] · 2026-12-28 · Radar del 28 dic: 2 reels (borrador)
+### Añadido
+- LV-088 «Un audio con TU voz pide el pago a otra cuenta» (12 ene, 13:40) y LV-089 «Le pedí a la IA una app de pedidos» (13 ene, 13:40).
+- La app de pedidos de ejemplo, generada con IA: `02-motores/reels-pro/capturas/app-pedidos.html` y sus capturas.
+
 ## [1.53.0] · 2026-12-28 · Tanda 3 aprobada (8 al 10 ene)
 ### Cambiado
 - Aprobados por Anderson 9 reels (LV-078 a LV-086) y 24 historias (LV-H094 a LV-H117). Vídeos en `03-contenido/aprobado/`, unos 20 MB por reel.

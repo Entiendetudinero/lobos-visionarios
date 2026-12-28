@@ -6585,6 +6585,68 @@
       ],
       "estado_redes": {},
       "formula": "AIDA"
+    },
+    {
+      "id": "LV-088",
+      "fecha": "2027-01-12",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "Un audio con TU voz pide el pago a otra cuenta",
+      "gancho": "«Cambié de cuenta, hazme el pago aquí»",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/borradores/radar-28dic/r40-audio-tu-voz.mp4"
+      ],
+      "pie": "Si vendes por WhatsApp, esto te toca ⚠️\nCon unos pocos segundos de tu voz sacados de un reel, una IA puede imitarte… y tus clientes confían en tu voz.\nEl escudo del lobo:\n1. Avisa hoy a tus clientes: NUNCA cambias de cuenta por chat.\n2. Pon tu cuenta oficial fija en tu perfil de WhatsApp Business.\n3. Ante la duda, que te llamen al número de siempre.\nGuárdalo y mándaselo a ese cliente que te paga por transferencia 🐺\n(Recreación: personas generadas con IA)",
+      "hashtags": "#estafas #inteligenciaartificial #whatsappbusiness #emprendedores #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "28 dic: radar del 28 dic, idea 1 (estafas con IA, lo más visto en español). Cuenta cómo funciona y cómo protegerse, sin cifras no leídas. Recreación: personas generadas con IA (SDXL Turbo). Mismo tema que LV-080 «Mamá, soy yo» (8 ene) pero con ángulo de negocio; por eso va 4 días después. Elegido por el coordinador; borrador pendiente del aprobado de Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
+    },
+    {
+      "id": "LV-089",
+      "fecha": "2027-01-13",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Le pedí a la IA una app de pedidos para mi negocio",
+      "gancho": "Esta app de pedidos no la programó nadie",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/borradores/radar-28dic/r39-app-pedidos.mp4"
+      ],
+      "pie": "No necesitas saber programar para tener tu propia app de pedidos 📲\nLe pedí a la IA (Claude) con una sola frase y funciona: catálogo con foto y precio, el cliente elige y el pedido te llega escrito por WhatsApp.\nPrompt: «Créame una página para móvil con mi catálogo de 6 productos, precio en USD, foto y un botón que abra WhatsApp con el pedido ya escrito.»\nGuárdalo y mándaselo a ese amigo que vende por WhatsApp foto a foto 🐺\n(Negocio de ejemplo; fotos generadas con IA. La app es real.)",
+      "hashtags": "#inteligenciaartificial #whatsappbusiness #emprendedores #ventasonline #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "28 dic: radar del 28 dic, idea 2 (inspirada en «Hice mi propio videojuego con ChatGPT», 5,3 M de vistas en inglés). La app se generó DE VERDAD con IA (Claude, el mismo prompt) y las capturas son reales; no se usó ChatGPT, por eso no se menciona. Negocio de ejemplo (Dulces de Rosa) y fotos con SDXL Turbo. CTA «Guárdalo» porque no hay flujo APP en ManyChat. Tema cercano a LV-078 (8 ene, Gemini Canvas), 5 días después. Elegido por el coordinador; borrador pendiente del aprobado de Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA"
     }
   ],
   "franjas": {
