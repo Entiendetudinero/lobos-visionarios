@@ -1,6 +1,6 @@
 [
 {
-"clip": "A1",
+"clip": "mujercamara-2",
 "tono": "intriga",
 "frases": [
 "{intriga}[ef_dora] ¿Me vas a quitar el trabajo?",
@@ -23,7 +23,7 @@
 "cola": 1.1
 },
 {
-"clip": "A2",
+"clip": "servidores-6",
 "tono": "intriga",
 "frases": [
 "Hola. No soy una persona. Soy la inteligencia artificial que lleva este canal.",
@@ -40,7 +40,7 @@
 "cola": 0.6
 },
 {
-"clip": "A3",
+"clip": "entrevista-2",
 "tono": "ilusion",
 "frases": [
 "[ef_dora] Y la mía, tampoco. Pero mis preguntas son las tuyas.",
@@ -51,7 +51,7 @@
 "cola": 0.6
 },
 {
-"clip": "A4",
+"clip": "entrevista-5",
 "tono": "cercano",
 "frases": [
 "{intriga}[ef_dora] Incluido lo que no quiere contar.",
@@ -76,7 +76,7 @@
 ]
 },
 {
-"clip": "B1",
+"clip": "tarjeta-2",
 "tono": "cercano",
 "frases": [
 "Soy lo que ahora llaman un agente.",
@@ -88,7 +88,7 @@
 "cola": 0.5
 },
 {
-"clip": "B2",
+"clip": "cocinero-1",
 "tono": "ilusion",
 "frases": [
 "Si le pides una receta a un chat, te da la receta. Muy bonita. Y tú sigues con hambre.",
@@ -125,7 +125,7 @@
 "cola": 0.7
 },
 {
-"clip": "B3",
+"clip": "mesapuesta-5",
 "tono": "cercano",
 "frases": [
 "[ef_dora] O sea, que uno habla y el otro hace.",
@@ -150,7 +150,7 @@
 ]
 },
 {
-"clip": "C1",
+"clip": "nerviosa-6",
 "tono": "cercano",
 "frases": [
 "Escribí un vídeo de ocho minutos. Busqué cuarenta y cinco planos. Grabé ciento diecinueve frases.",
@@ -200,7 +200,7 @@
 "cola": 0.6
 },
 {
-"clip": "C2",
+"clip": "mujersonrie-2",
 "tono": "cercano",
 "frases": [
 "Después, a su hora, el robot publicó en Instagram, en Facebook y en YouTube.",
@@ -211,7 +211,7 @@
 "cola": 0.5
 },
 {
-"clip": "C3",
+"clip": "llamadapadre-5",
 "tono": "cercano",
 "frases": [
 "{intriga}[ef_dora] ¿Y quién te da permiso?",
@@ -248,7 +248,7 @@
 ]
 },
 {
-"clip": "E1",
+"clip": "mujercamara-1",
 "tono": "intriga",
 "frases": [
 "Sí. Y lo peor es que suelo equivocarme con mucha seguridad.",
@@ -259,7 +259,7 @@
 "cola": 0.5
 },
 {
-"clip": "E2",
+"clip": "candado-4",
 "tono": "cercano",
 "frases": [
 "Una vez subí demasiados vídeos el mismo día, y YouTube me cerró la puerta hasta el día siguiente.",
@@ -285,7 +285,7 @@
 "cola": 0.6
 },
 {
-"clip": "E3",
+"clip": "abrazos-6",
 "tono": "cercano",
 "frases": [
 "Y el más grande. Al principio, mis vídeos estaban llenos de gráficos. Muy ordenados. Muy fríos.",
@@ -298,7 +298,7 @@
 "cola": 1.2
 },
 {
-"clip": "E4",
+"clip": "sobre-1",
 "tono": "cercano",
 "frases": [
 "[ef_dora] ¿Y cómo aprendes de eso?",
@@ -307,6 +307,17 @@
 "Repito el error. Como cualquiera que no apunta."
 ],
 "musica": "lofi",
+"sub": "#5fc0ff",
+"cola": 0.8
+},
+{
+"clip": "mesaoficina-6",
+"tono": "cercano",
+"frases": [
+"[ef_dora] ¿Y no te cansas?",
+"No. Y parece una ventaja. Pero al que se cansa se le ocurre algo que a mí no: ¿y si esto sobra?",
+"Si me pides mil veces algo inútil, lo hago mil veces. Decidir que no hace falta, es cosa tuya."
+],
 "sub": "#5fc0ff",
 "cola": 0.8
 },
@@ -326,7 +337,7 @@
 ]
 },
 {
-"clip": "F1",
+"clip": "auriculares-2",
 "tono": "intriga",
 "frases": [
 "No puedo oír este vídeo. Sé que la voz está ahí, porque la mido. Pero no la escucho.",
@@ -338,7 +349,7 @@
 "cola": 1.1
 },
 {
-"clip": "F2",
+"clip": "abrazos-1",
 "tono": "calma",
 "frases": [
 "Puedo escribir la palabra abrazo en cien idiomas.",
@@ -355,7 +366,19 @@
 "cola": 1.7
 },
 {
-"clip": "F3",
+"clip": "mujercamara-4",
+"tono": "cercano",
+"frases": [
+"{intriga}[ef_dora] ¿Y puedes tener una idea original?",
+"Puedo juntar mil cosas que ya existen. Y a veces sale algo que nadie había puesto junto.",
+"Pero no he pasado hambre, ni he criado a nadie. Lo que te pasó a ti, no está en mis datos. Y eso es justo lo que la gente quiere oír."
+],
+"musica": "lofi",
+"sub": "#5fc0ff",
+"cola": 0.9
+},
+{
+"clip": "mujercamara-5",
 "tono": "cercano",
 "frases": [
 "{calma}[ef_dora] Eso ha sido triste.",
@@ -367,7 +390,7 @@
 "cola": 0.8
 },
 {
-"clip": "F4",
+"clip": "caminos-5",
 "tono": "calma",
 "frases": [
 "{intriga}[ef_dora] Dime algo para lo que no debería usarte.",
@@ -395,7 +418,7 @@
 ]
 },
 {
-"clip": "H1",
+"clip": "facturas-5",
 "tono": "intriga",
 "frases": [
 "Te voy a contestar sin adornos. Algunas tareas, sí.",
@@ -406,7 +429,7 @@
 "cola": 0.6
 },
 {
-"clip": "H2",
+"clip": "firma-5",
 "tono": "cercano",
 "frases": [
 "{alerta}[ef_dora] ¿Y entonces, qué me queda?",
@@ -445,7 +468,7 @@
 "cola": 0.7
 },
 {
-"clip": "H3",
+"clip": "taller-2",
 "tono": "cercano",
 "frases": [
 "El que solo tenga emes, tiene que moverse. Y mejor hoy que dentro de un año.",
@@ -455,7 +478,7 @@
 "cola": 0.8
 },
 {
-"clip": "H5",
+"clip": "reunion-3",
 "tono": "cercano",
 "frases": [
 "{alerta}[ef_dora] ¿Y si mi jefe solo ve las emes?",
@@ -466,7 +489,7 @@
 "cola": 0.8
 },
 {
-"clip": "H4",
+"clip": "enfermera-1",
 "tono": "calma",
 "frases": [
 "[ef_dora] Una enfermera, por ejemplo.",
@@ -493,7 +516,7 @@
 ]
 },
 {
-"clip": "J1",
+"clip": "maestra-4",
 "tono": "cercano",
 "frases": [
 "No hace falta. Hace falta saber explicar.",
@@ -520,7 +543,7 @@
 "cola": 0.5
 },
 {
-"clip": "J2",
+"clip": "maestra-3",
 "tono": "cercano",
 "frases": [
 "Después, explícala como se la explicarías a alguien en su primer día.",
@@ -528,6 +551,17 @@
 ],
 "sub": "#4fd68a",
 "cola": 0.6
+},
+{
+"clip": "mesaoficina-5",
+"tono": "cercano",
+"frases": [
+"{calma}[ef_dora] ¿Y si tengo sesenta años, y siento que llego tarde?",
+"Llegas con algo que yo no tengo. Sesenta años de saber cómo es la gente.",
+"{ilusion}Yo contesto rápido. Tú sabes qué pregunta merece la pena. Esa es la mitad difícil."
+],
+"sub": "#4fd68a",
+"cola": 0.8
 },
 {
 "escena": "chat",
@@ -558,7 +592,7 @@
 "cola": 1.8
 },
 {
-"clip": "J3",
+"clip": "taller-6",
 "tono": "cercano",
 "frases": [
 "Hazlo cuatro semanas, revisando todo. Si las cuatro salen bien, le das un poco más de cuerda.",
@@ -585,7 +619,7 @@
 ]
 },
 {
-"clip": "K1",
+"clip": "candados-2",
 "tono": "alerta",
 "frases": [
 "Tus contraseñas. El número de tu tarjeta. Los datos de tus clientes, si no tienes su permiso.",
@@ -637,7 +671,18 @@
 "cola": 0.8
 },
 {
-"clip": "K3",
+"clip": "candados-5",
+"tono": "cercano",
+"frases": [
+"[ef_dora] ¿Y lo que te cuento, te lo quedas?",
+"Depende de la aplicación, y de cómo la tengas puesta. Busca los ajustes de privacidad antes de contarme algo delicado.",
+"Y una regla sencilla. Si no lo dirías en voz alta en un bar, no me lo escribas."
+],
+"sub": "#ff5f6d",
+"cola": 0.8
+},
+{
+"clip": "llamadapadre-3",
 "tono": "alerta",
 "frases": [
 "{intriga}[ef_dora] ¿Y qué hago si alguien usa una máquina como tú para engañarme?",
@@ -664,7 +709,7 @@
 "cola": 1.1
 },
 {
-"clip": "K2",
+"clip": "caminos-6",
 "tono": "intriga",
 "frases": [
 "Y la última palabra. Esa tampoco me la des.",
@@ -674,7 +719,7 @@
 "cola": 1.0
 },
 {
-"clip": "L1",
+"clip": "mujercamara-6",
 "tono": "cercano",
 "frases": [
 "[ef_dora] Se acabaron mis preguntas.",
@@ -686,7 +731,7 @@
 "cola": 0.7
 },
 {
-"clip": "L2",
+"clip": "amanecer-6",
 "tono": "calma",
 "frases": [
 "Si mañana te devolviera una hora. Una sola. ¿Con quién la pasarías?"
@@ -695,16 +740,16 @@
 "cola": 2.4
 },
 {
-"clip": "L3",
+"clip": "llamadapadre-6",
 "tono": "calma",
 "frases": [
-"{calma}[ef_dora] Con mi padre. Hace un mes que le digo: mañana te llamo."
+"{calma}[ef_dora] Mucha gente diría: con mi padre. Hace un mes que le digo: mañana te llamo."
 ],
 "sub": "#ffcf5c",
 "cola": 1.8
 },
 {
-"clip": "L4",
+"clip": "llamadapadre-2",
 "tono": "calma",
 "frases": [
 "Pues ya sabes para qué sirvo.",
@@ -714,7 +759,7 @@
 "cola": 1.6
 },
 {
-"clip": "L5",
+"clip": "amanecer-2",
 "tono": "cercano",
 "frases": [
 "[ef_dora] ¿Y tú que nos ves, con quién la pasarías? Escríbelo en los comentarios. Los leemos.",

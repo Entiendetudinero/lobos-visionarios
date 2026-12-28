@@ -1,6 +1,6 @@
 [
 {
-"clip": "A1",
+"clip": "demo-1",
 "tono": "intriga",
 "frases": [
 "Mira esta foto. No apartes los ojos.",
@@ -24,7 +24,7 @@
 "cola": 1.6
 },
 {
-"clip": "A2",
+"clip": "nostalgia-6",
 "tono": "calma",
 "frases": [
 "Se ha movido.",
@@ -34,7 +34,7 @@
 "cola": 0.8
 },
 {
-"clip": "A3",
+"clip": "camarafoto-4",
 "tono": "calma",
 "frases": [
 "Esa que guardas en una caja, o al fondo del móvil.",
@@ -44,7 +44,7 @@
 "cola": 0.8
 },
 {
-"clip": "A4",
+"clip": "nostalgia-4",
 "tono": "intriga",
 "frases": [
 "Lo que más duele no es olvidar su cara. La cara está ahí.",
@@ -65,7 +65,7 @@
 "cola": 1.4
 },
 {
-"clip": "A5",
+"clip": "movilella-6",
 "tono": "ilusion",
 "frases": [
 "Hoy vas a aprender a darle unos segundos de vida a una foto. Con inteligencia artificial, gratis, y desde el celular.",
@@ -82,7 +82,7 @@
 "cola": 0.7
 },
 {
-"clip": "A6",
+"clip": "ancianos-5",
 "tono": "calma",
 "frases": [
 "Imagina a Rosa. Es un personaje, pero todos conocemos a una Rosa.",
@@ -103,7 +103,7 @@
 "cola": 1.8
 },
 {
-"clip": "B1",
+"clip": "retrato-2",
 "tono": "intriga",
 "frases": [
 "Pero primero, la verdad. Porque aquí nadie te la cuenta.",
@@ -114,7 +114,7 @@
 "cola": 0.6
 },
 {
-"clip": "B2",
+"clip": "retrato-4",
 "tono": "cercano",
 "frases": [
 "Mira la foto y calcula qué movimiento sería creíble. El pelo. Los ojos. Un gesto pequeño.",
@@ -137,10 +137,11 @@
 0
 ]
 ],
-"cola": 0.8
+"cola": 0.8,
+"lento": 1.3
 },
 {
-"clip": "B3",
+"clip": "mar-2",
 "tono": "calma",
 "frases": [
 "Si lo tienes claro, es precioso. Si lo olvidas, te engañas.",
@@ -165,7 +166,7 @@
 ]
 },
 {
-"clip": "C1",
+"clip": "abuelo-1",
 "tono": "cercano",
 "frases": [
 "No sirve cualquiera. Y aquí falla casi todo el mundo.",
@@ -189,20 +190,22 @@
 0.3
 ]
 ],
-"cola": 0.5
+"cola": 0.5,
+"lado": "der"
 },
 {
-"clip": "C2",
+"clip": "mesa-3",
 "tono": "cercano",
 "frases": [
 "Una persona, mejor que diez.",
 "En una foto de grupo, la máquina se lía. Y te cambia la cara del primo."
 ],
 "sub": "#ffcf5c",
-"cola": 0.6
+"cola": 0.6,
+"lento": 1.35
 },
 {
-"clip": "C3",
+"clip": "descanso-3",
 "tono": "cercano",
 "frases": [
 "¿Está en papel? Ponla junto a una ventana, de día, sin flash.",
@@ -237,10 +240,11 @@
 0.6
 ]
 ],
-"cola": 0.6
+"cola": 0.6,
+"lado": "izq"
 },
 {
-"clip": "C4",
+"clip": "caja-5",
 "tono": "calma",
 "frases": [
 "Y guarda siempre la original. La animada es un regalo. La original es tu historia."
@@ -264,7 +268,7 @@
 ]
 },
 {
-"clip": "D1",
+"clip": "mostrador-4",
 "tono": "cercano",
 "frases": [
 "Puede que ya la tengas en el móvil. Ábrela, y toca Crear, abajo.",
@@ -303,7 +307,7 @@
 "cola": 0.6
 },
 {
-"clip": "D2",
+"clip": "demo-2",
 "tono": "cercano",
 "frases": [
 "Verás una opción que se llama Movimientos sutiles. Empieza por esa.",
@@ -321,7 +325,7 @@
 "cola": 1.6
 },
 {
-"clip": "D3",
+"clip": "firma-6",
 "tono": "cercano",
 "frases": [
 "Tres cosas que debes saber. Tiene un límite de vídeos al día.",
@@ -369,6 +373,17 @@
 2.8
 ]
 ],
+"cola": 0.7,
+"lento": 2
+},
+{
+"clip": "boda-1",
+"tono": "cercano",
+"frases": [
+"Y un detalle. Si tu foto es horizontal, Google la recorta para dejarla en vertical.",
+"Así que mira bien los bordes. Nadie quiere cortar a la abuela."
+],
+"sub": "#ffcf5c",
 "cola": 0.7
 },
 {
@@ -387,7 +402,7 @@
 ]
 },
 {
-"clip": "E1",
+"clip": "piensa-3",
 "tono": "cercano",
 "frases": [
 "Flow es el taller de vídeo de Google. Aquí ya no eliges un botón. Aquí das una orden.",
@@ -415,7 +430,7 @@
 "cola": 0.7
 },
 {
-"clip": "E2",
+"clip": "firma-3",
 "tono": "intriga",
 "frases": [
 "Hagamos la cuenta, que las matemáticas no fallan.",
@@ -460,7 +475,7 @@
 "cola": 1.0
 },
 {
-"clip": "E3",
+"clip": "mesa-4",
 "tono": "ilusion",
 "frases": [
 "Lo que no gastas hoy, mañana no se acumula.",
@@ -485,11 +500,11 @@
 ]
 },
 {
-"clip": "F1",
+"clip": "retrato-1",
 "tono": "intriga",
 "frases": [
 "Casi todos escriben: anima esta foto.",
-"{alerta}Y la máquina hace lo que quiere. Le pone una risa rara. Le cambia los dientes."
+"{alerta}Y la máquina hace lo que quiere. Le inventa una carcajada. Le cambia los dientes."
 ],
 "musica": "lofi",
 "sub": "#ff5f6d",
@@ -517,7 +532,7 @@
 "cola": 0.7
 },
 {
-"clip": "F2",
+"clip": "mujersonrie-6",
 "tono": "cercano",
 "frases": [
 "Una buena orden tiene tres partes.",
@@ -564,7 +579,8 @@
 2.6
 ]
 ],
-"cola": 0.7
+"cola": 0.7,
+"lado": "der"
 },
 {
 "escena": "chat",
@@ -596,7 +612,7 @@
 "cola": 2.0
 },
 {
-"clip": "F3",
+"clip": "demo-3",
 "tono": "calma",
 "frases": [
 "{calma}Y entonces, pasa esto."
@@ -614,10 +630,10 @@
 "cola": 5.0
 },
 {
-"clip": "F4",
+"clip": "abuelo-4",
 "tono": "cercano",
 "frases": [
-"Si sale rara, no la des por perdida. Pide menos movimiento, y prueba otra vez.",
+"Si queda extraña, no la des por perdida. Pide menos movimiento, y prueba otra vez.",
 "Menos es más. Una sonrisa pequeña emociona. Una carcajada inventada, asusta."
 ],
 "musica": "lofi",
@@ -625,14 +641,62 @@
 "cola": 0.8
 },
 {
-"clip": "F5",
+"clip": "llamada-1",
 "tono": "cercano",
 "frases": [
-"¿Y si ninguna de las dos te funciona? La aplicación de Meta A I también anima fotos gratis, con un límite diario.",
+"¿Y si ninguna de las dos te funciona? La inteligencia artificial de Meta también anima fotos gratis, con un límite diario.",
 "Tampoco ha llegado a todos los países. Pero con tres puertas, alguna se abre."
 ],
 "sub": "#ffcf5c",
 "cola": 0.7
+},
+{
+"clip": "cafetaza-6",
+"tono": "cercano",
+"frases": [
+"Y tres errores que lo estropean. El primero, animar una foto borrosa. Si tú no distingues los ojos, la máquina se los inventa.",
+"El segundo, pedirle que hable. La boca es lo más difícil, y es lo primero que se nota."
+],
+"sub": "#ff5f6d",
+"cifras": [
+[
+"BORROSA",
+"se inventa los ojos",
+0,
+2.6,
+"#ff5f6d"
+],
+[
+"QUE HABLE",
+"la boca se nota",
+1,
+0.8,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"glitch",
+"f0",
+2.6
+],
+[
+"glitch",
+"f1",
+0.8
+]
+],
+"cola": 0.6
+},
+{
+"clip": "lagrima-6",
+"tono": "cercano",
+"frases": [
+"Y el tercero, quedarte con el primer intento. Haz tres. Míralos con calma.",
+"{calma}Y quédate con el que te haga callar."
+],
+"sub": "#4fd68a",
+"cola": 1.1
 },
 {
 "escena": "capitulo",
@@ -650,7 +714,7 @@
 ]
 },
 {
-"clip": "H1",
+"clip": "padrehija-4",
 "tono": "alerta",
 "frases": [
 "Esto toca el corazón de la gente. Así que con cuidado.",
@@ -661,7 +725,7 @@
 "cola": 0.8
 },
 {
-"clip": "H2",
+"clip": "bebe-3",
 "tono": "intriga",
 "frases": [
 "Para ti puede ser un regalo. Para tu tía, puede ser un golpe.",
@@ -671,7 +735,7 @@
 "cola": 0.8
 },
 {
-"clip": "H3",
+"clip": "camarafoto-3",
 "tono": "cercano",
 "frases": [
 "Y si la publicas, dilo. Animada con inteligencia artificial.",
@@ -681,11 +745,11 @@
 "cola": 0.8
 },
 {
-"clip": "H4",
+"clip": "album-6",
 "tono": "ilusion",
 "frases": [
 "¿Quieres que no se pierda en un chat? Haz esto.",
-"Imprime la foto. Sube el vídeo a una carpeta privada, y crea un código Q R con el enlace.",
+"Imprime la foto. Sube el vídeo a una carpeta privada, y crea un código QR con el enlace.",
 "Pégalo por detrás. Quien le da la vuelta al marco, apunta con el móvil, y la foto se mueve.",
 "{ilusion}Ese regalo no se compra en ninguna tienda."
 ],
@@ -731,7 +795,21 @@
 0.1
 ]
 ],
-"cola": 1.1
+"cola": 1.1,
+"ini": 3,
+"lento": 1.15
+},
+{
+"clip": "auriculares-6",
+"tono": "calma",
+"frases": [
+"Y si guardas un mensaje de voz de esa persona, ponlo de fondo. Su voz de verdad. No una imitada.",
+"{calma}Ahí es donde se rompe todo el mundo."
+],
+"musica": "cine",
+"sub": "#ffcf5c",
+"cola": 1.4,
+"lento": 1.2
 },
 {
 "escena": "capitulo",
@@ -749,10 +827,10 @@
 ]
 },
 {
-"clip": "J1",
+"clip": "demo-4",
 "tono": "intriga",
 "frases": [
-"Piensa en una panadería de barrio. Tiene una foto del pan en su perfil. Quieta. Igual que todas.",
+"Piensa en una cafetería de barrio. Tiene una foto del café en su perfil. Quieta. Igual que todas.",
 "Nadie se detiene."
 ],
 "musica": "house",
@@ -761,7 +839,7 @@
 "cola": 0.7
 },
 {
-"clip": "J2",
+"clip": "demo-5",
 "tono": "ilusion",
 "frases": [
 "{ilusion}Y ahora, el vapor sube.",
@@ -783,17 +861,17 @@
 "cola": 1.8
 },
 {
-"clip": "J3",
+"clip": "flores-1",
 "tono": "ilusion",
 "frases": [
 "Es la misma foto que ya tenías. Solo le diste unos segundos de vida.",
-"El vapor del café. Las flores con un poco de viento. El brillo de un anillo."
+"El humo del pan recién hecho. Las flores con un poco de viento. El brillo de un anillo."
 ],
 "sub": "#ffcf5c",
 "cola": 0.8
 },
 {
-"clip": "J4",
+"clip": "joya-6",
 "tono": "cercano",
 "frases": [
 "Pero la regla es la misma. Mueve la luz, el humo, la cámara. Nunca el producto.",
@@ -819,7 +897,7 @@
 "cola": 0.9
 },
 {
-"clip": "J5",
+"clip": "boda-6",
 "tono": "cercano",
 "frases": [
 "Y hay quien lo convierte en un servicio. Vídeos de recuerdo para una boda, un cumpleaños, unas bodas de oro.",
@@ -830,7 +908,7 @@
 "cola": 0.9
 },
 {
-"clip": "K1",
+"clip": "camarafoto-5",
 "tono": "alerta",
 "frases": [
 "Te propongo algo para esta semana. Tres noches."
@@ -862,7 +940,7 @@
 "cola": 0.8
 },
 {
-"clip": "K2",
+"clip": "manosviejas-1",
 "tono": "calma",
 "frases": [
 "Siéntate al lado de tu madre. Pon la foto en su mano.",
@@ -873,7 +951,7 @@
 "cola": 2.2
 },
 {
-"clip": "K3",
+"clip": "pareja-2",
 "tono": "ilusion",
 "frases": [
 "No mires la pantalla. Mírala a ella.",
@@ -896,17 +974,19 @@
 0
 ]
 ],
-"cola": 1.6
+"cola": 1.6,
+"ini": 8
 },
 {
-"clip": "K4",
+"clip": "camarafoto-2",
 "tono": "cercano",
 "frases": [
 "¿A quién verías moverse otra vez, aunque fueran cinco segundos? Cuéntamelo en los comentarios. Los leo todos.",
 "Y si quieres empezar con la inteligencia artificial, la guía gratis está en la descripción."
 ],
 "sub": "#ffcf5c",
-"cola": 0.8
+"cola": 0.8,
+"ini": 72
 },
 {
 "escena": "final",
