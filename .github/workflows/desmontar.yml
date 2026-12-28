@@ -1,0 +1,57 @@
+# Desmonta un reel que arrasa en otra cuenta: duración, cortes, voz y ritmo. No publica nada ni guarda el vídeo.
+# La transcripción y los fotogramas salen cifrados en el registro: el repo es público y son de otra persona.
+name: Desmontar un reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      usuario: { description: "Cuenta, sin @. Vacío = elige el que más destaca", required: false }
+      enlace: { description: "Enlace del reel", required: false }
+  repository_dispatch:
+    types: [desmontar]
+  push:                     # en otras ramas solo prueba: no guarda nada
+    branches-ignore: [main]
+    paths:
+      - "08-analitica/desmontar.py"
+      - ".github/workflows/desmontar.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desmontar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  desmontar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: 08-analitica
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar herramientas
+        run: |
+          pip install -q "faster-whisper>=1.1,<2" "librosa>=0.10,<1"
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Desmontar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
+          USUARIO: ${{ inputs.usuario || github.event.client_payload.usuario }}
+          ENLACE: ${{ inputs.enlace || github.event.client_payload.enlace }}
+        run: python3 08-analitica/desmontar.py "$USUARIO" "$ENLACE"
+      - name: Guardar las cifras
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "lobos-analitica"
+          git config user.email "lobos-analitica@users.noreply.github.com"
+          git add 08-analitica/desmontados.json
+          git diff --cached --quiet && exit 0
+          git commit -m "analítica: reel desmontado"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
