@@ -106,7 +106,7 @@ if (waForm) {
         var nombre = document.getElementById('wa-name').value.trim();
         var msg = encodeURIComponent('Hola Anderson, soy ' + nombre + '. Quiero saber más sobre ' + LV_PRODUCTO);
         lvTrack('Lead', { content_name: 'WhatsApp' });
-        window.open('https://wa.me/34614882187?text=' + msg, '_blank');
+        window.open('https://wa.me/34611223442?text=' + msg, '_blank');
     });
 }
 
