@@ -2,12 +2,28 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.57.0] · 2026-12-28 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
+## [1.60.0] · 2026-12-28 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
 ### Añadido
 - Guiones `animar-fotos.json` y `entrevista-ia.json` (entrevista a dos voces), sin clips de otros vídeos.
 - `SOLO=desde,hasta` en `render.js`: dibuja solo un tramo, para corregir una escena sin repetir el vídeo.
 ### Cambiado
 - El vídeo de WhatsApp y los Shorts aprobados se adelantan al 28, 29 y 30 de diciembre.
+
+## [1.59.0] · 2026-12-28 · La voz pone los acentos en su sitio
+### Añadido
+- `02-motores/largos/acentos.py`: oye si la palabra suena «empezó» o «empezo». Whisper no lo detectaba.
+### Cambiado
+- `voz-viva.py` repite la toma si el acento cae mal (hasta 6 semillas), revisa también las frases ya guardadas y avisa de las que queden dudosas.
+
+## [1.58.0] · 2026-12-28 · Dos reels aprobados
+### Añadido
+- LV-090 «Lo dejaste en la estantería» (8 ene, 22:40), con su historia LV-H118, y LV-091 «Pregúntale esto antes de pagar» (15 ene, 19:40), con portadas.
+- `reels-pro/guardia.js`: escenas de SMS, chat de IA con teclado y recuadros rojos, anuncio y lobo en la calle.
+
+## [1.57.0] · 2026-12-28 · 50 historias para las destacadas
+### Añadido
+- Motor `02-motores/destacadas-pro`: 5 destacadas de 10 historias (mitad vídeo con voz, mitad imagen) y sus 5 portadas.
+- 49 historias programadas del 29 de diciembre al 2 de enero, una destacada al día: 5 a las 13:40 y 5 a las 19:40. La última de «Únete» la sube Anderson a mano, porque la API no admite el sticker de enlace.
 
 ## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
 ### Añadido

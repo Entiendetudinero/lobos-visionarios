@@ -15,6 +15,7 @@
 - Shorts con formato propio (`escenas-short.js`): navegador (`modo` sello, sube o salidas), deudas, gritos, cartas, adivina, ficha y perfil (cierre). En cualquier escena: `noti`, `zarpa`, `nota`, `velo` y `sub` (color del subtítulo). Otra voz en una frase: `[ef_dora] texto`. Ejemplos: `guiones/short-prohibida-1.json`, `short-cena.json`.
 - Voz con más emoción (opcional): `voz-viva.py guion.json` graba cada frase en `~/.cache/voz-viva` y `hacer.sh` la usa sola. Tarda unos 40 s por frase con 4 núcleos. Los efectos pueden ir pegados a una frase: `["sello", "f1", 0]`, o a su final: `["reloj", "f1+", 0.15, 4]`.
 - Serie «El toque» (`escenas-midas.js`): `"oro": {"en": "f1", "mas": 0, "x": 0.5, "y": 0.5, "dur": 1.5}` convierte el clip en oro desde ese punto al empezar la frase 1. Voces: `voz-lobo.py muestras`, `voz-viva.py guion.json`, `voz-lobo.py oscurecer guion.json` y después `hacer.sh`.
+- Acentos: `voz-viva.py` comprueba cada toma con `acentos.py` y repite las que fallan; lo que quede como «⚠️ ACENTO DUDOSO» hay que escucharlo. Audio suelto, aunque lleve música: `python acentos.py trozo.wav "Texto exacto"` (recortar a la frase; números y siglas escritos como se dicen).
 
 ## Texto sobre personas en horizontal
 - `"burbujas": [["yo", "Hola", 0, 0.2, "ok"], ["otro", "¿Precio?", 1, 0]]`: quién habla, texto, frase, retraso y estado (`visto`, `ok` o `tacha`). Retraso -1: ya está en pantalla al empezar.
