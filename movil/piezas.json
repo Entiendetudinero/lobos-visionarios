@@ -2458,6 +2458,48 @@
    }
   },
   {
+   "id": "LV-080",
+   "fecha": "2026-12-31",
+   "hora": "16:40",
+   "formato": "reel",
+   "titulo": "«Mamá, soy yo»: la voz clonada y la palabra clave",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-31_reel_mama-soy-yo.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios #aprendeentiktok",
+    "facebook": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-H101",
+   "fecha": "2026-12-31",
+   "hora": "16:40",
+   "formato": "historia",
+   "titulo": "NUEVO EN EL PERFIL: «Mamá, soy yo»",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/historias-animadas/2026-12-31_1640_nuevo.mp4"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "",
+    "facebook": ""
+   }
+  },
+  {
    "id": "LV-025",
    "fecha": "2026-12-31",
    "hora": "19:40",
@@ -4204,48 +4246,6 @@
    "estado": "aprobado",
    "archivos": [
     "03-contenido/aprobado/historias-animadas/2027-01-08_2140_curso.mp4"
-   ],
-   "redes": [
-    "instagram"
-   ],
-   "estado_redes": {},
-   "instagram": "",
-   "textos": {
-    "tiktok": "",
-    "facebook": ""
-   }
-  },
-  {
-   "id": "LV-080",
-   "fecha": "2027-01-08",
-   "hora": "22:40",
-   "formato": "reel",
-   "titulo": "«Mamá, soy yo»: la voz clonada y la palabra clave",
-   "estado": "aprobado",
-   "archivos": [
-    "03-contenido/aprobado/2027-01-08_reel_mama-soy-yo.mp4"
-   ],
-   "redes": [
-    "instagram",
-    "facebook",
-    "tiktok"
-   ],
-   "estado_redes": {},
-   "instagram": "",
-   "textos": {
-    "tiktok": "«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios #aprendeentiktok",
-    "facebook": "«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios"
-   }
-  },
-  {
-   "id": "LV-H101",
-   "fecha": "2027-01-08",
-   "hora": "22:40",
-   "formato": "historia",
-   "titulo": "NUEVO EN EL PERFIL: «Mamá, soy yo»",
-   "estado": "aprobado",
-   "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-08_2240_nuevo.mp4"
    ],
    "redes": [
     "instagram"
