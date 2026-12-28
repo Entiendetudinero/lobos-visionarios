@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.60.0] · 2026-12-29 · Acentos corregidos en las historias destacadas
+### Cambiado
+- 10 vídeos de `historias-destacadas` con la voz regrabada y revisada con `acentos.py` («Todo empezó lejos de casa» sonaba «empezo»). Cinco frases cambian de palabras porque la voz no acertaba.
+
 ## [1.59.0] · 2026-12-28 · La voz pone los acentos en su sitio
 ### Añadido
 - `02-motores/largos/acentos.py`: oye si la palabra suena «empezó» o «empezo». Whisper no lo detectaba.
