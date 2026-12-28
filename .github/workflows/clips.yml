@@ -16,8 +16,11 @@ jobs:
         with: { fetch-depth: 2 }
       - env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
           PEDIDO: ${{ inputs.pedido }}
         run: |
           cd 02-motores/largos
           if [ -n "$PEDIDO" ]; then L="clips/$PEDIDO.json"; else L=$(git diff --name-only --diff-filter=AM --relative HEAD~1 -- clips | grep '\.json$' || true); fi
+          # Los créditos de los demás hilos, para no ofrecer clips que ya usan (solo nombres y textos, sin vídeos)
+          [ -z "$L" ] || git fetch -q --depth=1 --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*' || echo "::warning::No pude mirar las otras ramas"
           for f in $L; do python3 buscar-clips.py "$f"; done
