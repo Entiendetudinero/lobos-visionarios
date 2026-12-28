@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.59.0] · 2026-12-28 · La voz pone los acentos en su sitio
+### Añadido
+- `02-motores/largos/acentos.py`: oye si la palabra suena «empezó» o «empezo». Whisper no lo detectaba.
+### Cambiado
+- `voz-viva.py` repite la toma si el acento cae mal (hasta 6 semillas), revisa también las frases ya guardadas y avisa de las que queden dudosas.
+
 ## [1.58.0] · 2026-12-28 · Dos reels aprobados
 ### Añadido
 - LV-090 «Lo dejaste en la estantería» (8 ene, 22:40), con su historia LV-H118, y LV-091 «Pregúntale esto antes de pagar» (15 ene, 19:40), con portadas.
