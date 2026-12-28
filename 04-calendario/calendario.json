@@ -6857,13 +6857,13 @@
       "gancho": "Lo dejaste en la estantería. Y no era para ti",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r41-lo-dejaste-en-la-estanteria.mp4"
+        "03-contenido/aprobado/2027-01-08_reel_lo-dejaste-en-la-estanteria.mp4"
       ],
       "pie": "Lo coges. Miras el precio… y lo dejas donde estaba 🎁\nY no era para ti. Era para esa persona que nunca te pide nada.\nHagamos la cuenta:\n💵 El regalo: 30 USD\n🧾 Son 2 ventas de 15, antes de comisiones\n👀 Si compra 1 de cada 50, necesitas 100 personas mirando. No un millón. Cien.\n¿Y qué vendes? Algo que ya sabes hacer. La IA te ayuda a prepararlo; las horas las pones tú.\nPorque no son 30 dólares: es su cara cuando lo abre ❤️\n¿A quién se lo regalarías? 👇 Y si quieres empezar, comenta IA y te mando gratis la guía 🐺\n(Cuenta de ejemplo: pon tus números)",
       "hashtags": "#emprendedores #ventasporinternet #inteligenciaartificial #familia #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "28 dic: cubre el hueco de LV-080, adelantado al 31 dic. Nota de Anderson del 27 dic: dolor y placer, el dinero como regalo. Cuenta de ejemplo. \"youtube\": false. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "28 dic: cubre el hueco de LV-080, adelantado al 31 dic. Nota de Anderson del 27 dic: dolor y placer, el dinero como regalo. Cuenta de ejemplo. \"youtube\": false. Aprobado por Anderson el 28 dic 2026 (23:34).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6875,7 +6875,7 @@
       "estado_redes": {},
       "formula": "PAS",
       "youtube": false,
-      "portada": "03-contenido/borradores/ritmo-enero/portadas/LV-090.jpg"
+      "portada": "03-contenido/aprobado/portadas/LV-090.jpg"
     },
     {
       "id": "LV-H118",
@@ -6890,13 +6890,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/historias/2027-01-08_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2027-01-08_2240_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "28 dic: aviso de LV-090. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "28 dic: aviso de LV-090. Aprobado por Anderson el 28 dic 2026 (23:34).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6918,13 +6918,13 @@
       "gancho": "No toques ese enlace. Pregúntale esto primero",
       "cta": "Mándaselo a quien esté buscando piso",
       "archivos": [
-        "03-contenido/borradores/ritmo-enero/r42-antes-de-pagar.mp4"
+        "03-contenido/aprobado/2027-01-15_reel_antes-de-pagar.mp4"
       ],
       "pie": "No toques ese enlace todavía 🛑\nCopia el mensaje, borra tus datos y pregúntale a tu IA:\n«¿Qué señales de estafa ves en este mensaje? Dime qué debo comprobar yo antes de pagar o dar mis datos.»\nLa IA te da pistas; la comprobación la haces tú.\n¿Dudas en España? Llama gratis al 017.\nMándaselo a quien esté buscando piso 🐺",
       "hashtags": "#estafas #alquiler #inteligenciaartificial #seguridaddigital #lobosvisionarios",
       "colaboradores": [],
-      "estado": "borrador",
-      "notas": "28 dic: nuestra versión de un reel de estafas con muchas vistas (petición de Anderson del 28 dic; guion en https://claude.ai/artifact/6h2YUcPkb1sBDRR3MbMN2B). Clips nuevos, sin repetir. SMS, anuncio y respuesta de la IA son recreación. Borrador pendiente de su aprobado.",
+      "estado": "aprobado",
+      "notas": "28 dic: nuestra versión de un reel de estafas con muchas vistas (petición de Anderson del 28 dic; guion en https://claude.ai/artifact/6h2YUcPkb1sBDRR3MbMN2B). Clips nuevos, sin repetir. SMS, anuncio y respuesta de la IA son recreación. Aprobado por Anderson el 28 dic 2026 (23:34).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6935,7 +6935,7 @@
       ],
       "estado_redes": {},
       "formula": "PAS",
-      "portada": "03-contenido/borradores/ritmo-enero/portadas/LV-091.jpg",
+      "portada": "03-contenido/aprobado/portadas/LV-091.jpg",
       "titulo_youtube": "No toques ese enlace: pregúntale esto a tu IA antes de pagar",
       "etiquetas_youtube": [
         "estafas",

@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.57.0] · 2026-12-28 · Dos reels aprobados
+### Añadido
+- LV-090 «Lo dejaste en la estantería» (8 ene, 22:40), con su historia LV-H118, y LV-091 «Pregúntale esto antes de pagar» (15 ene, 19:40), con portadas.
+- `reels-pro/guardia.js`: escenas de SMS, chat de IA con teclado y recuadros rojos, anuncio y lobo en la calle.
+
 ## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
 ### Añadido
 - `buscar-clips.py` ofrece fotos además de vídeos y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
