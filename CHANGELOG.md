@@ -7,6 +7,15 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - LV-088 «Un audio con TU voz pide el pago a otra cuenta» (12 ene, 13:40) y LV-089 «Le pedí a la IA una app de pedidos» (13 ene, 13:40).
 - La app de pedidos de ejemplo, generada con IA: `02-motores/reels-pro/capturas/app-pedidos.html` y sus capturas.
 
+## [1.54.0] · 2026-12-28 · Portadas, títulos de YouTube y camino a la web
+### Añadido
+- `portada` en el calendario: portada propia para los 36 reels programados de Instagram (`03-contenido/aprobado/portadas/`). Sin ella salía el primer fotograma, oscuro y sin titular. Si Instagram la rechaza, el reel sale sin portada.
+- `02-motores/portadas`: plantilla y script para hacerlas (fondos de Pixabay, titular dentro del recorte 3:4 del perfil).
+- `titulo_youtube` y `etiquetas_youtube` en los 19 reels que van al canal, que salían con el nombre interno.
+- Enlace corto `/yt` a la guía gratis, con origen `youtube` hasta Hotmart.
+### Cambiado
+- «Comenta X» en YouTube pasa a ser la dirección de la guía o del curso; en Facebook se añade el enlace del perfil de la página, sin URL en el texto.
+
 ## [1.53.0] · 2026-12-28 · Tanda 3 aprobada (8 al 10 ene)
 ### Cambiado
 - Aprobados por Anderson 9 reels (LV-078 a LV-086) y 24 historias (LV-H094 a LV-H117). Vídeos en `03-contenido/aprobado/`, unos 20 MB por reel.
