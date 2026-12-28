@@ -186,7 +186,8 @@ const T={
 window.render=t=>{const i=SC.findIndex(s=>t>=s.start&&t<s.start+s.dur);const c=SC[i<0?SC.length-1:i];const lt=t-c.start;
  // transición: whip + flash + destello
  const tin=cl(lt/.32),out=c.start>0?1-ease(tin):0;
- const st=document.getElementById('stage');st.innerHTML=(T[c.tipo]||T.hook)(c,lt,t);
+ const st=document.getElementById('stage');const lt0=(META.limpio&&c.start===0&&c.tipo==='titulo')?lt+1.6:lt; // primer fotograma con el titular ya completo
+ st.innerHTML=(T[c.tipo]||T.hook)(c,lt0,t);
  st.style.transform=`translateX(${out*-220}px) scale(${1+out*.08})`;st.style.filter=`blur(${out*14}px) brightness(${1+out*.8})`;
  document.getElementById('flash').style.opacity=out*.55;const sk=document.getElementById('streak');sk.style.opacity=out;sk.style.transform=`translateX(${(1-out)*-800}px) scaleY(${1+out*3})`;sk.style.top=(700+(i*313)%600)+'px';
  // modo limpio ("limpio": true en la 1ª escena): con vídeo real de fondo se quitan rejilla, luces y partículas, y el título baja para no tapar caras

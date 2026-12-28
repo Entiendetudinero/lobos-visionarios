@@ -86,18 +86,6 @@
   "clipN": 210
  },
  {
-  "id": "2027-01-08_2240_nuevo",
-  "esquina": "🆕",
-  "pie": "Míralo en el perfil 👆",
-  "tag": "NUEVO EN EL PERFIL",
-  "h2": "«Mamá, *soy yo*»",
-  "p": [
-   "Mira esto antes de que te llamen."
-  ],
-  "clip": "llamadanoche-6",
-  "clipN": 210
- },
- {
   "id": "2027-01-09_0840_buenosdias",
   "esquina": "☀️",
   "pie": "¿Cuál es la tuya?",
@@ -297,5 +285,17 @@
   ],
   "clip": "pcansado-1",
   "clipN": 210
+ },
+ {
+  "id": "2027-01-08_2240_nuevo",
+  "esquina": "🆕",
+  "pie": "Míralo en el perfil 👆",
+  "tag": "NUEVO EN EL PERFIL",
+  "h2": "Lo dejaste *en la estantería*",
+  "p": [
+   "Y no era para ti."
+  ],
+  "clip": "pregalonino-3",
+  "clipN": 231
  }
 ]

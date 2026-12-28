@@ -1,0 +1,178 @@
+[
+ {
+  "tipo": "titulo",
+  "dur": 6,
+  "tono": "calma",
+  "clip": "clips/regalo-5",
+  "clipN": 231,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "cortes": [
+   {
+    "clip": "clips/regalo-5",
+    "n": 231,
+    "t": 0
+   },
+   {
+    "clip": "clips/pllanto-2",
+    "n": 240,
+    "f": 2,
+    "luz": "fria"
+   }
+  ],
+  "limpio": true,
+  "musica": "cine",
+  "fondoTodo": "aurora",
+  "tonoTodo": "valor",
+  "sfx": [
+   {
+    "t": 0,
+    "k": "tension",
+    "d": 4
+   }
+  ],
+  "tag": "30 USD",
+  "big": "Lo dejaste en la estantería",
+  "size": 108,
+  "sub": "Y no era *para ti*",
+  "text": "Miraste el precio",
+  "voz": "Lo coges. | Miras el precio… treinta dólares. | {golpe} Y lo dejas donde estaba."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 6,
+  "tono": "intriga",
+  "clip": "clips/domingo-5",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "cortes": [
+   {
+    "clip": "clips/domingo-5",
+    "n": 240,
+    "t": 0,
+    "luz": "fria"
+   },
+   {
+    "clip": "clips/pninoplaya-4",
+    "n": 240,
+    "f": 1,
+    "luz": "calida"
+   }
+  ],
+  "tag": "LO QUE DUELE",
+  "big": "Era para alguien",
+  "size": 130,
+  "sub": "que *nunca te pide* nada",
+  "text": "Nunca te pide nada",
+  "voz": "Y no era para ti. | Era para esa persona… que nunca te pide nada."
+ },
+ {
+  "tipo": "lista",
+  "dur": 14,
+  "tono": "cercano",
+  "clip": "clips/ptrabajocasa-2",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.8,
+  "cortes": [
+   {
+    "clip": "clips/ptrabajocasa-2",
+    "n": 240,
+    "t": 0
+   }
+  ],
+  "top": 760,
+  "h": "HAGAMOS LA CUENTA",
+  "icons": [
+   "🎁",
+   "🧾",
+   "👀"
+  ],
+  "items": [
+   "30 USD|El regalo",
+   "2 ventas de 15|Antes de comisiones",
+   "Si compra 1 de cada 50…|Son 100 personas mirando"
+  ],
+  "text": "Cien, no un millón",
+  "voz": "Haz la cuenta conmigo. | Treinta dólares son dos ventas de quince, antes de comisiones. | Y si te compra uno de cada cincuenta que te ven… | {golpe} necesitas cien personas. | {cercano} No un millón. Cien."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 9,
+  "tono": "cercano",
+  "clip": "clips/ppensando-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "cortes": [
+   {
+    "clip": "clips/ppensando-1",
+    "n": 240,
+    "t": 0
+   },
+   {
+    "clip": "clips/panadero-1",
+    "n": 240,
+    "f": 1,
+    "luz": "calida"
+   },
+   {
+    "clip": "clips/ptrabajocasa-1",
+    "n": 240,
+    "f": 2
+   }
+  ],
+  "tag": "¿Y QUÉ VENDO?",
+  "big": "Algo que ya sabes hacer",
+  "size": 116,
+  "sub": "La IA ayuda. *Las horas las pones tú*",
+  "text": "Las horas las pones tú",
+  "voz": "¿Y qué vendes? | Algo que ya sabes hacer: una receta, un arreglo, una clase. | {intriga} La inteligencia artificial te ayuda a prepararlo. Las horas… las pones tú."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 10,
+  "tono": "calma",
+  "clip": "clips/pviaje-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "cortes": [
+   {
+    "clip": "clips/pviaje-1",
+    "n": 240,
+    "t": 0,
+    "luz": "fria"
+   },
+   {
+    "clip": "clips/pregalonino-3",
+    "n": 231,
+    "f": 1,
+    "luz": "calida"
+   },
+   {
+    "clip": "clips/pcenafamilia-5",
+    "n": 240,
+    "f": 3,
+    "luz": "calida"
+   }
+  ],
+  "tag": "Y UN DÍA VUELVES",
+  "big": "No son 30 dólares",
+  "size": 122,
+  "sub": "Es *su cara* cuando lo abre",
+  "text": "Es su cara",
+  "voz": "Y un día, vuelves a esa tienda. | {ilusion} Lo coges. Y esta vez, no lo dejas. | {epico} No son treinta dólares. | {calma} Es su cara… cuando lo abre."
+ },
+ {
+  "tipo": "outro",
+  "dur": 6,
+  "tono": "cercano",
+  "pill": "Comenta IA 📘",
+  "kicker": "🐺 Guía gratis",
+  "text": "¿A quién se lo regalarías?",
+  "voz": "¿A quién se lo regalarías tú? Dímelo. | Y si quieres empezar, comenta I A, y te mando gratis la guía.",
+  "nota": "Cuenta de ejemplo: pon tus números"
+ }
+]

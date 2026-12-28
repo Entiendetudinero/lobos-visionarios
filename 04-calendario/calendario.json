@@ -6843,6 +6843,67 @@
       ],
       "estado_redes": {},
       "formula": "AIDA"
+    },
+    {
+      "id": "LV-090",
+      "fecha": "2027-01-08",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Lo dejaste en la estantería (30 dólares)",
+      "gancho": "Lo dejaste en la estantería. Y no era para ti",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/borradores/ritmo-enero/r41-lo-dejaste-en-la-estanteria.mp4"
+      ],
+      "pie": "Lo coges. Miras el precio… y lo dejas donde estaba 🎁\nY no era para ti. Era para esa persona que nunca te pide nada.\nHagamos la cuenta:\n💵 El regalo: 30 USD\n🧾 Son 2 ventas de 15, antes de comisiones\n👀 Si compra 1 de cada 50, necesitas 100 personas mirando. No un millón. Cien.\n¿Y qué vendes? Algo que ya sabes hacer. La IA te ayuda a prepararlo; las horas las pones tú.\nPorque no son 30 dólares: es su cara cuando lo abre ❤️\n¿A quién se lo regalarías? 👇 Y si quieres empezar, comenta IA y te mando gratis la guía 🐺\n(Cuenta de ejemplo: pon tus números)",
+      "hashtags": "#emprendedores #ventasporinternet #inteligenciaartificial #familia #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "28 dic: cubre el hueco de LV-080, adelantado al 31 dic. Nota de Anderson del 27 dic: dolor y placer, el dinero como regalo. Cuenta de ejemplo. \"youtube\": false. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PAS",
+      "youtube": false,
+      "portada": "03-contenido/borradores/ritmo-enero/portadas/LV-090.jpg"
+    },
+    {
+      "id": "LV-H118",
+      "fecha": "2027-01-08",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "valor",
+      "titulo": "NUEVO EN EL PERFIL: Lo dejaste en la estantería",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/borradores/ritmo-enero/historias/2027-01-08_2240_nuevo.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "28 dic: aviso de LV-090. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
     }
   ],
   "franjas": {
