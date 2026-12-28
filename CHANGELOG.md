@@ -2,6 +2,14 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
+### Añadido
+- `buscar-clips.py` ofrece fotos además de vídeos y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
+- `usados.py`: lista de clips que ya salen en algún vídeo, también en las ramas de otros hilos.
+### Cambiado
+- `clips.yml` ya no baja los vídeos del repo: tarda segundos en vez de minutos.
+- El buscador ya no ofrece clips usados, mira 200 resultados en vez de 20 y da como mucho 2 del mismo autor por búsqueda. `elegir` avisa si algo se repite.
+
 ## [1.55.0] · 2026-12-28 · «Mamá, soy yo» sale en Nochevieja
 ### Cambiado
 - LV-080 y su historia (LV-H101) pasan del 8 de enero al 31 de diciembre a las 16:40, a petición de Anderson, con una primera línea sobre la palabra secreta en familia. A YouTube, el 8 de enero va LV-078.
