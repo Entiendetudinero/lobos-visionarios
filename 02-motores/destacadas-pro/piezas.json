@@ -1,0 +1,984 @@
+[
+ {
+  "id": "1-quienes-somos-01",
+  "dest": "1",
+  "n": 1,
+  "tipo": "v",
+  "h": "¡Hola, familia! Somos *Lobos Visionarios*",
+  "p": [
+   "La manada que aprende a vender por internet con el celular y la IA."
+  ],
+  "voz": "¡Hola, familia! Somos Lobos Visionarios. La manada que aprende a vender por internet, con el celular y la inteligencia artificial.",
+  "tono": "ilusion",
+  "tag": "QUIÉNES SOMOS",
+  "clips": [
+   "aullido",
+   "manada"
+  ],
+  "grande": true
+ },
+ {
+  "id": "1-quienes-somos-02",
+  "dest": "1",
+  "n": 2,
+  "tipo": "v",
+  "h": "Todo empezó *lejos de casa*",
+  "p": [
+   "Un colombiano, una maleta y Valencia. Año 2022."
+  ],
+  "voz": "Todo empezó lejos de casa. Un colombiano, una maleta, y una ciudad nueva: Valencia.",
+  "tono": "cercano",
+  "tag": "EL ORIGEN",
+  "clips": [
+   "maleta",
+   "avion"
+  ]
+ },
+ {
+  "id": "1-quienes-somos-03",
+  "dest": "1",
+  "n": 3,
+  "tipo": "i",
+  "h": "De aquí *venimos*",
+  "p": [
+   "Por eso hablamos claro."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "tag": "SIN FILTRO",
+  "mosaico": [
+   [
+    "camarero",
+    "Camarero"
+   ],
+   [
+    "cocina",
+    "Cocinero"
+   ],
+   [
+    "reparto",
+    "Repartidor"
+   ],
+   [
+    "obra",
+    "Peón de obra"
+   ]
+  ]
+ },
+ {
+  "id": "1-quienes-somos-04",
+  "dest": "1",
+  "n": 4,
+  "tipo": "v",
+  "h": "En pleno turno, *el móvil vibraba*",
+  "p": [
+   "Eran ventas por internet. Ahí vimos que había otro camino."
+  ],
+  "voz": "En pleno turno, el móvil vibraba.| Eran ventas por internet. Y ahí vimos que había otro camino.",
+  "tono": "intriga",
+  "tag": "EL CLIC",
+  "clips": [
+   "cocina",
+   "movilnoche"
+  ],
+  "aviso": [
+   "Venta realizada",
+   "Tu producto digital acaba de venderse",
+   "ahora"
+  ],
+  "nota": "Recreación del aviso"
+ },
+ {
+  "id": "1-quienes-somos-05",
+  "dest": "1",
+  "n": 5,
+  "tipo": "i",
+  "h": "«No importa de dónde vengamos. Importa *adónde queremos ir*»",
+  "p": [
+   "Anderson, fundador de la manada"
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "x",
+  "cita": true
+ },
+ {
+  "id": "1-quienes-somos-06",
+  "dest": "1",
+  "n": 6,
+  "tipo": "i",
+  "h": "¿Por qué *un lobo*?",
+  "p": [
+   "Porque solo, sobrevive. En manada, llega lejos."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "lobocara",
+  "tag": "EL SÍMBOLO"
+ },
+ {
+  "id": "1-quienes-somos-07",
+  "dest": "1",
+  "n": 7,
+  "tipo": "v",
+  "h": "¿Y por qué *visionarios*?",
+  "p": [
+   "Miramos lo que viene y te lo contamos con palabras de la calle."
+  ],
+  "voz": "¿Y por qué visionarios? Porque miramos lo que viene, y te lo contamos con palabras de la calle.",
+  "tono": "cercano",
+  "tag": "EL NOMBRE",
+  "clips": [
+   "horizonte",
+   "estrellas"
+  ]
+ },
+ {
+  "id": "1-quienes-somos-08",
+  "dest": "1",
+  "n": 8,
+  "tipo": "i",
+  "h": "Qué hacemos *cada día*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "laptop",
+  "tag": "NUESTRO TRABAJO",
+  "items": [
+   "Enseñamos|La IA, explicada para tu mamá y para ti",
+   "Probamos|Cada herramienta, antes de contártela",
+   "Construimos|Webs, apps y robots, a la vista de todos"
+  ]
+ },
+ {
+  "id": "1-quienes-somos-09",
+  "dest": "1",
+  "n": 9,
+  "tipo": "i",
+  "h": "Lo que aquí *no vas a ver*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "dudas",
+  "tag": "NUESTRA PALABRA",
+  "icono": "✕",
+  "items": [
+   "Hazte rico en una semana",
+   "Palabras raras para parecer expertos",
+   "Testimonios inventados"
+  ]
+ },
+ {
+  "id": "1-quienes-somos-10",
+  "dest": "1",
+  "n": 10,
+  "tipo": "v",
+  "h": "Ya nos conoces. *¿Y tú?*",
+  "p": [
+   "¿Desde dónde nos lees? Respóndenos por DM."
+  ],
+  "voz": "Ya nos conoces. ¿Y tú? Cuéntanos desde dónde nos lees.",
+  "tono": "cercano",
+  "tag": "TE TOCA",
+  "clips": [
+   "amigos",
+   "fogata"
+  ],
+  "pill": "Te leemos 🐺"
+ },
+ {
+  "id": "2-por-que-la-ia-01",
+  "dest": "2",
+  "n": 1,
+  "tipo": "v",
+  "h": "¿Por qué nos metimos *en la IA*?",
+  "p": [
+   "Por cansancio. Literal."
+  ],
+  "voz": "¿Por qué nos metimos en la inteligencia artificial? Por cansancio. Literal.",
+  "tono": "intriga",
+  "tag": "POR QUÉ LA IA",
+  "clips": [
+   "cansado",
+   "sofa"
+  ],
+  "grande": true
+ },
+ {
+  "id": "2-por-que-la-ia-02",
+  "dest": "2",
+  "n": 2,
+  "tipo": "i",
+  "h": "Antes hacía falta *un equipo entero*",
+  "p": [
+   "Quien diseña, quien graba, quien edita, quien programa. Y dinero para pagarles."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "equipo",
+  "tag": "ANTES"
+ },
+ {
+  "id": "2-por-que-la-ia-03",
+  "dest": "2",
+  "n": 3,
+  "tipo": "v",
+  "h": "Se acababa el turno. *Y las ganas*",
+  "p": [
+   "El sueño siempre quedaba para mañana."
+  ],
+  "voz": "Se acababa el turno, y también las ganas. El sueño siempre quedaba para mañana.",
+  "tono": "calma",
+  "tag": "EL DOLOR",
+  "clips": [
+   "estres",
+   "sofa"
+  ]
+ },
+ {
+  "id": "2-por-que-la-ia-04",
+  "dest": "2",
+  "n": 4,
+  "tipo": "v",
+  "h": "Hasta que *le preguntamos*",
+  "p": [],
+  "voz": "Hasta que un día le preguntamos:| solo tengo mi celular y poco tiempo. ¿Por dónde empiezo?",
+  "tono": "intriga",
+  "tag": "EL CAMBIO",
+  "clips": [
+   "movilnoche"
+  ],
+  "chat": [
+   [
+    "yo",
+    "Quiero vender por internet. Solo tengo mi celular y poco tiempo. ¿Por dónde empiezo?"
+   ],
+   [
+    "ia",
+    "Por lo que ya sabes hacer. ¿Qué te piden siempre tus amigos?"
+   ]
+  ],
+  "nota": "Conversación de ejemplo"
+ },
+ {
+  "id": "2-por-que-la-ia-05",
+  "dest": "2",
+  "n": 5,
+  "tipo": "i",
+  "h": "Aquel equipo hoy *cabe en tu mano*",
+  "p": [
+   "Escribe, diseña, pone voz y programa. Tú decides qué se hace."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "manomovil",
+  "tag": "AHORA"
+ },
+ {
+  "id": "2-por-que-la-ia-06",
+  "dest": "2",
+  "n": 6,
+  "tipo": "v",
+  "h": "Y sí: *nos dio miedo*",
+  "p": [
+   "¿Será muy difícil? ¿Será otro humo? ¿Nos va a reemplazar?"
+  ],
+  "voz": "Y sí, nos dio miedo. ¿Será muy difícil? ¿Será otro humo? ¿Nos va a reemplazar?",
+  "tono": "intriga",
+  "tag": "LA VERDAD",
+  "clips": [
+   "miedo",
+   "dudas"
+  ]
+ },
+ {
+  "id": "2-por-que-la-ia-07",
+  "dest": "2",
+  "n": 7,
+  "tipo": "i",
+  "h": "La IA no tiene *tu historia*",
+  "p": [
+   "Ni tu acento, ni tus ganas. Eso lo pones tú."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "abrazo",
+  "tag": "LO QUE ENTENDIMOS"
+ },
+ {
+  "id": "2-por-que-la-ia-08",
+  "dest": "2",
+  "n": 8,
+  "tipo": "i",
+  "h": "",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "partida": [
+   [
+    "estres",
+    "ANTES",
+    "Publicar cuando sobraba tiempo"
+   ],
+   [
+    "movilsonrie",
+    "AHORA",
+    "Un robot publica. Nosotros aprobamos"
+   ]
+  ]
+ },
+ {
+  "id": "2-por-que-la-ia-09",
+  "dest": "2",
+  "n": 9,
+  "tipo": "v",
+  "h": "¿Qué ganamos de verdad? *Tiempo*",
+  "p": [
+   "Para cenar en familia. Para llamar a mamá."
+  ],
+  "voz": "¿Y qué ganamos de verdad? Tiempo. Para cenar en familia. Para llamar a mamá.",
+  "tono": "cercano",
+  "tag": "EL PREMIO",
+  "clips": [
+   "familia",
+   "llamadamama"
+  ]
+ },
+ {
+  "id": "2-por-que-la-ia-10",
+  "dest": "2",
+  "n": 10,
+  "tipo": "i",
+  "h": "Nadie nace *sabiendo esto*",
+  "p": [
+   "Nosotros tampoco. ¿Qué te frena a ti? Cuéntanoslo por DM."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "mujerlaptop",
+  "tag": "TE TOCA",
+  "pill": "Te leemos 🐺"
+ },
+ {
+  "id": "3-herramientas-01",
+  "dest": "3",
+  "n": 1,
+  "tipo": "v",
+  "h": "Nuestra *caja de herramientas*",
+  "p": [
+   "Lo que usamos de verdad, por encima y sin secretos."
+  ],
+  "voz": "Esta es nuestra caja de herramientas. Lo que usamos de verdad, y sin secretos.",
+  "tono": "ilusion",
+  "tag": "HERRAMIENTAS",
+  "clips": [
+   "edicion"
+  ],
+  "nube": [
+   "claude-color",
+   "openai",
+   "gemini-color",
+   "canva",
+   "blender",
+   "youtube",
+   "hotmart",
+   "github",
+   "nanobanana-color"
+  ],
+  "grande": true
+ },
+ {
+  "id": "3-herramientas-02",
+  "dest": "3",
+  "n": 2,
+  "tipo": "i",
+  "h": "Para *pensar y escribir*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "dudas",
+  "tag": "1 · IDEAS",
+  "logos": [
+   [
+    "claude-color",
+    "Claude",
+    "Nuestra mano derecha: web, robot y guiones"
+   ],
+   [
+    "openai",
+    "ChatGPT",
+    "Ideas y textos rápidos"
+   ],
+   [
+    "gemini-color",
+    "Gemini",
+    "Preguntas e imágenes"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-03",
+  "dest": "3",
+  "n": 3,
+  "tipo": "i",
+  "h": "Para *crear imágenes*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "pintar",
+  "tag": "2 · IMAGEN",
+  "logos": [
+   [
+    "nanobanana-color",
+    "Nano Banana",
+    "De aquí salió la cara de nuestro lobo"
+   ],
+   [
+    "canva",
+    "Canva",
+    "Diseños desde el celular"
+   ]
+  ],
+  "recurso": "lobo"
+ },
+ {
+  "id": "3-herramientas-04",
+  "dest": "3",
+  "n": 4,
+  "tipo": "v",
+  "h": "Para que el lobo *cobre vida*",
+  "p": [],
+  "voz": "Y para que el lobo cobre vida, usamos herramientas de tres dimensiones.",
+  "tono": "ilusion",
+  "tag": "3 · ANIMACIÓN 3D",
+  "clips": [
+   "edicion"
+  ],
+  "lobo3d": true,
+  "logos": [
+   [
+    "tripo-color",
+    "Tripo",
+    "Convierte una imagen en un modelo 3D"
+   ],
+   [
+    "blender",
+    "Blender",
+    "Escenas y movimiento en 3D. Es gratis"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-05",
+  "dest": "3",
+  "n": 5,
+  "tipo": "v",
+  "h": "Esta voz que oyes *es IA*",
+  "p": [
+   "¿Lo habías notado?"
+  ],
+  "voz": "Esta voz que estás oyendo la hizo una inteligencia artificial. ¿Lo habías notado?",
+  "tono": "cercano",
+  "tag": "4 · VOZ",
+  "clips": [
+   "microfono"
+  ],
+  "onda": true,
+  "logos": [
+   [
+    "voz",
+    "Kokoro y Chatterbox",
+    "Voces gratis, en español"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-06",
+  "dest": "3",
+  "n": 6,
+  "tipo": "i",
+  "h": "Para *montar los vídeos*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "edicion",
+  "tag": "5 · VÍDEO",
+  "logos": [
+   [
+    "pixabay",
+    "Pixabay",
+    "Clips reales y gratis"
+   ],
+   [
+    "ffmpeg",
+    "FFmpeg",
+    "Une imagen, voz y música"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-07",
+  "dest": "3",
+  "n": 7,
+  "tipo": "v",
+  "h": "Publicar *sin tocar el móvil*",
+  "p": [
+   "El robot vive aquí. Nosotros le damos el visto bueno."
+  ],
+  "voz": "¿Y publicar? Lo hace un robot. Nosotros solo le damos el visto bueno.",
+  "tono": "intriga",
+  "tag": "6 · AUTOMÁTICO",
+  "clips": [
+   "movilsonrie"
+  ],
+  "logos": [
+   [
+    "github",
+    "GitHub",
+    "Guarda el contenido y lo lanza a su hora"
+   ]
+  ],
+  "fila": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ]
+ },
+ {
+  "id": "3-herramientas-08",
+  "dest": "3",
+  "n": 8,
+  "tipo": "i",
+  "h": "Para *responderte*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "manomovil",
+  "tag": "7 · MENSAJES",
+  "logos": [
+   [
+    "mc",
+    "ManyChat",
+    "Comentas una palabra y te llega el enlace"
+   ],
+   [
+    "whatsapp",
+    "WhatsApp",
+    "Aquí hablas con una persona"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-09",
+  "dest": "3",
+  "n": 9,
+  "tipo": "i",
+  "h": "Para *vender*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "carta",
+  "tag": "8 · VENTAS",
+  "logos": [
+   [
+    "hotmart",
+    "Hotmart",
+    "Cobra y entrega el curso"
+   ],
+   [
+    "netlify",
+    "Netlify",
+    "Donde vive nuestra web"
+   ]
+  ]
+ },
+ {
+  "id": "3-herramientas-10",
+  "dest": "3",
+  "n": 10,
+  "tipo": "v",
+  "h": "¿Cuál quieres que *te enseñemos*?",
+  "p": [
+   "Escríbenos el nombre por DM y hacemos un reel."
+  ],
+  "voz": "¿Cuál quieres que te enseñemos? Escríbenos el nombre, y le hacemos un vídeo.",
+  "tono": "cercano",
+  "tag": "TE TOCA",
+  "clips": [
+   "mujerlaptop",
+   "movilsonrie"
+  ],
+  "pill": "Dinos cuál 👇"
+ },
+ {
+  "id": "4-logros-01",
+  "dest": "4",
+  "n": 1,
+  "tipo": "v",
+  "h": "Logros *de verdad*",
+  "p": [
+   "Los nuestros, y los de gente que cambió su vida con la IA. Siempre con su fuente."
+  ],
+  "voz": "Logros de verdad. Los nuestros, y los de gente que cambió su vida con la inteligencia artificial.",
+  "tono": "ilusion",
+  "tag": "LOGROS",
+  "clips": [
+   "celebra",
+   "amanecer"
+  ],
+  "grande": true
+ },
+ {
+  "id": "4-logros-02",
+  "dest": "4",
+  "n": 2,
+  "tipo": "v",
+  "h": "Diciembre de 2020: *la primera venta*",
+  "p": [
+   "Un curso digital, hecho en equipo. Ese sonido no se olvida."
+  ],
+  "voz": "Diciembre de dos mil veinte. Suena el móvil.| Es la primera venta por internet. Ese sonido no se olvida.",
+  "tono": "intriga",
+  "tag": "NUESTRO LOGRO",
+  "clips": [
+   "movilnoche",
+   "movilsonrie"
+  ],
+  "aviso": [
+   "Venta realizada",
+   "Tu primer curso digital",
+   "dic 2020"
+  ],
+  "nota": "Recreación del aviso"
+ },
+ {
+  "id": "4-logros-03",
+  "dest": "4",
+  "n": 3,
+  "tipo": "i",
+  "h": "*700 ventas*",
+  "p": [
+   "Más de 700, con una comunidad de 240 mil personas en TikTok y muchas horas detrás.",
+   "Aquella etapa terminó. Lo aprendido, no."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "horizonte",
+  "tag": "NUESTRO LOGRO",
+  "numero": true,
+  "nota": "Datos de Anderson, etapa anterior"
+ },
+ {
+  "id": "4-logros-04",
+  "dest": "4",
+  "n": 4,
+  "tipo": "v",
+  "h": "Y volvimos *a empezar de cero*",
+  "p": [
+   "42 publicaciones en tres semanas, con una IA al lado."
+  ],
+  "voz": "Y volvimos a empezar de cero. Cuarenta y dos publicaciones en tres semanas, con una inteligencia artificial al lado.",
+  "tono": "ilusion",
+  "tag": "DICIEMBRE DE 2026",
+  "clips": [
+   "amanecer",
+   "laptop"
+  ],
+  "nota": "Del 6 al 28 de diciembre de 2026"
+ },
+ {
+  "id": "4-logros-05",
+  "dest": "4",
+  "n": 5,
+  "tipo": "i",
+  "h": "Una web, una app *y un robot*",
+  "p": [
+   "Los construimos contándole a la IA lo que queríamos."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "laptop",
+  "tag": "NUESTRO LOGRO",
+  "recurso": "app"
+ },
+ {
+  "id": "4-logros-06",
+  "dest": "4",
+  "n": 6,
+  "tipo": "v",
+  "h": "«Siento como si *acabara de ir a la universidad*»",
+  "p": [
+   "Xochitl vende tamales en California. El inglés es su segundo idioma.",
+   "Con ChatGPT prepara lo que quiere decir. Hoy habla con cualquiera."
+  ],
+  "voz": "Xochitl vende tamales en California. Con la inteligencia artificial prepara lo que quiere decir en inglés.| Y dice: siento como si acabara de ir a la universidad.",
+  "tono": "cercano",
+  "tag": "CASO REAL",
+  "clips": [
+   "cocinera",
+   "tamales"
+  ],
+  "nota": "Fuente: OpenAI, «Small business stories» · Imágenes ilustrativas"
+ },
+ {
+  "id": "4-logros-07",
+  "dest": "4",
+  "n": 7,
+  "tipo": "i",
+  "h": "Un panadero que *adivina la Navidad*",
+  "p": [
+   "Javier empezó con la IA en 2019. Acertó las ventas de los días más fuertes.",
+   "«Todos nos quedamos sorprendidos»."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "panadero",
+  "tag": "CASO REAL",
+  "nota": "Fuente: COPE, 2 de mayo de 2026 · Imagen ilustrativa"
+ },
+ {
+  "id": "4-logros-08",
+  "dest": "4",
+  "n": 8,
+  "tipo": "v",
+  "h": "Perdió la voz. *La IA se la devolvió*",
+  "p": [
+   "Casey tiene ELA. Un implante lee lo que intenta decir y lo dice con su voz de antes.",
+   "La primera vez, lloró de alegría."
+  ],
+  "voz": "Casey perdió la voz por la ela. Hoy, un implante y una inteligencia artificial hablan por él, con su voz de antes.| La primera vez, lloró de alegría.",
+  "tono": "calma",
+  "tag": "CASO REAL",
+  "clips": [
+   "ela",
+   "abrazo"
+  ],
+  "nota": "Fuente: UC Davis Health, agosto de 2024 · Ensayo clínico · Imágenes ilustrativas"
+ },
+ {
+  "id": "4-logros-09",
+  "dest": "4",
+  "n": 9,
+  "tipo": "i",
+  "h": "Seis meses. *Una app. 80 millones USD*",
+  "p": [
+   "Maor Shlomo creó Base44, que hace apps con IA, y la vendió a Wix.",
+   "Es un caso excepcional. La lección: empezó pequeño y sin inversores."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "programador",
+  "tag": "CASO REAL",
+  "nota": "Fuente: TechCrunch, 18 de junio de 2025 · Imagen ilustrativa"
+ },
+ {
+  "id": "4-logros-10",
+  "dest": "4",
+  "n": 10,
+  "tipo": "i",
+  "h": "Este hueco *es tuyo*",
+  "p": [
+   "Cuéntanos tu avance, aunque sea pequeño. Con tu permiso, lo ponemos aquí."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "celebra",
+  "tag": "TU LOGRO",
+  "pill": "Cuéntanoslo por DM"
+ },
+ {
+  "id": "5-unete-01",
+  "dest": "5",
+  "n": 1,
+  "tipo": "v",
+  "h": "Un lobo solo *sobrevive*. En manada, *avanza*",
+  "p": [],
+  "voz": "Un lobo solo, sobrevive. En manada, avanza.",
+  "tono": "intriga",
+  "tag": "ÚNETE A LA MANADA",
+  "clips": [
+   "lobocara",
+   "manada"
+  ],
+  "grande": true
+ },
+ {
+  "id": "5-unete-02",
+  "dest": "5",
+  "n": 2,
+  "tipo": "i",
+  "h": "Esta manada *es para ti* si…",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "dudas",
+  "tag": "¿ES PARA TI?",
+  "icono": "✓",
+  "items": [
+   "Tienes un celular y poco tiempo",
+   "Empiezas de cero, o vuelves a empezar",
+   "Quieres que te lo expliquen fácil"
+  ]
+ },
+ {
+  "id": "5-unete-03",
+  "dest": "5",
+  "n": 3,
+  "tipo": "v",
+  "h": "Paso 1. *Síguenos*",
+  "p": [
+   "Cada día, ideas y herramientas para vender con tu celular."
+  ],
+  "voz": "Paso uno: síguenos. Cada día, ideas y herramientas para vender con tu celular.",
+  "tono": "cercano",
+  "tag": "ENTRAR ES FÁCIL",
+  "clips": [
+   "movilsonrie",
+   "manomovil"
+  ]
+ },
+ {
+  "id": "5-unete-04",
+  "dest": "5",
+  "n": 4,
+  "tipo": "i",
+  "h": "Paso 2. *Llévate la guía gratis*",
+  "p": [
+   "«La mina de oro digital»: 4 negocios que puedes empezar con tu celular.",
+   "*lobosvisionarios.es/gratis*"
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "mujerlaptop",
+  "tag": "REGALO",
+  "nota": "Sin pagar y sin dejar tu correo"
+ },
+ {
+  "id": "5-unete-05",
+  "dest": "5",
+  "n": 5,
+  "tipo": "v",
+  "h": "¿Cuál es *tu mina*?",
+  "p": [],
+  "voz": "Productos digitales. Tienda sin almacén. Miniaplicaciones con inteligencia artificial.| O un canal de YouTube. ¿Cuál es tu mina?",
+  "tono": "intriga",
+  "tag": "DENTRO DE LA GUÍA",
+  "clips": [
+   "puerta"
+  ],
+  "items": [
+   "Productos digitales",
+   "Tienda sin almacén",
+   "Miniapps con IA",
+   "Canal de YouTube"
+  ]
+ },
+ {
+  "id": "5-unete-06",
+  "dest": "5",
+  "n": 6,
+  "tipo": "i",
+  "h": "Paso 3. *Habla*",
+  "p": [
+   "Pregunta, opina, cuéntanos tu idea. Aquí nadie se ríe de una pregunta."
+  ],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "amigos",
+  "tag": "LA MANADA ESCUCHA"
+ },
+ {
+  "id": "5-unete-07",
+  "dest": "5",
+  "n": 7,
+  "tipo": "v",
+  "h": "¿Quieres ir *más rápido*?",
+  "p": [
+   "Domina la IA PRO: Edición Lobo",
+   "7 misiones de 15 minutos. *14,99 USD*, pago único."
+  ],
+  "voz": "¿Quieres ir más rápido? Son siete misiones, de quince minutos, desde tu celular.",
+  "tono": "ilusion",
+  "tag": "EL CURSO",
+  "clips": [
+   "laptop",
+   "celebra"
+  ],
+  "pill": "Escríbenos CURSO"
+ },
+ {
+  "id": "5-unete-08",
+  "dest": "5",
+  "n": 8,
+  "tipo": "i",
+  "h": "Tus *7 misiones*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "laptop",
+  "tag": "EL CURSO POR DENTRO",
+  "items": [
+   "Tu oferta en una frase",
+   "Un perfil que vende",
+   "Tu fábrica de contenido",
+   "Reels sin salir a cámara",
+   "Publica en automático",
+   "Mensajes que venden",
+   "A por tu primera venta"
+  ]
+ },
+ {
+  "id": "5-unete-09",
+  "dest": "5",
+  "n": 9,
+  "tipo": "i",
+  "h": "Lo que *más nos preguntan*",
+  "p": [],
+  "voz": null,
+  "tono": "cercano",
+  "foto": "manomovil",
+  "tag": "DUDAS",
+  "icono": "?",
+  "items": [
+   "¿Necesito ordenador?|No. Todo desde el celular",
+   "¿Tengo que salir a cámara?|No",
+   "¿Cuánto tiempo al día?|Unos 15 minutos"
+  ]
+ },
+ {
+  "id": "5-unete-10",
+  "dest": "5",
+  "n": 10,
+  "tipo": "v",
+  "h": "La puerta *está abierta*",
+  "p": [
+   "Entra. Te estamos esperando."
+  ],
+  "voz": "La puerta está abierta. Entra. Te estamos esperando.",
+  "tono": "cercano",
+  "tag": "ÚNETE A LA MANADA",
+  "clips": [
+   "fogata",
+   "aullido"
+  ],
+  "hueco": "TOCA AQUÍ"
+ },
+ {
+  "id": "5-unete-auto-10",
+  "dest": "5",
+  "n": 10,
+  "tipo": "v",
+  "h": "La puerta *está abierta*",
+  "p": [
+   "Entra. Te estamos esperando."
+  ],
+  "voz": "La puerta está abierta. Entra. Te estamos esperando.",
+  "tono": "cercano",
+  "tag": "ÚNETE A LA MANADA",
+  "clips": [
+   "fogata",
+   "aullido"
+  ],
+  "pill": "Enlace en el perfil 🐺"
+ }
+]
