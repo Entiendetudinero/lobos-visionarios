@@ -2,7 +2,7 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.55.0] · 2026-12-28 · Vídeo largo «Vender por WhatsApp sin perseguir a nadie» (borrador)
+## [1.55.0] · 2026-12-28 · Vídeo largo «Vender por WhatsApp sin perseguir a nadie», aprobado para el 6 de enero
 ### Añadido
 - `burbujas`: conversación de WhatsApp sobre un clip en horizontal, con las dos palomitas y texto tachado.
 - `cifras` y `nota` funcionan también en 16:9; `lado` («izq» o «der») las aparta de la persona.
