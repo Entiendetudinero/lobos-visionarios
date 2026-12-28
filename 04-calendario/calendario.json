@@ -6904,6 +6904,46 @@
         "instagram"
       ],
       "estado_redes": {}
+    },
+    {
+      "id": "LV-091",
+      "fecha": "2027-01-15",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Pregúntale esto antes de pagar",
+      "gancho": "No toques ese enlace. Pregúntale esto primero",
+      "cta": "Mándaselo a quien esté buscando piso",
+      "archivos": [
+        "03-contenido/borradores/ritmo-enero/r42-antes-de-pagar.mp4"
+      ],
+      "pie": "No toques ese enlace todavía 🛑\nCopia el mensaje, borra tus datos y pregúntale a tu IA:\n«¿Qué señales de estafa ves en este mensaje? Dime qué debo comprobar yo antes de pagar o dar mis datos.»\nLa IA te da pistas; la comprobación la haces tú.\n¿Dudas en España? Llama gratis al 017.\nMándaselo a quien esté buscando piso 🐺",
+      "hashtags": "#estafas #alquiler #inteligenciaartificial #seguridaddigital #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "28 dic: nuestra versión de un reel de estafas con muchas vistas (petición de Anderson del 28 dic; guion en https://claude.ai/artifact/6h2YUcPkb1sBDRR3MbMN2B). Clips nuevos, sin repetir. SMS, anuncio y respuesta de la IA son recreación. Borrador pendiente de su aprobado.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PAS",
+      "portada": "03-contenido/borradores/ritmo-enero/portadas/LV-091.jpg",
+      "titulo_youtube": "No toques ese enlace: pregúntale esto a tu IA antes de pagar",
+      "etiquetas_youtube": [
+        "estafas",
+        "estafa alquiler",
+        "sms falso paquete",
+        "inteligencia artificial",
+        "lobos visionarios"
+      ]
     }
   ],
   "franjas": {
