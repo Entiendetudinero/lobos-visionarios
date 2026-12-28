@@ -2826,22 +2826,42 @@
       "gancho": "Este post se publicó solo",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4"
+        "03-contenido/publicado/2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4"
       ],
       "pie": "Este reel se publicó solo. Yo ni toqué el móvil 🤖\nAntes: publicar era otra tarea más del día, y cuando no había tiempo, no se publicaba.\nAhora: un calendario del mes, yo apruebo cada pieza y un pequeño robot lo publica dos veces al día con la conexión oficial de Meta.\n¿Tu versión fácil? Meta Business Suite (gratis): prepara la semana el domingo y programa.\nEn la misión 5 del curso te enseño a dejarlo en automático. Comenta CURSO y te lo mando 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Mostrar este mismo sistema (calendario + script) como contenido. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Mostrar este mismo sistema (calendario + script) como contenido. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhgLIX-BB9H/",
+      "publicado_id": "17960684826281558",
+      "publicado_en": "2026-12-28T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-28T19:45+01:00",
+          "id": "2626860754462411",
+          "enlace": "https://www.facebook.com/reel/2626860754462411/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-28T19:46+01:00",
+          "id": "v_inbox_file~v2.7724427678179182599",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-28T19:46+01:00",
+          "id": "wDo6HDRuk-s",
+          "enlace": "https://www.youtube.com/shorts/wDo6HDRuk-s",
+          "privacidad": "public"
+        }
+      },
       "formula": "Antes-Después-Puente",
       "portada": "03-contenido/aprobado/portadas/LV-022.jpg",
       "titulo_youtube": "Este vídeo se publicó solo: así automatizo mis redes con IA",
@@ -2865,15 +2885,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-28_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-28_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4062297277304922915",
+      "publicado_id": "18251468806314047",
+      "publicado_en": "2026-12-28T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2893,15 +2913,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-28_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-28_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. 27 dic: frase corregida para que no suene a ingreso asegurado (Anderson: «hazlo»).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. 27 dic: frase corregida para que no suene a ingreso asegurado (Anderson: «hazlo»). https://www.instagram.com/stories/lobosvisionariosia/4062297703377715980",
+      "publicado_id": "17921628048556044",
+      "publicado_en": "2026-12-28T19:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
