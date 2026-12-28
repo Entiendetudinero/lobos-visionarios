@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27",
+ "generado": "2026-12-28",
  "piezas": [
   {
    "id": "LV-001",
@@ -2020,17 +2020,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Tu bio de Instagram que vende",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-28_reel_bio-que-vende_v2.mp4"
+    "03-contenido/publicado/2026-12-28_reel_bio-que-vende_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-28T13:46+01:00",
+     "id": "1218366980613724",
+     "enlace": "https://www.facebook.com/reel/1218366980613724/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-28T13:46+01:00",
+     "id": "v_inbox_file~v2.7724335128809408520",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-28T13:46+01:00",
+     "id": "EzfZROPZ07s",
+     "enlace": "https://www.youtube.com/shorts/EzfZROPZ07s",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhfh8kwBNEw/",
    "textos": {
     "tiktok": "Tu bio tiene 3 segundos para convencer. ¿Los está aprovechando? ✍️\n\"Me gusta viajar y el café\" no le dice a nadie por qué seguirte, y cada visita que se va es un cliente que no vuelve.\nLa fórmula son 3 líneas: a quién ayudas, qué consiguen contigo y qué hacer ahora. En el vídeo tienes el prompt para que la IA te dé 3 opciones.\nGuárdalo y cambia tu bio antes de 2027 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Tu bio tiene 3 segundos para convencer. ¿Los está aprovechando? ✍️\n\"Me gusta viajar y el café\" no le dice a nadie por qué seguirte, y cada visita que se va es un cliente que no vuelve.\nLa fórmula son 3 líneas: a quién ayudas, qué consiguen contigo y qué hacer ahora. En el vídeo tienes el prompt para que la IA te dé 3 opciones.\nGuárdalo y cambia tu bio antes de 2027 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -2042,17 +2062,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "La IA de Meta ya hace gestiones dentro de WhatsApp (Muse)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-28_reel_muse-whatsapp.mp4"
+    "03-contenido/publicado/2026-12-28_reel_muse-whatsapp.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-28T13:49+01:00",
+     "id": "1951661732483665",
+     "enlace": "https://www.facebook.com/reel/1951661732483665/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-28T13:49+01:00",
+     "id": "v_inbox_file~v2.7724335225027135495",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-28T13:49+01:00",
+     "id": "eb92Sl2-ljQ",
+     "enlace": "https://www.youtube.com/shorts/eb92Sl2-ljQ",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhfiSo7BV7D/",
    "textos": {
     "tiktok": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios"
@@ -2064,15 +2104,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: Tu bio de Instagram que vende",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-28_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-28_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062117819297342679",
    "textos": {
     "tiktok": "",
     "facebook": ""
