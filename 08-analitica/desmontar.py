@@ -36,8 +36,13 @@ def candidatos():
         for p in r.get("posts", []):
             if (p["tipo"] == "REELS" and (p.get("veces") or 0) >= 2 and fecha(p["fecha"]) >= limite
                     and (p["likes"] or 0) >= 0.005 * p["vistas"] and codigo(p["enlace"]) not in ya):
-                lista.append((p["veces"], r["usuario"], p["enlace"]))
-    return [(u, e) for _, u, e in sorted(lista, reverse=True)]
+                lista.append((p["veces"], r["usuario"], p["enlace"], p["gancho"]))
+    salida, pies = [], set()
+    for _, u, e, pie in sorted(lista, reverse=True):   # a veces publican el mismo vídeo dos veces
+        if (u, pie) not in pies:
+            pies.add((u, pie))
+            salida.append((u, e))
+    return salida
 
 
 def buscar(usuario, enlace):
@@ -136,8 +141,8 @@ def main():
     for usuario, enlace in lista:
         try:
             cifras = desmontar(usuario, enlace)
-        except ErrorAPI as e:
-            print(f"@{usuario} {enlace}: {e}")
+        except (ErrorAPI, OSError, subprocess.CalledProcessError) as e:   # sin la dirección del vídeo ni la orden completa
+            print(f"@{usuario} {enlace}: {e if isinstance(e, ErrorAPI) else type(e).__name__}")
             continue
         VISTOS.write_text(json.dumps([v for v in vistos() if v["codigo"] != cifras["codigo"]] + [cifras], ensure_ascii=False, indent=1) + "\n",
                           encoding="utf-8")

@@ -42,8 +42,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
-          USUARIO: ${{ inputs.usuario || github.event.client_payload.usuario || (github.event_name == 'push' && 'davidg.o') || '' }}
-          ENLACE: ${{ inputs.enlace || github.event.client_payload.enlace || (github.event_name == 'push' && 'https://www.instagram.com/reel/DhbuLofOxxk/') || '' }}
+          USUARIO: ${{ inputs.usuario || github.event.client_payload.usuario || (github.event_name == 'push' && 'sabrina_ramonov') || '' }}
+          ENLACE: ${{ inputs.enlace || github.event.client_payload.enlace || (github.event_name == 'push' && 'https://www.instagram.com/reel/DhdY3hLBJLx/') || '' }}
         run: python3 08-analitica/desmontar.py "$USUARIO" "$ENLACE"
       - name: Guardar las cifras
         if: github.ref == 'refs/heads/main'
