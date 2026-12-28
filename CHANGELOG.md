@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.57.0] · 2026-12-28 · 50 historias para las destacadas
+### Añadido
+- Motor `02-motores/destacadas-pro`: 5 destacadas de 10 historias (mitad vídeo con voz, mitad imagen) y sus 5 portadas.
+- 49 historias programadas del 29 de diciembre al 2 de enero, una destacada al día: 5 a las 13:40 y 5 a las 19:40. La última de «Únete» la sube Anderson a mano, porque la API no admite el sticker de enlace.
+
 ## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
 ### Añadido
 - `buscar-clips.py` ofrece fotos además de vídeos y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
