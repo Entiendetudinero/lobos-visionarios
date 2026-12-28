@@ -5,6 +5,7 @@
   python3 08-analitica/desmontar.py USUARIO ENLACE     # uno concreto (de una cuenta profesional)
 
 Pide el vídeo a la API oficial de Instagram (business_discovery), lo mide y lo borra.
+Si la API no lo entrega (música protegida o descarga desactivada por su autor), se pasa al siguiente: no se busca otra vía.
 El repo y sus registros son públicos: en claro solo salen cifras (duración, cortes, ritmo).
 La transcripción y los fotogramas salen cifrados con desmontar-cert.pem; la clave privada no está aquí.
 """
@@ -102,7 +103,7 @@ def cifrar(carpeta):
 def desmontar(usuario, enlace):
     m = buscar(usuario, enlace)
     if not m.get("media_url"):
-        raise ErrorAPI("Instagram no entrega el vídeo (suele pasar con música protegida)")
+        raise ErrorAPI("Instagram no entrega este vídeo: lleva música protegida o su autor no permite descargarlo")
     p = post(m)
     with tempfile.TemporaryDirectory() as tmp:
         c = Path(tmp)
