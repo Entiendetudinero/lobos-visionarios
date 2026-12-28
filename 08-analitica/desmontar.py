@@ -68,8 +68,10 @@ def sonido(wav):
 
 
 def voz(wav):
+    import librosa
     from faster_whisper import WhisperModel
-    segs, info = WhisperModel("small", device="cpu", compute_type="int8").transcribe(wav, vad_filter=True)
+    y, _ = librosa.load(wav, sr=16000, mono=True)   # ya cargado: faster-whisper no abre archivos con las versiones nuevas de PyAV
+    segs, info = WhisperModel("small", device="cpu", compute_type="int8").transcribe(y, vad_filter=True)
     return info.language, [{"de": round(s.start, 1), "a": round(s.end, 1), "texto": s.text.strip()} for s in segs]
 
 
