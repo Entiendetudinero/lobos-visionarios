@@ -1,0 +1,228 @@
+[
+ {
+  "tipo": "smsaviso",
+  "dur": 3,
+  "tono": "alerta",
+  "clip": "clips/hombresofa-6",
+  "clipN": 240,
+  "clipColor": false,
+  "claro": true,
+  "sinFantasma": true,
+  "limpio": true,
+  "musica": "cine",
+  "fondoTodo": "aurora",
+  "tonoTodo": "valor",
+  "enlace": "paquete-tasas.example",
+  "top": 850,
+  "avisos": [
+   {
+    "f": 0
+   },
+   {
+    "f": 1
+   }
+  ],
+  "sfx": [
+   {
+    "t": 0,
+    "k": "vibra"
+   },
+   {
+    "t": 0.05,
+    "k": "timbre"
+   },
+   {
+    "t": 0.8,
+    "k": "tension",
+    "d": 2.4
+   }
+  ],
+  "text": "",
+  "voz": "No toques ese enlace. | {golpe} Pregúntale esto primero."
+ },
+ {
+  "tipo": "chatia",
+  "dur": 8,
+  "tono": "cercano",
+  "clip": "clips/buscapiso-6",
+  "clipN": 240,
+  "clipColor": false,
+  "sinFantasma": true,
+  "enlace": "paquete-tasas.example",
+  "pregunta": "¿Qué señales de estafa ves aquí?",
+  "capTop": 1470,
+  "avisos": [
+   {
+    "f": 0
+   },
+   {
+    "f": 1
+   },
+   {
+    "f": 2
+   },
+   {
+    "f": 3
+   }
+  ],
+  "text": "Copia, borra tus datos y pregúntale",
+  "voz": "Copia el mensaje, | borra tus datos, | y pégalo en tu I A con esta frase: | {intriga} ¿Qué señales de estafa ves aquí?"
+ },
+ {
+  "tipo": "respuestaia",
+  "dur": 5,
+  "tono": "normal",
+  "clip": "clips/buscapiso-6",
+  "clipN": 240,
+  "clipIni": 3,
+  "clipColor": false,
+  "sinFantasma": true,
+  "pregunta": "¿Qué señales de estafa ves aquí?",
+  "senales": [
+   "Prisa|«Pague hoy o se devolverá»",
+   "Un enlace raro|No es la web de la empresa",
+   "Un pago que no esperabas|¿Pediste tú ese paquete?"
+  ],
+  "cierre": "No puedo confirmarlo yo. Compruébalo en la web oficial antes de pagar.",
+  "avisos": [
+   {
+    "f": 0
+   },
+   {
+    "f": 1
+   },
+   {
+    "f": 2
+   },
+   {
+    "f": 3
+   }
+  ],
+  "text": "Tres señales de estafa",
+  "voz": "Mira. | Prisa. | Un enlace raro. | Y un pago que no esperabas.",
+  "capTop": 1490
+ },
+ {
+  "tipo": "pisoanuncio",
+  "dur": 8,
+  "tono": "cercano",
+  "clip": "clips/joven-1",
+  "clipN": 240,
+  "clipColor": false,
+  "claro": true,
+  "sinFantasma": true,
+  "foto": "clips/piso-6",
+  "fotoY": -60,
+  "fotoN": 240,
+  "pregunta": "¿Qué señales de estafa ves aquí?",
+  "top": 700,
+  "cortes": [
+   {
+    "clip": "clips/joven-1",
+    "n": 240,
+    "t": 0
+   },
+   {
+    "clip": "clips/joven-1b",
+    "n": 240,
+    "f": 3,
+    "luz": "fria",
+    "sube": 1.12
+   }
+  ],
+  "avisos": [
+   {
+    "f": 0
+   },
+   {
+    "f": 1
+   },
+   {
+    "f": 2
+   },
+   {
+    "f": 3
+   },
+   {
+    "f": 4
+   }
+  ],
+  "sfx": [
+   {
+    "f": 2,
+    "k": "subida"
+   }
+  ],
+  "text": "Te piden la señal antes de verlo",
+  "voz": "Ahora, el piso. | Perfecto. | Barato… | {intriga} y te piden la señal antes de verlo. | {golpe} Misma pregunta.",
+  "capTop": 1500
+ },
+ {
+  "tipo": "lobocalle",
+  "dur": 7,
+  "tono": "calma",
+  "clip": "clips/callenoche-4",
+  "clipN": 240,
+  "clipColor": false,
+  "claro": true,
+  "sinFantasma": true,
+  "items": [
+   {
+    "f": 2,
+    "t": "En la web oficial"
+   },
+   {
+    "f": 3,
+    "t": "O en persona"
+   },
+   {
+    "f": 3,
+    "mas": 0.7,
+    "t": "¿Dudas en España? 017",
+    "azul": true
+   }
+  ],
+  "avisos": [
+   {
+    "f": 0
+   },
+   {
+    "f": 1
+   },
+   {
+    "f": 2
+   },
+   {
+    "f": 3
+   }
+  ],
+  "sfx": [
+   {
+    "t": 0.05,
+    "k": "latido"
+   },
+   {
+    "f": 2,
+    "k": "latido"
+   }
+  ],
+  "text": "La IA no adivina. Comprueba tú",
+  "voz": "La I A no adivina: te enseña dónde mirar. | Comprobar te toca a ti, | en la web oficial, | o en persona.",
+  "capTop": 1500
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "tono": "cercano",
+  "pill": "Mándaselo 📲",
+  "kicker": "🐺 A quien busque piso",
+  "text": "La manada se cuida",
+  "sfx": [
+   {
+    "t": 0.6,
+    "k": "aullido"
+   }
+  ],
+  "voz": "Mándaselo a quien esté buscando piso. | {epico} La manada se cuida."
+ }
+]
