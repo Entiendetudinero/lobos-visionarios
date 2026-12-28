@@ -2,6 +2,25 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.57.0] · 2026-12-28 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
+### Añadido
+- Guiones `animar-fotos.json` y `entrevista-ia.json` (entrevista a dos voces), sin clips de otros vídeos.
+- `SOLO=desde,hasta` en `render.js`: dibuja solo un tramo, para corregir una escena sin repetir el vídeo.
+### Cambiado
+- El vídeo de WhatsApp y los Shorts aprobados se adelantan al 28, 29 y 30 de diciembre.
+
+## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
+### Añadido
+- `buscar-clips.py` ofrece fotos además de vídeos y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
+- `usados.py`: lista de clips que ya salen en algún vídeo, también en las ramas de otros hilos.
+### Cambiado
+- `clips.yml` ya no baja los vídeos del repo: tarda segundos en vez de minutos.
+- El buscador ya no ofrece clips usados, mira 200 resultados en vez de 20 y da como mucho 2 del mismo autor por búsqueda. `elegir` avisa si algo se repite.
+
+## [1.55.0] · 2026-12-28 · «Mamá, soy yo» sale en Nochevieja
+### Cambiado
+- LV-080 y su historia (LV-H101) pasan del 8 de enero al 31 de diciembre a las 16:40, a petición de Anderson, con una primera línea sobre la palabra secreta en familia. A YouTube, el 8 de enero va LV-078.
+
 ## [1.55.0] · 2026-12-28 · Vídeo largo «Vender por WhatsApp sin perseguir a nadie», aprobado para el 6 de enero
 ### Añadido
 - `burbujas`: conversación de WhatsApp sobre un clip en horizontal, con las dos palomitas y texto tachado.
@@ -25,6 +44,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - `02-motores/largos`: siete escenas nuevas (negro, onda, codigo, capas, pistas, tira, puertas) y palabras inglesas leídas como suenan.
 - Guion del vídeo largo del 3 de enero y de 5 Shorts del 30 dic al 3 ene, aprobados y programados en YouTube.
 - `subir_desde` en las fichas: reparte las subidas, porque YouTube limita los vídeos por día.
+
 ## [1.54.0] · 2026-12-28 · Radar del 28 dic: 2 reels (borrador)
 ### Añadido
 - LV-088 «Un audio con TU voz pide el pago a otra cuenta» (12 ene, 13:40) y LV-089 «Le pedí a la IA una app de pedidos» (13 ene, 13:40).

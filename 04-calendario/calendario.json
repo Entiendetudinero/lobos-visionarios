@@ -5769,7 +5769,7 @@
       "hashtags": "#gemini #inteligenciaartificial #emprendedores #herramientasia #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. Aprobado por Anderson el 28 dic 2026 (14:29). Va a YouTube en lugar de LV-080, adelantado al 31 dic.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -5780,8 +5780,14 @@
       ],
       "estado_redes": {},
       "formula": "AIDA",
-      "youtube": false,
-      "portada": "03-contenido/aprobado/portadas/LV-078.jpg"
+      "portada": "03-contenido/aprobado/portadas/LV-078.jpg",
+      "titulo_youtube": "Crea apps sin programar: la página que debería estar prohibida",
+      "etiquetas_youtube": [
+        "gemini canvas",
+        "crear apps sin programar",
+        "apps con ia",
+        "lobos visionarios"
+      ]
     },
     {
       "id": "LV-079",
@@ -5818,8 +5824,8 @@
     },
     {
       "id": "LV-080",
-      "fecha": "2027-01-08",
-      "hora": "22:40",
+      "fecha": "2026-12-31",
+      "hora": "16:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
@@ -5829,13 +5835,13 @@
       "gancho": "Mamá, soy yo",
       "cta": "Mándaselo a tu madre",
       "archivos": [
-        "03-contenido/aprobado/2027-01-08_reel_mama-soy-yo.mp4"
+        "03-contenido/aprobado/2026-12-31_reel_mama-soy-yo.mp4"
       ],
-      "pie": "«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)",
+      "pie": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)",
       "hashtags": "#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6263,8 +6269,8 @@
     },
     {
       "id": "LV-H101",
-      "fecha": "2027-01-08",
-      "hora": "22:40",
+      "fecha": "2026-12-31",
+      "hora": "16:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
@@ -6274,13 +6280,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-08_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2026-12-31_1640_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
