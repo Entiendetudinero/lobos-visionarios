@@ -14,10 +14,16 @@ def pide(banco, url, cab, q):
     except urllib.error.HTTPError as e:  # sin la URL: la de Pixabay lleva la clave
         print(f"⚠️ {banco} respondió {e.code} al buscar «{q}»"); return {}
     time.sleep(.7); return r
+def afines(hits, q):
+    """Pixabay rellena con pájaros y peces cuando no encuentra más: fuera lo que no comparte ninguna etiqueta con la búsqueda; primero lo que comparte más."""
+    raices = {w[:5] for w in q.lower().split() if len(w) > 2}
+    nota = lambda h: sum(any(t.startswith(r) for t in h.get("tags", "").lower().replace(",", " ").split()) for r in raices)
+    return sorted((h for h in hits if nota(h)), key=lambda h: -nota(h))
 def pixabay(q, foto):
     if not PIXABAY: return []
     par = {"key": PIXABAY, "q": q, "safesearch": "true", "per_page": 200, **({"image_type": "photo", "orientation": "horizontal", "min_width": 1920} if foto else {"video_type": "film", "min_width": 1920})}
     r = pide("Pixabay", "https://pixabay.com/api/" + ("" if foto else "videos/") + "?" + urllib.parse.urlencode(par), {}, q).get("hits", [])
+    r = afines(r, q)
     if foto: return [{"id": h["id"], "autor": h["user"], "pagina": h["pageURL"], "seg": 0, "ancho": h["webformatWidth"] * 2, "mini": h["webformatURL"], "url": h["largeImageURL"]} for h in r]
     sal = []
     for h in r:
