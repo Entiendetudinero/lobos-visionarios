@@ -14,3 +14,9 @@
 - Shorts con formato propio (`escenas-short.js`): navegador (`modo` sello, sube o salidas), deudas, gritos, cartas, adivina, ficha y perfil (cierre). En cualquier escena: `noti`, `zarpa`, `nota`, `velo` y `sub` (color del subtítulo). Otra voz en una frase: `[ef_dora] texto`. Ejemplos: `guiones/short-prohibida-1.json`, `short-cena.json`.
 - Voz con más emoción (opcional): `voz-viva.py guion.json` graba cada frase en `~/.cache/voz-viva` y `hacer.sh` la usa sola. Tarda unos 40 s por frase con 4 núcleos. Los efectos pueden ir pegados a una frase: `["sello", "f1", 0]`, o a su final: `["reloj", "f1+", 0.15, 4]`.
 - Serie «El toque» (`escenas-midas.js`): `"oro": {"en": "f1", "mas": 0, "x": 0.5, "y": 0.5, "dur": 1.5}` convierte el clip en oro desde ese punto al empezar la frase 1. Voces: `voz-lobo.py muestras`, `voz-viva.py guion.json`, `voz-lobo.py oscurecer guion.json` y después `hacer.sh`.
+
+## Texto sobre personas en horizontal
+- `"burbujas": [["yo", "Hola", 0, 0.2, "ok"], ["otro", "¿Precio?", 1, 0]]`: quién habla, texto, frase, retraso y estado (`visto`, `ok` o `tacha`). Retraso -1: ya está en pantalla al empezar.
+- `"cifras": [["2 HORAS", "cada día", 2, 0.1, "#ff5f6d"]]`: número, qué es, frase, retraso y color.
+- `"lado": "izq"` o `"der"`: dónde se colocan. Por defecto, las burbujas a la derecha y las cifras a la izquierda.
+- Para usar el mismo clip en varias escenas con otro `ini`, copiarlo con otro nombre (`elena-1`, `elena-2`).

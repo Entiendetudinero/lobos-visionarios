@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.55.0] · 2026-12-28 · Vídeo largo «Vender por WhatsApp sin perseguir a nadie» (borrador)
+### Añadido
+- `burbujas`: conversación de WhatsApp sobre un clip en horizontal, con las dos palomitas y texto tachado.
+- `cifras` y `nota` funcionan también en 16:9; `lado` («izq» o «der») las aparta de la persona.
+- Guion `whatsapp.json` y pedido de clips `clips/whatsapp.json`.
+
 ## [1.54.0] · 2026-12-27 · 3 Shorts de matemáticas, aprobados para el 9, 11 y 12 de enero
 ### Añadido
 - Versión 2 con personas: `cifras` pone números grandes sobre clips reales. Los guiones ya no usan estas escenas.

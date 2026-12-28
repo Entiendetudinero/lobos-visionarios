@@ -10,7 +10,7 @@ from faster_whisper import WhisperModel
 C = Path.home() / ".cache/voz-viva"; C.mkdir(parents=True, exist_ok=True)
 # tono: (emoción, apego al ritmo de la muestra, temperatura)
 TONO = {"normal": (.55, .4, .75), "intriga": (.6, .3, .75), "alerta": (.95, .35, .85), "ilusion": (.85, .4, .8), "calma": (.4, .4, .7), "golpe": (.8, .25, .8), "cercano": (.65, .45, .8)}
-SUENA = {"YouTube": "Yutúb", "Instagram": "Ínstagram", "NotebookLM": "Nóutbuk ele eme", "Notebook": "Nóutbuk", "Gemini": "Yéminai", "Dropshipping": "Dropshípin", "prompt": "prómt", "like": "laik", "PDF": "pe de efe"}
+SUENA = {"YouTube": "Yutúb", "Instagram": "Ínstagram", "NotebookLM": "Nóutbuk ele eme", "Notebook": "Nóutbuk", "Gemini": "Yéminai", "Dropshipping": "Dropshípin", "prompt": "prómt", "like": "laik", "WhatsApp": "Guásap", "Business": "Bísnes", "spam": "espam", "PDF": "pe de efe"}
 SEMILLAS = [int(x) for x in os.environ.get("SEMILLAS", "7,21,33,45").split(",")]; MINIMO = float(os.environ.get("MINIMO", ".9"))  # para repetir una frase: borrar su wav y cambiar las semillas
 TMP = f"/tmp/_vv{os.getpid()}.wav"
 from num2words import num2words
