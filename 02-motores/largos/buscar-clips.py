@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Busca clips en Pixabay y Coverr y fotos en Pixabay, StockSnap y Rawpixel, sin repetir los que ya salen en otro vídeo (usados.py).
+"""Busca clips en Pixabay y Coverr y fotos en Pixabay, sin repetir los que ya salen en otro vídeo (usados.py).
 Lo ejecuta GitHub (clips.yml), donde viven los secretos PIXABAY_KEY y COVERR_KEY (opcional).
-Pexels ya no da claves nuevas (dic 2026) y Mixkit prohíbe los robots: por eso no están.
+Pexels ya no da claves nuevas (dic 2026) y Mixkit prohíbe los robots; Openverse (StockSnap, Rawpixel) corta sin registro y da fotos pequeñas o antiguas: por eso no están.
 Uso: python3 buscar-clips.py clips/x.json
 Pedido: {"calle": "city night"}  o  {"lobo": {"q": "wolf", "repetir": true, "fotos": 4, "videos": 8}}
 Salida: una línea CLIP{json} por candidato: «calle-1» es vídeo y «calle-f1» es foto. Se bajan después, solo los elegidos: python3 bajar-clips.py"""
@@ -37,11 +37,6 @@ def coverr(q):
     r = pide("Coverr", "https://api.coverr.co/videos?" + urllib.parse.urlencode({"query": q, "page_size": 40, "urls": "true"}), {"x-api-key": COVERR}, q).get("hits", [])
     return [{"id": h["id"], "autor": "Coverr", "pagina": f'https://coverr.co/videos/{h["id"]}', "seg": round(float(h["duration"])), "ancho": 1920, "mini": h.get("thumbnail") or h["poster"], "url": h["urls"]["mp4_download"]}
             for h in r if not h.get("is_vertical") and float(h["duration"]) >= 6]
-def openverse(q):
-    """Fotos de StockSnap y Rawpixel en dominio público o CC0, a través de Openverse; no pide clave."""
-    par = {"q": q, "license": "cc0,pdm", "source": "stocksnap,rawpixel", "aspect_ratio": "wide", "page_size": 20}
-    r = pide("Openverse", "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(par), {}, q).get("results", [])
-    return [{"id": h["id"], "autor": h.get("creator") or h["source"], "pagina": h["foreign_landing_url"], "seg": 0, "ancho": h.get("width") or 0, "mini": h["thumbnail"], "url": h["url"]} for h in r]
 def reparte(listas, n, fuera):
     """Una de cada banco por turnos; como mucho 2 del mismo autor (suelen ser la misma persona y el mismo sitio), salvo Coverr, que no dice el autor."""
     sal, autores = [], {}
@@ -50,7 +45,7 @@ def reparte(listas, n, fuera):
         for l in listas:
             while l:
                 c = l.pop(0)
-                if autores.get(c["autor"], 0) < 2 or c["autor"] in ("Coverr", "stocksnap", "rawpixel"):
+                if autores.get(c["autor"], 0) < 2 or c["autor"] == "Coverr":
                     autores[c["autor"]] = autores.get(c["autor"], 0) + 1; sal.append(c); break
     return sal[:n]
 if __name__ == "__main__":
@@ -60,7 +55,7 @@ if __name__ == "__main__":
         p = {"q": p} if isinstance(p, str) else p
         for foto, n in ((False, p.get("videos", 6)), (True, p.get("fotos", 3))):
             if not n: continue
-            C = reparte([openverse(p["q"]) if foto else coverr(p["q"]), pixabay(p["q"], foto)], n, vistos | (set() if p.get("repetir") else ya))
+            C = reparte([[] if foto else coverr(p["q"]), pixabay(p["q"], foto)], n, vistos | (set() if p.get("repetir") else ya))
             if not C: print(f'⚠️ sin {"fotos" if foto else "clips"} nuevos para «{p["q"]}»')
             for i, c in enumerate(C, 1):
                 vistos.add(clave(c["pagina"]))
