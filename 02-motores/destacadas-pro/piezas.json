@@ -177,7 +177,7 @@
   "p": [
    "¿Desde dónde nos lees? Respóndenos por DM."
   ],
-  "voz": "Ya nos conoces. ¿Y tú? Cuéntanos desde dónde nos lees.",
+  "voz": "Ya nos conoces. ¿Y tú? Dinos desde dónde nos lees.",
   "tono": "cercano",
   "tag": "TE TOCA",
   "clips": [
@@ -195,7 +195,7 @@
   "p": [
    "Por cansancio. Literal."
   ],
-  "voz": "¿Por qué nos metimos en la inteligencia artificial? Por cansancio. Literal.",
+  "voz": "¿La razón para meternos en la inteligencia artificial? Cansancio. Literal.",
   "tono": "intriga",
   "tag": "POR QUÉ LA IA",
   "clips": [
@@ -477,7 +477,7 @@
   "p": [
    "¿Lo habías notado?"
   ],
-  "voz": "Esta voz que estás oyendo la hizo una inteligencia artificial. ¿Lo habías notado?",
+  "voz": "Esta voz que oyes la hizo una inteligencia artificial. ¿Lo habías notado?",
   "tono": "cercano",
   "tag": "4 · VOZ",
   "clips": [
@@ -601,7 +601,7 @@
   "p": [
    "Escríbenos el nombre por DM y hacemos un reel."
   ],
-  "voz": "¿Cuál quieres que te enseñemos? Escríbenos el nombre, y le hacemos un vídeo.",
+  "voz": "¿Cuál quieres que te enseñemos? Dinos el nombre, y le hacemos un vídeo.",
   "tono": "cercano",
   "tag": "TE TOCA",
   "clips": [
@@ -711,7 +711,7 @@
    "Xochitl vende tamales en California. El inglés es su segundo idioma.",
    "Con ChatGPT prepara lo que quiere decir. Hoy habla con cualquiera."
   ],
-  "voz": "Xochitl vende tamales en California. Con la inteligencia artificial prepara lo que quiere decir en inglés.| Y dice: siento como si acabara de ir a la universidad.",
+  "voz": "Xochitl vende tamales en California. Con la inteligencia artificial prepara lo que quiere decir.| Y dice: siento como si acabara de ir a la universidad.",
   "tono": "cercano",
   "tag": "CASO REAL",
   "clips": [
@@ -746,7 +746,7 @@
    "Casey tiene ELA. Un implante lee lo que intenta decir y lo dice con su voz de antes.",
    "La primera vez, lloró de alegría."
   ],
-  "voz": "Casey perdió la voz por la ela. Hoy, un implante y una inteligencia artificial hablan por él, con su voz de antes.| La primera vez, lloró de alegría.",
+  "voz": "Casey no podía hablar por la ela. Hoy, un implante y una inteligencia artificial hablan por él, con su voz de antes.| La primera vez, lloró de alegría.",
   "tono": "calma",
   "tag": "CASO REAL",
   "clips": [
@@ -860,7 +860,7 @@
   "tipo": "v",
   "h": "¿Cuál es *tu mina*?",
   "p": [],
-  "voz": "Productos digitales. Tienda sin almacén. Miniaplicaciones con inteligencia artificial.| O un canal de YouTube. ¿Cuál es tu mina?",
+  "voz": "Productos digitales. Tienda sin tener productos en casa. Miniaplicaciones con inteligencia artificial.| O un canal de YouTube. ¿Cuál es tu mina?",
   "tono": "intriga",
   "tag": "DENTRO DE LA GUÍA",
   "clips": [
