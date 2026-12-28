@@ -200,8 +200,15 @@ def crear(ig_id, it):
     archivos = it["archivos"]
     fmt = it["formato"]
     if fmt == "reel":
-        c = crear_con_reintento("POST", f"{ig_id}/media", media_type="REELS", video_url=url_publica(archivos[0]),
-                                caption=pie, share_to_feed="true", **extra)
+        base = dict(media_type="REELS", video_url=url_publica(archivos[0]), caption=pie, share_to_feed="true", **extra)
+        if it.get("portada"):  # sin portada, Instagram enseña el primer fotograma (oscuro y sin titular)
+            try:
+                c = crear_con_reintento("POST", f"{ig_id}/media", cover_url=url_publica(it["portada"]), **base)
+                esperar(c)
+                return c
+            except RuntimeError as e:
+                log("  ⚠️ no salió con portada; la publico sin ella:", e)
+        c = crear_con_reintento("POST", f"{ig_id}/media", **base)
         esperar(c)
         return c
     if fmt == "imagen":
@@ -308,6 +315,16 @@ def cmd_publicar(forzar_id=None):
 
 # ---------------------------------------------------------------- otras redes
 ENLACE_IG = "@lobosvisionariosia"
+WEB_YT = "lobosvisionarios.es/yt"  # guía gratis; en los Shorts el enlace no se pulsa, así que va corto para escribirlo
+
+
+def llamada(red, palabra):
+    """Lo que sustituye a "Comenta X" fuera de Instagram."""
+    if red == "youtube":
+        return "👉 El curso, en lobosvisionarios.es" if palabra == "CURSO" else f"👉 Guía gratis: {WEB_YT}"
+    ig = f"👉 Comenta {palabra} en mi Instagram {ENLACE_IG} y te lo mando 📩"
+    # En Facebook, sin URL en el texto: a las páginas sin suscripción les limitan las publicaciones con enlace (sept 2026)
+    return ig + "\nO entra en el perfil de esta página: ahí tienes el enlace 🐺" if red == "facebook" else ig
 
 
 def pie_para(it, red):
@@ -320,9 +337,11 @@ def pie_para(it, red):
         for l in it["pie"].split("\n"):
             # las líneas entre comillas son ejemplos (p. ej. el prompt), no llamadas a la acción
             m = None if l.lstrip().startswith(('"', '“')) else re.search(r'[Cc]omenta\s+"?([A-ZÁÉÍÓÚÑ]{2,})"?', l)
-            lineas.append(f"👉 Comenta {m.group(1)} en mi Instagram {ENLACE_IG} y te lo mando 📩" if m else l)
+            lineas.append(llamada(red, m.group(1)) if m else l)
         texto = "\n".join(lineas)
     tags = it.get("hashtags", "")
+    if red == "youtube" and "lobosvisionarios.es" not in texto:
+        texto += "\n\n" + llamada("youtube", "IA")
     if red == "tiktok":
         texto = texto.replace("@andersonjaramillol", "Anderson")
         tags = tags + (" #aprendeentiktok" if tags else "")
@@ -561,7 +580,7 @@ def yt_datos(it):
         titulo = titulo[:99].rsplit(" ", 1)[0] + "…"
     return {
         "snippet": {"title": titulo, "description": limpio(pie_para(it, "youtube"))[:5000],
-                    "tags": re.findall(r"#(\w+)", it.get("hashtags", ""))[:15],
+                    "tags": it.get("etiquetas_youtube") or re.findall(r"#(\w+)", it.get("hashtags", ""))[:15],
                     "categoryId": "27",  # Educación
                     "defaultLanguage": "es", "defaultAudioLanguage": "es"},
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
@@ -732,7 +751,7 @@ def cmd_revisar():
     log(f"Piezas sin aprobar: {len(sin)} (la siguiente: {sin[0]['fecha']} {sin[0]['titulo']})" if sin else "Todo aprobado.")
     for it in cal["items"]:
         if it["estado"] == "aprobado":
-            for a in it["archivos"]:
+            for a in it["archivos"] + ([it["portada"]] if it.get("portada") else []):
                 if not (RAIZ / a).exists():
                     log("  ⚠️ falta archivo:", a)
 
