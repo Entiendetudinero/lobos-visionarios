@@ -11,9 +11,9 @@ PIXABAY, COVERR = (os.environ.get(k, "").strip() for k in ("PIXABAY_KEY", "COVER
 if not PIXABAY: sys.exit("Falta el secreto PIXABAY_KEY")
 if not COVERR: print("Sin COVERR_KEY: los vídeos salen solo de Pixabay")
 def pide(banco, url, cab, q):
-    try: r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", **cab}), timeout=90).read())
+    try: r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "buscador-de-clips/1.0", "Accept": "application/json", **cab}), timeout=90).read())
     except urllib.error.HTTPError as e:  # sin la URL: la de Pixabay lleva la clave
-        print(f"⚠️ {banco} respondió {e.code} al buscar «{q}»"); return {}
+        print(f"⚠️ {banco} respondió {e.code} al buscar «{q}»: {e.read(200)!r}"); return {}
     time.sleep(.7); return r
 def afines(hits, q):
     """Pixabay rellena con pájaros y peces cuando no encuentra más: fuera lo que no comparte ninguna etiqueta con la búsqueda; primero lo que comparte más."""
