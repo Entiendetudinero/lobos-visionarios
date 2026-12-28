@@ -2688,22 +2688,42 @@
       "gancho": "Tu bio está espantando clientes",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-28_reel_bio-que-vende_v2.mp4"
+        "03-contenido/publicado/2026-12-28_reel_bio-que-vende_v2.mp4"
       ],
       "pie": "Tu bio tiene 3 segundos para convencer. ¿Los está aprovechando? ✍️\n\"Me gusta viajar y el café\" no le dice a nadie por qué seguirte, y cada visita que se va es un cliente que no vuelve.\nLa fórmula son 3 líneas: a quién ayudas, qué consiguen contigo y qué hacer ahora. En el vídeo tienes el prompt para que la IA te dé 3 opciones.\nGuárdalo y cambia tu bio antes de 2027 📌",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/Dhfh8kwBNEw/",
+      "publicado_id": "17973134838228205",
+      "publicado_en": "2026-12-28T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-28T13:46+01:00",
+          "id": "1218366980613724",
+          "enlace": "https://www.facebook.com/reel/1218366980613724/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-28T13:46+01:00",
+          "id": "v_inbox_file~v2.7724335128809408520",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-28T13:46+01:00",
+          "id": "EzfZROPZ07s",
+          "enlace": "https://www.youtube.com/shorts/EzfZROPZ07s",
+          "privacidad": "public"
+        }
+      },
       "formula": "PAS"
     },
     {
@@ -2719,22 +2739,42 @@
       "gancho": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2026-12-28_reel_muse-whatsapp.mp4"
+        "03-contenido/publicado/2026-12-28_reel_muse-whatsapp.mp4"
       ],
       "pie": "¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲\nMuse, el agente de IA de Meta, ya está dentro de WhatsApp en España (desde el 7 de diciembre). Busca, compara tarifas y hace gestiones aunque cierres la app. Según Meta, pide permiso antes de pagar o enviar correos.\nÚsalo con cabeza:\n🧾 Encárgale lo pesado: comparar proveedores, tarifas, envíos\n🔒 Nada de datos sensibles, ni tuyos ni de tus clientes\n⚙️ El botón lo tienes tú: en los ajustes del agente puedes desconectarlo\nComenta IA y mándaselo a quien lleva su negocio desde WhatsApp 🐺",
       "hashtags": "#whatsapp #metaai #inteligenciaartificial #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "22 dic: idea 3 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Formato noticiero. Fuentes: nolapeles.com 11 dic 2026 (llegada a España 7 dic, permiso antes de pagos/correos, gratis con opciones de pago, +18) y mercadonegro.pe 17 dic 2026 (desconectar en ajustes del agente). Distinto de LV-041 (CMA abre WhatsApp a otras IAs, 24 dic) y de LV-028 (datos de Muse para anuncios, 3 ene). Pieza extra el lun 28 a las 13:40. Borrador pendiente de su aprobado. 22 dic 10:10: APROBADO por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "22 dic: idea 3 del radar del 22 dic, aprobada para producir por Anderson (tarjeta del radar). Formato noticiero. Fuentes: nolapeles.com 11 dic 2026 (llegada a España 7 dic, permiso antes de pagos/correos, gratis con opciones de pago, +18) y mercadonegro.pe 17 dic 2026 (desconectar en ajustes del agente). Distinto de LV-041 (CMA abre WhatsApp a otras IAs, 24 dic) y de LV-028 (datos de Muse para anuncios, 3 ene). Pieza extra el lun 28 a las 13:40. Borrador pendiente de su aprobado. 22 dic 10:10: APROBADO por Anderson. https://www.instagram.com/reel/DhfiSo7BV7D/",
+      "publicado_id": "18359203336266052",
+      "publicado_en": "2026-12-28T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-28T13:49+01:00",
+          "id": "1951661732483665",
+          "enlace": "https://www.facebook.com/reel/1951661732483665/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-28T13:49+01:00",
+          "id": "v_inbox_file~v2.7724335225027135495",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-28T13:49+01:00",
+          "id": "eb92Sl2-ljQ",
+          "enlace": "https://www.youtube.com/shorts/eb92Sl2-ljQ",
+          "privacidad": "public"
+        }
+      },
       "formula": "BAB"
     },
     {
@@ -2750,15 +2790,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-28_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-28_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4062117819297342679",
+      "publicado_id": "17928635808525072",
+      "publicado_en": "2026-12-28T13:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
