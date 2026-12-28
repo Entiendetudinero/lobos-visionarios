@@ -4,7 +4,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 
 ## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
 ### Añadido
-- `buscar-clips.py` busca también en Pexels (secreto `PEXELS_KEY`) y ofrece fotos además de vídeos; las fotos entran como clip con acercamiento lento.
+- `buscar-clips.py` ofrece fotos además de vídeos (Pixabay, StockSnap y Rawpixel, sin clave nueva) y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
 - `usados.py`: lista de clips que ya salen en algún vídeo, también en las ramas de otros hilos.
 ### Cambiado
 - `clips.yml` ya no baja los vídeos del repo: tarda segundos en vez de minutos.
