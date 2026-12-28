@@ -14,5 +14,5 @@ for nombre, q in json.load(open(sys.argv[1])).items():
     buenos = [h for h in r["hits"] if h["videos"]["medium"]["width"] > h["videos"]["medium"]["height"] and h["duration"] >= 6][:6]
     for i, h in enumerate(buenos, 1):
         m = h["videos"]["medium"]
-        print("CLIP" + json.dumps({"n": f"{nombre}-{i}", "id": h["id"], "autor": h["user"], "pagina": h["pageURL"], "seg": h["duration"], "ancho": m["width"], "mini": h["videos"]["tiny"]["thumbnail"], "url": m["url"]}, ensure_ascii=False))
+        print("CLIP" + json.dumps({"n": f"{nombre}-{i}", "id": h["id"], "autor": h["user"], "pagina": h["pageURL"], "seg": h["duration"], "ancho": m["width"], "mini": h["videos"]["tiny"]["thumbnail"], "url": m["url"], "grande": h["videos"].get("large", {}).get("url", ""), "ancho_grande": h["videos"].get("large", {}).get("width", 0)}, ensure_ascii=False))
     time.sleep(.7)
