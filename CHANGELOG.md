@@ -7,6 +7,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 - `buscar-clips.py` busca también en Pexels (secreto `PEXELS_KEY`) y ofrece fotos además de vídeos; las fotos entran como clip con acercamiento lento.
 - `usados.py`: lista de clips que ya salen en algún vídeo, también en las ramas de otros hilos.
 ### Cambiado
+- `clips.yml` ya no baja los vídeos del repo: tarda segundos en vez de minutos.
 - El buscador ya no ofrece clips usados, mira 200 resultados en vez de 20 y da como mucho 2 del mismo autor por búsqueda. `elegir` avisa si algo se repite.
 
 ## [1.55.0] · 2026-12-28 · «Mamá, soy yo» sale en Nochevieja
