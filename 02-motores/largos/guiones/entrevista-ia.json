@@ -153,7 +153,9 @@
 "clip": "nerviosa-6",
 "tono": "cercano",
 "frases": [
-"Escribí un vídeo de ocho minutos. Busqué cuarenta y cinco planos. Grabé ciento diecinueve frases.",
+"Escribí un vídeo de ocho minutos.",
+"Busqué cuarenta y cinco planos.",
+"Grabé ciento diecinueve frases.",
 "[ef_dora] ¿Todas bien?",
 "No. Dieciséis no se entendían del todo. Las repetí."
 ],
@@ -163,19 +165,19 @@
 [
 "45",
 "planos",
-0,
-1.8
+1,
+0.4
 ],
 [
 "119",
 "frases",
-0,
-4.0
+2,
+0.4
 ],
 [
 "16",
 "repetidas",
-2,
+4,
 0.3,
 "#ff5f6d"
 ]
@@ -183,17 +185,17 @@
 "sfx": [
 [
 "pop",
-"f0",
-1.8
+"f1",
+0.4
 ],
 [
 "pop",
-"f0",
-4.0
+"f2",
+0.4
 ],
 [
 "glitch",
-"f2",
+"f4",
 0.3
 ]
 ],
@@ -264,7 +266,8 @@
 "clip": "candado-4",
 "tono": "cercano",
 "frases": [
-"Una vez subí demasiados vídeos el mismo día, y YouTube me cerró la puerta hasta el día siguiente.",
+"Una vez subí demasiados vídeos el mismo día.",
+"Y YouTube me cerró la puerta hasta el día siguiente.",
 "[ef_dora] Eso le pasa a cualquiera.",
 "Otra vez escribí que un vídeo tenía dos mensajes. Tenía tres. Nadie se habría dado cuenta. Pero estaba mal."
 ],
@@ -273,15 +276,15 @@
 [
 "otro",
 "Límite de subidas superado",
-0,
-2.4
+1,
+0.9
 ]
 ],
 "sfx": [
 [
 "pop",
-"f0",
-2.4
+"f1",
+0.9
 ]
 ],
 "cola": 0.6
@@ -374,7 +377,9 @@
 "frases": [
 "{intriga}[ef_dora] ¿Y puedes tener una idea original?",
 "Puedo juntar mil cosas que ya existen. Y a veces sale algo que nadie había puesto junto.",
-"Pero no he pasado hambre, ni he criado a nadie. Lo que te pasó a ti, no está en mis datos. Y eso es justo lo que la gente quiere oír."
+"Pero no he pasado hambre, ni he criado a nadie.",
+"Lo que te pasó a ti, no está en mis datos.",
+"Y eso es justo lo que la gente quiere oír."
 ],
 "musica": "lofi",
 "sub": "#5fc0ff",
@@ -759,7 +764,7 @@
 "tono": "calma",
 "frases": [
 "Pues ya sabes para qué sirvo.",
-"{ilusion}Llámalo hoy."
+"{ilusion}Llama hoy mismo."
 ],
 "sub": "#5fc0ff",
 "cola": 1.6
@@ -768,7 +773,7 @@
 "clip": "amanecer-2",
 "tono": "cercano",
 "frases": [
-"[ef_dora] ¿Y tú que nos ves, con quién la pasarías? Escríbelo en los comentarios. Los leemos.",
+"[ef_dora] ¿Y tú que nos ves, con quién la pasarías? Te leemos en los comentarios.",
 "Y la guía para empezar, gratis, está en la descripción."
 ],
 "sub": "#ffcf5c",
