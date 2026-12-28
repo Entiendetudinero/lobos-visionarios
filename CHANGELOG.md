@@ -2,6 +2,17 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.53.0] · 2026-12-28 · Tanda 3 aprobada (8 al 10 ene)
+### Cambiado
+- Aprobados por Anderson 9 reels (LV-078 a LV-086) y 24 historias (LV-H094 a LV-H117). Vídeos en `03-contenido/aprobado/`, unos 20 MB por reel.
+
+## [1.52.0] · 2026-12-27 · Tanda 3 con personas
+### Añadido
+- `reels-pro`: modo `limpio` (sin rejilla, luces ni partículas sobre vídeo real), `cortes` (varios planos por escena) y `luz` fría o cálida. Avisos sobre el vídeo con `sinMovil`.
+- `voz.py`: `"f": n` en cortes, avisos y efectos los coloca al empezar la frase n.
+### Cambiado
+- Tanda 3 (r28 a r38 y 24 historias) con escenas de personas: el dolor y el logro en imagen, a petición de Anderson. Créditos en `largos/clips/ritmo-enero-t3.creditos.txt`.
+
 ## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
 ### Añadido
 - Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.
