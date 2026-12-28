@@ -2,7 +2,7 @@
 """¿La voz pone el acento donde toca? Compara, con un reconocedor de letras en español, cuánto encaja el audio con «empezó» y con «empezo».
 Whisper no sirve para esto: corrige por contexto. Lo usa voz-viva.py en cada toma.
 A mano (mismo entorno que voz-viva.py): python acentos.py audio.wav "Texto tal como se dice"   -> palabras dudosas
-Medido el 28 dic 2026 con 12 frases dichas bien y mal a propósito: descubre 11 de 12 fallos y duda de 1 de 12 correctas (repetir una toma buena solo cuesta tiempo)."""
+Medido el 28 dic 2026 con 12 frases dichas bien y mal a propósito: descubre 10 de 12 fallos (se le escapan «vendio» y «publico») y duda de 1 de 12 correctas."""
 import re, sys, unicodedata
 import numpy as np, soundfile as sf, torch, torchaudio
 from scipy.signal import resample_poly
@@ -20,6 +20,8 @@ SIN = str.maketrans("áéíóú", "aeiou"); CON = dict(zip("aeo", "áéó"))
 def notas(audio, sr, texto):
     """[(palabra, variante mal dicha, nota)]: cuanto más alta la nota, más claro que suena bien."""
     M = _modelo(); a = resample_poly(audio, 16000, sr) if sr != 16000 else audio
+    on = np.flatnonzero(np.abs(a) > .01)
+    if len(on): a = np.concatenate([np.zeros(6400), a[on[0]:on[-1] + 1], np.zeros(6400)])  # sin 0,4 s de silencio a cada lado, la nota de las palabras del borde baila
     with torch.inference_mode(): l = M["m"](M["p"](np.asarray(a, dtype=np.float32), sampling_rate=16000, return_tensors="pt").input_values).logits.log_softmax(-1)
     def encaja(ps): return float(torchaudio.functional.forced_align(l, torch.tensor([[M["v"].get("|" if c == " " else c, M["v"]["<unk>"]) for c in " ".join(ps)]]), blank=M["b"])[1].sum())
     ps = limpia(texto).split(); sal = []
