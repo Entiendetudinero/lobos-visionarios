@@ -2826,22 +2826,42 @@
       "gancho": "Este post se publicó solo",
       "cta": "Comenta CURSO",
       "archivos": [
-        "03-contenido/aprobado/2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4"
+        "03-contenido/publicado/2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4"
       ],
       "pie": "Este reel se publicó solo. Yo ni toqué el móvil 🤖\nAntes: publicar era otra tarea más del día, y cuando no había tiempo, no se publicaba.\nAhora: un calendario del mes, yo apruebo cada pieza y un pequeño robot lo publica dos veces al día con la conexión oficial de Meta.\n¿Tu versión fácil? Meta Business Suite (gratis): prepara la semana el domingo y programa.\nEn la misión 5 del curso te enseño a dejarlo en automático. Comenta CURSO y te lo mando 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Mostrar este mismo sistema (calendario + script) como contenido. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Mostrar este mismo sistema (calendario + script) como contenido. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhgLIX-BB9H/",
+      "publicado_id": "17960684826281558",
+      "publicado_en": "2026-12-28T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-28T19:45+01:00",
+          "id": "2626860754462411",
+          "enlace": "https://www.facebook.com/reel/2626860754462411/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-28T19:46+01:00",
+          "id": "v_inbox_file~v2.7724427678179182599",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-28T19:46+01:00",
+          "id": "wDo6HDRuk-s",
+          "enlace": "https://www.youtube.com/shorts/wDo6HDRuk-s",
+          "privacidad": "public"
+        }
+      },
       "formula": "Antes-Después-Puente",
       "portada": "03-contenido/aprobado/portadas/LV-022.jpg",
       "titulo_youtube": "Este vídeo se publicó solo: así automatizo mis redes con IA",
@@ -2865,15 +2885,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-28_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-28_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4062297277304922915",
+      "publicado_id": "18251468806314047",
+      "publicado_en": "2026-12-28T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -2893,15 +2913,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-28_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-28_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. 27 dic: frase corregida para que no suene a ingreso asegurado (Anderson: «hazlo»).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. 27 dic: frase corregida para que no suene a ingreso asegurado (Anderson: «hazlo»). https://www.instagram.com/stories/lobosvisionariosia/4062297703377715980",
+      "publicado_id": "17921628048556044",
+      "publicado_en": "2026-12-28T19:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -5749,7 +5769,7 @@
       "hashtags": "#gemini #inteligenciaartificial #emprendedores #herramientasia #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. \"youtube\": false: a YouTube solo va el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. Aprobado por Anderson el 28 dic 2026 (14:29). Va a YouTube en lugar de LV-080, adelantado al 31 dic.",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -5760,8 +5780,14 @@
       ],
       "estado_redes": {},
       "formula": "AIDA",
-      "youtube": false,
-      "portada": "03-contenido/aprobado/portadas/LV-078.jpg"
+      "portada": "03-contenido/aprobado/portadas/LV-078.jpg",
+      "titulo_youtube": "Crea apps sin programar: la página que debería estar prohibida",
+      "etiquetas_youtube": [
+        "gemini canvas",
+        "crear apps sin programar",
+        "apps con ia",
+        "lobos visionarios"
+      ]
     },
     {
       "id": "LV-079",
@@ -5798,8 +5824,8 @@
     },
     {
       "id": "LV-080",
-      "fecha": "2027-01-08",
-      "hora": "22:40",
+      "fecha": "2026-12-31",
+      "hora": "16:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
@@ -5809,13 +5835,13 @@
       "gancho": "Mamá, soy yo",
       "cta": "Mándaselo a tu madre",
       "archivos": [
-        "03-contenido/aprobado/2027-01-08_reel_mama-soy-yo.mp4"
+        "03-contenido/aprobado/2026-12-31_reel_mama-soy-yo.mp4"
       ],
-      "pie": "«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)",
+      "pie": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)",
       "hashtags": "#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6243,8 +6269,8 @@
     },
     {
       "id": "LV-H101",
-      "fecha": "2027-01-08",
-      "hora": "22:40",
+      "fecha": "2026-12-31",
+      "hora": "16:40",
       "zona": "Europe/Madrid",
       "red": "instagram",
       "cuenta": "lobosvisionariosia",
@@ -6254,13 +6280,13 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-08_2240_nuevo.mp4"
+        "03-contenido/aprobado/historias-animadas/2026-12-31_1640_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
       "estado": "aprobado",
-      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29).",
+      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
       "publicado_id": "",
       "publicado_en": "",
       "ia": true,
@@ -6817,6 +6843,1378 @@
       ],
       "estado_redes": {},
       "formula": "AIDA"
+    },
+    {
+      "id": "LV-H200",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 1/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H201",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 2/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H202",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 3/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H203",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 4/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H204",
+      "fecha": "2026-12-29",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 5/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H205",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 6/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-06.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H206",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 7/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-07.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H207",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 8/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-08.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H208",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 9/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-09.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H209",
+      "fecha": "2026-12-29",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Quiénes somos 10/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-10.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H210",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 1/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H211",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 2/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-02.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H212",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 3/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H213",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 4/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H214",
+      "fecha": "2026-12-30",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 5/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-05.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H215",
+      "fecha": "2026-12-30",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 6/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H216",
+      "fecha": "2026-12-30",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 7/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-07.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H217",
+      "fecha": "2026-12-30",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 8/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-08.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H218",
+      "fecha": "2026-12-30",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 9/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H219",
+      "fecha": "2026-12-30",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Por qué la IA 10/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-10.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H220",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 1/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H221",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 2/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-02.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H222",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 3/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-03.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H223",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 4/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H224",
+      "fecha": "2026-12-31",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 5/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H225",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 6/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H226",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 7/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H227",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 8/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H228",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 9/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H229",
+      "fecha": "2026-12-31",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Herramientas 10/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H230",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 1/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-01.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H231",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 2/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-02.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H232",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 3/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-03.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H233",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 4/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-04.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H234",
+      "fecha": "2027-01-01",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 5/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-05.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H235",
+      "fecha": "2027-01-01",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 6/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-06.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H236",
+      "fecha": "2027-01-01",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 7/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-07.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H237",
+      "fecha": "2027-01-01",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 8/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-08.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H238",
+      "fecha": "2027-01-01",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 9/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-09.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H239",
+      "fecha": "2027-01-01",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Logros 10/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-10.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H240",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 1/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-01.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H241",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 2/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-02.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H242",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 3/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-03.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H243",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 4/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-04.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H244",
+      "fecha": "2027-01-02",
+      "hora": "13:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 5/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-05.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H245",
+      "fecha": "2027-01-02",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 6/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-06.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H246",
+      "fecha": "2027-01-02",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 7/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-07.mp4"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H247",
+      "fecha": "2027-01-02",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 8/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-08.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
+    },
+    {
+      "id": "LV-H248",
+      "fecha": "2027-01-02",
+      "hora": "19:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "historia",
+      "pilar": "marca",
+      "titulo": "DESTACADA Únete 9/10",
+      "gancho": "",
+      "cta": "",
+      "archivos": [
+        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-09.jpg"
+      ],
+      "pie": "",
+      "hashtags": "",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram"
+      ],
+      "estado_redes": {}
     }
   ],
   "franjas": {
