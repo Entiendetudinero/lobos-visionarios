@@ -1,162 +1,256 @@
 [
-{
-"tipo": "titulo",
-"dur": 5.5,
-"musica": "epico",
-"fondoTodo": "aurora",
-"tonoTodo": "valor",
-"tono": "susurro",
-"clip": "clips/lluvia-5",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.7,
-"sfx": [
-{
-"t": 0,
-"k": "viento",
-"d": 6
-}
-],
-"tag": "HISTORIA REAL",
-"big": "Dejó de llorar",
-"size": 150,
-"sub": "y se propuso *ganar*",
-"text": "Dejó de llorar",
-"voz": "Una noche… dejó de llorar. | {epico} Y se propuso ganar."
-},
-{
-"tipo": "titulo",
-"dur": 6.5,
-"tono": "calma",
-"clip": "clips/maleta-3",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "2022 · VALENCIA",
-"big": "Una maleta y un proyecto",
-"size": 108,
-"sub": "El proyecto *se cayó*",
-"text": "Llegó con un proyecto",
-"voz": "Llegó a Valencia, con una maleta y un proyecto. | {golpe} El proyecto se cayó."
-},
-{
-"tipo": "titulo",
-"dur": 2,
-"tono": "calma",
-"clip": "clips/camarero-4",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.4,
-"tag": "ASÍ QUE FUE…",
-"big": "Camarero",
-"size": 170,
-"sub": "",
-"text": " ",
-"voz": "Fue camarero."
-},
-{
-"tipo": "titulo",
-"dur": 2,
-"tono": "calma",
-"clip": "clips/cocina-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.4,
-"tag": "ASÍ QUE FUE…",
-"big": "Cocinero",
-"size": 170,
-"sub": "",
-"text": " ",
-"voz": "Cocinero."
-},
-{
-"tipo": "titulo",
-"dur": 2,
-"tono": "calma",
-"clip": "clips/reparto-6",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.4,
-"tag": "ASÍ QUE FUE…",
-"big": "Repartidor",
-"size": 160,
-"sub": "",
-"text": " ",
-"voz": "Repartidor."
-},
-{
-"tipo": "titulo",
-"dur": 2.4,
-"tono": "golpe",
-"clip": "clips/obra-4",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.4,
-"tag": "ASÍ QUE FUE…",
-"big": "Peón de obra",
-"size": 150,
-"sub": "",
-"text": " ",
-"voz": "Peón, de obra."
-},
-{
-"tipo": "titulo",
-"dur": 8,
-"tono": "intriga",
-"clip": "clips/monedas-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "LO QUE CASI NADIE SABÍA",
-"big": "Ya lo había hecho",
-"size": 124,
-"sub": "Primera venta por internet: *diciembre de 2020*",
-"text": "Ya había vendido por internet",
-"voz": "Y casi nadie sabía algo: | él ya había vendido por internet, en diciembre de dos mil veinte. | {golpe} Sabía que se podía."
-},
-{
-"tipo": "titulo",
-"dur": 7,
-"tono": "epico",
-"clip": "clips/lobocorre-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.5,
-"sfx": [
-{
-"t": 0.2,
-"k": "aullido"
-}
-],
-"tag": "DICIEMBRE DE 2026",
-"big": "Volvió",
-"size": 230,
-"sub": "Con un celular, IA… y *una manada*",
-"text": "Y volvió",
-"voz": "Y un día, volvió. | {ilusion} Con un celular, inteligencia artificial… | {epico} y una manada."
-},
-{
-"tipo": "titulo",
-"dur": 6,
-"tono": "cercano",
-"clip": "clips/camino-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "SE LLAMA ANDERSON",
-"big": "Esta cuenta es suya",
-"size": 118,
-"sub": "Y está *empezando*, como tú",
-"text": "Empezando, como tú",
-"voz": "Se llama Anderson. Esta cuenta es suya, | {cercano} y está empezando… igual que tú."
-},
-{
-"tipo": "outro",
-"dur": 5,
-"tono": "cercano",
-"pill": "¿De qué has trabajado tú? 👇",
-"kicker": "🐺 Esto no va de suerte",
-"text": "Te leo en los comentarios",
-"voz": "¿Y tú, de qué has trabajado para salir adelante? | Te leo. | {epico} Aquí nadie corre solo."
-}
+ {
+  "tipo": "titulo",
+  "dur": 5.5,
+  "musica": "epico",
+  "fondoTodo": "aurora",
+  "tonoTodo": "valor",
+  "tono": "susurro",
+  "clip": "clips/pllanto-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "sfx": [
+   {
+    "t": 0,
+    "k": "viento",
+    "d": 6
+   }
+  ],
+  "tag": "HISTORIA REAL",
+  "big": "Dejó de llorar",
+  "size": 150,
+  "sub": "y se propuso *ganar*",
+  "text": "Dejó de llorar",
+  "voz": "Una noche… dejó de llorar. | {epico} Y se propuso ganar.",
+  "limpio": true,
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pllanto-1",
+    "n": 240,
+    "luz": "fria"
+   },
+   {
+    "f": 1,
+    "clip": "clips/pllanto-2",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 6.5,
+  "tono": "calma",
+  "clip": "clips/maleta-3",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "2022 · VALENCIA",
+  "big": "Una maleta y un proyecto",
+  "size": 108,
+  "sub": "El proyecto *se cayó*",
+  "text": "Llegó con un proyecto",
+  "voz": "Llegó a Valencia, con una maleta y un proyecto. | {golpe} El proyecto se cayó.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/maleta-3",
+    "n": 240
+   },
+   {
+    "f": 1,
+    "clip": "clips/pviaje-1",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 2,
+  "tono": "calma",
+  "clip": "clips/camarero-4",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.4,
+  "tag": "ASÍ QUE FUE…",
+  "big": "Camarero",
+  "size": 170,
+  "sub": "",
+  "text": " ",
+  "voz": "Fue camarero.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/camarero-4",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 2,
+  "tono": "calma",
+  "clip": "clips/cocina-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.4,
+  "tag": "ASÍ QUE FUE…",
+  "big": "Cocinero",
+  "size": 170,
+  "sub": "",
+  "text": " ",
+  "voz": "Cocinero.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/cocina-1",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 2,
+  "tono": "calma",
+  "clip": "clips/reparto-6",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.4,
+  "tag": "ASÍ QUE FUE…",
+  "big": "Repartidor",
+  "size": 160,
+  "sub": "",
+  "text": " ",
+  "voz": "Repartidor.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/reparto-6",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 2.4,
+  "tono": "golpe",
+  "clip": "clips/obra-4",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.4,
+  "tag": "ASÍ QUE FUE…",
+  "big": "Peón de obra",
+  "size": 150,
+  "sub": "",
+  "text": " ",
+  "voz": "Peón, de obra.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/obra-4",
+    "n": 240,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 8,
+  "tono": "intriga",
+  "clip": "clips/ppensando-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "LO QUE CASI NADIE SABÍA",
+  "big": "Ya lo había hecho",
+  "size": 124,
+  "sub": "Primera venta por internet: *diciembre de 2020*",
+  "text": "Ya había vendido por internet",
+  "voz": "Y casi nadie sabía algo: | él ya había vendido por internet, en diciembre de dos mil veinte. | {golpe} Sabía que se podía.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/ppensando-1",
+    "n": 240
+   },
+   {
+    "f": 1,
+    "clip": "clips/pmovilsonrie-3",
+    "n": 240,
+    "luz": "calida"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 7,
+  "tono": "epico",
+  "clip": "clips/ptrabajocasa-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.5,
+  "sfx": [
+   {
+    "t": 0.2,
+    "k": "aullido"
+   }
+  ],
+  "tag": "DICIEMBRE DE 2026",
+  "big": "Volvió",
+  "size": 230,
+  "sub": "Con un celular, IA… y *una manada*",
+  "text": "Y volvió",
+  "voz": "Y un día, volvió. | {ilusion} Con un celular, inteligencia artificial… | {epico} y una manada.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/ptrabajocasa-1",
+    "n": 240
+   },
+   {
+    "f": 2,
+    "clip": "clips/lobonoche-2",
+    "n": 238
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 6,
+  "tono": "cercano",
+  "clip": "clips/pcaminoexito-1",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "SE LLAMA ANDERSON",
+  "big": "Esta cuenta es suya",
+  "size": 118,
+  "sub": "Y está *empezando*, como tú",
+  "text": "Empezando, como tú",
+  "voz": "Se llama Anderson. Esta cuenta es suya, | {cercano} y está empezando… igual que tú.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pcaminoexito-1",
+    "n": 240,
+    "luz": "calida"
+   }
+  ]
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "tono": "cercano",
+  "pill": "¿De qué has trabajado tú? 👇",
+  "kicker": "🐺 Esto no va de suerte",
+  "text": "Te leo en los comentarios",
+  "voz": "¿Y tú, de qué has trabajado para salir adelante? | Te leo. | {epico} Aquí nadie corre solo.",
+  "nota": "Historia real, imágenes recreadas"
+ }
 ]

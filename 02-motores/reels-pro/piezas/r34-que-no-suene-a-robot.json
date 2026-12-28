@@ -1,108 +1,143 @@
 [
-{
-"tipo": "versus",
-"dur": 11,
-"musica": "dembow",
-"fondoTodo": "datos",
-"tonoTodo": "venta",
-"tono": "cercano",
-"tb": 4.4,
-"tg": 8.6,
-"gana": "b",
-"a": {
-"n": "Se nota",
-"icono": "🤖",
-"fs": 44,
-"txt": "«En el dinámico mundo actual, nuestros exquisitos postres elevarán tu experiencia al siguiente nivel ✨🚀»"
-},
-"b": {
-"n": "No se nota",
-"icono": "🐺",
-"fs": 50,
-"txt": "«Ayer se me quemó una tanda entera.\nLa de hoy salió *perfecta*. Quedan 12.»"
-},
-"text": "¿Cuál escribió la IA?",
-"voz": "{prisa} En el dinámico mundo actual, nuestros exquisitos postres… | {golpe} Basta. Eso lo escribió una I A, y se nota. | {cercano} Lo de abajo… también. | {intriga} ¿Qué cambió?",
-"sfx": [
-{
-"t": 0,
-"k": "glitch"
-},
-{
-"t": 3.6,
-"k": "rasga"
-}
-]
-},
-{
-"tipo": "titulo",
-"dur": 4.5,
-"tono": "golpe",
-"clip": "clips/robotmano-4",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.65,
-"tag": "5 FRASES",
-"big": "Pégalas en tu IA",
-"size": 136,
-"sub": "y deja de sonar a *robot*",
-"text": "Guárdate estas cinco",
-"voz": "Cinco frases. | {cercano} Las pegas al final de lo que le pidas, y deja de sonar a robot."
-},
-{
-"tipo": "lista",
-"dur": 16,
-"tono": "cercano",
-"clip": "clips/teclado-1",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.88,
-"top": 290,
-"h": "COPIA Y PEGA",
-"icons": [
-"1",
-"2",
-"3",
-"4",
-"5"
-],
-"items": [
-"«Escribe como hablo por WhatsApp»",
-"«Prohibido: dinámico, exquisito, siguiente nivel»",
-"«Frases de menos de 12 palabras»",
-"«Cuenta algo que me pasó: ___»",
-"«Máximo un emoji»"
-],
-"text": "Las cinco frases",
-"voz": "Una: escribe como hablo por WhatsApp. | Dos: prohíbele las palabras de folleto. | Tres: frases de menos de doce palabras. | {golpe} Cuatro, la más importante: cuenta algo que me pasó. | Cinco: máximo un emoji."
-},
-{
-"tipo": "app",
-"app": "claude",
-"home": false,
-"dur": 13,
-"tono": "ilusion",
-"clip": "clips/tarta-3",
-"clipN": 240,
-"clipColor": false,
-"clipOscuro": 0.85,
-"paso": "PRUÉBALO",
-"pasoTxt": "Con las 5 frases",
-"cps": 40,
-"wps": 9,
-"prompt": "Escribe un post para vender mis galletas. Como hablo por WhatsApp, frases cortas, un emoji. Me pasó esto: mi sobrino se comió la muestra del cliente.",
-"respuesta": "Hoy casi pierdo un pedido.\n\nDejé la caja de muestra en la mesa. Volví y quedaban migas. Mi sobrino, con cara de inocente.\n\nTuve que hornear otra vez. Así que hay **una docena de más**.\n\n¿Quién la quiere antes de que él vuelva? 🍪",
-"text": "Ahora sí parece tuyo",
-"voz": "Mira la diferencia. | Mi sobrino se comió la muestra del cliente. | {ilusion} Y de ahí sale un texto que sí parece de una persona. | {golpe} Porque la historia… es tuya."
-},
-{
-"tipo": "outro",
-"dur": 5,
-"tono": "cercano",
-"pill": "Guárdalo 📌",
-"kicker": "🐺 Las 5 están en el texto",
-"text": "Las tienes abajo, para copiar",
-"voz": "Guárdalo: las cinco están abajo, listas para copiar. | Y mándaselo a quien todavía publica… el siguiente nivel.",
-"nota": "Ejemplos ilustrativos"
-}
+ {
+  "tipo": "versus",
+  "dur": 11,
+  "musica": "dembow",
+  "fondoTodo": "datos",
+  "tonoTodo": "venta",
+  "tono": "cercano",
+  "tb": 4.4,
+  "tg": 8.6,
+  "gana": "b",
+  "a": {
+   "n": "Se nota",
+   "icono": "🤖",
+   "fs": 44,
+   "txt": "«En el dinámico mundo actual, nuestros exquisitos postres elevarán tu experiencia al siguiente nivel ✨🚀»"
+  },
+  "b": {
+   "n": "No se nota",
+   "icono": "🐺",
+   "fs": 50,
+   "txt": "«Ayer se me quemó una tanda entera.\nLa de hoy salió *perfecta*. Quedan 12.»"
+  },
+  "text": "¿Cuál escribió la IA?",
+  "voz": "{prisa} En el dinámico mundo actual, nuestros exquisitos postres… | {golpe} Basta. Eso lo escribió una I A, y se nota. | {cercano} Lo de abajo… también. | {intriga} ¿Qué cambió?",
+  "sfx": [
+   {
+    "t": 0,
+    "k": "glitch"
+   },
+   {
+    "t": 3.6,
+    "k": "rasga"
+   }
+  ],
+  "limpio": true,
+  "clip": "clips/pestres-1",
+  "clipN": 240,
+  "clipColor": false,
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pestres-1",
+    "n": 240,
+    "luz": "fria"
+   }
+  ],
+  "clipOscuro": 1
+ },
+ {
+  "tipo": "titulo",
+  "dur": 4.5,
+  "tono": "golpe",
+  "clip": "clips/pcansado-3",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.65,
+  "tag": "5 FRASES",
+  "big": "Pégalas en tu IA",
+  "size": 136,
+  "sub": "y deja de sonar a *robot*",
+  "text": "Guárdate estas cinco",
+  "voz": "Cinco frases. | {cercano} Las pegas al final de lo que le pidas, y deja de sonar a robot.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pcansado-3",
+    "n": 240
+   }
+  ]
+ },
+ {
+  "tipo": "lista",
+  "dur": 16,
+  "tono": "cercano",
+  "clip": "clips/pmujerlaptop-6",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.8,
+  "top": 290,
+  "h": "COPIA Y PEGA",
+  "icons": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "items": [
+   "«Escribe como hablo por WhatsApp»",
+   "«Prohibido: dinámico, exquisito, siguiente nivel»",
+   "«Frases de menos de 12 palabras»",
+   "«Cuenta algo que me pasó: ___»",
+   "«Máximo un emoji»"
+  ],
+  "text": "Las cinco frases",
+  "voz": "Una: escribe como hablo por WhatsApp. | Dos: prohíbele las palabras de folleto. | Tres: frases de menos de doce palabras. | {golpe} Cuatro, la más importante: cuenta algo que me pasó. | Cinco: máximo un emoji.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pmujerlaptop-6",
+    "n": 240
+   }
+  ]
+ },
+ {
+  "tipo": "app",
+  "app": "claude",
+  "home": false,
+  "dur": 13,
+  "tono": "ilusion",
+  "clip": "clips/pmujermovil-3",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.8,
+  "paso": "PRUÉBALO",
+  "pasoTxt": "Con las 5 frases",
+  "cps": 40,
+  "wps": 9,
+  "prompt": "Escribe un post para vender mis galletas. Como hablo por WhatsApp, frases cortas, un emoji. Me pasó esto: mi sobrino se comió la muestra del cliente.",
+  "respuesta": "Hoy casi pierdo un pedido.\n\nDejé la caja de muestra en la mesa. Volví y quedaban migas. Mi sobrino, con cara de inocente.\n\nTuve que hornear otra vez. Así que hay **una docena de más**.\n\n¿Quién la quiere antes de que él vuelva? 🍪",
+  "text": "Ahora sí parece tuyo",
+  "voz": "Mira la diferencia. | Mi sobrino se comió la muestra del cliente. | {ilusion} Y de ahí sale un texto que sí parece de una persona. | {golpe} Porque la historia… es tuya.",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/pmujermovil-3",
+    "n": 240,
+    "luz": "calida"
+   }
+  ]
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "tono": "cercano",
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Las 5 están en el texto",
+  "text": "Las tienes abajo, para copiar",
+  "voz": "Guárdalo: las cinco están abajo, listas para copiar. | Y mándaselo a quien todavía publica… el siguiente nivel.",
+  "nota": "Ejemplos ilustrativos"
+ }
 ]

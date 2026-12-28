@@ -34,6 +34,8 @@ Ejemplos: `2026-12-07_reel_quien-esta-detras.mp4` · `2026-12-09_carrusel_empiez
 - Imágenes: **solo JPEG**. Carrusel 4:5 (1080×1350) o 1:1; máximo 20 láminas; todas se recortan a la proporción de la primera.
 - Reels: MP4 H.264 + AAC, 9:16 (1080×1920). El audio va dentro del MP4: la API no añade sonidos en tendencia.
 - Franjas (desde el 15 dic 2026): 13:40 y 19:40 en España (07:40 y 13:40 en Colombia).
+- **Todo reel lleva `portada`** (JPG 1080×1920, menos de 8 MB): persona o lobo y titular de 2 a 5 palabras entre y=240 e y=1680. Se hace con `02-motores/portadas/hacer.js`.
+- **Todo reel que va a YouTube lleva `titulo_youtube`** (la promesa del vídeo, no el nombre interno) y `etiquetas_youtube`.
 - `redes`: dónde sale cada pieza (`instagram`, `facebook`, `tiktok` solo vídeo). `estado_redes` lo rellena el publicador. Ver `00-docs/guia-facebook-tiktok.md`.
 
 ## Versiones y archivo
