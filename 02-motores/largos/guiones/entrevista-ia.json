@@ -208,7 +208,8 @@
 "Ahí lo dejo en borradores. El botón lo pulsa una persona."
 ],
 "sub": "#5fc0ff",
-"cola": 0.5
+"cola": 0.5,
+"lento": 1.5
 },
 {
 "clip": "llamadapadre-5",
@@ -256,7 +257,8 @@
 ],
 "musica": "lofi",
 "sub": "#5fc0ff",
-"cola": 0.5
+"cola": 0.5,
+"lento": 1.2
 },
 {
 "clip": "candado-4",
@@ -285,7 +287,7 @@
 "cola": 0.6
 },
 {
-"clip": "abrazos-6",
+"clip": "abuelo-6",
 "tono": "cercano",
 "frases": [
 "Y el más grande. Al principio, mis vídeos estaban llenos de gráficos. Muy ordenados. Muy fríos.",
@@ -319,7 +321,8 @@
 "Si me pides mil veces algo inútil, lo hago mil veces. Decidir que no hace falta, es cosa tuya."
 ],
 "sub": "#5fc0ff",
-"cola": 0.8
+"cola": 0.8,
+"lento": 1.4
 },
 {
 "escena": "capitulo",
@@ -349,7 +352,7 @@
 "cola": 1.1
 },
 {
-"clip": "abrazos-1",
+"clip": "abrazos-6",
 "tono": "calma",
 "frases": [
 "Puedo escribir la palabra abrazo en cien idiomas.",
@@ -375,7 +378,8 @@
 ],
 "musica": "lofi",
 "sub": "#5fc0ff",
-"cola": 0.9
+"cola": 0.9,
+"lento": 1.6
 },
 {
 "clip": "mujercamara-5",
@@ -601,7 +605,8 @@
 ],
 "musica": "lofi",
 "sub": "#4fd68a",
-"cola": 0.7
+"cola": 0.7,
+"lento": 1.6
 },
 {
 "escena": "capitulo",
@@ -679,7 +684,8 @@
 "Y una regla sencilla. Si no lo dirías en voz alta en un bar, no me lo escribas."
 ],
 "sub": "#ff5f6d",
-"cola": 0.8
+"cola": 0.8,
+"lento": 1.5
 },
 {
 "clip": "llamadapadre-3",
