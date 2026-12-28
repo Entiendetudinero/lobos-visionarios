@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.53.0] · 2026-12-28 · Tanda 3 aprobada (8 al 10 ene)
+### Cambiado
+- Aprobados por Anderson 9 reels (LV-078 a LV-086) y 24 historias (LV-H094 a LV-H117). Vídeos en `03-contenido/aprobado/`, unos 20 MB por reel.
+
 ## [1.52.0] · 2026-12-27 · Tanda 3 con personas
 ### Añadido
 - `reels-pro`: modo `limpio` (sin rejilla, luces ni partículas sobre vídeo real), `cortes` (varios planos por escena) y `luz` fría o cálida. Avisos sobre el vídeo con `sinMovil`.
