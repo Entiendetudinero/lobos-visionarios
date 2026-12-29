@@ -6,7 +6,7 @@
   "flujos": [
     {
       "id": "F1",
-      "nombre": "F1 IA · Guía del Lobo",
+      "nombre": "F1 IA · La mina de oro digital",
       "palabras": [
         "IA",
         "GUIA",
@@ -15,15 +15,16 @@
       "disparador": "comentario en cualquier post o Reel",
       "estado": "activo",
       "etiqueta": "lead-ia",
-      "regalo": "regalos/guia/",
+      "regalo": "web/gratis/",
+      "enlace": "https://lobosvisionarios.es/gratis/",
       "respuestas_publicas": [
         "Te lo acabo de mandar por DM, lobo 🐺",
         "¡Listo! Revisa tus mensajes, ahí está tu guía 📩",
         "Bienvenido a la manada. Te escribí por privado 💙"
       ],
-      "dm_apertura": "¡Hola, {first name}! Soy Anderson, de Lobos Visionarios 🐺\nVi tu comentario y te tengo guardada la Guía del Lobo: las 3 IAs gratis que uso y 10 prompts para vender con tu celular.\nToca el botón y te la paso.",
+      "dm_apertura": "¡Hola! Soy Anderson, de Lobos Visionarios 🐺 Te tengo guardada la guía gratis «La mina de oro digital»: 4 negocios por dentro y un test para saber por cuál empezar tú. Toca el botón y te la paso.",
       "boton_apertura": "Quiero mi guía",
-      "dm_entrega": "Aquí la tienes 👇\nEmpieza por el prompt 1: en 5 minutos sabes qué puedes vender.\nSi te sirve, cuéntamelo por aquí, que leo todo.",
+      "dm_entrega": "Aquí la tienes 👇 Haz primero el test, son 4 preguntas. Luego cuéntame por aquí desde qué país me lees y qué negocio te salió.",
       "boton_entrega": "Abrir la guía",
       "dm_email": "Una cosa más, {first name}: cada semana mando a la manada las IA nuevas que de verdad sirven para vender.\n¿A qué correo te las envío?",
       "dm_23h": "¿Qué tal con la guía, {first name}?\nSi quieres ir en serio, en Lobos Visionarios te enseño paso a paso a montar tu negocio con el celular, como lo hice yo desde Valencia. Empieza gratis aquí 👇",
