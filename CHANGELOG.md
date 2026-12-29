@@ -2,12 +2,25 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
-## [1.60.0] · 2026-12-28 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
+## [1.62.0] · 2026-12-29 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
 ### Añadido
 - Guiones `animar-fotos.json` y `entrevista-ia.json` (entrevista a dos voces), sin clips de otros vídeos.
 - `SOLO=desde,hasta` en `render.js`: dibuja solo un tramo, para corregir una escena sin repetir el vídeo.
 ### Cambiado
 - El vídeo de WhatsApp y los Shorts aprobados se adelantan al 28, 29 y 30 de diciembre.
+- Desde el 3 de enero, dos reels al día van también a YouTube.
+
+## [1.61.1] · 2026-12-29 · «Comenta IA» entrega la guía nueva
+### Cambiado
+- ManyChat (F1): el botón lleva a lobosvisionarios.es/gratis. `manychat.py` admite regalos que viven en la web (`enlace`).
+
+## [1.61.0] · 2026-12-29 · Diseño de sonido por escenas
+### Añadido
+- `voz-musica/sonido-cine.py`: 9 arranques, 6 ambientes, silencios, música que cambia con la historia y firma del lobo. Se activa con `"sonido"` en el guion; lo ya aprobado no cambia. Guía en `00-docs/sonido-reels.md`.
+
+## [1.60.0] · 2026-12-29 · Acentos corregidos en las historias destacadas
+### Cambiado
+- 10 vídeos de `historias-destacadas` con la voz regrabada y revisada con `acentos.py` («Todo empezó lejos de casa» sonaba «empezo»). Cinco frases cambian de palabras porque la voz no acertaba.
 
 ## [1.59.0] · 2026-12-28 · La voz pone los acentos en su sitio
 ### Añadido

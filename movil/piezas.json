@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28",
+ "generado": "2026-12-29",
  "piezas": [
   {
    "id": "LV-001",
@@ -2206,17 +2206,38 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Tu primer producto digital en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-29_reel_primer-producto-digital_v2.mp4"
+    "03-contenido/publicado/2026-12-29_reel_primer-producto-digital_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
-    "tiktok"
+    "tiktok",
+    "youtube"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-29T13:45+01:00",
+     "id": "1466556225670023",
+     "enlace": "https://www.facebook.com/reel/1466556225670023/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-29T13:45+01:00",
+     "id": "v_inbox_file~v2.7724705963416078388",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-29T19:55+01:00",
+     "id": "CrqoeDlWJjI",
+     "enlace": "https://www.youtube.com/shorts/CrqoeDlWJjI",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhiGphexOnO/",
    "textos": {
     "tiktok": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -2228,15 +2249,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: Tu primer producto digital en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-29_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-29_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062840871044133945",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2248,15 +2269,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062841313765863491",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2268,15 +2289,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062841711459724809",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2288,15 +2309,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062842169450237313",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2308,15 +2329,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062842791735079843",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2328,15 +2349,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062843566883320938",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2348,22 +2369,29 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "30 días para lanzar tu primer producto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/01.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/02.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/03.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/04.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/05.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/06.jpg",
-    "03-contenido/aprobado/2026-12-29_carrusel_plan-30-dias/07.jpg"
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/01.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/02.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/03.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/04.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/05.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/06.jpg",
+    "03-contenido/publicado/2026-12-29_carrusel_plan-30-dias/07.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-29T19:45+01:00",
+     "id": "1527975407061901_122111560899578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122111560899578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhiwCJwpANV/",
    "textos": {
     "tiktok": "30 días. Un paso pequeño cada día. Tu primer producto, en la calle 🗓️\nSemana 1 eliges, semana 2 creas, semana 3 te das a conocer y la última vendes.\nLlegar a febrero con tu producto publicado depende de una cosa: no saltarte los días.\nGuárdalo, empieza el lunes y compártelo con quien también quiere empezar 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "30 días. Un paso pequeño cada día. Tu primer producto, en la calle 🗓️\nSemana 1 eliges, semana 2 creas, semana 3 te das a conocer y la última vendes.\nLlegar a febrero con tu producto publicado depende de una cosa: no saltarte los días.\nGuárdalo, empieza el lunes y compártelo con quien también quiere empezar 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -2375,15 +2403,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Publica a la misma hora",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-29_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-29_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063021297855482190",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2395,15 +2423,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PREGUNTAS: Lo que más me preguntan",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-29_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-29_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063022171696622910",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2415,17 +2443,37 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "5 palabras para la foto de tu producto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-29_reel_foto-prompt-5-palabras.mp4"
+    "03-contenido/publicado/2026-12-29_reel_foto-prompt-5-palabras.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-29T19:50+01:00",
+     "id": "2207988206777995",
+     "enlace": "https://www.facebook.com/reel/2207988206777995/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-29T19:50+01:00",
+     "id": "v_inbox_file~v2.7724800069626644487",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-29T19:51+01:00",
+     "id": "G_ACItTpTIE",
+     "enlace": "https://www.youtube.com/shorts/G_ACItTpTIE",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhiwdQmT2Wn/",
    "textos": {
     "tiktok": "Tu producto no es feo: la foto sí 📸\nNo le digas a la IA «hazme una foto bonita». Súbele la foto de tu móvil y pégale este prompt:\n«Mejora esta foto de producto: luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.»\nPruébalo en la IA de imágenes que uses y cuéntame cómo te quedó 👇\nGuárdalo para tu próxima foto, y mándaselo a ese amigo que vende con fotos oscuras 🐺\n(Fotos del vídeo generadas con IA, SDXL Turbo; la «de móvil» también es simulada)\n\n#fotografiadeproducto #inteligenciaartificial #emprendedores #ventasporinternet #lobosvisionarios #aprendeentiktok",
     "facebook": "Tu producto no es feo: la foto sí 📸\nNo le digas a la IA «hazme una foto bonita». Súbele la foto de tu móvil y pégale este prompt:\n«Mejora esta foto de producto: luz de estudio suave, fondo neutro, sombra de contacto, lente 85 mm con desenfoque de fondo, tono cálido de catálogo.»\nPruébalo en la IA de imágenes que uses y cuéntame cómo te quedó 👇\nGuárdalo para tu próxima foto, y mándaselo a ese amigo que vende con fotos oscuras 🐺\n(Fotos del vídeo generadas con IA, SDXL Turbo; la «de móvil» también es simulada)\n\n#fotografiadeproducto #inteligenciaartificial #emprendedores #ventasporinternet #lobosvisionarios"
@@ -2437,15 +2485,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-06.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1940_1-quienes-somos-06.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063024309208361179",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2457,15 +2505,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-07.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1940_1-quienes-somos-07.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063024478253250609",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2477,15 +2525,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1940_1-quienes-somos-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063024883408618216",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2497,15 +2545,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-09.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1940_1-quienes-somos-09.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063025024303688364",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2517,15 +2565,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 10/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1940_1-quienes-somos-10.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1940_1-quienes-somos-10.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063025196607317627",
    "textos": {
     "tiktok": "",
     "facebook": ""
