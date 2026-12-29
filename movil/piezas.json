@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28",
+ "generado": "2026-12-29",
  "piezas": [
   {
    "id": "LV-001",
@@ -2206,17 +2206,35 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Tu primer producto digital en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-29_reel_primer-producto-digital_v2.mp4"
+    "03-contenido/publicado/2026-12-29_reel_primer-producto-digital_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-29T13:45+01:00",
+     "id": "1466556225670023",
+     "enlace": "https://www.facebook.com/reel/1466556225670023/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-29T13:45+01:00",
+     "id": "v_inbox_file~v2.7724705963416078388",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "error",
+     "en": "2026-12-29T13:45+01:00",
+     "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhiGphexOnO/",
    "textos": {
     "tiktok": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -2228,15 +2246,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: Tu primer producto digital en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-29_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-29_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062840871044133945",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2248,15 +2266,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062841313765863491",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2268,15 +2286,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062841711459724809",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2288,15 +2306,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062842169450237313",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2308,15 +2326,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062842791735079843",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2328,15 +2346,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Quiénes somos 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4062843566883320938",
    "textos": {
     "tiktok": "",
     "facebook": ""

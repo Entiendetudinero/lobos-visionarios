@@ -2941,22 +2941,40 @@
       "gancho": "Empieza el año con algo que vender",
       "cta": "Guárdalo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-29_reel_primer-producto-digital_v2.mp4"
+        "03-contenido/publicado/2026-12-29_reel_primer-producto-digital_v2.mp4"
       ],
       "pie": "Mito: para vender un producto digital tienes que ser experto 💡\nPor eso tanta gente que sabe cocinar, reformar u organizar nunca vende lo que sabe.\nLa verdad: te basta con saber un poco más que quien empieza. 4 formatos fáciles, un plan de 3 semanas y el prompt para ordenar tu idea, en el vídeo.\nGuárdalo: que 2027 sea el año de tu primer producto 📌",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhiGphexOnO/",
+      "publicado_id": "17955160485379477",
+      "publicado_en": "2026-12-29T13:44+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-29T13:45+01:00",
+          "id": "1466556225670023",
+          "enlace": "https://www.facebook.com/reel/1466556225670023/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-29T13:45+01:00",
+          "id": "v_inbox_file~v2.7724705963416078388",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "error",
+          "en": "2026-12-29T13:45+01:00",
+          "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+        }
+      },
       "formula": "PAS",
       "portada": "03-contenido/aprobado/portadas/LV-046.jpg",
       "titulo_youtube": "No necesitas ser experto para crear tu primer producto digital",
@@ -2980,15 +2998,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-29_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-29_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4062840871044133945",
+      "publicado_id": "18137266039751557",
+      "publicado_en": "2026-12-29T13:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -6857,15 +6875,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4062841313765863491",
+      "publicado_id": "18088880753541477",
+      "publicado_en": "2026-12-29T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -6885,15 +6903,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4062841711459724809",
+      "publicado_id": "18032264060932946",
+      "publicado_en": "2026-12-29T13:49+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -6913,15 +6931,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-03.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4062842169450237313",
+      "publicado_id": "18160062442564516",
+      "publicado_en": "2026-12-29T13:49+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -6941,15 +6959,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4062842791735079843",
+      "publicado_id": "18115805462361725",
+      "publicado_en": "2026-12-29T13:51+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -6969,15 +6987,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-29_1340_1-quienes-somos-05.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4062843566883320938",
+      "publicado_id": "17973481152222229",
+      "publicado_en": "2026-12-29T13:52+01:00",
       "ia": true,
       "redes": [
         "instagram"
