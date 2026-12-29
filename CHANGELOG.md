@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.61.0] · 2026-12-29 · Diseño de sonido por escenas
+### Añadido
+- `voz-musica/sonido-cine.py`: 9 arranques, 6 ambientes, silencios, música que cambia con la historia y firma del lobo. Se activa con `"sonido"` en el guion; lo ya aprobado no cambia. Guía en `00-docs/sonido-reels.md`.
+
 ## [1.60.0] · 2026-12-29 · Acentos corregidos en las historias destacadas
 ### Cambiado
 - 10 vídeos de `historias-destacadas` con la voz regrabada y revisada con `acentos.py` («Todo empezó lejos de casa» sonaba «empezo»). Cinco frases cambian de palabras porque la voz no acertaba.
