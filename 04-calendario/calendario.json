@@ -2954,7 +2954,8 @@
       "redes": [
         "instagram",
         "facebook",
-        "tiktok"
+        "tiktok",
+        "youtube"
       ],
       "estado_redes": {
         "facebook": {
@@ -2970,9 +2971,11 @@
           "tiktok": "SEND_TO_USER_INBOX"
         },
         "youtube": {
-          "estado": "error",
-          "en": "2026-12-29T13:45+01:00",
-          "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+          "estado": "publicado",
+          "en": "2026-12-29T19:55+01:00",
+          "id": "CrqoeDlWJjI",
+          "enlace": "https://www.youtube.com/shorts/CrqoeDlWJjI",
+          "privacidad": "public"
         }
       },
       "formula": "PAS",
