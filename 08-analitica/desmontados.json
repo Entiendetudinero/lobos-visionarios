@@ -70,5 +70,23 @@
   "pct_con_voz": 0,
   "palabras_por_minuto": 0,
   "pulso_musica": 144
+ },
+ {
+  "codigo": "Dhhgu05BjT_",
+  "usuario": "mavgpt",
+  "enlace": "https://www.instagram.com/reel/Dhhgu05BjT_/",
+  "publicado": "2026-12-29",
+  "desmontado": "2026-12-29",
+  "vistas": 123388,
+  "likes": 1114,
+  "comentarios": 454,
+  "duracion": 37.8,
+  "cortes": 12,
+  "segundos_por_plano": 2.9,
+  "cortes_primeros_3s": 2,
+  "idioma": "en",
+  "pct_con_voz": 101,
+  "palabras_por_minuto": 306,
+  "pulso_musica": 144
  }
 ]
