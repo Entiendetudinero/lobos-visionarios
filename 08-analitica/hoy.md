@@ -1,22 +1,22 @@
-# 📊 Analítica Lobo · 2026-12-29
+# 📊 Analítica Lobo · 2026-12-30
 
 ## Nuestras cuentas
 | Cuenta | Seguidores | Desde ayer | 7 días | Mediana vistas | Posts/sem |
 |---|---|---|---|---|---|
-| instagram | 17 | +1 | +13 | 31 | 25,2 |
-| facebook | 14 | +1 | +14 | 16 | 18,5 |
+| instagram | 17 | 0 | +13 | 31 | 24,9 |
+| facebook | 14 | 0 | +14 | 16 | 18,3 |
 | principal | 4.782 | 0 | -3 | 658 | 0,1 |
 
 ### Últimas piezas · instagram
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
-| 2026-12-29 | 3 | 0 | 0 | [Tu producto no es feo: la foto sí 📸 No le digas a la IA «haz](https://www.instagram.com/reel/DhiwdQmT2Wn/) |
+| 2026-12-29 | 4 | 0 | 0 | [Tu producto no es feo: la foto sí 📸 No le digas a la IA «haz](https://www.instagram.com/reel/DhiwdQmT2Wn/) |
 | 2026-12-29 | – | 0 | 0 | [30 días. Un paso pequeño cada día. Tu primer producto, en la](https://www.instagram.com/p/DhiwCJwpANV/) |
-| 2026-12-29 | 67 | 0 | 0 | [Mito: para vender un producto digital tienes que ser experto](https://www.instagram.com/reel/DhiGphexOnO/) |
+| 2026-12-29 | 85 | 0 | 0 | [Mito: para vender un producto digital tienes que ser experto](https://www.instagram.com/reel/DhiGphexOnO/) |
 | 2026-12-28 | 10 | 0 | 0 | [Este reel se publicó solo. Yo ni toqué el móvil 🤖 Antes: pub](https://www.instagram.com/reel/DhgLIX-BB9H/) |
 | 2026-12-28 | 12 | 0 | 0 | [¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲 Mus](https://www.instagram.com/reel/DhfiSo7BV7D/) |
 | 2026-12-28 | 7 | 0 | 0 | [Tu bio tiene 3 segundos para convencer. ¿Los está aprovechan](https://www.instagram.com/reel/Dhfh8kwBNEw/) |
-| 2026-12-27 | 25 | 1 | 0 | [¡Lobo! ¿Qué hiciste? 😳🐺 Mientras yo miraba el atardecer, mi ](https://www.instagram.com/reel/Dhdm1KQRrmh/) |
+| 2026-12-27 | 26 | 1 | 0 | [¡Lobo! ¿Qué hiciste? 😳🐺 Mientras yo miraba el atardecer, mi ](https://www.instagram.com/reel/Dhdm1KQRrmh/) |
 | 2026-12-27 | 10 | 1 | 0 | [No necesitas una idea nueva cada día. Necesitas una fábrica ](https://www.instagram.com/reel/DhdmKaftrGg/) |
 | 2026-12-27 | – | 1 | 1 | [Faltan 10 días para Reyes 👑 Mientras otros esperan a enero, ](https://www.instagram.com/p/Dhc9Qt-DkhP/) |
 | 2026-12-27 | 23 | 1 | 0 | [4 noticias de IA de diciembre que te tocan si vendes por int](https://www.instagram.com/reel/Dhc85N7SANv/) |
@@ -28,7 +28,7 @@
 ### Últimas piezas · facebook
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
-| 2026-12-29 | 2 | 0 | 0 | [Tu producto no es feo: la foto sí 📸 No le digas a la IA «haz](https://www.facebook.com/reel/2207988206777995/) |
+| 2026-12-29 | 5 | 0 | 0 | [Tu producto no es feo: la foto sí 📸 No le digas a la IA «haz](https://www.facebook.com/reel/2207988206777995/) |
 | 2026-12-29 | 9 | 0 | 0 | [Mito: para vender un producto digital tienes que ser experto](https://www.facebook.com/reel/1466556225670023/) |
 | 2026-12-28 | 14 | 0 | 0 | [Este reel se publicó solo. Yo ni toqué el móvil 🤖 Antes: pub](https://www.facebook.com/reel/2626860754462411/) |
 | 2026-12-28 | 20 | 0 | 0 | [¿Te ha salido algo nuevo en WhatsApp? No es casualidad 📲 Mus](https://www.facebook.com/reel/1951661732483665/) |
@@ -54,32 +54,32 @@
 ## Referentes
 | Cuenta | Seguidores | 7 días | Mediana vistas | Interacción | Posts/sem | Palabra clave | Pide enviar |
 |---|---|---|---|---|---|---|---|
-| @maxmaxdata | 2.623.569 | +2.832 | 1.581.663 | 1,82 % | 1,1 | 16 % | 96 % |
-| @dotcsv | 108.070 | +339 | 38.466 | 0,96 % | 0,4 | 0 % | 0 % |
-| @davidg.o | 51.242 | +12.685 | 18.753 | 0,27 % | 17,3 | 72 % | 0 % |
-| @danielmarote | 178.607 | +3.296 | 37.284 | 0,21 % | 8,7 | 96 % | 4 % |
-| @jurgenklaric | 2.208.273 | -1.066 | 128.498 | 0,21 % | 0,5 | 20 % | 0 % |
-| @claudeai | 3.128.420 | +150.592 | 256.418 | 0,17 % | 13,3 | 0 % | 0 % |
-| @melisaescobarta | 565.065 | – | 10.399 | 0,07 % | 9,6 | 16 % | 0 % |
-| @awakpenn | 251.999 | +482 | 15.739 | 0,06 % | 9,1 | 92 % | 0 % |
-| @alamin.8020ai | 117.576 | – | 1.836 | 0,04 % | 24,4 | 96 % | 0 % |
-| @jonhernandezia | 269.441 | +2.900 | 7.433 | 0,02 % | 21,2 | 100 % | 0 % |
-| @handlytech | 991.214 | -906 | 3.062 | 0,02 % | 12,3 | 96 % | 8 % |
-| @danmartell | 3.328.304 | +11.652 | 5.729 | 0,01 % | 58,9 | 12 % | 0 % |
-| @jeremyjamesco | 645.364 | -214 | 39.784 | 0 % | 1,7 | 4 % | 0 % |
-| @sabrina_ramonov | 1.230.021 | +3.442 | 1.144 | 0 % | 58,1 | 92 % | 0 % |
-| @mavgpt | 1.691.165 | +28.451 | 3.926 | 0 % | 70,3 | 84 % | 0 % |
+| @maxmaxdata | 2.623.605 | +2.628 | 1.581.726 | 1,82 % | 1,1 | 16 % | 96 % |
+| @dotcsv | 108.070 | +143 | 38.466 | 0,96 % | 0,4 | 0 % | 0 % |
+| @davidg.o | 51.296 | +12.604 | 18.809 | 0,27 % | 17,2 | 72 % | 0 % |
+| @danielmarote | 178.696 | +2.999 | 37.287 | 0,21 % | 8,6 | 96 % | 4 % |
+| @jurgenklaric | 2.208.263 | -903 | 128.501 | 0,21 % | 0,5 | 20 % | 0 % |
+| @claudeai | 3.130.128 | +129.894 | 256.953 | 0,17 % | 13,2 | 0 % | 0 % |
+| @melisaescobarta | 565.145 | – | 10.403 | 0,07 % | 9,5 | 16 % | 0 % |
+| @awakpenn | 252.017 | +476 | 15.764 | 0,06 % | 9 | 92 % | 0 % |
+| @alamin.8020ai | 117.615 | – | 1.842 | 0,04 % | 24 | 96 % | 0 % |
+| @jonhernandezia | 269.607 | +2.827 | 7.663 | 0,02 % | 20,9 | 100 % | 0 % |
+| @handlytech | 991.213 | -740 | 3.062 | 0,02 % | 12,2 | 96 % | 8 % |
+| @danmartell | 3.328.719 | +10.593 | 8.207 | 0,01 % | 56,8 | 12 % | 0 % |
+| @jeremyjamesco | 645.360 | -205 | 39.786 | 0 % | 1,7 | 4 % | 0 % |
+| @sabrina_ramonov | 1.230.079 | +2.998 | 1.149 | 0 % | 56 | 92 % | 0 % |
+| @mavgpt | 1.692.100 | +22.443 | 3.926 | 0 % | 67,3 | 84 % | 0 % |
 
 ## Piezas que se salen (≥2 veces la mediana de su cuenta, últimos 14 días)
-- **332x** · @davidg.o · 6.233.749 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
-- **167x** · @davidg.o · 3.132.295 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/Dhbtq0IOLva/)
-- **156x** · @mavgpt · 613.016 vistas · 2026-12-28 · [Comment “Safe” and I’ll send you 200 more codes 👇 5 secret ChatGPT codes that protect you ](https://www.instagram.com/reel/DheNl8_hPbD/)
-- **118x** · @danmartell · 676.942 vistas · 2026-12-28 · [He couldn’t believe it🧪](https://www.instagram.com/reel/DhfzRyABHpL/)
-- **79,8x** · @sabrina_ramonov · 91.333 vistas · 2026-12-27 · [Comment “CHIHUAHUA” and I’ll send you everything 👇 What’s the SIMPLEST way to make money o](https://www.instagram.com/reel/Dhd0PjqNiAv/)
-- **62,7x** · @davidg.o · 1.176.599 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
-- **60,5x** · @sabrina_ramonov · 69.191 vistas · 2026-12-27 · [Comment “PRIVACY” and I’ll send you everything 👇 Your family needs a safe word. AI can clo](https://www.instagram.com/reel/DhdY3hLBJLx/)
-- **42,2x** · @davidg.o · 792.226 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
-- **35,9x** · @mavgpt · 140.870 vistas · 2026-12-29 · [Comment “Trade” and I’ll send you the full guide 👇 #ai #claude #stockmarket #daytrading #a](https://www.instagram.com/reel/DhhgltXh_cF/)
-- **33,5x** · @mavgpt · 131.510 vistas · 2026-12-29 · [Comment “Design” and I’ll send you the full setup 👇 Claude just killed front-end designers](https://www.instagram.com/reel/Dhg5Z2htyQY/)
-- **33,1x** · @mavgpt · 130.062 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
-- **31,3x** · @mavgpt · 123.051 vistas · 2026-12-29 · [Comment “Apple” and I’ll send you the full guide 👇 #ai #claude #iphone #claudeai #iphoneti](https://www.instagram.com/reel/Dhhgu05BjT_/)
+- **332x** · @davidg.o · 6.240.685 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
+- **169x** · @davidg.o · 3.170.839 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/Dhbtq0IOLva/)
+- **159x** · @mavgpt · 624.201 vistas · 2026-12-28 · [Comment “Safe” and I’ll send you 200 more codes 👇 5 secret ChatGPT codes that protect you ](https://www.instagram.com/reel/DheNl8_hPbD/)
+- **85,7x** · @danmartell · 703.243 vistas · 2026-12-28 · [He couldn’t believe it🧪](https://www.instagram.com/reel/DhfzRyABHpL/)
+- **80,3x** · @sabrina_ramonov · 92.222 vistas · 2026-12-27 · [Comment “CHIHUAHUA” and I’ll send you everything 👇 What’s the SIMPLEST way to make money o](https://www.instagram.com/reel/Dhd0PjqNiAv/)
+- **62,6x** · @davidg.o · 1.178.031 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
+- **61,1x** · @sabrina_ramonov · 70.180 vistas · 2026-12-27 · [Comment “PRIVACY” and I’ll send you everything 👇 Your family needs a safe word. AI can clo](https://www.instagram.com/reel/DhdY3hLBJLx/)
+- **50,7x** · @mavgpt · 199.155 vistas · 2026-12-29 · [Comment “Trade” and I’ll send you the full guide 👇 #ai #claude #stockmarket #daytrading #a](https://www.instagram.com/reel/DhhgltXh_cF/)
+- **42,1x** · @davidg.o · 792.679 vistas · 2026-12-19 · [Doom vino a Colombia en diciembre y no sobrevivió a la novena 🟢 Buñuelos voladores, guaro,](https://www.instagram.com/reel/DhI_GnuOzsh/)
+- **36,4x** · @mavgpt · 142.880 vistas · 2026-12-29 · [Comment “Design” and I’ll send you the full setup 👇 Claude just killed front-end designers](https://www.instagram.com/reel/Dhg5Z2htyQY/)
+- **35,2x** · @mavgpt · 138.002 vistas · 2026-12-29 · [Comment “Apple” and I’ll send you the full guide 👇 #ai #claude #iphone #claudeai #iphoneti](https://www.instagram.com/reel/Dhhgu05BjT_/)
+- **33,4x** · @mavgpt · 131.026 vistas · 2026-12-27 · [This is the scariest thing I’ve seen with AI 😳 ChatGPT can now guess your phone password j](https://www.instagram.com/reel/DhdCpVuB3US/)
