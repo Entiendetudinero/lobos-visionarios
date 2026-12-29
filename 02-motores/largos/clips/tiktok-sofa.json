@@ -1,8 +1,8 @@
 {
- "sofamovil": "couch phone",
- "sofamujer": "woman couch",
- "sofahombre": "man couch",
- "camamovil": "relaxing smartphone",
- "salonnoche": "sofa scrolling",
- "sillon": "armchair phone"
+ "a": {"q": "sofa smartphone", "videos": 10, "fotos": 14},
+ "b": {"q": "woman sofa phone", "videos": 10, "fotos": 14},
+ "c": {"q": "man sofa phone", "videos": 8, "fotos": 14},
+ "d": {"q": "sitting smartphone home", "videos": 12, "fotos": 10},
+ "e": {"q": "texting home", "videos": 12, "fotos": 6},
+ "f": {"q": "phone bed night", "videos": 10, "fotos": 8}
 }
