@@ -2,6 +2,63 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.60.0] · 2026-12-29 · Acentos corregidos en las historias destacadas
+### Cambiado
+- 10 vídeos de `historias-destacadas` con la voz regrabada y revisada con `acentos.py` («Todo empezó lejos de casa» sonaba «empezo»). Cinco frases cambian de palabras porque la voz no acertaba.
+
+## [1.59.0] · 2026-12-28 · La voz pone los acentos en su sitio
+### Añadido
+- `02-motores/largos/acentos.py`: oye si la palabra suena «empezó» o «empezo». Whisper no lo detectaba.
+### Cambiado
+- `voz-viva.py` repite la toma si el acento cae mal (hasta 6 semillas), revisa también las frases ya guardadas y avisa de las que queden dudosas.
+
+## [1.58.0] · 2026-12-28 · Dos reels aprobados
+### Añadido
+- LV-090 «Lo dejaste en la estantería» (8 ene, 22:40), con su historia LV-H118, y LV-091 «Pregúntale esto antes de pagar» (15 ene, 19:40), con portadas.
+- `reels-pro/guardia.js`: escenas de SMS, chat de IA con teclado y recuadros rojos, anuncio y lobo en la calle.
+
+## [1.57.0] · 2026-12-28 · 50 historias para las destacadas
+### Añadido
+- Motor `02-motores/destacadas-pro`: 5 destacadas de 10 historias (mitad vídeo con voz, mitad imagen) y sus 5 portadas.
+- 49 historias programadas del 29 de diciembre al 2 de enero, una destacada al día: 5 a las 13:40 y 5 a las 19:40. La última de «Únete» la sube Anderson a mano, porque la API no admite el sticker de enlace.
+
+## [1.56.0] · 2026-12-28 · Más bancos de imágenes y sin repetir clips
+### Añadido
+- `buscar-clips.py` ofrece fotos además de vídeos y admite Coverr como segundo banco de vídeos (secreto `COVERR_KEY`); las fotos entran como clip con acercamiento lento.
+- `usados.py`: lista de clips que ya salen en algún vídeo, también en las ramas de otros hilos.
+### Cambiado
+- `clips.yml` ya no baja los vídeos del repo: tarda segundos en vez de minutos.
+- El buscador ya no ofrece clips usados, mira 200 resultados en vez de 20 y da como mucho 2 del mismo autor por búsqueda. `elegir` avisa si algo se repite.
+
+## [1.55.0] · 2026-12-28 · «Mamá, soy yo» sale en Nochevieja
+### Cambiado
+- LV-080 y su historia (LV-H101) pasan del 8 de enero al 31 de diciembre a las 16:40, a petición de Anderson, con una primera línea sobre la palabra secreta en familia. A YouTube, el 8 de enero va LV-078.
+
+## [1.54.0] · 2026-12-28 · Radar del 28 dic: 2 reels (borrador)
+### Añadido
+- LV-088 «Un audio con TU voz pide el pago a otra cuenta» (12 ene, 13:40) y LV-089 «Le pedí a la IA una app de pedidos» (13 ene, 13:40).
+- La app de pedidos de ejemplo, generada con IA: `02-motores/reels-pro/capturas/app-pedidos.html` y sus capturas.
+
+## [1.54.0] · 2026-12-28 · Portadas, títulos de YouTube y camino a la web
+### Añadido
+- `portada` en el calendario: portada propia para los 36 reels programados de Instagram (`03-contenido/aprobado/portadas/`). Sin ella salía el primer fotograma, oscuro y sin titular. Si Instagram la rechaza, el reel sale sin portada.
+- `02-motores/portadas`: plantilla y script para hacerlas (fondos de Pixabay, titular dentro del recorte 3:4 del perfil).
+- `titulo_youtube` y `etiquetas_youtube` en los 19 reels que van al canal, que salían con el nombre interno.
+- Enlace corto `/yt` a la guía gratis, con origen `youtube` hasta Hotmart.
+### Cambiado
+- «Comenta X» en YouTube pasa a ser la dirección de la guía o del curso; en Facebook se añade el enlace del perfil de la página, sin URL en el texto.
+
+## [1.53.0] · 2026-12-28 · Tanda 3 aprobada (8 al 10 ene)
+### Cambiado
+- Aprobados por Anderson 9 reels (LV-078 a LV-086) y 24 historias (LV-H094 a LV-H117). Vídeos en `03-contenido/aprobado/`, unos 20 MB por reel.
+
+## [1.52.0] · 2026-12-27 · Tanda 3 con personas
+### Añadido
+- `reels-pro`: modo `limpio` (sin rejilla, luces ni partículas sobre vídeo real), `cortes` (varios planos por escena) y `luz` fría o cálida. Avisos sobre el vídeo con `sinMovil`.
+- `voz.py`: `"f": n` en cortes, avisos y efectos los coloca al empezar la frase n.
+### Cambiado
+- Tanda 3 (r28 a r38 y 24 historias) con escenas de personas: el dolor y el logro en imagen, a petición de Anderson. Créditos en `largos/clips/ritmo-enero-t3.creditos.txt`.
+
 ## [1.51.0] · 2026-12-27 · Serie «El toque», capítulo 1 aprobado
 ### Añadido
 - Piloto de «El toque», la serie del rey Midas digital: guion `largos/guiones/midas-1.json`, LV-087, aprobado por Anderson: lunes 11 de enero de 2027 a las 19:40.

@@ -18,6 +18,10 @@
   to = "/?src=fb_boton"
   status = 302
 [[redirects]]
+  from = "/yt"
+  to = "/gratis/?src=youtube"
+  status = 302
+[[redirects]]
   from = "/tt"
   to = "/?src=tt_bio"
   status = 302
