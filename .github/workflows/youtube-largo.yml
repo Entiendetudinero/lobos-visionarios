@@ -15,7 +15,6 @@ jobs:
           sparse-checkout: |
             05-publicador
             03-contenido/aprobado/videos-largos
-            03-contenido/publicado
             04-calendario
       - env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
