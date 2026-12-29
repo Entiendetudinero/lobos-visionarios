@@ -37,6 +37,14 @@ def flujo_de(flujos, palabra, dia):
     return None
 
 
+def url_regalo(flujos, f):
+    """Enlace público del regalo: 'enlace' si vive en la web, o la página en regalos/."""
+    if f.get("enlace"):
+        return f["enlace"]
+    r = f.get("regalo")
+    return f"{flujos['base_regalos']}/{r.split('regalos/', 1)[-1]}" if r else ""
+
+
 def url_ok(url):
     try:
         with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=15) as r:
@@ -68,7 +76,7 @@ def revisar(dias=14, web=False):
             continue
         estado = f.get("estado")
         regalo = f.get("regalo")
-        url = f"{flu['base_regalos']}/{regalo.split('regalos/',1)[-1]}" if regalo else ""
+        url = url_regalo(flu, f)
         problema = []
         if estado != "activo":
             problema.append(f"flujo {f['id']} en '{estado}'")
@@ -92,7 +100,7 @@ def textos(palabra):
         sys.exit(f"No hay flujo para {palabra}")
     print(f"# {f['nombre']}  (etiqueta {f.get('etiqueta')})\n")
     if f.get("regalo"):
-        print(f"Enlace del regalo: {flu['base_regalos']}/{f['regalo'].split('regalos/',1)[-1]}\n")
+        print(f"Enlace del regalo: {url_regalo(flu, f)}\n")
     for k, v in f.items():
         if k.startswith(("dm_", "boton_", "respuestas")):
             print(f"## {k}\n" + ("\n".join("- " + x for x in v) if isinstance(v, list) else v) + "\n")
