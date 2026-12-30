@@ -1,0 +1,47 @@
+{
+ "finala": {
+  "q": "father son playing home",
+  "videos": 6,
+  "fotos": 2
+ },
+ "finalb": {
+  "q": "happy child running",
+  "videos": 6,
+  "fotos": 2
+ },
+ "finalc": {
+  "q": "dad child laughing",
+  "videos": 6,
+  "fotos": 2
+ },
+ "finald": {
+  "q": "father daughter hug",
+  "videos": 6,
+  "fotos": 2
+ },
+ "finale": {
+  "q": "toddler running to father",
+  "videos": 6,
+  "fotos": 2
+ },
+ "finalf": {
+  "q": "child jumping bed",
+  "videos": 6,
+  "fotos": 2
+ },
+ "entraa": {
+  "q": "walking corridor night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "entrab": {
+  "q": "tired man night home",
+  "videos": 6,
+  "fotos": 2
+ },
+ "entrac": {
+  "q": "door opening light",
+  "videos": 6,
+  "fotos": 2
+ }
+}
