@@ -4,6 +4,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en 
 
 ## [1.65.0] · 2026-12-30 · Tercera tanda en YouTube y títulos nuevos
 ### Cambiado
+- «¿Me vas a quitar el trabajo? Entrevisté a una IA», programado en YouTube para el 1 de enero a las 18:00.
 - «La historia de Jhon» y «Ese abogado que te arregla los papeles» programados en YouTube.
 - 8 reels de enero llevan título propio para YouTube, en forma de historia o pregunta.
 
