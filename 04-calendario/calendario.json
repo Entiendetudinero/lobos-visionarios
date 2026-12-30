@@ -8423,20 +8423,27 @@
       "gancho": "¿Pasas mucho tiempo en TikTok?",
       "cta": "¿Desde qué país nos ves?",
       "archivos": [
-        "03-contenido/aprobado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
+        "03-contenido/publicado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
       ],
       "pie": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍",
       "hashtags": "#negociosdigitales #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
+      "estado": "publicado",
       "notas": "Solo TikTok. 12 s, prueba fuera del mínimo de 30 s. Aprobado por Anderson el 30 dic, 08:07.",
       "publicado_id": "",
-      "publicado_en": "",
+      "publicado_en": "2026-12-30T22:50+01:00",
       "ia": true,
       "redes": [
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-30T22:50+01:00",
+          "id": "v_inbox_file~v2.7725217369164957714",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "youtube": false,
       "pie_tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍"
     }
