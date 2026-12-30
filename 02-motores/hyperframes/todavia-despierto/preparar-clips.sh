@@ -7,8 +7,8 @@ CAL="eq=saturation=1.08,colorbalance=rm=.06:bm=-.07:rh=.03:bh=-.05"
 c(){ ffmpeg -y -v error -ss $3 -t $4 -i $C/$1.mp4 -vf "fps=30,scale=-2:1920:flags=lanczos,crop=1080:1920:(iw-1080)*$5:0,$6,unsharp=5:5:.4" $X $A/$2.mp4; }
 # puerta con lo que hay detras: fondo, escala, desplazamiento, filtro
 puerta(){ ffmpeg -y -v error -ss $8 -t $6 -i $C/abre_puertaa-2.mp4 -ss 1 -t $6 -i $C/$1.mp4 -filter_complex "[0:v]fps=30,scale=-2:2090:flags=lanczos,crop=1080:1920:1320:0,format=rgba,colorkey=0x45CDAF:0.12:0.07,despill=green[d];[1:v]fps=30,$2,crop=1080:1920:$3:0,$5[b];[d]$4[e];[b][e]overlay=shortest=1,format=yuv420p" $X $A/$7.mp4; }
-puerta nino_duermeb-f1 "scale=-2:1920" 850 "eq=saturation=.45:brightness=-.10,colorbalance=rs=-.12:bs=.16:rm=-.1:bm=.12" "eq=saturation=.8:brightness=.05:gamma=1.35,colorbalance=rm=-.08:bm=.10" 4.6 s1 1.3 &
-puerta finalf-f1 "scale=-2:1920" 1330 "eq=saturation=.9:brightness=-.10,colorbalance=rm=.10:bm=-.12" "$CAL" 2.7 s8a 1.0 &
+puerta nino_duermeb-f1 "scale=-2:1920" 850 "eq=saturation=.45:brightness=-.10,colorbalance=rs=-.12:bs=.16:rm=-.1:bm=.12" "eq=saturation=.8:brightness=.06:gamma=1.75,colorbalance=rm=-.08:bm=.10" 4.6 s1 1.3 &
+puerta finalf-f1 "scale=-2:1920" 1330 "eq=saturation=.9:brightness=-.10,colorbalance=rm=.10:bm=-.12" "$CAL,eq=gamma=1.3" 2.7 s8a 1.0 &
 wait
 c nino_duermeb-f1 s2a 0 4.6 .52 "$FRIO" &
 c abrazod-f2 s2b 0 3.6 .80 "$CAL" &

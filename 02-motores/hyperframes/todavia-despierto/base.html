@@ -64,7 +64,7 @@ tl.fromTo("#vs2a",{filter:"blur(10px)"},{filter:"blur(0px)",duration:.5,ease:"po
 // 2: destello cálido del domingo
 tl.set("#luz",{opacity:0},0);tl.set("#negro",{opacity:0},0);
 tl.to("#luz",{opacity:.9,duration:.2,ease:"power2.in"},8.7);tl.to("#luz",{opacity:0,duration:.7,ease:"power2.out"},8.92);
-tl.to("#vs2b",{filter:"saturate(.1) brightness(.35) blur(8px)",duration:.5,ease:"power2.in"},11.55);
+tl.fromTo("#vs2b",{filter:"saturate(1) brightness(1) blur(0px)"},{immediateRender:false,filter:"saturate(.1) brightness(.35) blur(8px)",duration:.5,ease:"power2.in"},11.55);
 // 3: se le cierran los ojos
 tl.to("#pa",{y:560,duration:.7,ease:"power1.inOut"},14.7);tl.to("#pb",{y:-560,duration:.7,ease:"power1.inOut"},14.7);
 tl.to("#pa",{y:260,duration:.35,ease:"power1.out"},15.45);tl.to("#pb",{y:-260,duration:.35,ease:"power1.out"},15.45);
