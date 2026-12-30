@@ -1,0 +1,1008 @@
+[
+{
+"clip": "demo-1",
+"tono": "intriga",
+"frases": [
+"Mira esta foto. No apartes los ojos.",
+"{golpe}¿Lo has visto?"
+],
+"musica": "cine",
+"entrada": 1.0,
+"nota": "Demostración: foto recreada con un vídeo real",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"latido",
+0.3
+],
+[
+"rise",
+"f1",
+-1.2
+]
+],
+"cola": 1.6
+},
+{
+"clip": "nostalgia-6",
+"tono": "calma",
+"frases": [
+"Se ha movido.",
+"Y a todos nos pasa lo mismo. Pensamos en una foto. En una muy concreta."
+],
+"sub": "#ffcf5c",
+"cola": 0.8
+},
+{
+"clip": "camarafoto-4",
+"tono": "calma",
+"frases": [
+"Esa que guardas en una caja, o al fondo del móvil.",
+"De alguien que ya no está. O de un día que no vuelve."
+],
+"sub": "#ff5f6d",
+"cola": 0.8
+},
+{
+"clip": "nostalgia-4",
+"tono": "intriga",
+"frases": [
+"Lo que más duele no es olvidar su cara. La cara está ahí.",
+"{golpe}Es olvidar cómo sonreía."
+],
+"velo": 0.12,
+"sub": "#ff5f6d",
+"palabra": "CÓMO SONREÍA",
+"en": 1,
+"palabraY": 800,
+"sfx": [
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 1.4
+},
+{
+"clip": "movilella-6",
+"tono": "ilusion",
+"frases": [
+"Hoy vas a aprender a darle unos segundos de vida a una foto. Con inteligencia artificial, gratis, y desde el celular.",
+"Y al final te cuento cómo eso mismo te sirve para vender."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"whoosh",
+0.1
+]
+],
+"cola": 0.7
+},
+{
+"clip": "ancianos-5",
+"tono": "calma",
+"frases": [
+"Imagina a Rosa. Es un personaje, pero todos conocemos a una Rosa.",
+"Tiene sesenta y ocho años, y una sola foto de su marido joven. Sentado frente al mar. Sonriendo a medias.",
+"Su nieta la cogió prestada una tarde. Volvió diez minutos después, y le puso el móvil delante.",
+"{golpe}Rosa no dijo nada. Solo le tocó la cara a la pantalla."
+],
+"musica": "cine",
+"nota": "Personaje de ficción",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"latido",
+"f3",
+-0.8
+]
+],
+"cola": 1.8
+},
+{
+"clip": "retrato-2",
+"tono": "intriga",
+"frases": [
+"Pero primero, la verdad. Porque aquí nadie te la cuenta.",
+"La máquina no sabe cómo sonreía tu abuela."
+],
+"musica": "house",
+"sub": "#ff5f6d",
+"cola": 0.6
+},
+{
+"clip": "retrato-4",
+"tono": "cercano",
+"frases": [
+"Mira la foto y calcula qué movimiento sería creíble. El pelo. Los ojos. Un gesto pequeño.",
+"{alerta}No es un recuerdo. Es una imaginación."
+],
+"sub": "#ffcf5c",
+"cifras": [
+[
+"IMAGINA",
+"no recuerda",
+1,
+0,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 0.8,
+"lento": 1.3
+},
+{
+"clip": "mar-2",
+"tono": "calma",
+"frases": [
+"Si lo tienes claro, es precioso. Si lo olvidas, te engañas.",
+"Con eso en la mano, vamos."
+],
+"sub": "#ffcf5c",
+"cola": 0.6
+},
+{
+"escena": "capitulo",
+"n": "1",
+"t": "La foto",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso uno. Elegir la foto."
+]
+},
+{
+"clip": "abuelo-1",
+"tono": "cercano",
+"frases": [
+"No sirve cualquiera. Y aquí falla casi todo el mundo.",
+"Busca una con la cara grande, bien iluminada, y con los ojos abiertos."
+],
+"musica": "lofi",
+"sub": "#4fd68a",
+"cifras": [
+[
+"CARA GRANDE",
+"buena luz, ojos abiertos",
+1,
+0.3,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.3
+]
+],
+"cola": 0.5,
+"lado": "der"
+},
+{
+"clip": "mesa-3",
+"tono": "cercano",
+"frases": [
+"Una persona, mejor que diez.",
+"En una foto de grupo, la máquina se lía. Y te cambia la cara del primo."
+],
+"sub": "#ffcf5c",
+"cola": 0.6,
+"lento": 1.35
+},
+{
+"clip": "descanso-3",
+"tono": "cercano",
+"frases": [
+"¿Está en papel? Ponla junto a una ventana, de día, sin flash.",
+"Haz la foto desde arriba, bien recta, y recorta los bordes."
+],
+"sub": "#4fd68a",
+"cifras": [
+[
+"SIN FLASH",
+"junto a una ventana",
+0,
+1.6,
+"#4fd68a"
+],
+[
+"RECTA",
+"y sin bordes",
+1,
+0.6,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+1.6
+],
+[
+"pop",
+"f1",
+0.6
+]
+],
+"cola": 0.6,
+"lado": "izq"
+},
+{
+"clip": "caja-5",
+"tono": "calma",
+"frases": [
+"Y guarda siempre la original. La animada es un regalo. La original es tu historia."
+],
+"sub": "#ffcf5c",
+"cola": 0.9
+},
+{
+"escena": "capitulo",
+"n": "2",
+"t": "El camino fácil",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso dos. El camino fácil. Google Fotos."
+]
+},
+{
+"clip": "mostrador-4",
+"tono": "cercano",
+"frases": [
+"Puede que ya la tengas en el móvil. Ábrela, y toca Crear, abajo.",
+"Después, Foto a vídeo. Y eliges tu foto."
+],
+"musica": "lofi",
+"sub": "#4fd68a",
+"cifras": [
+[
+"CREAR",
+"abajo, en Google Fotos",
+0,
+2.4,
+"#4fd68a"
+],
+[
+"FOTO A VÍDEO",
+"y eliges tu foto",
+1,
+0.4,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+2.4
+],
+[
+"pop",
+"f1",
+0.4
+]
+],
+"cola": 0.6
+},
+{
+"clip": "demo-2",
+"tono": "cercano",
+"frases": [
+"Verás una opción que se llama Movimientos sutiles. Empieza por esa.",
+"{ilusion}Un parpadeo. Una sonrisa que empieza. Con eso basta."
+],
+"nota": "Demostración: foto recreada con un vídeo real",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"rise",
+"f1",
+-1.0
+]
+],
+"cola": 1.6
+},
+{
+"clip": "firma-6",
+"tono": "cercano",
+"frases": [
+"Tres cosas que debes saber. Tiene un límite de vídeos al día.",
+"La foto tiene que estar en tu copia de seguridad. Y no está en todos los países.",
+"Si no te aparece, tranquilo. Vamos al plan B."
+],
+"sub": "#ffcf5c",
+"cifras": [
+[
+"LÍMITE",
+"de vídeos al día",
+0,
+1.6,
+"#ffcf5c"
+],
+[
+"COPIA",
+"de seguridad activada",
+1,
+0.2,
+"#ffcf5c"
+],
+[
+"PAÍSES",
+"no está en todos",
+1,
+2.8,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+1.6
+],
+[
+"pop",
+"f1",
+0.2
+],
+[
+"pop",
+"f1",
+2.8
+]
+],
+"cola": 0.7,
+"lento": 2
+},
+{
+"clip": "boda-1",
+"tono": "cercano",
+"frases": [
+"Y un detalle. Si tu foto es horizontal, Google la recorta para dejarla en vertical.",
+"Así que mira bien los bordes. Nadie quiere cortar a la abuela."
+],
+"sub": "#ffcf5c",
+"cola": 0.7
+},
+{
+"escena": "capitulo",
+"n": "3",
+"t": "El control",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso tres. El control. Google Flow."
+]
+},
+{
+"clip": "piensa-3",
+"tono": "cercano",
+"frases": [
+"Flow es el taller de vídeo de Google. Aquí ya no eliges un botón. Aquí das una orden.",
+"{intriga}Y tienes cincuenta créditos gratis. Cada día."
+],
+"musica": "house",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"50 CRÉDITOS",
+"gratis, cada día",
+1,
+0.3,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"ding",
+"f1",
+0.3
+]
+],
+"nota": "Datos de diciembre de 2026",
+"cola": 0.7
+},
+{
+"clip": "firma-3",
+"tono": "intriga",
+"frases": [
+"Hagamos la cuenta, que las matemáticas no fallan.",
+"Un clip corto cuesta diez. Cincuenta entre diez, cinco.",
+"{golpe}Cinco fotos vivas al día. Sin pagar nada."
+],
+"sub": "#ffcf5c",
+"nota": "Con Veo 3.1 Lite, diciembre de 2026",
+"cifras": [
+[
+"10 CRÉDITOS",
+"cada clip corto",
+1,
+0.1
+],
+[
+"5 AL DÍA",
+"sin pagar nada",
+2,
+0.1,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+],
+[
+"subida",
+"f2",
+-0.7,
+0.7
+],
+[
+"impact",
+"f2",
+0.1
+]
+],
+"cola": 1.0
+},
+{
+"clip": "mesa-4",
+"tono": "ilusion",
+"frases": [
+"Lo que no gastas hoy, mañana no se acumula.",
+"Así que en una semana, con cinco minutos cada noche, tienes el álbum de tu familia entero."
+],
+"sub": "#ffcf5c",
+"cola": 0.8
+},
+{
+"escena": "capitulo",
+"n": "4",
+"t": "La orden",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso cuatro. La orden. Aquí está el secreto."
+]
+},
+{
+"clip": "retrato-1",
+"tono": "intriga",
+"frases": [
+"Casi todos escriben: anima esta foto.",
+"{alerta}Y la máquina hace lo que quiere. Le inventa una carcajada. Le cambia los dientes."
+],
+"musica": "lofi",
+"sub": "#ff5f6d",
+"burbujas": [
+[
+"yo",
+"Anima esta foto",
+0,
+1.2,
+"tacha"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+1.2
+],
+[
+"glitch",
+"f1",
+0
+]
+],
+"cola": 0.7
+},
+{
+"clip": "mujersonrie-6",
+"tono": "cercano",
+"frases": [
+"Una buena orden tiene tres partes.",
+"Qué se mueve. Cuánto se mueve. Y lo más importante, qué no se toca."
+],
+"sub": "#ffcf5c",
+"cifras": [
+[
+"1",
+"qué se mueve",
+1,
+0.0,
+"#4fd68a"
+],
+[
+"2",
+"cuánto se mueve",
+1,
+1.1,
+"#ffcf5c"
+],
+[
+"3",
+"qué NO se toca",
+1,
+2.6,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0
+],
+[
+"pop",
+"f1",
+1.1
+],
+[
+"impact",
+"f1",
+2.6
+]
+],
+"cola": 0.7,
+"lado": "der"
+},
+{
+"escena": "chat",
+"tono": "cercano",
+"musica": "cine",
+"desde": 0.5,
+"sfx": [
+[
+"teclas",
+0.5,
+4
+],
+[
+"ding",
+5.4
+]
+],
+"p": "Anima esta foto. Parpadea despacio y empieza a sonreír. El viento mueve un poco el pelo. Movimiento lento, cámara fija. No cambies la cara, la ropa ni el fondo. Sin texto y sin música.",
+"r": [
+"Se mueve: ojos, sonrisa y pelo",
+"Cuánto: lento, cámara fija",
+"No se toca: cara, ropa y fondo"
+],
+"frases": [
+"Mira esta. Parpadea despacio y empieza a sonreír. El viento mueve un poco el pelo.",
+"Movimiento lento, cámara fija. No cambies la cara, la ropa ni el fondo.",
+"Pausa el vídeo y cópiala. También la tienes en la descripción."
+],
+"cola": 2.0
+},
+{
+"clip": "demo-3",
+"tono": "calma",
+"frases": [
+"{calma}Y entonces, pasa esto."
+],
+"nota": "Demostración: foto recreada con un vídeo real",
+"musica": "cine",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"rise",
+"f0+",
+0.2
+]
+],
+"cola": 5.0
+},
+{
+"clip": "abuelo-4",
+"tono": "cercano",
+"frases": [
+"Si queda extraña, no la des por perdida. Pide menos movimiento, y prueba otra vez.",
+"Menos es más. Una sonrisa pequeña emociona. Una carcajada inventada, asusta."
+],
+"musica": "lofi",
+"sub": "#4fd68a",
+"cola": 0.8
+},
+{
+"clip": "llamada-1",
+"tono": "cercano",
+"frases": [
+"¿Y si ninguna de las dos te funciona? La inteligencia artificial de Meta también anima fotos gratis, con un límite diario.",
+"Tampoco ha llegado a todos los países. Pero con tres puertas, alguna se abre."
+],
+"sub": "#ffcf5c",
+"cola": 0.7
+},
+{
+"clip": "cafetaza-6",
+"tono": "cercano",
+"frases": [
+"Y tres errores que lo estropean. El primero, animar una foto borrosa. Si tú no distingues los ojos, la máquina se los inventa.",
+"El segundo, pedirle que hable. La boca es lo más difícil, y es lo primero que se nota."
+],
+"sub": "#ff5f6d",
+"cifras": [
+[
+"BORROSA",
+"se inventa los ojos",
+0,
+2.6,
+"#ff5f6d"
+],
+[
+"QUE HABLE",
+"la boca se nota",
+1,
+0.8,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"glitch",
+"f0",
+2.6
+],
+[
+"glitch",
+"f1",
+0.8
+]
+],
+"cola": 0.6
+},
+{
+"clip": "lagrima-6",
+"tono": "cercano",
+"frases": [
+"Y el tercero, quedarte con el primer intento. Haz tres. Míralos con calma.",
+"{calma}Y quédate con el que te haga callar."
+],
+"sub": "#4fd68a",
+"cola": 1.1
+},
+{
+"escena": "capitulo",
+"n": "5",
+"t": "Las líneas rojas",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso cinco. Las líneas rojas."
+]
+},
+{
+"clip": "padrehija-4",
+"tono": "alerta",
+"frases": [
+"Esto toca el corazón de la gente. Así que con cuidado.",
+"Si la foto es de otra persona, pide permiso. Si es de alguien que ya no está, pregunta antes a su familia."
+],
+"musica": "cine",
+"sub": "#ff5f6d",
+"cola": 0.8
+},
+{
+"clip": "bebe-3",
+"tono": "intriga",
+"frases": [
+"Para ti puede ser un regalo. Para tu tía, puede ser un golpe.",
+"No subas fotos de los niños de otros. Y no le pongas a nadie palabras que nunca dijo."
+],
+"sub": "#ff5f6d",
+"cola": 0.8
+},
+{
+"clip": "camarafoto-3",
+"tono": "cercano",
+"frases": [
+"Y si la publicas, dilo. Animada con inteligencia artificial.",
+"No le quita magia. Le da confianza."
+],
+"sub": "#4fd68a",
+"cola": 0.8
+},
+{
+"clip": "album-6",
+"tono": "ilusion",
+"frases": [
+"¿Quieres que no se pierda en un chat? Haz esto.",
+"Imprime la foto. Sube el vídeo a una carpeta privada, y crea un código QR con el enlace.",
+"Pégalo por detrás. Quien le da la vuelta al marco, apunta con el móvil, y la foto se mueve.",
+"{ilusion}Ese regalo no se compra en ninguna tienda."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"1 · IMPRIME",
+"la foto",
+1,
+0.1,
+"#4fd68a"
+],
+[
+"2 · CÓDIGO QR",
+"con el enlace al vídeo",
+1,
+2.6,
+"#4fd68a"
+],
+[
+"3 · PÉGALO",
+"detrás del marco",
+2,
+0.1,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+],
+[
+"pop",
+"f1",
+2.6
+],
+[
+"ding",
+"f2",
+0.1
+]
+],
+"cola": 1.1,
+"ini": 3,
+"lento": 1.15
+},
+{
+"clip": "auriculares-6",
+"tono": "calma",
+"frases": [
+"Y si guardas un mensaje de voz de esa persona, ponlo de fondo. Su voz de verdad. No una imitada.",
+"{calma}Ahí es donde se rompe todo el mundo."
+],
+"musica": "cine",
+"sub": "#ffcf5c",
+"cola": 1.4,
+"lento": 1.2
+},
+{
+"escena": "capitulo",
+"n": "6",
+"t": "Para vender",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso seis. Y ahora, lo que te prometí."
+]
+},
+{
+"clip": "demo-4",
+"tono": "intriga",
+"frases": [
+"Piensa en una cafetería de barrio. Tiene una foto del café en su perfil. Quieta. Igual que todas.",
+"Nadie se detiene."
+],
+"musica": "house",
+"nota": "Demostración: foto recreada con un vídeo real",
+"sub": "#ff5f6d",
+"cola": 0.7
+},
+{
+"clip": "demo-5",
+"tono": "ilusion",
+"frases": [
+"{ilusion}Y ahora, el vapor sube.",
+"{ilusion}Casi lo hueles."
+],
+"nota": "Demostración: foto recreada con un vídeo real",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"rise",
+0.0
+],
+[
+"ding",
+"f0",
+0.2
+]
+],
+"cola": 1.8
+},
+{
+"clip": "flores-1",
+"tono": "ilusion",
+"frases": [
+"Es la misma foto que ya tenías. Solo le diste unos segundos de vida.",
+"El humo del pan recién hecho. Las flores con un poco de viento. El brillo de un anillo."
+],
+"sub": "#ffcf5c",
+"cola": 0.8
+},
+{
+"clip": "joya-6",
+"tono": "cercano",
+"frases": [
+"Pero la regla es la misma. Mueve la luz, el humo, la cámara. Nunca el producto.",
+"{alerta}Si en el vídeo se ve mejor que en la mano, no vendiste. Engañaste."
+],
+"sub": "#ff5f6d",
+"cifras": [
+[
+"EL PRODUCTO",
+"no se toca",
+0,
+3.2,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"sello",
+"f0",
+3.2
+]
+],
+"cola": 0.9
+},
+{
+"clip": "boda-6",
+"tono": "cercano",
+"frases": [
+"Y hay quien lo convierte en un servicio. Vídeos de recuerdo para una boda, un cumpleaños, unas bodas de oro.",
+"No es dinero fácil. Es escuchar a una familia, y cuidar lo que te presta."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"cola": 0.9
+},
+{
+"clip": "camarafoto-5",
+"tono": "alerta",
+"frases": [
+"Te propongo algo para esta semana. Tres noches."
+],
+"musica": "house",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"cola": 0.4
+},
+{
+"escena": "lista",
+"t": "Tres noches",
+"items": [
+"Noche 1: busca la foto",
+"Noche 2: dale vida, con poco",
+"Noche 3: enséñasela a alguien"
+],
+"tono": "cercano",
+"frases": [
+"La primera, busca la foto. Solo eso.",
+"La segunda, dale vida. Con poco movimiento.",
+"La tercera, enséñasela a alguien. En persona. No por mensaje."
+],
+"cola": 0.8
+},
+{
+"clip": "manosviejas-1",
+"tono": "calma",
+"frases": [
+"Siéntate al lado de tu madre. Pon la foto en su mano.",
+"{calma}Y no digas nada."
+],
+"musica": "epico",
+"sub": "#ffcf5c",
+"cola": 2.2
+},
+{
+"clip": "pareja-2",
+"tono": "ilusion",
+"frases": [
+"No mires la pantalla. Mírala a ella.",
+"{golpe}Eso sí es un recuerdo de verdad."
+],
+"sub": "#ffcf5c",
+"palabra": "UN RECUERDO DE VERDAD",
+"en": 1,
+"palabraY": 800,
+"sfx": [
+[
+"subida",
+"f1",
+-0.7,
+0.7
+],
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 1.6,
+"ini": 8
+},
+{
+"clip": "camarafoto-2",
+"tono": "cercano",
+"frases": [
+"¿A quién verías moverse otra vez, aunque fueran cinco segundos? Cuéntamelo en los comentarios. Los leo todos.",
+"Y si quieres empezar con la inteligencia artificial, la guía gratis está en la descripción."
+],
+"sub": "#ffcf5c",
+"cola": 0.8,
+"ini": 72
+},
+{
+"escena": "final",
+"tono": "ilusion",
+"sfx": [
+[
+"boom",
+3.2
+]
+],
+"cta": "Guía gratis: lobosvisionarios.es/yt",
+"cta2": "Instagram: @lobosvisionariosia",
+"frases": [
+"Que la máquina haga lo repetitivo.",
+"{golpe}Y tú, vuelve a vivir."
+],
+"cola": 4.5
+}
+]

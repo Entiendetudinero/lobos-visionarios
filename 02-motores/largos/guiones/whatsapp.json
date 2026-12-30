@@ -1,0 +1,1333 @@
+[
+{
+"clip": "elena-1",
+"tono": "intriga",
+"frases": [
+"Son las once de la noche. Y otra vez miras el móvil.",
+"Dos palomitas azules.",
+"{golpe}Y silencio."
+],
+"musica": "cine",
+"entrada": 0.8,
+"sub": "#ff5f6d",
+"burbujas": [
+[
+"yo",
+"Hola, ¿te interesó? 😊",
+0,
+0.6,
+"visto"
+],
+[
+"yo",
+"Me quedan pocas 🙏",
+1,
+0.1,
+"visto"
+]
+],
+"sfx": [
+[
+"boom",
+0.2
+],
+[
+"pop",
+"f0",
+0.6
+],
+[
+"pop",
+"f1",
+0.1
+],
+[
+"latido",
+"f2",
+-0.6
+],
+[
+"impact",
+"f2",
+0
+]
+],
+"cola": 1.2,
+"lado": "izq",
+"luz": "eq=gamma=1.35"
+},
+{
+"clip": "movilcama-4",
+"tono": "calma",
+"frases": [
+"Lo leyó. No contestó.",
+"Y tú ya estás pensando en escribirle otra vez.",
+"Borras. Escribes. Vuelves a borrar."
+],
+"sub": "#ff5f6d",
+"sfx": [
+[
+"teclas",
+"f2",
+0,
+2
+]
+],
+"cola": 0.6
+},
+{
+"clip": "tristeventana-1",
+"tono": "intriga",
+"frases": [
+"Porque nadie te lo dice, pero vender así da vergüenza.",
+"{golpe}Sientes que molestas."
+],
+"velo": 0.15,
+"sub": "#ff5f6d",
+"palabra": "SIENTES QUE MOLESTAS",
+"en": 1,
+"sfx": [
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 1.0,
+"palabraY": 800
+},
+{
+"clip": "entrega-6",
+"tono": "ilusion",
+"frases": [
+"Quédate. Hoy vamos a darle la vuelta.",
+"A que seas tú quien contesta, y no quien persigue."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"whoosh",
+0.1
+]
+],
+"cola": 0.7
+},
+{
+"clip": "velas-1",
+"tono": "cercano",
+"frases": [
+"Te presento a Elena. Es un personaje, pero seguro que la conoces.",
+"Hace velas a mano, en la mesa de su cocina.",
+"Las vende por WhatsApp, entre la cena y dormir a los niños."
+],
+"nota": "Personaje de ficción",
+"sub": "#ffcf5c",
+"cola": 0.5
+},
+{
+"clip": "cenasola-3",
+"tono": "intriga",
+"frases": [
+"Vamos a hacer la cuenta de sus noches.",
+"Treinta chats al día. Cuatro minutos cada uno.",
+"{alerta}Son dos horas. Todos los días."
+],
+"velo": 0.05,
+"nota": "Ejemplo inventado: pon tus números",
+"sub": "#ff5f6d",
+"cifras": [
+[
+"30 CHATS",
+"4 minutos cada uno",
+1,
+0.1
+],
+[
+"2 HORAS",
+"cada día",
+2,
+0.1,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+],
+[
+"subida",
+"f2",
+-0.7,
+0.7
+],
+[
+"impact",
+"f2",
+0.1
+]
+],
+"cola": 0.8,
+"luz": "eq=gamma=1.2"
+},
+{
+"clip": "elena-4",
+"tono": "intriga",
+"frases": [
+"Veintiséis días al mes. Cincuenta y dos horas.",
+"{golpe}Más de seis jornadas de trabajo, contestando casi siempre lo mismo."
+],
+"nota": "Ejemplo inventado: pon tus números",
+"sub": "#ff5f6d",
+"cifras": [
+[
+"52 HORAS",
+"al mes",
+0,
+1.2
+],
+[
+"6 JORNADAS",
+"y media, contestando lo mismo",
+1,
+0,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"latido",
+0.2
+],
+[
+"pop",
+"f0",
+1.2
+],
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 0.9,
+"luz": "eq=gamma=1.35"
+},
+{
+"clip": "piensaella-3",
+"tono": "calma",
+"frases": [
+"Y lo peor no son las horas.",
+"Es la cena que se enfría, y el te escucho sin levantar la vista del móvil."
+],
+"musica": "cine",
+"sub": "#ff5f6d",
+"cola": 1.0
+},
+{
+"clip": "elena-2",
+"tono": "calma",
+"frases": [
+"Un martes, su madre la llamó por teléfono.",
+"Elena miró la pantalla y no contestó. Tenía clientes escribiendo.",
+"{golpe}Esa noche, ninguno compró."
+],
+"sub": "#ff5f6d",
+"sfx": [
+[
+"vibra",
+"f0+",
+0
+],
+[
+"impact",
+"f2",
+0
+]
+],
+"cola": 1.3,
+"ini": 9
+},
+{
+"clip": "multitud-5",
+"tono": "intriga",
+"frases": [
+"Ahora, la parte que cambia todo.",
+"La gente no se calla porque no quiera.",
+"Casi siempre se calla por una de estas tres cosas."
+],
+"musica": "house",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"whoosh",
+0.1
+]
+],
+"cola": 0.5
+},
+{
+"clip": "esperamovil-5",
+"tono": "cercano",
+"frases": [
+"No entendió bien qué vendes.",
+"No era su momento.",
+"O todavía no confía en ti."
+],
+"sub": "#ffcf5c",
+"velo": 0.1,
+"cifras": [
+[
+"1",
+"no lo entendió",
+0,
+0.1,
+"#ffcf5c"
+],
+[
+"2",
+"no era su momento",
+1,
+0.1,
+"#ffcf5c"
+],
+[
+"3",
+"aún no confía",
+2,
+0.1,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+0.1
+],
+[
+"pop",
+"f1",
+0.1
+],
+[
+"pop",
+"f2",
+0.1
+]
+],
+"cola": 0.6,
+"lado": "der"
+},
+{
+"clip": "saluda-3",
+"tono": "alerta",
+"frases": [
+"Y ninguna de las tres se arregla insistiendo.",
+"{golpe}Se arreglan antes. En cómo recibes."
+],
+"palabra": "EN CÓMO RECIBES",
+"en": 1,
+"sub": "#ffcf5c",
+"sfx": [
+[
+"subida",
+"f1",
+-0.7,
+0.7
+],
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 1.0,
+"palabraY": 800
+},
+{
+"escena": "capitulo",
+"n": "1",
+"t": "La puerta",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso uno. La puerta."
+]
+},
+{
+"clip": "barista-5",
+"tono": "intriga",
+"frases": [
+"Imagina que entras en una tienda y nadie te mira.",
+"Pues eso siente quien te escribe y espera cinco horas."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"cola": 0.5
+},
+{
+"clip": "correo-5",
+"tono": "cercano",
+"frases": [
+"Descarga WhatsApp Business, la aplicación para negocios.",
+"Entra en Herramientas, y busca Mensaje de bienvenida.",
+"Lo recibe quien te escribe por primera vez, aunque estés durmiendo."
+],
+"sub": "#4fd68a",
+"cifras": [
+[
+"HERRAMIENTAS",
+"Mensaje de bienvenida",
+1,
+0.1,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+]
+],
+"cola": 0.5,
+"lado": "der"
+},
+{
+"clip": "sonrie-1",
+"tono": "cercano",
+"frases": [
+"Pero no escribas: hola, en breve le atendemos. Eso no lo dice nadie.",
+"Escribe como hablas tú."
+],
+"sub": "#4fd68a",
+"burbujas": [
+[
+"yo",
+"Hola, en breve le atendemos.",
+0,
+0.8,
+"tacha"
+],
+[
+"yo",
+"¡Hola! Soy Elena 🕯️ Hago velas a mano. Te contesto antes de las 8. ¿Es para ti o para regalar?",
+1,
+0.2,
+"ok"
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"pop",
+"f0",
+0.8
+],
+[
+"glitch",
+"f0",
+2.4
+],
+[
+"ding",
+"f1",
+0.2
+]
+],
+"cola": 3.4,
+"lado": "izq"
+},
+{
+"clip": "sonrie-5",
+"tono": "ilusion",
+"frases": [
+"¿Ves lo que pasó? Dice quién es, qué hace y cuándo contesta.",
+"Y termina con una pregunta fácil."
+],
+"sub": "#4fd68a",
+"cola": 0.7
+},
+{
+"clip": "saluda-6",
+"tono": "cercano",
+"frases": [
+"Y para la madrugada, crea también un Mensaje de ausencia, con tu horario.",
+"Así el cliente sabe que no lo ignoras. Estás descansando.",
+"Y tú también lo sabes."
+],
+"sub": "#4fd68a",
+"cifras": [
+[
+"HERRAMIENTAS",
+"Mensaje de ausencia",
+0,
+1.0,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+1.0
+]
+],
+"cola": 0.9,
+"lado": "der"
+},
+{
+"escena": "capitulo",
+"n": "2",
+"t": "La pregunta",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso dos. La pregunta."
+]
+},
+{
+"clip": "preocupa-6",
+"tono": "cercano",
+"frases": [
+"Llega el mensaje más temido.",
+"{intriga}Precio."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"burbujas": [
+[
+"otro",
+"Precio?",
+1,
+0
+]
+],
+"sfx": [
+[
+"ding",
+"f1",
+0
+]
+],
+"cola": 0.8,
+"lado": "izq"
+},
+{
+"clip": "agobio-3",
+"tono": "intriga",
+"frases": [
+"Si contestas solo un número, le das una cosa que comparar.",
+"{alerta}Y siempre habrá alguien más barato."
+],
+"sub": "#ff5f6d",
+"burbujas": [
+[
+"otro",
+"Precio?",
+0,
+-1
+],
+[
+"yo",
+"18 USD",
+0,
+0.3,
+"visto"
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"pop",
+"f0",
+0.3
+],
+[
+"latido",
+"f1",
+0
+]
+],
+"cola": 0.8
+},
+{
+"clip": "sonrie-4",
+"tono": "cercano",
+"frases": [
+"No escondas el precio. Eso también cansa.",
+"Dalo, explica qué incluye, y pregunta."
+],
+"sub": "#4fd68a",
+"burbujas": [
+[
+"otro",
+"Precio?",
+0,
+-1
+],
+[
+"yo",
+"18 USD, con caja y tarjeta escrita a mano.",
+1,
+0.2,
+"ok"
+],
+[
+"yo",
+"¿Para quién es? Así te digo qué aroma le va.",
+1,
+1.7,
+"ok"
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"pop",
+"f1",
+0.2
+],
+[
+"pop",
+"f1",
+1.7
+]
+],
+"cola": 2.4,
+"lado": "izq"
+},
+{
+"clip": "abuela-2",
+"tono": "calma",
+"frases": [
+"Para mi madre, contesta. Cumple setenta.",
+"{ilusion}Y ahí ya no estás vendiendo una vela."
+],
+"musica": "cine",
+"sub": "#ffcf5c",
+"burbujas": [
+[
+"otro",
+"Para mi madre ❤️",
+0,
+0.1
+],
+[
+"otro",
+"Cumple 70",
+0,
+1.6
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"ding",
+"f0",
+0.1
+],
+[
+"pop",
+"f0",
+1.6
+]
+],
+"cola": 0.7,
+"lado": "izq"
+},
+{
+"clip": "regalo-2",
+"tono": "ilusion",
+"frases": [
+"Estás ayudando a alguien a no llegar con las manos vacías."
+],
+"sub": "#ffcf5c",
+"cola": 1.3
+},
+{
+"clip": "agotado-4",
+"tono": "cercano",
+"lado": "izq",
+"musica": "lofi",
+"sub": "#4fd68a",
+"nota": "Ejemplo inventado",
+"frases": [
+"{intriga}¿Y si te dicen que está caro?",
+"No bajes el precio corriendo. Primero, pregunta.",
+"Te entiendo. ¿Qué presupuesto tenías pensado?",
+"Quizá le encaja la vela pequeña. O quizá no es tu cliente, y tampoco pasa nada."
+],
+"burbujas": [
+[
+"otro",
+"Está caro 😕",
+0,
+0.3
+],
+[
+"yo",
+"Te entiendo 😊 ¿Qué presupuesto tenías pensado?",
+2,
+0.1,
+"ok"
+]
+],
+"sfx": [
+[
+"ding",
+"f0",
+0.3
+],
+[
+"pop",
+"f2",
+0.1
+]
+],
+"cola": 1.2
+},
+{
+"escena": "capitulo",
+"n": "3",
+"t": "La memoria",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso tres. La memoria. Aquí entra la inteligencia artificial."
+]
+},
+{
+"clip": "escribe-1",
+"tono": "cercano",
+"frases": [
+"Abre tus últimos chats, y copia veinte preguntas de verdad.",
+"{alerta}Quita los nombres, los teléfonos y las direcciones. Eso no se comparte con nadie."
+],
+"musica": "house",
+"sub": "#4fd68a",
+"cifras": [
+[
+"20",
+"preguntas reales",
+0,
+1.0,
+"#4fd68a"
+],
+[
+"SIN DATOS",
+"ni nombres ni teléfonos",
+1,
+0.2,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+1.0
+],
+[
+"sello",
+"f1",
+0.2
+]
+],
+"cola": 0.6
+},
+{
+"escena": "chat",
+"tono": "cercano",
+"sfx": [
+[
+"teclas",
+0.6,
+4
+],
+[
+"ding",
+5.4
+]
+],
+"desde": 0.6,
+"p": "Vendo velas hechas a mano. Estas son 20 preguntas reales de clientes. Agrúpalas y escribe una respuesta corta para cada grupo, de máximo 40 palabras, cercana y sin presionar. Termina cada una con una pregunta fácil.",
+"r": [
+"Precio · 6 preguntas",
+"Envíos · 5 preguntas",
+"Aromas · 4 preguntas",
+"Regalo · 5 preguntas"
+],
+"frases": [
+"Ahora se las das a tu asistente, el que uses, con este encargo.",
+"Que las agrupe. Que escriba una respuesta corta para cada grupo. Y que termine con una pregunta.",
+"Pausa el vídeo si quieres copiarlo."
+],
+"cola": 2.2
+},
+{
+"clip": "agenda-5",
+"tono": "cercano",
+"frases": [
+"Léelas en voz alta. Si no suenan a ti, cámbialas.",
+"Y guárdalas en Herramientas, en Respuestas rápidas."
+],
+"sub": "#4fd68a",
+"cifras": [
+[
+"RESPUESTAS RÁPIDAS",
+"Herramientas",
+1,
+0.8,
+"#4fd68a"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.8
+]
+],
+"cola": 0.5,
+"lado": "der"
+},
+{
+"clip": "movilcama-1",
+"tono": "ilusion",
+"frases": [
+"Desde ese día escribes una barra, eliges, y listo.",
+"Lo que te costaba cuatro minutos, ahora son segundos.",
+"{alerta}Pero léelo antes de enviarlo. Al otro lado hay una persona."
+],
+"sub": "#4fd68a",
+"burbujas": [
+[
+"yo",
+"/envios",
+0,
+0.4,
+"ok"
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"teclas",
+"f0",
+0.2,
+0.8
+],
+[
+"whoosh",
+"f1",
+0
+]
+],
+"cola": 0.8
+},
+{
+"clip": "cuento-2",
+"tono": "intriga",
+"frases": [
+"Y un truco que casi nadie usa.",
+"Pega tu mensaje de venta, y pídele que lo lea como si fuera tu cliente, cansado, a las nueve de la noche.",
+"Que te diga en qué frase dejaría de leer.",
+"{golpe}Duele un poco. Pero arregla mucho."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"MODO CLIENTE",
+"cansado, a las nueve de la noche",
+1,
+1.2,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+1.2
+],
+[
+"impact",
+"f3",
+0
+]
+],
+"cola": 0.8
+},
+{
+"escena": "capitulo",
+"n": "4",
+"t": "El último mensaje",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso cuatro. El último mensaje."
+]
+},
+{
+"clip": "elena-3",
+"tono": "intriga",
+"frases": [
+"Volvamos a las dos palomitas azules.",
+"¿Le escribes otra vez? Sí. Una sola."
+],
+"musica": "cine",
+"sub": "#ffcf5c",
+"palabra": "UNA SOLA VEZ",
+"en": 1,
+"cola": 0.8,
+"ini": 20.5,
+"luz": "eq=gamma=1.35",
+"palabraY": 800
+},
+{
+"clip": "sonrie-6",
+"tono": "cercano",
+"frases": [
+"Y ese mensaje no pregunta si lo pensó.",
+"Lleva algo útil, y una puerta de salida."
+],
+"sub": "#4fd68a",
+"burbujas": [
+[
+"yo",
+"Hola, Marta 😊 El pedido para el sábado cierra el jueves. Si no es el momento, dime «luego» y no te escribo más.",
+1,
+0.2,
+"ok"
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"pop",
+"f1",
+0.2
+]
+],
+"cola": 3.6,
+"lado": "izq"
+},
+{
+"clip": "abuela-5",
+"tono": "cercano",
+"frases": [
+"Dime luego, y no te escribo más.",
+"{calma}¿Sabes lo que se siente al leer eso?",
+"{ilusion}Alivio. Y al escribirlo, también."
+],
+"sub": "#ffcf5c",
+"cola": 1.0
+},
+{
+"clip": "reloj-1",
+"tono": "alerta",
+"frases": [
+"Eso sí. Si la fecha no es real, no la inventes.",
+"La prisa falsa se nota. Y la confianza, cuando se rompe, no vuelve."
+],
+"sub": "#ff5f6d",
+"cola": 0.8
+},
+{
+"clip": "agenda-2",
+"tono": "cercano",
+"frases": [
+"Para no olvidarte de nadie, usa las etiquetas.",
+"Una para quien preguntó. Otra para quien pagó. Otra para quien dijo luego.",
+"Cinco minutos cada mañana, con un café. Y se acabó mirar el móvil a las once de la noche."
+],
+"musica": "lofi",
+"sub": "#4fd68a",
+"cifras": [
+[
+"PREGUNTÓ",
+"etiqueta 1",
+1,
+0.1,
+"#ffcf5c"
+],
+[
+"PAGÓ",
+"etiqueta 2",
+1,
+1.7,
+"#4fd68a"
+],
+[
+"LUEGO",
+"etiqueta 3",
+1,
+3.2
+]
+],
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+],
+[
+"pop",
+"f1",
+1.7
+],
+[
+"pop",
+"f1",
+3.2
+]
+],
+"cola": 0.8
+},
+{
+"escena": "capitulo",
+"n": "5",
+"t": "Que te busquen",
+"tono": "alerta",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"frases": [
+"Paso cinco. Que te busquen a ti."
+]
+},
+{
+"clip": "multitud-3",
+"tono": "alerta",
+"frases": [
+"No mandes lo mismo a quinientos desconocidos.",
+"{alerta}Eso es spam. Molesta, y te pueden bloquear la cuenta."
+],
+"musica": "house",
+"sub": "#ff5f6d",
+"velo": 0.15,
+"cifras": [
+[
+"500",
+"desconocidos",
+0,
+0.6,
+"#ff5f6d"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+0.6
+],
+[
+"glitch",
+"f1",
+0
+]
+],
+"cola": 0.6
+},
+{
+"clip": "movilmesa-6",
+"tono": "cercano",
+"frases": [
+"Pide permiso. Es una frase.",
+"¿Quieres que te avise cuando salga el aroma de lavanda?",
+"Quien dice que sí, te está esperando."
+],
+"sub": "#4fd68a",
+"burbujas": [
+[
+"yo",
+"¿Te aviso cuando salga el de lavanda?",
+1,
+0.1,
+"ok"
+],
+[
+"otro",
+"¡Sí, por favor!",
+2,
+0.1
+]
+],
+"nota": "Ejemplo inventado",
+"sfx": [
+[
+"pop",
+"f1",
+0.1
+],
+[
+"ding",
+"f2",
+0.1
+]
+],
+"cola": 0.8
+},
+{
+"clip": "velas-4",
+"tono": "ilusion",
+"frases": [
+"Y en tus estados, enseña lo que no se ve.",
+"La cera cayendo. La caja a medio cerrar. La tarjeta escrita a mano.",
+"Eso no persigue a nadie. Eso llama."
+],
+"musica": "lofi",
+"sub": "#ffcf5c",
+"cola": 0.8
+},
+{
+"clip": "tiendita-1",
+"tono": "cercano",
+"frases": [
+"Sube también tu catálogo, con foto, precio y qué incluye.",
+"Quien quiere mirar en silencio, mira. Y cuando te escribe, ya viene a medio decidir."
+],
+"sub": "#4fd68a",
+"cola": 0.8
+},
+{
+"clip": "elena-5",
+"tono": "intriga",
+"frases": [
+"Y ahora, la matemática. Sin magia."
+],
+"musica": "cine",
+"sub": "#ffcf5c",
+"cola": 0.4,
+"ini": 11,
+"luz": "eq=gamma=1.35"
+},
+{
+"clip": "escribe-4",
+"tono": "cercano",
+"frases": [
+"Supón que a Elena le preguntan cien personas al mes, y compran diez.",
+"Si atiende bien a las que se quedaban sin respuesta, supón que compran doce."
+],
+"nota": "Ejemplo inventado: pon tus números",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"10 DE 100",
+"compran hoy",
+0,
+2.0
+],
+[
+"12 DE 100",
+"si atiende mejor",
+1,
+2.6,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"pop",
+"f0",
+2.0
+],
+[
+"ding",
+"f1",
+2.6
+]
+],
+"cola": 0.7
+},
+{
+"clip": "manosvela-5",
+"tono": "golpe",
+"frases": [
+"Dos velas más. Treinta y seis dólares, antes de gastos.",
+"{intriga}¿Parece poco?"
+],
+"nota": "Ejemplo inventado: pon tus números",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"+ 36 USD",
+"2 velas de 18, antes de gastos",
+0,
+0.3,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"impact",
+"f0",
+0.3
+]
+],
+"cola": 0.9
+},
+{
+"clip": "clientes-1",
+"tono": "ilusion",
+"frases": [
+"Es invitar a su madre a comer un domingo.",
+"Y no mirar la cuenta con miedo."
+],
+"musica": "epico",
+"sub": "#ffcf5c",
+"cola": 1.2
+},
+{
+"clip": "bici-1",
+"tono": "cercano",
+"frases": [
+"Y si de aquellas dos horas recupera una, cada día,",
+"son veintiséis horas al mes que vuelven a casa."
+],
+"nota": "Ejemplo inventado: pon tus números",
+"sub": "#ffcf5c",
+"cifras": [
+[
+"26 HORAS",
+"al mes, de vuelta en casa",
+1,
+0.2,
+"#ffcf5c"
+]
+],
+"sfx": [
+[
+"ding",
+"f1",
+0.2
+]
+],
+"cola": 0.9
+},
+{
+"clip": "casa-1",
+"tono": "ilusion",
+"frases": [
+"{ilusion}La cena, caliente.",
+"{ilusion}El móvil, boca abajo.",
+"{calma}Y ella, ahí. De verdad."
+],
+"sub": "#ffcf5c",
+"cola": 1.4
+},
+{
+"clip": "agenda-3",
+"tono": "alerta",
+"frases": [
+"Te propongo tres días. Uno por tarea."
+],
+"musica": "house",
+"sub": "#ffcf5c",
+"sfx": [
+[
+"impact",
+0.2
+]
+],
+"cola": 0.4
+},
+{
+"escena": "lista",
+"t": "Tres días, tres tareas",
+"items": [
+"Día 1: tu mensaje de bienvenida",
+"Día 2: tus 20 preguntas",
+"Día 3: un mensaje, con salida"
+],
+"tono": "cercano",
+"frases": [
+"El primero, escribe tu bienvenida.",
+"El segundo, junta tus veinte preguntas y crea tus respuestas.",
+"El tercero, manda un solo mensaje a quien se quedó callado. Con su puerta de salida."
+],
+"cola": 0.9
+},
+{
+"clip": "paseo-2",
+"tono": "cercano",
+"frases": [
+"No te prometo que contesten todos.",
+"{golpe}Te prometo que vas a dejar de perseguir."
+],
+"musica": "epico",
+"sub": "#ffcf5c",
+"palabra": "DEJA DE PERSEGUIR",
+"en": 1,
+"sfx": [
+[
+"subida",
+"f1",
+-0.7,
+0.7
+],
+[
+"impact",
+"f1",
+0
+]
+],
+"cola": 1.2,
+"palabraY": 800
+},
+{
+"clip": "descanso-6",
+"tono": "cercano",
+"frases": [
+"La plantilla para que la máquina escriba como tú está en la guía gratis. El enlace, en la descripción.",
+"Y cuéntame en los comentarios. ¿Cuál es la pregunta que más te repiten? Te ayudo con la respuesta."
+],
+"sub": "#ffcf5c",
+"cola": 0.8
+},
+{
+"escena": "final",
+"tono": "ilusion",
+"sfx": [
+[
+"boom",
+3.2
+]
+],
+"cta": "Guía gratis: lobosvisionarios.es/gratis",
+"cta2": "Instagram: @lobosvisionariosia",
+"frases": [
+"Que la máquina conteste lo repetitivo.",
+"{golpe}Y tú, vuelve a vivir."
+],
+"cola": 4.5
+}
+]

@@ -1,0 +1,229 @@
+[
+ {
+  "clip": "piensa-1",
+  "foco": 0.69,
+  "frases": [
+   "Hay un regalo que llevas meses aplazando."
+  ],
+  "vertical": true,
+  "entrada": 0.2,
+  "tono": "intriga",
+  "musica": "epico",
+  "velo": 0.18,
+  "sub": "#5fc0ff",
+  "sfx": [
+   [
+    "bomba",
+    0.05
+   ],
+   [
+    "latido",
+    "f0",
+    0.9
+   ]
+  ],
+  "cola": 0.4
+ },
+ {
+  "clip": "agotado-2",
+  "foco": 0.5,
+  "frases": [
+   "Cuesta cuarenta dólares. Y este mes, tampoco."
+  ],
+  "nota": "Ejemplo: pon tus números",
+  "tono": "calma",
+  "velo": 0.15,
+  "sub": "#5fc0ff",
+  "cifras": [
+   [
+    "40 USD",
+    "y este mes, tampoco",
+    0,
+    0.5,
+    "#ff5f6d"
+   ]
+  ],
+  "sfx": [
+   [
+    "latido",
+    0.2
+   ],
+   [
+    "impact",
+    "f0",
+    0.5
+   ]
+  ],
+  "cola": 0.7
+ },
+ {
+  "clip": "portatil-2",
+  "foco": 0.21,
+  "frases": [
+   "{cercano}¿Y si lo cuentas de otra manera?",
+   "{cercano}Una guía de diez dólares te deja unos ocho.",
+   "{golpe}Cinco ventas. Ahí está tu regalo."
+  ],
+  "nota": "Ejemplo: pon tus números",
+  "musica": "lofi",
+  "sub": "#ffcf5c",
+  "cifras": [
+   [
+    "8 USD",
+    "por cada guía de 10",
+    1,
+    0.6
+   ],
+   [
+    "5 VENTAS",
+    "5 × 8 = 40 USD",
+    2,
+    0,
+    "#ffcf5c"
+   ]
+  ],
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "pop",
+    "f1",
+    0.6
+   ],
+   [
+    "subida",
+    "f2",
+    -0.8,
+    0.8
+   ],
+   [
+    "ding",
+    "f2",
+    0
+   ]
+  ],
+  "cola": 0.7
+ },
+ {
+  "clip": "agotado-1",
+  "foco": 0.32,
+  "frases": [
+   "{intriga}¿Fácil? No. Compra una de cada cien personas.",
+   "{alerta}Para cinco ventas necesitas quinientas visitas.",
+   "Diecisiete al día, durante un mes."
+  ],
+  "nota": "Ejemplo: pon tus números",
+  "tono": "golpe",
+  "sub": "#5fc0ff",
+  "musica": "cine",
+  "velo": 0.12,
+  "cifras": [
+   [
+    "1 DE 100",
+    "compra, más o menos",
+    0,
+    1.0
+   ],
+   [
+    "500 VISITAS",
+    "para llegar a 5 ventas",
+    1,
+    0.3
+   ],
+   [
+    "17 AL DÍA",
+    "durante un mes",
+    2,
+    0,
+    "#ffcf5c"
+   ]
+  ],
+  "sfx": [
+   [
+    "latido",
+    "f0",
+    0
+   ],
+   [
+    "pop",
+    "f0",
+    1.0
+   ],
+   [
+    "impact",
+    "f1",
+    0.3
+   ],
+   [
+    "sello",
+    "f2",
+    0
+   ]
+  ],
+  "cola": 0.6
+ },
+ {
+  "clip": "celebra-3",
+  "foco": 0.46,
+  "frases": [
+   "Pero esto nunca fue de ocho dólares."
+  ],
+  "tono": "ilusion",
+  "musica": "epico",
+  "sub": "#ffcf5c",
+  "sfx": [
+   [
+    "subida",
+    0.0,
+    1.4
+   ],
+   [
+    "ding",
+    1.4
+   ]
+  ],
+  "cola": 0.4,
+  "ini": 1.5
+ },
+ {
+  "clip": "regalo-2",
+  "foco": 1,
+  "frases": [
+   "Era de esta cara."
+  ],
+  "tono": "golpe",
+  "sub": "#ffcf5c",
+  "entrada": 0.6,
+  "sfx": [
+   [
+    "impact",
+    "f0",
+    0
+   ]
+  ],
+  "cola": 1.6
+ },
+ {
+  "escena": "perfil",
+  "k": "#ffcf5c",
+  "sub": "#ffcf5c",
+  "tono": "cercano",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "Los cuatro negocios para hacer tu propia cuenta están en la guía gratis de mi perfil.",
+   "¿A quién le harías tú ese regalo? Dímelo, con tu país."
+  ],
+  "cola": 1.0
+ }
+]

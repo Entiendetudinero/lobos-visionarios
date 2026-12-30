@@ -1,0 +1,263 @@
+[
+ {
+  "clip": "barista-5",
+  "foco": 0.42,
+  "vertical": true,
+  "entrada": 0.15,
+  "tono": "alerta",
+  "musica": "lofi",
+  "velo": 0.15,
+  "sub": "#ff9a4d",
+  "nota": "Ejemplo: pon tus números",
+  "cifras": [
+   [
+    "20 VECES",
+    "la misma pregunta, cada día",
+    0,
+    1.6,
+    "#ff9a4d"
+   ]
+  ],
+  "sfx": [
+   [
+    "timbre",
+    0.05
+   ],
+   [
+    "impact",
+    "f0",
+    1.6
+   ]
+  ],
+  "frases": [
+   "¿Esto lleva gluten? Supón que te lo preguntan veinte veces al día."
+  ],
+  "cola": 0.5
+ },
+ {
+  "clip": "clientes-5",
+  "foco": 0.7,
+  "tono": "cercano",
+  "velo": 0.2,
+  "sub": "#ff9a4d",
+  "nota": "Ejemplo: pon tus números",
+  "cifras": [
+   [
+    "20 MIN",
+    "cada día",
+    0,
+    0.1
+   ],
+   [
+    "× 220",
+    "días de trabajo",
+    1,
+    0.3
+   ]
+  ],
+  "sfx": [
+   [
+    "pop",
+    "f0",
+    0.1
+   ],
+   [
+    "pop",
+    "f1",
+    0.3
+   ]
+  ],
+  "frases": [
+   "Un minuto cada una.",
+   "Por doscientos veinte días de trabajo."
+  ],
+  "cola": 0.4
+ },
+ {
+  "clip": "agobio-3",
+  "foco": 0.36,
+  "tono": "golpe",
+  "musica": "cine",
+  "velo": 0.18,
+  "sub": "#ff9a4d",
+  "nota": "Ejemplo: pon tus números",
+  "cifras": [
+   [
+    "73 HORAS",
+    "al año",
+    0,
+    0.4
+   ],
+   [
+    "9 JORNADAS",
+    "contestando lo mismo",
+    1,
+    0,
+    "#ff5f6d"
+   ]
+  ],
+  "sfx": [
+   [
+    "latido",
+    "f0",
+    0
+   ],
+   [
+    "impact",
+    "f0",
+    0.4
+   ],
+   [
+    "subida",
+    "f1",
+    -0.8,
+    0.8
+   ],
+   [
+    "impact",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "{intriga}Son setenta y tres horas al año.",
+   "Nueve jornadas enteras, contestando lo mismo."
+  ],
+  "cola": 0.9
+ },
+ {
+  "clip": "sonrie-1",
+  "foco": 0.78,
+  "tono": "ilusion",
+  "musica": "house",
+  "sub": "#ff9a4d",
+  "cifras": [
+   [
+    "1. TU CARTA",
+    "una foto o el texto",
+    0,
+    0.1
+   ],
+   [
+    "2. UNA HOJA",
+    "cada plato y sus dudas",
+    1,
+    0.3
+   ]
+  ],
+  "sfx": [
+   [
+    "whoosh",
+    0.05
+   ],
+   [
+    "pop",
+    "f0",
+    0.1
+   ],
+   [
+    "pop",
+    "f1",
+    0.3
+   ]
+  ],
+  "frases": [
+   "Pásale la carta a la inteligencia artificial.",
+   "Y pídele una hoja con cada plato y sus dudas más comunes."
+  ],
+  "cola": 0.3
+ },
+ {
+  "clip": "platos-5",
+  "foco": 0.46,
+  "tono": "alerta",
+  "sub": "#ff9a4d",
+  "cifras": [
+   [
+    "3. LA COCINA",
+    "la revisa siempre",
+    0,
+    0.1
+   ]
+  ],
+  "sfx": [
+   [
+    "sello",
+    "f0",
+    0.1
+   ]
+  ],
+  "frases": [
+   "Que la revise la cocina. Con las alergias no se juega."
+  ],
+  "cola": 0.4,
+  "ini": 6
+ },
+ {
+  "clip": "bandeja-5",
+  "foco": 0.6,
+  "tono": "alerta",
+  "musica": "epico",
+  "velo": 0.15,
+  "sub": "#ff9a4d",
+  "palabra": "TE QUITA LA PREGUNTA",
+  "en": 1,
+  "sfx": [
+   [
+    "subida",
+    "f1",
+    -0.7,
+    0.7
+   ],
+   [
+    "impact",
+    "f1",
+    0
+   ]
+  ],
+  "frases": [
+   "No te quita el trabajo.",
+   "{golpe}Te quita la pregunta."
+  ],
+  "cola": 0.7
+ },
+ {
+  "clip": "casa-1",
+  "foco": 0.33,
+  "tono": "ilusion",
+  "sub": "#ffcf5c",
+  "entrada": 0.4,
+  "sfx": [
+   [
+    "ding",
+    0.3
+   ]
+  ],
+  "frases": [
+   "Y te devuelve algo que no sale en la carta.",
+   "Llegar a casa con ganas de hablar."
+  ],
+  "cola": 1.4
+ },
+ {
+  "escena": "perfil",
+  "k": "#ff9a4d",
+  "sub": "#ff9a4d",
+  "tono": "cercano",
+  "sfx": [
+   [
+    "whoosh",
+    0.1
+   ],
+   [
+    "ding",
+    1.7
+   ]
+  ],
+  "frases": [
+   "¿Tú en qué trabajas? Dime tu oficio y tu país, y hago la cuenta del tuyo.",
+   "Y la guía gratis te espera en mi perfil."
+  ],
+  "cola": 1.0
+ }
+]

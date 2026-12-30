@@ -28,7 +28,7 @@ def notas(audio, sr, texto):
     if not ps or l.shape[1] < len(" ".join(ps)): return sal
     base = encaja(ps)
     for i, w in enumerate(ps):
-        if len(re.findall("[aeiouáéíóú]", w)) < 2: continue
+        if len(re.findall("[aeiouáéíóú]", w)) < 2 or w in ("qué", "quién"): continue  # una sola sílaba: no hay acento que mover
         if re.search("[áéíóú]", w): mal = w.translate(SIN)
         elif w[-1] in CON and len(re.findall("[aeiou]+", w)) > 1: mal = w[:-1] + CON[w[-1]]
         else: continue
