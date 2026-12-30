@@ -15,3 +15,5 @@ Motor: `02-motores/voz-musica/sonido-cine.py`. `reels-pro/hacer.sh` lo usa solo 
 - `ambiente`: lluvia, ciudad, metro, noche, oficina, plato.
 - `fx`: `[["portazo", 14.1, 0.8]]` = sonido, segundo dentro de la escena, volumen.
 - `silencio`: `[[4.7, 5.35]]`, en segundos dentro de la escena. `voz.py` ajusta la duración: mirar los huecos de la voz ya generada.
+
+**Voz clonada:** antes de mezclar, `limpia-clon.py voz.wav limpia.wav`; y en las escenas `"paso": false` o `"paso_grave"`, porque los pasos de aire suenan a «shhh» (Anderson, 31 dic).

@@ -7,6 +7,7 @@ Se activa poniendo "sonido" en alguna escena (tiempos en segundos desde el inici
              "energia": 0.4,                   0 = música lejana y apagada, 1 = abierta y fuerte
              "silencio": [[4.7, 5.35]],        corta música, ambiente y efectos: solo queda la voz
              "fx": [["portazo", 14.1, 0.8]],   efectos sueltos: [nombre, segundo, volumen]
+             "paso": false,                    quita el cambio de escena (o pon uno: "paso_grave"). Con voz clonada, sin pasos de aire: suenan a «shhh»
              "firma": true}                    aullido y golpe de marca justo antes de esta escena (en el outro sale solo)
   "musica": "house" en una escena cambia de pista desde ahí.
 Todo está generado por código: sin derechos de terceros. Salida a -14 LUFS sin aplastar los contrastes."""
@@ -169,7 +170,8 @@ def main(esc, voz, evf, out):
     for k, t, g in ARRANQUES[A]: suena(k, t, g)
     # 2. cambios de escena, efectos sueltos y firma del lobo
     for i, e in enumerate(E):
-        if i: suena(PASOS[(semilla + i) % len(PASOS)], t0[i] - .3, 1, rng.uniform(-.3, .3))
+        paso = S[i].get('paso', PASOS[(semilla + i) % len(PASOS)])
+        if i and paso: suena(paso, t0[i] - .3, 1, rng.uniform(-.3, .3))
         for f in S[i].get('fx', []): suena(f[0], t0[i] + f[1], f[2] if len(f) > 2 else 1, rng.uniform(-.25, .25))
         if S[i].get('firma', e['tipo'] == 'outro') and i: suena('aullido', t0[i] - 1.5); suena('golpe', t0[i] + .1, .7)
     # 3. efectos pegados a lo que se ve (teclado, mensajes, listas); fuera los golpes repetidos de siempre
