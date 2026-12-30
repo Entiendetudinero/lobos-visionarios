@@ -30,6 +30,13 @@ Ejemplos: `2026-12-07_reel_quien-esta-detras.mp4` · `2026-12-09_carrusel_empiez
 - **Antes de quitar un original de aquí** se comprueba por SHA-256 que la copia del PC es idéntica. Si no se puede comprobar, no se borra.
 - Un borrador sin otra copia no se borra sin preguntar a Anderson.
 
+## Almacén de vídeos (desde el 30 dic 2026)
+- GitHub Pages admite 1 GB por web, así que los MP4 viven en las *releases* `medios-AAAA-MM` del repo. `03-contenido/medios.json` dice dónde está cada uno.
+- No hay que hacer nada distinto: se deja el MP4 en `03-contenido/aprobado/` y se pone en el calendario. Después de cada publicación, el robot pasa al almacén lo publicado y lo que sale dentro de más de 2 días, tras comprobar que la copia es idéntica.
+- Si un MP4 del calendario no está en la carpeta, está en el almacén: `python3 05-publicador/medios.py traer 03-contenido/aprobado/x.mp4 /tmp/x.mp4`.
+- Para corregir un vídeo ya guardado, se vuelve a dejar el archivo nuevo en `aprobado/` con el mismo nombre: manda el de la carpeta.
+- No borrar esas releases.
+
 ## Especificaciones técnicas (API de Instagram, dic 2026)
 - Imágenes: **solo JPEG**. Carrusel 4:5 (1080×1350) o 1:1; máximo 20 láminas; todas se recortan a la proporción de la primera.
 - Reels: MP4 H.264 + AAC, 9:16 (1080×1920). El audio va dentro del MP4: la API no añade sonidos en tendencia.

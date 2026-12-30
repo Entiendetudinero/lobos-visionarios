@@ -58,11 +58,14 @@ footer{text-align:center;color:#6f7d8b;font-size:12px;margin-top:26px}
 <footer>Se actualiza solo cuando el robot publica en Instagram.</footer>
 </div>
 <script>
-var BASE='../', filtro='tt', datos=[];
+var BASE='../', filtro='tt', datos=[], medios={};
 var HECHO=JSON.parse(localStorage.getItem('lobos-hecho')||'{}');
 function guardaHecho(){localStorage.setItem('lobos-hecho',JSON.stringify(HECHO))}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function url(a){return BASE+a.split('/').map(encodeURIComponent).join('/')}
+function url(a){
+  var m=medios[a.replace(/^03-contenido\/(aprobado|publicado)\//,'')];  // vídeos que ya están en el almacén
+  if(m)return'https://github.com/Entiendetudinero/lobos-visionarios/releases/download/'+m.tag+'/'+encodeURIComponent(m.nombre);
+  return BASE+a.split('/').map(encodeURIComponent).join('/')}
 function estadoRed(p,r){
   if(HECHO[p.id+':'+r])return'subido';
   var e=(p.estado_redes||{})[r];return e?(e.estado||e):'';
@@ -134,7 +137,7 @@ document.getElementById('lista').addEventListener('click',function(e){
   if(a=='hecho'){var k=p.id+':'+r;if(HECHO[k])delete HECHO[k];else HECHO[k]=Date.now();guardaHecho();pinta()}
 });
 document.querySelectorAll('.filtro button').forEach(function(b){b.onclick=function(){filtro=b.dataset.f;document.querySelectorAll('.filtro button').forEach(function(x){x.classList.toggle('on',x==b)});pinta()}});
-fetch('piezas.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){datos=d.piezas;pinta()}).catch(function(){document.getElementById('lista').innerHTML='<p class="vacio">No pude cargar las piezas. Recarga en un momento.</p>'});
+fetch('../03-contenido/medios.json?'+Date.now()).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}}).then(function(m){medios=m;return fetch('piezas.json?'+Date.now())}).then(function(r){return r.json()}).then(function(d){datos=d.piezas;pinta()}).catch(function(){document.getElementById('lista').innerHTML='<p class="vacio">No pude cargar las piezas. Recarga en un momento.</p>'});
 </script>
 </body>
 </html>
