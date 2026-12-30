@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Mont";src:url("assets/fonts/Montserrat.woff2");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05080f;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Mont",sans-serif;color:#fff}
+.full{position:absolute;inset:0}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#bg{background:radial-gradient(900px 900px at 50% 42%,#12437a 0,#0a1c38 45%,#05080f 100%)}
+.shade{background:linear-gradient(180deg,rgba(5,8,15,.12) 0,rgba(5,8,15,.1) 38%,rgba(5,8,15,.86) 66%,#05080f 100%)}
+.t{position:absolute;left:120px;width:768px;font-weight:900;line-height:1.02;letter-spacing:-2px;text-shadow:0 6px 40px rgba(0,0,0,.55)}
+.w{display:inline-block;white-space:nowrap}
+.az{color:#4fb3ff}
+#stage{perspective:1900px}
+#phone{position:absolute;left:240px;top:560px;width:528px;height:1110px;border-radius:66px;transform-style:preserve-3d}
+.cara{position:absolute;inset:0;border-radius:66px;background:#0b0f18;border:4px solid #7f9bc4;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 120px rgba(47,155,255,.5)}
+.canto{position:absolute;inset:0;border-radius:66px;background:#24344f;border:3px solid #3c506f}
+#pant{position:absolute;inset:15px;border-radius:52px;overflow:hidden;background:#070b12}
+#pant img{position:absolute;left:0;top:0;width:498px;height:auto;display:block}
+#brillo{position:absolute;top:-10%;left:-60%;width:40%;height:120%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent)}
+#logo{position:absolute;left:374px;top:330px;width:260px;height:260px;object-fit:contain}
+#vA{top:-230px;height:2150px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+ <div id="bg" class="full"></div>
+ <div id="wA" class="full"><video id="vA" class="vid clip" muted playsinline src="assets/pensando.mp4" data-start="0" data-duration="3.1" data-track-index="1"></video></div>
+ <div id="sA" class="clip full" data-start="0" data-duration="3.1" data-track-index="2"><div id="sAi" class="full"><div class="full shade"></div>
+  <div id="tA" class="t" style="top:900px;font-size:112px"><span class="w">¿Otra</span> <span class="w">vez</span><br><span class="w az">«mañana</span><br><span class="w az">empiezo»?</span></div></div></div>
+ <div id="sB" class="clip full" data-start="3.1" data-duration="5.4" data-track-index="2"><div id="sBi" class="full">
+  <div id="b1" class="t" style="top:300px;font-size:92px;text-align:center"><span class="w">5</span> <span class="w">preguntas.</span><br><span class="w az">Tu</span> <span class="w az">primer</span> <span class="w az">paso.</span></div>
+  <div id="b2" class="t" style="top:300px;font-size:92px;text-align:center"><span class="w">7</span> <span class="w">misiones.</span><br><span class="w az">Una</span> <span class="w az">cada</span> <span class="w az">día.</span></div>
+  <div id="stage" class="full"><div id="phone"><div id="cantos"></div><div class="cara"><div id="pant"><img id="p1" src="assets/curso-d1.jpg"><img id="p2" src="assets/curso-r2-full.jpg"><div id="brillo"></div></div></div></div></div>
+ </div></div>
+ <div id="wC" class="full"><video id="vC" class="vid clip" muted playsinline src="assets/sonrie2.mp4" data-start="8.5" data-duration="3.5" data-track-index="1"></video></div>
+ <div id="sC" class="clip full" data-start="8.5" data-duration="3.5" data-track-index="2"><div class="full shade"></div>
+  <img id="logo" src="assets/lobo-real.png" style="top:760px;left:120px;width:170px;height:170px">
+  <div id="tC" class="t" style="top:950px;font-size:112px"><span class="w">Hoy</span> <span class="w">sí.</span><br><span class="w az">Empieza</span><br><span class="w az">pequeño.</span></div></div>
+ <audio id="mus" src="assets/mezcla.wav" data-start="0" data-duration="12" data-track-index="5" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true}),q=s=>gsap.utils.toArray(s);
+const c=document.getElementById("cantos");for(let i=1;i<=9;i++){const d=document.createElement("div");d.className="canto";d.style.transform=`translateZ(${-i*3}px)`;c.appendChild(d)}
+const pal=(s,t)=>tl.fromTo(s,{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.18,stagger:.08,ease:"power4.out"},t);
+tl.fromTo("#wA",{scale:1.12},{scale:1,duration:2.8,ease:"power2.out"},0);
+q("#tA .w").slice(2).forEach((e,i)=>tl.fromTo(e,{opacity:0,filter:"blur(12px)",x:-60},{opacity:1,filter:"blur(0px)",x:0,duration:.4,ease:"expo.out"},.55+i*.22));
+tl.to(["#wA","#sAi"],{y:-1500,filter:"blur(18px)",duration:.32,ease:"power3.in"},2.76);
+tl.set("#wA",{opacity:0},3.09);
+tl.fromTo("#phone",{y:1500,rotationY:-150,rotationX:18,scale:.9},{y:0,rotationY:-16,rotationX:6,scale:1,duration:1.15,ease:"expo.out"},3.1);
+pal("#b1 .w",3.45);
+tl.to("#phone",{rotationY:14,rotationX:3,duration:1.7,ease:"power2.inOut"},4.27);
+tl.fromTo("#brillo",{x:0},{x:900,duration:.8,ease:"power2.inOut"},4.5);
+tl.to("#b1",{opacity:0,filter:"blur(8px)",duration:.16},5.35);
+tl.set("#b2",{opacity:1},0);tl.set("#b2 .w",{opacity:0},0);
+tl.set("#p2",{x:498},0);
+tl.to("#p1",{x:-498,duration:.4,ease:"power3.inOut"},5.4);tl.to("#p2",{x:0,duration:.4,ease:"power3.inOut"},5.4);
+pal("#b2 .w",5.65);
+tl.to("#phone",{rotationY:-8,duration:1.9,ease:"power2.inOut"},6);
+tl.to("#phone",{scale:6,rotationY:0,rotationX:0,filter:"blur(14px)",duration:.45,ease:"power3.in"},8.05);
+tl.to("#b2",{opacity:0,duration:.15},8.05);
+tl.fromTo("#wC",{scale:1.35,filter:"blur(14px)"},{scale:1,filter:"blur(0px)",duration:.8,ease:"expo.out"},8.5);
+tl.fromTo("#logo",{scale:.2,rotation:-25,opacity:0},{scale:1,rotation:0,opacity:1,duration:.6,ease:"back.out(1.4)"},8.75);
+pal("#tC .w",9);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script></body></html>

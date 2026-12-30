@@ -100,7 +100,8 @@ export const mostrarEnRuta = () => !instalada() && (navegadorInterno() || !leer(
 const PASOS = [
   { icono: '🐺', titulo: 'Esta es tu ruta', texto: 'Cada parada es una misión de unos 15 minutos. La que late con el lobo es la de hoy. Tócala para entrar.' },
   { icono: '▶️', titulo: 'Dentro de cada misión', texto: 'Mira el vídeo de 1 minuto. Debajo, desliza las tarjetas: Ejemplo real → Prompt (cópialo y pégalo en ChatGPT) → Hazlo ahora → Reto.' },
-  { icono: '✅', titulo: 'Cumple el reto y avanza', texto: 'Cuando hagas el reto, toca «¡Reto hecho!». La misión queda en azul y se abre la siguiente. Si no, se abre sola a las 24 h. Una al día sube tu racha 🔥.' },
+  { icono: '✅', titulo: 'Una misión cada día', texto: 'Cuando hagas el reto, toca «¡Reto hecho!» y la misión queda en azul. Cada día se abre una nueva: así te da tiempo a ponerla en práctica. Hazlas seguidas y sube tu racha 🔥.' },
+  { icono: '🎁', titulo: 'Tu premio del día 8', texto: 'Al octavo día se abre la pestaña «Día 8»: tu entrada al grupo privado de la manada y la masterclass para crear tu propia micro app paso a paso.' },
   { icono: '📚', titulo: 'Todo a mano', texto: 'En «Biblioteca», abajo, tienes todos los prompts del curso y tus bonos. Si te atascas, escríbenos por Instagram @lobosvisionariosia.' },
 ];
 

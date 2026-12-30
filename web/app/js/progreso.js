@@ -1,5 +1,6 @@
 // Progreso del alumno en localStorage: cuándo empezó y cuándo hizo el reto de cada misión.
-// Una misión se abre al marcar el reto de la anterior o 24 h después de que se abriera la anterior.
+// Se abre una misión al día desde la compra. El calendario lo decide el servidor (/api/misiones):
+// cada misión trae `abre` (ms) y las que aún no tocan llegan con `bloqueada` y sin contenido.
 import { guardar, leer } from './almacen.js';
 
 export const TOTAL_DIAS = 8; // misiones 0 a 7
@@ -22,21 +23,35 @@ export function marcarHecha(dia) {
   guardar('progreso', e);
 }
 
-// Momento en que se abre la misión `dia` (puede estar en el futuro).
-export function apertura(dia) {
-  const e = estado();
-  if (dia === 0) return e.inicio;
-  const anterior = apertura(dia - 1);
-  const retoAnterior = e.hechas[dia - 1];
-  return Math.min(retoAnterior ?? Infinity, anterior + DIA_MS);
+let calendario = { abre: new Map(), bloqueadas: new Set(), premio: { abre: 0, bloqueado: false } };
+
+export function fijarCalendario(contenido) {
+  calendario = {
+    abre: new Map(contenido.misiones.map((m) => [m.dia, m.abre ?? 0])),
+    bloqueadas: new Set(contenido.misiones.filter((m) => m.bloqueada).map((m) => m.dia)),
+    premio: { abre: contenido.dia8?.abre ?? 0, bloqueado: Boolean(contenido.dia8?.bloqueada) },
+  };
 }
 
+// Momento en que se abre la misión `dia` (puede estar en el futuro).
+export const apertura = (dia) => calendario.abre.get(dia) ?? estado().inicio + dia * DIA_MS;
+export const premio = () => calendario.premio;
+const cerrada = (dia) => calendario.bloqueadas.has(dia);
+
 // 'hecha' | 'hoy' | 'abierta' | 'bloqueada'. «Hoy» es la primera abierta sin hacer.
-export function situacion(dia, ahora = Date.now()) {
+export function situacion(dia) {
   if (hecha(dia)) return 'hecha';
-  if (apertura(dia) > ahora) return 'bloqueada';
-  for (let d = 0; d < dia; d++) if (!hecha(d) && apertura(d) <= ahora) return 'abierta';
+  if (cerrada(dia)) return 'bloqueada';
+  for (let d = 0; d < dia; d++) if (!hecha(d) && !cerrada(d)) return 'abierta';
   return 'hoy';
+}
+
+// Texto de cuándo se abre algo: «en 5 h», «en 30 h», «en 3 días»
+export function cuando(ms) {
+  const horas = Math.ceil((ms - Date.now()) / 3_600_000);
+  if (horas <= 1) return 'en menos de 1 h';
+  if (horas < 48) return `en ${horas} h`;
+  return `en ${Math.round(horas / 24)} días`;
 }
 
 export const completadas = () => Object.keys(estado().hechas).length;

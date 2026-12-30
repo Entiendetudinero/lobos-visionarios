@@ -1,6 +1,6 @@
 // Pantalla 3 · Ruta: camino vertical con las misiones 0 a 7. Hechas en azul, la de hoy late,
 // las bloqueadas en gris con candado. Arriba, racha de días y barra de progreso.
-import { TOTAL_DIAS, apertura, completadas, racha, situacion } from './progreso.js';
+import { TOTAL_DIAS, apertura, completadas, cuando, racha, situacion } from './progreso.js';
 import { leer } from './almacen.js';
 import { esc } from './util.js';
 import { abrirGuia, activarTarjeta, guiaVista, mostrarEnRuta, tarjetaInstalar } from './guia.js';
@@ -12,10 +12,13 @@ const ARRIBA = 56;     // margen sobre la primera parada
 const CANDADO = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg>';
 const CHECK = '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 
+// Una misión al día: si ya le tocaba (la app llevaba rato abierta), se recarga para traerla
 function cuandoAbre(dia) {
-  const horas = Math.ceil((apertura(dia) - Date.now()) / 3_600_000);
-  if (!isFinite(horas)) return 'Se abre cuando completes las misiones anteriores.';
-  return `Se abre al completar el reto de la misión ${dia - 1} o en ${horas} h.`;
+  if (apertura(dia) <= Date.now()) {
+    location.reload();
+    return 'Abriendo tu misión…';
+  }
+  return `Se abre ${cuando(apertura(dia))}. Una misión cada día: así da tiempo a ponerla en práctica.`;
 }
 
 export function render(vista, { contenido, ir }) {

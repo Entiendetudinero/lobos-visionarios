@@ -13,7 +13,7 @@ export function render(vista, { contenido }) {
   vista.innerHTML = `
     <header class="biblio-cabecera">
       <h1>Biblioteca</h1>
-      <p>${prompts.length} prompts listos para copiar y tus bonos.</p>
+      <p>${prompts.length} prompts listos para copiar y tus bonos.${contenido.misiones.some((m) => m.bloqueada) ? ' Cada día se suman los de tu misión nueva.' : ''}</p>
       <input class="biblio-buscar" type="search" placeholder="Buscar: oferta, reel, bio…" aria-label="Buscar en la biblioteca">
     </header>
     <section>

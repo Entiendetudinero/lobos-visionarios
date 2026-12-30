@@ -1,6 +1,6 @@
 // Pantalla 6 · Reto completado: el lobo aúlla (animación + sonido) y se ofrece compartir
 // una imagen de historia (1080×1920) ya hecha con la misión completada.
-import { hecha, racha } from './progreso.js';
+import { cuando, hecha, racha, situacion } from './progreso.js';
 import { aullar } from './sonido.js';
 import { esc } from './util.js';
 
@@ -74,7 +74,7 @@ export function render(vista, { contenido, params, ir }) {
       <h1>Misión ${dia} completada</h1>
       <p class="celebra-titulo">${esc(mision.titulo)}</p>
       <p class="celebra-datos">🔥 ${dias} ${dias === 1 ? 'día' : 'días'} de racha${
-        siguiente ? ` · Se abre la misión ${siguiente.dia}: <b>${esc(siguiente.titulo)}</b>` : dia >= 7 ? ' · ¡Ruta completa, lobo!' : ''}</p>
+        siguiente ? (situacion(siguiente.dia) === 'bloqueada' ? ` · La misión ${siguiente.dia} se abre ${cuando(siguiente.abre)}: <b>${esc(siguiente.titulo)}</b>` : ` · Ya tienes abierta la misión ${siguiente.dia}: <b>${esc(siguiente.titulo)}</b>`) : dia >= 7 ? ' · ¡Ruta completa, lobo! Tu premio del día 8 te espera.' : ''}</p>
       <div class="celebra-botones">
         <button class="boton" type="button" data-accion="compartir" disabled>Compártelo en tu historia</button>
         <button class="boton secundario" type="button" data-accion="ruta">Volver a la ruta</button>

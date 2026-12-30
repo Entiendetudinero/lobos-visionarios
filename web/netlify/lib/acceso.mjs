@@ -19,6 +19,8 @@ export const compradores = () => getStore({ name: 'compradores', consistency: 's
 const emailsDemo = () =>
   (process.env.ACCESO_DEMO || '').split(',').map(normalizarEmail).filter(Boolean);
 
+export const esDemo = (email) => emailsDemo().includes(email);
+
 const idsCurso = () =>
   (process.env.HOTMART_PRODUCTOS || '').split(',').map((x) => x.trim()).filter(Boolean);
 
