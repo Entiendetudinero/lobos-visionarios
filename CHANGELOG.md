@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.65.0] · 2026-12-30 · Tercera tanda en YouTube y títulos nuevos
+### Cambiado
+- «La historia de Jhon» y «Ese abogado que te arregla los papeles» programados en YouTube.
+- 8 reels de enero llevan título propio para YouTube, en forma de historia o pregunta.
+
 ## [1.64.0] · 2026-12-30 · Vídeos fuera de la web y acceso para varias apps
 ### Añadido
 - `05-publicador/medios.py`: almacén de vídeos en releases de GitHub. El robot pasa allí lo publicado y lo que sale dentro de más de 2 días.
