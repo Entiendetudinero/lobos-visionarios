@@ -53,6 +53,13 @@ def enviar():  # burbuja que sale
 def portazo():
     n = ns(.6); t = tt(n); g = np.tanh(3 * (seno(62 + 90 * np.exp(-t * 45), n) * np.exp(-t * 13) + bp(ruido(n), 150, 1800) * np.exp(-t * 38)))
     c = bp(ruido(ns(.05)), 1500, 5000) * np.exp(-tt(ns(.05)) * 120); return movil(sala(une((0, c, .5), (.06, g, 1)), 1.6, .45, 2200), .8)
+def llaves():  # llaves que tintinean, giran y abren
+    x = []
+    for d, g in ((0, .7), (.07, .5), (.16, .9), (.23, .4), (.33, .6), (.52, .5)):
+        n = ns(.22); t = tt(n); b = rng.uniform(2600, 3600)
+        x.append((d, sum(seno(b * k, n) * a for k, a in ((1, 1), (1.47, .7), (2.09, .45))) * np.exp(-t * 26) + hp(ruido(n), 4000) * np.exp(-t * 60) * .4, g))
+    c = lambda: bp(ruido(ns(.07)), 700, 4200) * np.exp(-tt(ns(.07)) * 85)
+    return norma(sala(une(*x, (.72, c(), 1.6), (.82, c(), 1.9)), .7, .3, 4500))
 def toctoc():  # nudillos en la puerta
     def k():
         n = ns(.16); t = tt(n); return (seno(175 + 60 * np.exp(-t * 80), n) + .6 * seno(410., n) + bp(ruido(n), 400, 2500) * .5) * np.exp(-t * 42)
@@ -91,7 +98,7 @@ def paso_foto():  # clic de cámara
 def paso_papel():
     n = ns(.4); t = tt(n); g = np.repeat(rng.uniform(.2, 1, n // 300 + 1), 300)[:n]; return norma(bp(ruido(n), 1500, 7500) * g * np.sin(np.pi * t / .4) ** 1.5)
 # nombre: (función, volumen de partida)
-FX = {k: (globals()[k], g) for k, g in dict(golpe=.62, vibra=.42, aviso=.26, enviar=.3, portazo=.6, toctoc=.55, cinta=.34, rebobina=.3, llamada=.28, alarma=.26,
+FX = {k: (globals()[k], g) for k, g in dict(golpe=.62, vibra=.42, aviso=.26, enviar=.3, portazo=.6, toctoc=.55, llaves=.3, cinta=.34, rebobina=.3, llamada=.28, alarma=.26,
       respira=.4, aullido=.22, moneda=.24, tension=.3, paso_aire=.26, paso_plato=.15, paso_grave=.4, paso_foto=.26, paso_papel=.22).items()}
 PASOS = ['paso_aire', 'paso_plato', 'paso_grave', 'paso_papel', 'paso_foto']
 
@@ -100,6 +107,7 @@ ARRANQUES = {
     'mensaje': [('vibra', 0, 1), ('aviso', .5, .9)],            # alguien te escribe
     'llamada': [('llamada', 0, 1)],                             # nadie contesta
     'puerta': [('toctoc', 0, 1)],                               # alguien llama
+    'llaves': [('llaves', 0, 1), ('portazo', .98, .35)],         # alguien llega a casa
     'alarma': [('alarma', 0, 1), ('golpe', 1.15, .7)],          # suena el despertador
     'cinta': [('cinta', 0, 1), ('golpe', .75, .8)],             # todo se para
     'rebobina': [('rebobina', 0, 1), ('golpe', .7, .8)],        # volvemos atrás
