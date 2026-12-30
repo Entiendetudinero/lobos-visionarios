@@ -13,10 +13,13 @@ from acentos import dudosas
 C = Path.home() / ".cache/voz-viva"; C.mkdir(parents=True, exist_ok=True)
 # tono: (emoción, apego al ritmo de la muestra, temperatura)
 TONO = {"normal": (.55, .4, .75), "intriga": (.6, .3, .75), "alerta": (.95, .35, .85), "ilusion": (.85, .4, .8), "calma": (.4, .4, .7), "golpe": (.8, .25, .8), "cercano": (.65, .45, .8)}
-SUENA = {"YouTube": "Yutúb", "Instagram": "Ínstagram", "NotebookLM": "Nóutbuk ele eme", "Notebook": "Nóutbuk", "Gemini": "Yéminai", "Dropshipping": "Dropshípin", "prompt": "prómt", "like": "laik", "PDF": "pe de efe"}
+SUENA = {"YouTube": "Yutúb", "Instagram": "Ínstagram", "NotebookLM": "Nóutbuk ele eme", "Notebook": "Nóutbuk", "Gemini": "Yéminai", "Dropshipping": "Dropshípin", "prompt": "prómt", "like": "laik", "WhatsApp": "Guásap", "Google": "Gúguel", "Flow": "Flóu", "Business": "Bísnes", "spam": "espam", "PDF": "pe de efe", "QR": "cu erre"}
 SEMILLAS = [int(x) for x in os.environ.get("SEMILLAS", "7,21,33,45,58,71").split(",")]; MINIMO = float(os.environ.get("MINIMO", ".9"))  # para repetir una frase: borrar su wav y cambiar las semillas
+PROPIAS = {x for v in SUENA.values() for x in v.lower().split()}  # palabras inglesas escritas como suenan: el reconocedor no las conoce
+acentos = lambda *a: [d for d in dudosas(*a) if d[0] not in PROPIAS]
 TMP = f"/tmp/_vv{os.getpid()}.wav"
-norm = lambda s: re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
+from num2words import num2words
+norm = lambda s: re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", re.sub(r"\d+", lambda n: num2words(int(n.group()), lang="es"), s.lower())).encode("ascii", "ignore").decode())
 m = ChatterboxMultilingualTTS.from_pretrained(device="cpu"); W = WhisperModel("small", device="cpu", compute_type="int8")
 for g in sys.argv[1:]:
     for e in json.load(open(g)):
@@ -27,7 +30,7 @@ for g in sys.argv[1:]:
             h = re.sub(r"\w+", lambda x: SUENA.get(x.group(0), x.group(0)), t); visto = f.with_suffix(".acentos")
             if f.exists():
                 if visto.exists(): continue
-                malas = dudosas(*sf.read(f), h)
+                malas = acentos(*sf.read(f), h)
                 if not malas: visto.touch(); continue
                 print(f"REPITO por el acento de {malas}: {t}", flush=True)
             ex, cfg, tp = TONO[tono]; mejor = None; t0 = time.time()
@@ -41,7 +44,7 @@ for g in sys.argv[1:]:
                     if i >= len(ws) - 5 and max(difflib.SequenceMatcher(None, norm(ws[i].word).strip(), u).ratio() for u in ult) > .75:
                         if i < len(ws) - 1: fin = min(ws[i].end, ws[i + 1].start - .15); oido = "".join(w.word for w in ws[:i + 1])
                         break
-                toma = a[:int((fin + .22) * m.sr)]; malas = dudosas(toma, m.sr, h); nota = (r > MINIMO, -len(malas), r)
+                toma = a[:int((fin + .22) * m.sr)]; malas = acentos(toma, m.sr, h); nota = (r > MINIMO, -len(malas), r)
                 if mejor is None or nota > mejor[0]: mejor = (nota, toma, oido, malas)
                 if r > MINIMO and not malas: break
             r, malas = mejor[0][2], mejor[3]; visto.touch()
