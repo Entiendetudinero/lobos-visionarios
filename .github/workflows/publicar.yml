@@ -25,7 +25,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -77,4 +77,22 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "publicador: calendario actualizado"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
+      # Al final y en este mismo trabajo, para que nunca coincida con una publicación.
+      # Si falla no pasa nada: el vídeo sigue en el repo y se intenta en la siguiente.
+      - name: Pasar al almacén los vídeos que ya no hacen falta en la web
+        if: success() && github.ref == 'refs/heads/main' && !github.event.inputs.red
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin main && git reset --hard origin/main
+          python3 05-publicador/medios.py guardar
+          git add -A 03-contenido
+          git diff --cached --quiet && exit 0
+          git commit -qm "almacén: vídeos fuera de la web"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+          done
           exit 1

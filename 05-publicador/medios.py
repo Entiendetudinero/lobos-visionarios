@@ -14,7 +14,7 @@ no en la web de GitHub Pages, que admite 1 GB.
 Nada se quita de aquí sin comprobar antes que la copia subida es idéntica (SHA-256).
 "guardar" y "subir" usan el programa `gh`, con GH_TOKEN.
 """
-import hashlib, json, os, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -104,7 +104,7 @@ def almacen(tag):
 def subir(f, rel_id, tag):
     h = huella(f)
     tam = f.stat().st_size
-    nombre = f"{h[:10]}-{f.name}"
+    nombre = f"{h[:10]}-" + re.sub(r"[^A-Za-z0-9._-]+", "-", f.name)  # GitHub cambia los caracteres raros
     url = f"https://uploads.github.com/repos/{REPO}/releases/{rel_id}/assets?name={urllib.parse.quote(nombre)}"
     try:
         r = gh("-X", "POST", url, "-H", "Content-Type: video/mp4", "--input", str(f))
@@ -148,7 +148,7 @@ def se_quedan(ahora=None):
 
 def guardar(lista, quitar=True):
     ind, tag = indice(), f"medios-{datetime.now():%Y-%m}"
-    rel_id, inicio, n, tam = None, time.time(), 0, 0
+    rel_id, inicio, n, tam, fallos = None, time.time(), 0, 0, 0
     try:
         for f, ruta in lista:
             if time.time() - inicio > SEGUNDOS:
@@ -156,8 +156,15 @@ def guardar(lista, quitar=True):
                 break
             k = clave(ruta)
             if ind.get(k, {}).get("sha256") != huella(f):
-                rel_id = rel_id or almacen(tag)
-                ind[k] = subir(f, rel_id, tag)
+                try:
+                    rel_id = rel_id or almacen(tag)
+                    ind[k] = subir(f, rel_id, tag)
+                except RuntimeError as e:  # el vídeo se queda donde está
+                    fallos += 1
+                    print(f"::warning::No se guardó {ruta}: {e}")
+                    if fallos == 3:
+                        break
+                    continue
                 INDICE.write_text(json.dumps(ind, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
             tam += f.stat().st_size
             n += 1
