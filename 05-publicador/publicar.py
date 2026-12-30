@@ -58,6 +58,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from concurrent.futures import ThreadPoolExecutor
+
 import medios
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -483,8 +485,6 @@ def publicar_facebook(it):
         try:
             subir_bytes(destino, arch[0], fb_token())
         except RuntimeError as e:
-            if not (RAIZ / arch[0]).exists():
-                raise
             log("  ⚠️ facebook: el envío directo falló; pruebo con la dirección pública:", e)
             fb("POST", destino, cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(arch[0])})
         for i in range(12):  # esperar a que Facebook descargue el vídeo
@@ -852,10 +852,14 @@ def cmd_probar_envio():
             print(f"❌ {nombre}: {e}", flush=True)
     def por_url(ruta, kw):
         esperar(llamar("POST", f"{ig_id}/media", video_url=url_publica(ruta), **kw)["id"])
-    def facebook(ruta):
+    def facebook(ruta, url=False):
         vid = fb("POST", f"{os.environ['FB_PAGE_ID']}/video_reels", upload_phase="start")["video_id"]
-        subir_bytes(f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}", ruta, fb_token())
-    for it in its:
+        destino = f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}"
+        if url:
+            fb("POST", destino, cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(ruta)})
+        else:
+            subir_bytes(destino, ruta, fb_token())
+    def probar(it):
         ruta = it["archivos"][0]
         kw = dict(media_type="REELS", caption=it["pie"], share_to_feed="true", is_ai_generated="true")
         con = dict(kw, cover_url=url_publica(it["portada"]))
@@ -864,6 +868,9 @@ def cmd_probar_envio():
         prueba(f"{it['id']} Instagram, dirección del almacén", lambda: por_url(ruta, con))
         if fb_listo():
             prueba(f"{it['id']} Facebook, directo", lambda: facebook(ruta))
+            prueba(f"{it['id']} Facebook, dirección del almacén", lambda: facebook(ruta, True))
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(probar, its))
     return mal
 
 
