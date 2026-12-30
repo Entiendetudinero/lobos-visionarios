@@ -339,6 +339,12 @@
     "bloqueado": "El día 8 se abre tu premio por terminar la ruta: el grupo privado de la manada y la masterclass «Crea tu micro app paso a paso».",
     "texto": "Lo lograste, lobo. Aquí tienes tu entrada al grupo privado y la masterclass para crear tu propia micro app paso a paso.",
     "grupo": { "titulo": "Grupo privado de la manada", "texto": "Comparte tus avances, pregunta y conoce a otros lobos.", "url": "" },
-    "masterclass": { "titulo": "Masterclass: crea tu micro app paso a paso", "texto": "Anderson te enseña a crear una micro app a tu medida, paso a paso.", "video": "" }
+    "masterclass": {
+      "titulo": "Masterclass: crea tu micro app paso a paso",
+      "texto": "Anderson te enseña a crear una micro app a tu medida, paso a paso.",
+      "videos": [],
+      "prompts": [],
+      "reto": ""
+    }
   }
 }

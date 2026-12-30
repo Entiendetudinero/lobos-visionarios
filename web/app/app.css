@@ -432,3 +432,5 @@ body.con-pestanas #vista { padding-bottom: calc(var(--abajo) + 96px); }
 .premio-tarjeta p { color: var(--texto-2); font-size: 15px; }
 .premio-tarjeta .mision-video { width: 100%; aspect-ratio: 16 / 9; }
 .premio-pronto { color: var(--texto-3) !important; font-size: 14px; font-style: italic; }
+.premio-tarjeta h3 { font-size: 15px; font-weight: 800; margin-top: 6px; }
+.premio-reto { padding: 12px 14px; border-radius: 14px; background: rgba(46,168,255,.1); border: 1px solid var(--azul); }
