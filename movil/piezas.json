@@ -2747,17 +2747,35 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Le pedí a la IA cómo será vender en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-30_reel_predicciones-2027.mp4"
+    "03-contenido/publicado/2026-12-30_reel_predicciones-2027.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-30T19:43+01:00",
+     "id": "41115834678061567",
+     "enlace": "https://www.facebook.com/reel/41115834678061567/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-30T19:44+01:00",
+     "id": "v_inbox_file~v2.7725169514643507220",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "error",
+     "en": "2026-12-30T19:44+01:00",
+     "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhlUh6BuXNP/",
    "textos": {
     "tiktok": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios"
@@ -2769,15 +2787,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Ideas de producto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-30_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-30_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063745773972896646",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2789,15 +2807,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PREGUNTA A LA MANADA: ¿Cuál es tu meta 2027?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-30_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-30_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746027075309500",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2809,15 +2827,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746286879223400",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2829,15 +2847,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-07.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-07.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746545195786344",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2849,15 +2867,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746625104683474",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2869,15 +2887,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746710914733915",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2889,15 +2907,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 10/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-10.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-10.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746970480451901",
    "textos": {
     "tiktok": "",
     "facebook": ""
