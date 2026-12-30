@@ -299,6 +299,12 @@
   "sha256": "2eecae0f174abc533949103c219d4b7d3a76694b1248d22c77c3c501611ffd6c",
   "tag": "medios-2026-12"
  },
+ "2026-12-30_reel_predicciones-2027.mp4": {
+  "bytes": 45084956,
+  "nombre": "435530f127-2026-12-30_reel_predicciones-2027.mp4",
+  "sha256": "435530f127a8dbffff92ba9845583c3b747d83bb4167d8b33f8d5654690cb103",
+  "tag": "medios-2026-12"
+ },
  "2026-12-30_reel_que-quieres-lograr-2027_pro.mp4": {
   "bytes": 26142243,
   "nombre": "5836d44a02-2026-12-30_reel_que-quieres-lograr-2027_pro.mp4",
@@ -729,6 +735,18 @@
   "bytes": 1899054,
   "nombre": "60fd0746e9-2026-12-30_1340_nuevo.mp4",
   "sha256": "60fd0746e91a63570105f2242791138d9bc4e8c815ba38cdfe52c973836ad06a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1940_tip.mp4": {
+  "bytes": 1943896,
+  "nombre": "d7646811b2-2026-12-30_1940_tip.mp4",
+  "sha256": "d7646811b27a31cf227cc40de1acd7865f0d5d80575e9d5589954ee804774827",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1941_manada.mp4": {
+  "bytes": 1936921,
+  "nombre": "0d3529eed1-2026-12-30_1941_manada.mp4",
+  "sha256": "0d3529eed1f9b739e1646d0efe7c2d642e05acab1bb22061b980ff9b169904b5",
   "tag": "medios-2026-12"
  },
  "historias-animadas/2027-01-01_1340_nuevo.mp4": {
@@ -1275,6 +1293,18 @@
   "bytes": 1862684,
   "nombre": "bfa6565f97-2026-12-30_1340_2-por-que-la-ia-04.mp4",
   "sha256": "bfa6565f9739ed76b80a9385dd517c5926a92700ed864cc89c462a2e879f4352",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4": {
+  "bytes": 3306626,
+  "nombre": "a2a7617fae-2026-12-30_1940_2-por-que-la-ia-06.mp4",
+  "sha256": "a2a7617faeaf96b80ef72770349106c1566e7cd53eb38651d26dcd691f0f5dd5",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4": {
+  "bytes": 2874080,
+  "nombre": "9da52725ba-2026-12-30_1940_2-por-que-la-ia-09.mp4",
+  "sha256": "9da52725ba8bfea33f99cdfa440291af328064d53f15740ba8a9237c5dc81953",
   "tag": "medios-2026-12"
  },
  "historias-destacadas/2027-01-01_1340_4-logros-01.mp4": {
