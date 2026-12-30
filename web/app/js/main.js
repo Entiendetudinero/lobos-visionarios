@@ -7,6 +7,8 @@ import * as entrada from './entrada.js';
 import * as ruta from './ruta.js';
 import * as mision from './mision.js';
 import * as reto from './reto.js';
+import * as premio from './premio.js';
+import { fijarCalendario, premio as estadoPremio } from './progreso.js';
 import { sincronizar } from './sync.js';
 
 const vista = document.getElementById('vista');
@@ -14,10 +16,10 @@ const ctx = { contenido: null, ir };
 let sincronizado = false;
 
 // Las pantallas se añaden aquí a medida que se construyen.
-const pantallas = { entrada, diagnostico, ruta, mision, reto, biblioteca };
+const pantallas = { entrada, diagnostico, ruta, mision, reto, biblioteca, premio };
 
 // Pantallas con la barra de pestañas abajo
-const CON_PESTANAS = ['ruta', 'biblioteca'];
+const CON_PESTANAS = ['ruta', 'biblioteca', 'premio'];
 const pestanas = document.getElementById('pestanas');
 
 export function ir(ruta) {
@@ -31,6 +33,7 @@ async function mostrar() {
   if (!sesion()) return pintar('entrada', params);
   if (!ctx.contenido) ctx.contenido = await cargarContenido();
   if (!ctx.contenido) return pintar('entrada', params);
+  fijarCalendario(ctx.contenido);
   if (!sincronizado) {
     sincronizado = true;
     await sincronizar();
@@ -55,6 +58,7 @@ function pintar(nombre, params) {
   pestanas.hidden = !conPestanas;
   document.body.classList.toggle('con-pestanas', conPestanas);
   pestanas.querySelectorAll('a').forEach((a) => a.classList.toggle('activa', a.hash === `#${nombre}`));
+  pestanas.querySelector('.pestana-premio').classList.toggle('cerrada', estadoPremio().bloqueado);
   window.scrollTo(0, 0);
 }
 

@@ -1,6 +1,6 @@
 // Service worker: guarda la app (no el contenido del curso ni los vídeos) para abrir rápido y sin red.
 // Sube VERSION en cada cambio de archivos de la app para que los móviles descarguen la nueva.
-const VERSION = 'lobo-v11';
+const VERSION = 'lobo-v12';
 const APP = [
   './',
   'index.html',
@@ -15,6 +15,7 @@ const APP = [
   'js/guia.js',
   'js/mision.js',
   'js/prompt.js',
+  'js/premio.js',
   'js/progreso.js',
   'js/reto.js',
   'js/ruta.js',
