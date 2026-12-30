@@ -1,0 +1,105 @@
+[
+ {
+  "tipo": "titulo",
+  "dur": 4.5,
+  "tono": "intriga",
+  "tag": "NO HACE FALTA",
+  "big": "¿Te da vergüenza grabarte?",
+  "size": 112,
+  "sub": "Pues *no te grabes*",
+  "text": "Sin salir a cámara",
+  "voz": "¿Te da vergüenza grabarte? | {golpe} Pues no te grabes.",
+  "sonido": {
+   "arranque": "cinta",
+   "energia": 0.3
+  },
+  "clip": "clips/an-timida",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "limpio": true,
+  "fondoTodo": "aurora",
+  "tonoTodo": "valor",
+  "musica": "lofi"
+ },
+ {
+  "tipo": "lista",
+  "dur": 9,
+  "tono": "cercano",
+  "h": "PARA EMPEZAR NO NECESITAS",
+  "icons": [
+   "🎥",
+   "👥",
+   "💻"
+  ],
+  "items": [
+   "Salir a cámara|La voz y las imágenes, con IA",
+   "Un equipo|Solo tu móvil",
+   "Saber de tecnología|Copias el prompt y lo pegas"
+  ],
+  "text": "Solo tu móvil",
+  "voz": "Para empezar a vender por internet, no necesitas cámara. | Ni un equipo. | Ni saber de tecnología. | {ilusion} Te basta el móvil, y un paso claro cada día.",
+  "sonido": {
+   "energia": 0.6
+  },
+  "clip": "clips/an-azul",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.8
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 6,
+  "tono": "ilusion",
+  "img": "capturas/curso-r2-full.jpg",
+  "focos": [
+   {
+    "t": 0.4,
+    "x": 50,
+    "y": 20,
+    "z": 1,
+    "r": 0,
+    "txt": "Misión 4 · *Reels sin salir a cámara*",
+    "ty": 1430
+   }
+  ],
+  "text": "7 misiones, paso a paso",
+  "voz": "Lo aprendes en siete misiones cortas. | En una de ellas, haces tus vídeos sin enseñar la cara.",
+  "sonido": {
+   "energia": 0.8
+  },
+  "scroll": 600,
+  "s0": 1,
+  "sd": 3
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tono": "ilusion",
+  "tag": "DOMINA LA IA PRO · EDICIÓN LOBO",
+  "big": "14,99 USD",
+  "size": 148,
+  "sub": "Pago único · *7 días de garantía*",
+  "text": "Una sola vez",
+  "voz": "Catorce dólares con noventa y nueve, | una sola vez. | {cercano} Y tienes siete días de garantía.",
+  "sonido": {
+   "energia": 1
+  },
+  "clip": "clips/an-sonrie2",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "tono": "cercano",
+  "pill": "Toca el botón 👇",
+  "kicker": "🐺 Domina la IA PRO",
+  "text": "Sin cámara. Sin excusas",
+  "voz": "Toca el botón, | y empieza hoy, con lo que ya tienes en la mano.",
+  "sonido": {
+   "energia": 1
+  }
+ }
+]
