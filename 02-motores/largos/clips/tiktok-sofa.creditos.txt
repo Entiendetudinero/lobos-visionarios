@@ -1,0 +1,3 @@
+persona: GIUSEPPE-DE-BERGOLIS, https://pixabay.com/videos/id-366323/
+sofa: GreenCardShow, https://pixabay.com/videos/id-11292/
+salon: mrBanerjee6789, https://pixabay.com/videos/id-154140/

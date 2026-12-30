@@ -1,0 +1,1364 @@
+{
+ "2026-12-07_reel_quien-esta-detras.mp4": {
+  "bytes": 9475212,
+  "nombre": "928442f941-2026-12-07_reel_quien-esta-detras.mp4",
+  "sha256": "928442f941f2111de94dfebfc6025d39bb5356105f3c1a55b9f6fdf181a232ab",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-08_reel_celular-oficina.mp4": {
+  "bytes": 8827756,
+  "nombre": "ad031d8e89-2026-12-08_reel_celular-oficina.mp4",
+  "sha256": "ad031d8e8912ed2bb65225bb16b91a5daad23ff862f4dd7511833b56d8697105",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-09_reel_el-prompt-que-vende.mp4": {
+  "bytes": 20276319,
+  "nombre": "2e39f031d1-2026-12-09_reel_el-prompt-que-vende.mp4",
+  "sha256": "2e39f031d1525d4b192516d36d1950b75e311e7816db7f1a0d22b94e3bf3c121",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-11_reel_que-vender-en-navidad_comic.mp4": {
+  "bytes": 7565346,
+  "nombre": "9466ba9e74-2026-12-11_reel_que-vender-en-navidad_comic.mp4",
+  "sha256": "9466ba9e741f1cb0202e148a9c13b943dfa52781ea916d741e4298609c7e0f2a",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-12_reel_el-prompt-que-vende_pixel.mp4": {
+  "bytes": 1426442,
+  "nombre": "7cd107fe50-2026-12-12_reel_el-prompt-que-vende_pixel.mp4",
+  "sha256": "7cd107fe502024cea14b2d8bddea57e906d9435b2156474f19692c69f9f709d5",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-14_reel_nano-banana-3_pro.mp4": {
+  "bytes": 24010469,
+  "nombre": "ce88c92e19-2026-12-14_reel_nano-banana-3_pro.mp4",
+  "sha256": "ce88c92e1925783ffb2e5a3925caedf2e91050c8a4f38c8a8a695fcb1ba0ef11",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-16_reel_historia-de-dani_pro-v2.mp4": {
+  "bytes": 37516338,
+  "nombre": "5826ce8aa4-2026-12-16_reel_historia-de-dani_pro-v2.mp4",
+  "sha256": "5826ce8aa4b0ae562e2cae8767238786f3c0e693b2c4fb56684b3caf2f156d7c",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-17_reel_guia-gratis_pro.mp4": {
+  "bytes": 19748195,
+  "nombre": "0010129e98-2026-12-17_reel_guia-gratis_pro.mp4",
+  "sha256": "0010129e98b39b471af178564681e0594a12a24e5357dd4919edca99043de98a",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-17_reel_mi-primera-venta-2020_pro.mp4": {
+  "bytes": 25555388,
+  "nombre": "c3a8a44b37-2026-12-17_reel_mi-primera-venta-2020_pro.mp4",
+  "sha256": "c3a8a44b37069a9316e17ef4f87ce0050b9e4d4657101e4d86e4a488c9288186",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-18_reel_agentes-ia_pro.mp4": {
+  "bytes": 29886882,
+  "nombre": "efee942628-2026-12-18_reel_agentes-ia_pro.mp4",
+  "sha256": "efee942628c4a0f625202a9be96034a3b9505cdb58aa2836a2233c62dda73e08",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-18_reel_agentes-ia_v2.mp4": {
+  "bytes": 29687974,
+  "nombre": "6ec4152529-2026-12-18_reel_agentes-ia_v2.mp4",
+  "sha256": "6ec415252905d8a44be6c3554910f16d5fa351021136516d7165e9aa6bacab42",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-19_reel_3-errores-primera-venta_pro.mp4": {
+  "bytes": 25913181,
+  "nombre": "08e963d71e-2026-12-19_reel_3-errores-primera-venta_pro.mp4",
+  "sha256": "08e963d71e8053b680c1aa48149ce64bd5c8c087ce3a6972aa79793c452d6968",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-19_reel_3-errores-primera-venta_v2.mp4": {
+  "bytes": 25678990,
+  "nombre": "08ffd6303d-2026-12-19_reel_3-errores-primera-venta_v2.mp4",
+  "sha256": "08ffd6303dadf9b4eb46fe5f4b5033543c76e1bc03e0f4c3868fdeb3f83c9d07",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-19_reel_historia-de-jhon_pro.mp4": {
+  "bytes": 62083121,
+  "nombre": "2991a3feb5-2026-12-19_reel_historia-de-jhon_pro.mp4",
+  "sha256": "2991a3feb56dfa33e2979a57ee7b7e828100705c79d6e21200bee9498ac08bf3",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-20_reel_colombia-o-espana_pro.mp4": {
+  "bytes": 23515854,
+  "nombre": "fd9e42d16c-2026-12-20_reel_colombia-o-espana_pro.mp4",
+  "sha256": "fd9e42d16c8ca5d2b9d69ea1680cdfa97af8a8ecd5cb1e9b657699d33482e986",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-20_reel_colombia-o-espana_v2.mp4": {
+  "bytes": 27714955,
+  "nombre": "903704cbe9-2026-12-20_reel_colombia-o-espana_v2.mp4",
+  "sha256": "903704cbe9bf6344e073c3294f832bf99e49940470bb40bb6d8c7de032925567",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-20_reel_desde-donde-nos-lees_pro.mp4": {
+  "bytes": 17193044,
+  "nombre": "ba5049a005-2026-12-20_reel_desde-donde-nos-lees_pro.mp4",
+  "sha256": "ba5049a0056fc6eba472c934300e7806ccfc124d55065fb73d7e0a950644f65c",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-20_reel_desde-donde_v2.mp4": {
+  "bytes": 20941649,
+  "nombre": "7fd6a3f8a6-2026-12-20_reel_desde-donde_v2.mp4",
+  "sha256": "7fd6a3f8a6b6cb3e6fb7747602a0f5777677d587c9a226441f4f12fc22d93742",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-21_reel_curso-por-dentro.mp4": {
+  "bytes": 24384357,
+  "nombre": "29fbfc40c5-2026-12-21_reel_curso-por-dentro.mp4",
+  "sha256": "29fbfc40c50c6ba8eefaf2841269c4ecc4b6f2a9cb2aa17dec0a5087ea05c1df",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-21_reel_historia-de-laura_pro.mp4": {
+  "bytes": 37527339,
+  "nombre": "ae26230d19-2026-12-21_reel_historia-de-laura_pro.mp4",
+  "sha256": "ae26230d194ec9b2f80c505888e13e7f701d8232955fc292dd9cab3e30a20f99",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-22_reel_error-navidad_pro.mp4": {
+  "bytes": 26784399,
+  "nombre": "7f978e1177-2026-12-22_reel_error-navidad_pro.mp4",
+  "sha256": "7f978e1177f1a0cebd55fff01eb255dab5847fb9a0f06cb2bfd1026f9978a7c7",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-22_reel_error-navidad_v2.mp4": {
+  "bytes": 24931533,
+  "nombre": "e993826fd8-2026-12-22_reel_error-navidad_v2.mp4",
+  "sha256": "e993826fd8845caaf100ebdad9a9b232e30badb7db372dfe10602b859f0bca78",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-22_reel_ia-decidio-sola.mp4": {
+  "bytes": 36363498,
+  "nombre": "416750dc3e-2026-12-22_reel_ia-decidio-sola.mp4",
+  "sha256": "416750dc3ea4cbbca41699520d3f2de0c736a894dcb9863e1b43757d380504a6",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-22_reel_lotero-vender.mp4": {
+  "bytes": 33720436,
+  "nombre": "ae1dba2d1e-2026-12-22_reel_lotero-vender.mp4",
+  "sha256": "ae1dba2d1ec213e309f81082a40bfad816c759c511bf2ae8a93112d20e1d17df",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-23_reel_abogado-falso-ia.mp4": {
+  "bytes": 35297416,
+  "nombre": "f3ceea2254-2026-12-23_reel_abogado-falso-ia.mp4",
+  "sha256": "f3ceea22540cbceec97fb916bdee4c4d6cbf8b3a8ff5911583e78199a5fac560",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-23_reel_historia-de-kevin_pro.mp4": {
+  "bytes": 52447415,
+  "nombre": "651fee4fad-2026-12-23_reel_historia-de-kevin_pro.mp4",
+  "sha256": "651fee4fadecc9a3ee65489870f0d88f1b33b0ed3247d67db5bb91883b55db6e",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-23_reel_venta-flash-navidad_pro.mp4": {
+  "bytes": 27217911,
+  "nombre": "0de023bbf7-2026-12-23_reel_venta-flash-navidad_pro.mp4",
+  "sha256": "0de023bbf7d2caeb91468989c79839279b9b34e7fcee8e3521c62032d7c38225",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-23_reel_venta-flash_v2.mp4": {
+  "bytes": 26060566,
+  "nombre": "8a7d366de6-2026-12-23_reel_venta-flash_v2.mp4",
+  "sha256": "8a7d366de6b87243c44ebe7f8f6eeed74c72bc1a3ebc559e8f0e165a67a9bb60",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-24_reel_lobo-novena.mp4": {
+  "bytes": 46653798,
+  "nombre": "13af2e335d-2026-12-24_reel_lobo-novena.mp4",
+  "sha256": "13af2e335de940f73d228c5a6c8e49d8e65e9a00d7c21a35dee0d110e6b2b0c0",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-24_reel_noticia-whatsapp-ia.mp4": {
+  "bytes": 12554412,
+  "nombre": "8ddf2a1f5c-2026-12-24_reel_noticia-whatsapp-ia.mp4",
+  "sha256": "8ddf2a1f5ca122fac061d317de5973e79e51e43983c3b5feb0dd8cbd2b14bd61",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-24_reel_regalo-ia.mp4": {
+  "bytes": 36845849,
+  "nombre": "53f564eb0a-2026-12-24_reel_regalo-ia.mp4",
+  "sha256": "53f564eb0abd1f1a47771dd7ce5e8410ddc2ccde4d720e4c89aabd57b5903da6",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-24_reel_tio-cena.mp4": {
+  "bytes": 26780880,
+  "nombre": "1b3f21d3c6-2026-12-24_reel_tio-cena.mp4",
+  "sha256": "1b3f21d3c69210e151beebdbf2414e2d0ced5b9ec0988bca565595367c8f0fb8",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-25_reel_paso-a-paso-bio.mp4": {
+  "bytes": 42081229,
+  "nombre": "f8b9a7215c-2026-12-25_reel_paso-a-paso-bio.mp4",
+  "sha256": "f8b9a7215c68c6e9b15b27f7e67cbf13144a51a10956847fca2a966f905c028c",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-25_reel_referente-shopify.mp4": {
+  "bytes": 27382111,
+  "nombre": "dc29f40a61-2026-12-25_reel_referente-shopify.mp4",
+  "sha256": "dc29f40a614802c6ac7e826ad3741373ce4f6674b871330f15d75c276b69524a",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-25_reel_stickers-audio.mp4": {
+  "bytes": 34069353,
+  "nombre": "8265765897-2026-12-25_reel_stickers-audio.mp4",
+  "sha256": "82657658976b8711d14e140f1cc5863c36c5a50c822b256483f218e7c638be90",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-25_reel_videollamada.mp4": {
+  "bytes": 39645345,
+  "nombre": "f0b1b9ef72-2026-12-25_reel_videollamada.mp4",
+  "sha256": "f0b1b9ef72f04ec3733bede5ceeb38177cd55d3355459ab7b1a55559987faeb4",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-26_reel_logo-gratis-ia_pro.mp4": {
+  "bytes": 33612967,
+  "nombre": "e3542bdcf0-2026-12-26_reel_logo-gratis-ia_pro.mp4",
+  "sha256": "e3542bdcf06f82d0da9ed7143d6ac4fdd38472a7666918add93386f3a262502b",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-26_reel_logo-gratis-ia_v2.mp4": {
+  "bytes": 30096097,
+  "nombre": "3ab5e37e92-2026-12-26_reel_logo-gratis-ia_v2.mp4",
+  "sha256": "3ab5e37e92a3e585d6c2a315b0f947049a87d88e8a3eddeae0ef21e768ae87a1",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-26_reel_movil-nuevo.mp4": {
+  "bytes": 32504459,
+  "nombre": "1f222da302-2026-12-26_reel_movil-nuevo.mp4",
+  "sha256": "1f222da30245629b40045ca07e584e0d8dc77ce7be5643f8dec45a588891c354",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-27_reel_curso-fabrica-contenido.mp4": {
+  "bytes": 34190059,
+  "nombre": "c42c414216-2026-12-27_reel_curso-fabrica-contenido.mp4",
+  "sha256": "c42c4142165de0caa3deac2472852c5b640ef8001cdaeb61c9e6878e4f87a5a7",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-27_reel_lobo-que-hiciste.mp4": {
+  "bytes": 25597112,
+  "nombre": "c38097c321-2026-12-27_reel_lobo-que-hiciste.mp4",
+  "sha256": "c38097c3210eedb8ab51b6efcf58cea9e0ae252b0fdc10ab58a4d8cc926db393",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-27_reel_noticias-diciembre.mp4": {
+  "bytes": 33618570,
+  "nombre": "bf64c260b6-2026-12-27_reel_noticias-diciembre.mp4",
+  "sha256": "bf64c260b6a7956ca1782c1939ce141571d182172bbc545eac8d089845d4d2d0",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-28_reel_bio-que-vende_pro.mp4": {
+  "bytes": 30231613,
+  "nombre": "66103430db-2026-12-28_reel_bio-que-vende_pro.mp4",
+  "sha256": "66103430db2663488086a7ebd5e48ee270132d9243dc85806070aeae7d0c3c22",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-28_reel_bio-que-vende_v2.mp4": {
+  "bytes": 23862080,
+  "nombre": "259c5021f7-2026-12-28_reel_bio-que-vende_v2.mp4",
+  "sha256": "259c5021f76697eebb7ec18eb5cf3ea6234dea6073bb95f642a62d53cd92774a",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-28_reel_muse-whatsapp.mp4": {
+  "bytes": 40797957,
+  "nombre": "6dd16a8828-2026-12-28_reel_muse-whatsapp.mp4",
+  "sha256": "6dd16a8828705f9e6ac66b4d4b3da80322dbbd3dad7ee16391b96886f328abbe",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-28_reel_publico-sin-tocar-el-movil_pro.mp4": {
+  "bytes": 31384630,
+  "nombre": "4d763240a8-2026-12-28_reel_publico-sin-tocar-el-movil_pro.mp4",
+  "sha256": "4d763240a8d14aaa48d5ea86bd727cc7e0a1da4c3cd485bcc2875b8146ac11a0",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4": {
+  "bytes": 30182142,
+  "nombre": "fac08ac19c-2026-12-28_reel_publico-sin-tocar-el-movil_v2.mp4",
+  "sha256": "fac08ac19cbf95ca9dfde1626085207152bfb09caaae86f2424eb0096ab06453",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-29_reel_foto-prompt-5-palabras.mp4": {
+  "bytes": 11276954,
+  "nombre": "80a4079378-2026-12-29_reel_foto-prompt-5-palabras.mp4",
+  "sha256": "80a4079378696e450cdbe7abf2fe1e95ac6d254dba3013d724d718f885af04a8",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-29_reel_primer-producto-digital_pro.mp4": {
+  "bytes": 33144517,
+  "nombre": "a649cc8d66-2026-12-29_reel_primer-producto-digital_pro.mp4",
+  "sha256": "a649cc8d66e1c21344952724cb4861f8c56cc74c796a3773ddc9d6716dfc008a",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-29_reel_primer-producto-digital_v2.mp4": {
+  "bytes": 31185515,
+  "nombre": "2eecae0f17-2026-12-29_reel_primer-producto-digital_v2.mp4",
+  "sha256": "2eecae0f174abc533949103c219d4b7d3a76694b1248d22c77c3c501611ffd6c",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-30_reel_predicciones-2027.mp4": {
+  "bytes": 45084956,
+  "nombre": "435530f127-2026-12-30_reel_predicciones-2027.mp4",
+  "sha256": "435530f127a8dbffff92ba9845583c3b747d83bb4167d8b33f8d5654690cb103",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-30_reel_que-quieres-lograr-2027_pro.mp4": {
+  "bytes": 26142243,
+  "nombre": "5836d44a02-2026-12-30_reel_que-quieres-lograr-2027_pro.mp4",
+  "sha256": "5836d44a02f1820aeba036b9354955fa9d15cf7cb84870df9eb1a4065190333e",
+  "tag": "medios-2026-12"
+ },
+ "2026-12-30_reel_que-quieres-lograr-2027_v2.mp4": {
+  "bytes": 23157829,
+  "nombre": "369d1e0f43-2026-12-30_reel_que-quieres-lograr-2027_v2.mp4",
+  "sha256": "369d1e0f43ee3565f91d517fbcddfa1fe948041ee6d416f1b3d0407490c8f6be",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-01_reel_cliente-pregunta-ia.mp4": {
+  "bytes": 13501928,
+  "nombre": "49645f3aa6-2027-01-01_reel_cliente-pregunta-ia.mp4",
+  "sha256": "49645f3aa605510c3e89585ae5245c3f84c22425c76d62519f01bad76fc758c7",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-01_reel_primer-paso-5-minutos_pro.mp4": {
+  "bytes": 26110563,
+  "nombre": "43afca6cd7-2027-01-01_reel_primer-paso-5-minutos_pro.mp4",
+  "sha256": "43afca6cd7f92caefc0f0fbf6f409159f1652ac79c43976e0a26e36f77e534bc",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-01_reel_primer-paso-5-minutos_v2.mp4": {
+  "bytes": 23814383,
+  "nombre": "2cdaf6fe1b-2027-01-01_reel_primer-paso-5-minutos_v2.mp4",
+  "sha256": "2cdaf6fe1bd0c4f84edbdde0ddf8915245550a15725b78b90f1e8642182f9b8b",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-02_reel_3-ias-organizar-semana_pro.mp4": {
+  "bytes": 28548517,
+  "nombre": "4ec1d45b28-2027-01-02_reel_3-ias-organizar-semana_pro.mp4",
+  "sha256": "4ec1d45b28130bd0bf6d22c50a45e3e539f261f55fdc685143a111d64ef6766b",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-02_reel_3-ias-organizar-semana_v2.mp4": {
+  "bytes": 25991637,
+  "nombre": "56c671ae92-2027-01-02_reel_3-ias-organizar-semana_v2.mp4",
+  "sha256": "56c671ae927845f3aaa4224a8565420e2ca34a77713ded74b7b177f2d38e00d2",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-02_reel_plan-15-minutos.mp4": {
+  "bytes": 36010811,
+  "nombre": "56887f25e8-2027-01-02_reel_plan-15-minutos.mp4",
+  "sha256": "56887f25e87da9e50edf0ce2667887ea1d43a265342b80f7968f2d08995e5e86",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-03_reel_ia-meta-anuncios.mp4": {
+  "bytes": 17291385,
+  "nombre": "431e03a0f1-2027-01-03_reel_ia-meta-anuncios.mp4",
+  "sha256": "431e03a0f1eaf086527f0bd52c6e0214c20c330ef78cbd37c30c1444246a3b3e",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-03_reel_prompt-flojo-vs-lobo.mp4": {
+  "bytes": 19372182,
+  "nombre": "f4a821f0bf-2027-01-03_reel_prompt-flojo-vs-lobo.mp4",
+  "sha256": "f4a821f0bfcb394955d69c2ee4865cbf11b4c4d57c2fabbbe821c418079463af",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-03_reel_whatsapp-sin-robot.mp4": {
+  "bytes": 30245151,
+  "nombre": "cb097f3642-2027-01-03_reel_whatsapp-sin-robot.mp4",
+  "sha256": "cb097f3642fd8d9c284616395592017258761cebfa4e25f179c8c27bd23883a0",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-04_reel_3-preguntas-producto.mp4": {
+  "bytes": 27701097,
+  "nombre": "d105b68ca1-2027-01-04_reel_3-preguntas-producto.mp4",
+  "sha256": "d105b68ca15077a95bd5ce6acaad09a6caf03483fad84cc68dcad68501da1aa1",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-04_reel_afiliados-60-segundos_pro.mp4": {
+  "bytes": 30575408,
+  "nombre": "cc5135f8a8-2027-01-04_reel_afiliados-60-segundos_pro.mp4",
+  "sha256": "cc5135f8a8bfa84c3e7d0ff4bb895f95d65c03036c893939332e913805e7fa41",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-04_reel_afiliados-60-segundos_v2.mp4": {
+  "bytes": 28592577,
+  "nombre": "d88e813edd-2027-01-04_reel_afiliados-60-segundos_v2.mp4",
+  "sha256": "d88e813edd0a1d5bc4f903bc1e1608a414f7c767b22d2a2900115f4c5fea0e33",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-04_reel_caso-cliente.mp4": {
+  "bytes": 56019343,
+  "nombre": "034c457d18-2027-01-04_reel_caso-cliente.mp4",
+  "sha256": "034c457d18d1f7bb5254d48309e1fadc27383aeb1c7deba8bb48226198e2e98c",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-05_reel_carta-a-los-reyes.mp4": {
+  "bytes": 49296087,
+  "nombre": "518f871d96-2027-01-05_reel_carta-a-los-reyes.mp4",
+  "sha256": "518f871d9662183befb85d6861522f52bfa188068e8f86c7148fb455b981d425",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-05_reel_lejos-reyes.mp4": {
+  "bytes": 61047002,
+  "nombre": "a6cd4f0fe5-2027-01-05_reel_lejos-reyes.mp4",
+  "sha256": "a6cd4f0fe563b080421038eabe43bfe0172db62ec56178f1d069bcac8fab5e8b",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-05_reel_vender-5-enero.mp4": {
+  "bytes": 49566232,
+  "nombre": "2298942c3a-2027-01-05_reel_vender-5-enero.mp4",
+  "sha256": "2298942c3a36a2d0d70c90e75fa3aa5c2a97eee9e779cd0611c1b1354e2a2514",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-06_reel_regalo-que-no-usas.mp4": {
+  "bytes": 57619358,
+  "nombre": "984ed28136-2027-01-06_reel_regalo-que-no-usas.mp4",
+  "sha256": "984ed28136b5d11f907e436b093be3bcf93bc3a0160cd4bf4c041de7ed7c9fea",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-06_reel_vuelve-la-rutina.mp4": {
+  "bytes": 66733117,
+  "nombre": "828b1710bf-2027-01-06_reel_vuelve-la-rutina.mp4",
+  "sha256": "828b1710bfbd3d4dc4557637e17eb6981fe7832af55f4eb2419f308454b0bf7b",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-07_reel_cuesta-de-enero.mp4": {
+  "bytes": 63743277,
+  "nombre": "a053f12383-2027-01-07_reel_cuesta-de-enero.mp4",
+  "sha256": "a053f12383b0ff56b6b3e14b217a54db482427f16cbb14dcc6e9fb1cb353f7c9",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-07_reel_curso-una-frase.mp4": {
+  "bytes": 45541515,
+  "nombre": "e99cf41f9c-2027-01-07_reel_curso-una-frase.mp4",
+  "sha256": "e99cf41f9c06d4810ae2a712cd009490dc07ab1b373ac6193202d79dc98a4180",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-07_reel_voz-que-no-existe.mp4": {
+  "bytes": 65928872,
+  "nombre": "06135381f6-2027-01-07_reel_voz-que-no-existe.mp4",
+  "sha256": "06135381f6676d676e56ca3c4b04faa2a6f2f580dc65dbbef5d6e425967d9694",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-08_reel_app-sin-programar.mp4": {
+  "bytes": 19470091,
+  "nombre": "486cf6c7ad-2027-01-08_reel_app-sin-programar.mp4",
+  "sha256": "486cf6c7ade0e2256354ddfe5f8369d158153c668b1e5e6ef0b9003ae765199d",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-08_reel_cuarta-herramienta.mp4": {
+  "bytes": 19357740,
+  "nombre": "d60a5d22c0-2027-01-08_reel_cuarta-herramienta.mp4",
+  "sha256": "d60a5d22c02b02a65e8207583966bf8fc50a87d69096f7f12d41b0baa14643b7",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-08_reel_lo-dejaste-en-la-estanteria.mp4": {
+  "bytes": 19280004,
+  "nombre": "36ef9a54f9-2027-01-08_reel_lo-dejaste-en-la-estanteria.mp4",
+  "sha256": "36ef9a54f906d5dceab1eb468e4517f353b50bbda514b4dea990e1cd5c39864b",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-09_reel_dejo-de-llorar.mp4": {
+  "bytes": 21179379,
+  "nombre": "fb167de7ad-2027-01-09_reel_dejo-de-llorar.mp4",
+  "sha256": "fb167de7add72a7ba18d2e406b20a013882b85c9f99c280a4178d5758ccc3081",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-09_reel_que-no-suene-a-robot.mp4": {
+  "bytes": 18960855,
+  "nombre": "046c12f209-2027-01-09_reel_que-no-suene-a-robot.mp4",
+  "sha256": "046c12f209b7d29fa5782a57c6e48360a9ee78d353d40901b0ad57175bb9bbdb",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-09_reel_titulo-flojo-vs-lobo.mp4": {
+  "bytes": 15520789,
+  "nombre": "f5e023ae12-2027-01-09_reel_titulo-flojo-vs-lobo.mp4",
+  "sha256": "f5e023ae128222456ad352403b1227562587d93684062d913ade13ecc7deccfb",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-10_reel_casi-me-muero.mp4": {
+  "bytes": 28081190,
+  "nombre": "6b6fad69d1-2027-01-10_reel_casi-me-muero.mp4",
+  "sha256": "6b6fad69d1cab15f94f0ccddc3ebf20f83687e28832c360499c83d54e4475fd8",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-10_reel_domingo-22-40.mp4": {
+  "bytes": 17743191,
+  "nombre": "8c511b1b81-2027-01-10_reel_domingo-22-40.mp4",
+  "sha256": "8c511b1b81d84b711c6646013dad9a6289ab7814aa7c9afe4761a39ea50ef649",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-10_reel_la-manada-de-noche.mp4": {
+  "bytes": 23052510,
+  "nombre": "32d9370ed2-2027-01-10_reel_la-manada-de-noche.mp4",
+  "sha256": "32d9370ed2d0c0928b03629eb09ec83d1dda96aa8afcd4deb4883ae1224381fe",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-11_reel_el-toque-1.mp4": {
+  "bytes": 22886314,
+  "nombre": "f34e194d4e-2027-01-11_reel_el-toque-1.mp4",
+  "sha256": "f34e194d4e92dd6e721ff915820f6d5abb3950c5b6fdf07e5508f896aba4b4dc",
+  "tag": "medios-2026-12"
+ },
+ "2027-01-15_reel_antes-de-pagar.mp4": {
+  "bytes": 14859307,
+  "nombre": "b58dd95d9f-2027-01-15_reel_antes-de-pagar.mp4",
+  "sha256": "b58dd95d9fe3329f1911fe7159b2eab4a64336837d79b8283e5b45f696ea7aff",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-18_1340_nuevo.mp4": {
+  "bytes": 1943004,
+  "nombre": "0cf7086d65-2026-12-18_1340_nuevo.mp4",
+  "sha256": "0cf7086d65d001e53f42a515c66463df4ed570c6fe1f5fbd547b349112aea4ab",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-18_1940_tip.mp4": {
+  "bytes": 1830605,
+  "nombre": "ca9f562c2f-2026-12-18_1940_tip.mp4",
+  "sha256": "ca9f562c2fde1e420f985bbdf2d3164e42bec1920d282b39d73d3ef0fc4edb76",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-18_1941_manada.mp4": {
+  "bytes": 1988222,
+  "nombre": "eb80f433ea-2026-12-18_1941_manada.mp4",
+  "sha256": "eb80f433ea9078cbd57eb4ee1c95c955a9053d36bcdcdf9b8f1c31228b87be41",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-19_1340_nuevo.mp4": {
+  "bytes": 1901095,
+  "nombre": "653291a618-2026-12-19_1340_nuevo.mp4",
+  "sha256": "653291a618a7c8face50f38a1fd09f80f83f4a3bde74a9f6cdb3b05510c1d0e7",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-19_1940_tip.mp4": {
+  "bytes": 1807618,
+  "nombre": "6ba53b44de-2026-12-19_1940_tip.mp4",
+  "sha256": "6ba53b44de8b22d2899d70936bbe2ace729f903a75a4f42d0bdb280bc2e9125f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-19_1941_manada.mp4": {
+  "bytes": 1929991,
+  "nombre": "8fbd94efc2-2026-12-19_1941_manada.mp4",
+  "sha256": "8fbd94efc2b079390bdf9d502054812d4880dc9a69228368933304daf2385fb2",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-20_1340_nuevo.mp4": {
+  "bytes": 1933690,
+  "nombre": "24d25e5e95-2026-12-20_1340_nuevo.mp4",
+  "sha256": "24d25e5e95f304f6d22f2747b6a25ae656c06e113f37928f11242c596c539912",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-20_1940_tip.mp4": {
+  "bytes": 1817887,
+  "nombre": "508332dfce-2026-12-20_1940_tip.mp4",
+  "sha256": "508332dfce40e1e011983fa8573c84f6eaedc9607653e2df00774b6b2aa560ad",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-20_1941_manada.mp4": {
+  "bytes": 1987997,
+  "nombre": "d647695084-2026-12-20_1941_manada.mp4",
+  "sha256": "d647695084653bb93b31ffb46a20d8fa64c6139ab692adbba8d27b40e3967935",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-21_1340_nuevo.mp4": {
+  "bytes": 1907398,
+  "nombre": "d925d335b4-2026-12-21_1340_nuevo.mp4",
+  "sha256": "d925d335b455783bb159d740c8c4b3aa41bbac2db20eee2fb26d7e472b8ee546",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-21_1940_tip.mp4": {
+  "bytes": 1839444,
+  "nombre": "29094e62aa-2026-12-21_1940_tip.mp4",
+  "sha256": "29094e62aa09f5483ee61463941f0be76ef0e3a9518eb3d966af1b46b397e88c",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-21_1941_manada.mp4": {
+  "bytes": 1966768,
+  "nombre": "a9826ffac8-2026-12-21_1941_manada.mp4",
+  "sha256": "a9826ffac89f47ba667e679ea9cd31abb4e66e0242b45236a8f3aa50db33730f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-22_1340_nuevo.mp4": {
+  "bytes": 1909838,
+  "nombre": "21c5053c90-2026-12-22_1340_nuevo.mp4",
+  "sha256": "21c5053c9080ceafe18bce9120499324c5066425ddc5a85b42316bd100ed7427",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-22_1940_tip.mp4": {
+  "bytes": 1816625,
+  "nombre": "7b0e059bd9-2026-12-22_1940_tip.mp4",
+  "sha256": "7b0e059bd9d3a9877c587c4ac5e53e7eca550d0b159375f290831e7c44e7fcd6",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-22_1941_manada.mp4": {
+  "bytes": 1941602,
+  "nombre": "e9e79d371c-2026-12-22_1941_manada.mp4",
+  "sha256": "e9e79d371c8616acd12aa66a78a7fb0ce04eb459ce6044339ae904b324b200db",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-23_1340_nuevo.mp4": {
+  "bytes": 1909814,
+  "nombre": "46b8b7e7d0-2026-12-23_1340_nuevo.mp4",
+  "sha256": "46b8b7e7d0913640ce8cfe3bb85976e0d3d75dde69fa96b48a74b6df6bb51269",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-23_1940_tip.mp4": {
+  "bytes": 1771321,
+  "nombre": "0a0bb04446-2026-12-23_1940_tip.mp4",
+  "sha256": "0a0bb0444678d0db34d6125e1fefe647ef3c60887308655415d45532c7b4e1dc",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-23_1941_manada.mp4": {
+  "bytes": 1961763,
+  "nombre": "cd551df609-2026-12-23_1941_manada.mp4",
+  "sha256": "cd551df609c3d90f0dc501827f5c6f3f97a3fb9a908ab185e3053bd6392daab1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-24_1940_tip.mp4": {
+  "bytes": 1846919,
+  "nombre": "9af98a61c6-2026-12-24_1940_tip.mp4",
+  "sha256": "9af98a61c60ad60d7e0466aeed1f99ee537f10b685a45bdf8d4a3aa618955804",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-24_1941_manada.mp4": {
+  "bytes": 1820600,
+  "nombre": "95b86e61ca-2026-12-24_1941_manada.mp4",
+  "sha256": "95b86e61caf9ab9407bcc7c9413900a17885fcee826f214ed94374c6ee34647b",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-25_1940_tip.mp4": {
+  "bytes": 1793111,
+  "nombre": "39d8bee9b1-2026-12-25_1940_tip.mp4",
+  "sha256": "39d8bee9b1f390b73f9cd0fe26eba037a1e878d537034f1733df3424a6a7a8d4",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-25_1941_manada.mp4": {
+  "bytes": 1967295,
+  "nombre": "49066406ec-2026-12-25_1941_manada.mp4",
+  "sha256": "49066406ecfa3e582c13632f2f67cdb69236f794e9ad1550ad07ee1145d70e06",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_1340_nuevo.mp4": {
+  "bytes": 1899418,
+  "nombre": "f8b2007e85-2026-12-26_1340_nuevo.mp4",
+  "sha256": "f8b2007e85d59fc6f039d88f6241d74c7887bc6e6b631004e0a7fd931d38f551",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_1940_tip.mp4": {
+  "bytes": 1849744,
+  "nombre": "5acfb6c0b5-2026-12-26_1940_tip.mp4",
+  "sha256": "5acfb6c0b5330f474e97fc6fe81d22ecfad0031402033327c9ee305f7a048947",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_1941_manada.mp4": {
+  "bytes": 1872840,
+  "nombre": "5dd15f1669-2026-12-26_1941_manada.mp4",
+  "sha256": "5dd15f1669e9cffbb32d7107147af6dbf9bccd95498ad81a155575a7710f8352",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_safari_1.mp4": {
+  "bytes": 9262820,
+  "nombre": "f902e46273-2026-12-26_safari_1.mp4",
+  "sha256": "f902e4627381ed7c42389d06b477d5b5afb5748efdd2099f654ee8ceecefe4a1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_safari_2.mp4": {
+  "bytes": 3491801,
+  "nombre": "750520294f-2026-12-26_safari_2.mp4",
+  "sha256": "750520294f4c4bedb6412b700ce8a90e14d07e6a286b4233207007239ac97b34",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_safari_3.mp4": {
+  "bytes": 4180706,
+  "nombre": "68de9feab4-2026-12-26_safari_3.mp4",
+  "sha256": "68de9feab49eb17b6753a3cfba475f4fc6ad09e67cc844b78436f6532834a703",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-26_safari_4.mp4": {
+  "bytes": 4243089,
+  "nombre": "8f98cab97a-2026-12-26_safari_4.mp4",
+  "sha256": "8f98cab97acb480e650d6305845fc111cc33f8beb6f20befb1b02278e1b3f2fb",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-27_1940_tip.mp4": {
+  "bytes": 1818497,
+  "nombre": "c4c304978d-2026-12-27_1940_tip.mp4",
+  "sha256": "c4c304978d027df5bc5131d29d2b7b98c97cb1e5de7ca8eb62dde3ad8b70c06e",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-27_1941_manada.mp4": {
+  "bytes": 1990022,
+  "nombre": "94e8bdce87-2026-12-27_1941_manada.mp4",
+  "sha256": "94e8bdce87b743162a871c5671cf7e19e2949f8b09701ad582f963930cd869d5",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-28_1340_nuevo.mp4": {
+  "bytes": 1902419,
+  "nombre": "6d70034018-2026-12-28_1340_nuevo.mp4",
+  "sha256": "6d70034018557ecc6ed93d5db17e30fdf75745cc309b0efead0cf53b2fb4576b",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-28_1940_tip.mp4": {
+  "bytes": 1912907,
+  "nombre": "e7456c1ee4-2026-12-28_1940_tip.mp4",
+  "sha256": "e7456c1ee4b062286f73ea81db8a1448bf5d0d53ed669714046498779f4bf248",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-28_1941_manada.mp4": {
+  "bytes": 2044423,
+  "nombre": "3e3e8551d7-2026-12-28_1941_manada.mp4",
+  "sha256": "3e3e8551d78c9e45cd4578d5eaa6d48be24ead3728e8aabf9e879b1d4893aacb",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-29_1340_nuevo.mp4": {
+  "bytes": 1906902,
+  "nombre": "02dd48aaf5-2026-12-29_1340_nuevo.mp4",
+  "sha256": "02dd48aaf5bdf70b9d75361a3a3927ea0d9749c472e9ee14a792012158e6db49",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-29_1940_tip.mp4": {
+  "bytes": 1889325,
+  "nombre": "addb3502e3-2026-12-29_1940_tip.mp4",
+  "sha256": "addb3502e3cfe4a3ec71ae4c9e6b20e33ca0a6bfec671e284c0fab8f5f4a0ebf",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-29_1941_manada.mp4": {
+  "bytes": 1966229,
+  "nombre": "0ab1db1733-2026-12-29_1941_manada.mp4",
+  "sha256": "0ab1db173325c7103dacf8c3305a01558b1d85781c69ab08e5d158ccb2726db1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1340_nuevo.mp4": {
+  "bytes": 1899054,
+  "nombre": "60fd0746e9-2026-12-30_1340_nuevo.mp4",
+  "sha256": "60fd0746e91a63570105f2242791138d9bc4e8c815ba38cdfe52c973836ad06a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1940_tip.mp4": {
+  "bytes": 1943896,
+  "nombre": "d7646811b2-2026-12-30_1940_tip.mp4",
+  "sha256": "d7646811b27a31cf227cc40de1acd7865f0d5d80575e9d5589954ee804774827",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1941_manada.mp4": {
+  "bytes": 1936921,
+  "nombre": "0d3529eed1-2026-12-30_1941_manada.mp4",
+  "sha256": "0d3529eed1f9b739e1646d0efe7c2d642e05acab1bb22061b980ff9b169904b5",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-01_1340_nuevo.mp4": {
+  "bytes": 1818072,
+  "nombre": "439ebbb036-2027-01-01_1340_nuevo.mp4",
+  "sha256": "439ebbb036c5853fd96b248c275ea1c486b2a2878004a1dffdd756bd8f5fd3b9",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-01_1940_tip.mp4": {
+  "bytes": 1812309,
+  "nombre": "9d18384a32-2027-01-01_1940_tip.mp4",
+  "sha256": "9d18384a32fcf07f0173a657e2c9408b22b0b06cd651521abcb6e069714a83ca",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-01_1941_manada.mp4": {
+  "bytes": 2005722,
+  "nombre": "0d6bbcdabe-2027-01-01_1941_manada.mp4",
+  "sha256": "0d6bbcdabee0e971b1e1b62cb946572c9e18179fa7ad6cfd924d5cde1a18154d",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_0840_buenosdias.mp4": {
+  "bytes": 1946201,
+  "nombre": "752bfc9d72-2027-01-02_0840_buenosdias.mp4",
+  "sha256": "752bfc9d726fe0da08161506a26f22d540352be9bcf6dec02eb561e02e4cbbee",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_1140_noterindas.mp4": {
+  "bytes": 1873421,
+  "nombre": "7b502f305a-2027-01-02_1140_noterindas.mp4",
+  "sha256": "7b502f305aa0af2bd6bd21fadd14223cd2e72c3bfdbb1d78ed180aed60ac0951",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_1340_nuevo.mp4": {
+  "bytes": 1906312,
+  "nombre": "d553d673bf-2027-01-02_1340_nuevo.mp4",
+  "sha256": "d553d673bfb73fcdcb3a44f9c3101929a6439e5a22bd78f653b0e4c0b7fe6e46",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_1640_tip.mp4": {
+  "bytes": 1822641,
+  "nombre": "e20bddf0d0-2027-01-02_1640_tip.mp4",
+  "sha256": "e20bddf0d08799daaa389e74c027a6246a99d07aadb6a4aeb07e2eccefe7a5b1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_1940_tip.mp4": {
+  "bytes": 1818235,
+  "nombre": "81171b0e22-2027-01-02_1940_tip.mp4",
+  "sha256": "81171b0e22fb9d077b6588db69052d22bfd6ee2aafc0480570187f7509e4f06a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_1941_manada.mp4": {
+  "bytes": 1965124,
+  "nombre": "460f23117e-2027-01-02_1941_manada.mp4",
+  "sha256": "460f23117e2eb4afd8aaf977f97c5ff62d35eccc8ac9eb84fec36bf29108e4b9",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_2140_curso.mp4": {
+  "bytes": 1974409,
+  "nombre": "8f0b550c29-2027-01-02_2140_curso.mp4",
+  "sha256": "8f0b550c2901262fbb614200a230fa4fc0e80cd97b35dd2da6fa5402b703f8f0",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-02_2240_nuevo.mp4": {
+  "bytes": 1912223,
+  "nombre": "2fbee55007-2027-01-02_2240_nuevo.mp4",
+  "sha256": "2fbee550078230fec389269eb46f74e8993c4face45fdc6f44a7b26adf77c3a9",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_0840_buenosdias.mp4": {
+  "bytes": 1942525,
+  "nombre": "23d01145bb-2027-01-03_0840_buenosdias.mp4",
+  "sha256": "23d01145bb2e2435d6077a393cf0e64f19cf7458598d0d641065d0460a9f5b85",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_1140_pregunta.mp4": {
+  "bytes": 1960028,
+  "nombre": "6868b6f0d5-2027-01-03_1140_pregunta.mp4",
+  "sha256": "6868b6f0d553c1e3eacbb3a4c67229563ec313f192f718d2f703a137a0947f5a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_1340_nuevo.mp4": {
+  "bytes": 1829593,
+  "nombre": "3f3d121f34-2027-01-03_1340_nuevo.mp4",
+  "sha256": "3f3d121f3439b460d7c5b62fdfc6ce3f78b2cd5330464dbd8cf07c5d521af8e9",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_1640_tip.mp4": {
+  "bytes": 1836131,
+  "nombre": "0df63543f8-2027-01-03_1640_tip.mp4",
+  "sha256": "0df63543f8ec9c7c34b7fa2aaeb7c721a4cde452026baff02a4318ad03d63326",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_1940_tip.mp4": {
+  "bytes": 1947993,
+  "nombre": "efdc12f77c-2027-01-03_1940_tip.mp4",
+  "sha256": "efdc12f77c6c51c7c51318c1bb5b90864a513c3659d543aed39cce1e0fbd6ee7",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_1941_manada.mp4": {
+  "bytes": 1963684,
+  "nombre": "28f125124d-2027-01-03_1941_manada.mp4",
+  "sha256": "28f125124d90c4ede807d7a60a46122cfca572ea1ab63774b88a81c4581e519f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_2140_curso.mp4": {
+  "bytes": 1986139,
+  "nombre": "f7049ef6a6-2027-01-03_2140_curso.mp4",
+  "sha256": "f7049ef6a6a7bfff109fdef2e49246d7da8d1a6cea8fc2a4f040fa42a3664423",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-03_2240_nuevo.mp4": {
+  "bytes": 1930759,
+  "nombre": "d824249057-2027-01-03_2240_nuevo.mp4",
+  "sha256": "d82424905786893a35130a1fc77507e5038138f2646e18ebff7d1b2423109597",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_0840_buenosdias.mp4": {
+  "bytes": 1957461,
+  "nombre": "d11dfc9f65-2027-01-04_0840_buenosdias.mp4",
+  "sha256": "d11dfc9f65856016104275e66d87415160d3baf0772f39d65d29bf9ab4345dba",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_1140_noterindas.mp4": {
+  "bytes": 1842418,
+  "nombre": "a25906ce6d-2027-01-04_1140_noterindas.mp4",
+  "sha256": "a25906ce6d50fff55d57d1185a3c6cee8bdb57ce93edb18526b00638c29e128a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_1340_nuevo.mp4": {
+  "bytes": 1925072,
+  "nombre": "9491e5685c-2027-01-04_1340_nuevo.mp4",
+  "sha256": "9491e5685cfd06fdcffa0559d76ac0ef20616011f90db42b41a6379ce3ef76c8",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_1640_robot.mp4": {
+  "bytes": 1983335,
+  "nombre": "7c8395cb11-2027-01-04_1640_robot.mp4",
+  "sha256": "7c8395cb11864f3b0c6bc712b7b0b7ac9d09e83d64b76411953f840c3db15f5c",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_1940_tip.mp4": {
+  "bytes": 1900983,
+  "nombre": "0e17a87d24-2027-01-04_1940_tip.mp4",
+  "sha256": "0e17a87d242c9da14f9c91f073c559e5383253bf5a4aade23ff9254411fef339",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_1941_manada.mp4": {
+  "bytes": 2017554,
+  "nombre": "322751e0c4-2027-01-04_1941_manada.mp4",
+  "sha256": "322751e0c430c148560d661f1cad80d489ee01fce1550bf45b98cd80596fa7d0",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_2140_curso.mp4": {
+  "bytes": 1975726,
+  "nombre": "ba79bdef5e-2027-01-04_2140_curso.mp4",
+  "sha256": "ba79bdef5e2a8c305c4c95867743de407e5ffd7a2eee91001b51d9b0c5c197e1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-04_2240_nuevo.mp4": {
+  "bytes": 1990278,
+  "nombre": "6830299c96-2027-01-04_2240_nuevo.mp4",
+  "sha256": "6830299c9665821b59109518bb4b0cae737481a63fdc5921f2a85795b754354c",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_0840_buenosdias.mp4": {
+  "bytes": 3235326,
+  "nombre": "3d5fe6096a-2027-01-05_0840_buenosdias.mp4",
+  "sha256": "3d5fe6096af1c5cbd41bbe7b226d3252ac2f2efca5cb7c4a79cc880b520850b4",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_1140_noterindas.mp4": {
+  "bytes": 2643946,
+  "nombre": "81929b3e58-2027-01-05_1140_noterindas.mp4",
+  "sha256": "81929b3e58c0a98f7b0438d1d6e5faebd81f4b6234828eae4f19147432d55b4b",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_1340_nuevo.mp4": {
+  "bytes": 5048874,
+  "nombre": "8775a7bb77-2027-01-05_1340_nuevo.mp4",
+  "sha256": "8775a7bb779153bd41c4ed098a7665dfe0c9bbbbb999eb2e52e1dc3b6b547439",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_1640_tip.mp4": {
+  "bytes": 5115858,
+  "nombre": "d6dbd81d50-2027-01-05_1640_tip.mp4",
+  "sha256": "d6dbd81d505ed39a19af28adb1bd97a5aae0a8704113d8e872972a7e8c8ed7f3",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_1940_tip.mp4": {
+  "bytes": 1782833,
+  "nombre": "882eb86867-2027-01-05_1940_tip.mp4",
+  "sha256": "882eb86867fafd70b8d3c8392ac8d89592e1bf1cfa099ed64f739b78c9889e7a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_1941_manada.mp4": {
+  "bytes": 2016579,
+  "nombre": "378a81f457-2027-01-05_1941_manada.mp4",
+  "sha256": "378a81f4571621c5fdfb1e983ce34624307ca9cf77295abbf9e6a3c1afca2319",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_2140_curso.mp4": {
+  "bytes": 2487421,
+  "nombre": "fbbc5d26d7-2027-01-05_2140_curso.mp4",
+  "sha256": "fbbc5d26d74d1e41bfb87d87cb64cb48d55baa8ca77857de7bc436e6a6b377f5",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-05_2240_nuevo.mp4": {
+  "bytes": 848151,
+  "nombre": "37857f2998-2027-01-05_2240_nuevo.mp4",
+  "sha256": "37857f2998d38b63641dd1282c8bd56a6a080f3c4897b22a8ec8f3da3fbd1e09",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_0840_buenosdias.mp4": {
+  "bytes": 5352690,
+  "nombre": "8bda1d8e3d-2027-01-06_0840_buenosdias.mp4",
+  "sha256": "8bda1d8e3dca8b00bf3e9e14ba627140de730b9c9309244d9a2904f76964bfcb",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_1140_noterindas.mp4": {
+  "bytes": 2971566,
+  "nombre": "5a4e3f1043-2027-01-06_1140_noterindas.mp4",
+  "sha256": "5a4e3f1043562b3934fd6918488798126bccbcc2dc63d8eca86395c0abf8a20f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_1340_nuevo.mp4": {
+  "bytes": 3479290,
+  "nombre": "2fa82511b1-2027-01-06_1340_nuevo.mp4",
+  "sha256": "2fa82511b17e07da32ecd611e556af01a3d431d14e30480de22c134bb7649a88",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_1640_tip.mp4": {
+  "bytes": 2581615,
+  "nombre": "5f9ee0e933-2027-01-06_1640_tip.mp4",
+  "sha256": "5f9ee0e933c78c14f8600c72f4a5d5bcf7d704ba87810a4c8f1545509eb13035",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_1940_nuevo.mp4": {
+  "bytes": 3687595,
+  "nombre": "59608a7750-2027-01-06_1940_nuevo.mp4",
+  "sha256": "59608a77508c1beb9f9abbf353ef2479a553da72e7725a4532ab5a021b2ef497",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_2040_pregunta.mp4": {
+  "bytes": 2649979,
+  "nombre": "5949fb5daa-2027-01-06_2040_pregunta.mp4",
+  "sha256": "5949fb5daa7dffa52abff8c8ff4f57cc85f1dca48984ffee70118860264fb94d",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_2140_curso.mp4": {
+  "bytes": 3371441,
+  "nombre": "6e33237c0d-2027-01-06_2140_curso.mp4",
+  "sha256": "6e33237c0d885cdd421633f9408a07e9d7dcd76b7e9342f6f3adf0b0dc3f20d6",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-06_2240_nuevo.mp4": {
+  "bytes": 3409558,
+  "nombre": "16a03aef70-2027-01-06_2240_nuevo.mp4",
+  "sha256": "16a03aef7078916308234df94c564b4a726f79aa22f6a44b99b1bfda6eb86181",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_0840_buenosdias.mp4": {
+  "bytes": 5003877,
+  "nombre": "21642386a5-2027-01-07_0840_buenosdias.mp4",
+  "sha256": "21642386a5d2adc66289a8231485669a08f44b52ee5a22ee76d07d0819ad98da",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_1140_noterindas.mp4": {
+  "bytes": 2519837,
+  "nombre": "d4b91700cd-2027-01-07_1140_noterindas.mp4",
+  "sha256": "d4b91700cd50e4dc6b9ae37ff8de7a5df701585c0e13999751fa920c986df015",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_1340_nuevo.mp4": {
+  "bytes": 4411809,
+  "nombre": "876045e348-2027-01-07_1340_nuevo.mp4",
+  "sha256": "876045e34801e3a72f7792ecade803cecae56d7cefb4545ea80aee1badff8300",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_1640_robot.mp4": {
+  "bytes": 5205646,
+  "nombre": "4feaaaec63-2027-01-07_1640_robot.mp4",
+  "sha256": "4feaaaec630b70d7ffad1d56f65b415160bed3e74df412951ef9dd56f982acba",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_1940_nuevo.mp4": {
+  "bytes": 5214671,
+  "nombre": "cf399ffd4d-2027-01-07_1940_nuevo.mp4",
+  "sha256": "cf399ffd4da0a4a6ffeeda2e00ef18d4b6fa27b94a711718f6fb5992ec697d95",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_2040_pregunta.mp4": {
+  "bytes": 4499227,
+  "nombre": "ea42672472-2027-01-07_2040_pregunta.mp4",
+  "sha256": "ea4267247275d0f4c6ee9744a09ef1b411848583f2f30db00fe22666a9efd565",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_2140_curso.mp4": {
+  "bytes": 3236934,
+  "nombre": "dacae36c1a-2027-01-07_2140_curso.mp4",
+  "sha256": "dacae36c1a0d7e82331f72c8fd7419cb6bf26853784a343a9aa9982187551854",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-07_2240_nuevo.mp4": {
+  "bytes": 3023956,
+  "nombre": "50673415bd-2027-01-07_2240_nuevo.mp4",
+  "sha256": "50673415bd289717592a6dbf532964c9658ce880a742da67cf75b265c600cd86",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_0840_buenosdias.mp4": {
+  "bytes": 4174414,
+  "nombre": "2d69cb73d3-2027-01-08_0840_buenosdias.mp4",
+  "sha256": "2d69cb73d3c64930c51f40e710fc5289d2104bef148984b7f9da8585fb892142",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_1140_noterindas.mp4": {
+  "bytes": 4176866,
+  "nombre": "39e919d140-2027-01-08_1140_noterindas.mp4",
+  "sha256": "39e919d140ad22a3d3af2817ac24bb16dea06f503bf1aff4e20eb1d7b473d8a7",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_1340_nuevo.mp4": {
+  "bytes": 3584370,
+  "nombre": "dd0fed04f9-2027-01-08_1340_nuevo.mp4",
+  "sha256": "dd0fed04f9a2d3e79ce000d7f7f30be2ea5d9ab555c8101e760b9e304ffe6b29",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_1640_tip.mp4": {
+  "bytes": 3656159,
+  "nombre": "58d93af772-2027-01-08_1640_tip.mp4",
+  "sha256": "58d93af7722b18a7af6f5dfcb543ca35a9f2e2ee38c4a640e0ccdc2840e96456",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_1940_nuevo.mp4": {
+  "bytes": 2529610,
+  "nombre": "40ae22f140-2027-01-08_1940_nuevo.mp4",
+  "sha256": "40ae22f140a4bc320831d158e897c1307a4768af008095fffec7f57c52d8cdec",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_2040_pregunta.mp4": {
+  "bytes": 2672378,
+  "nombre": "c47b474646-2027-01-08_2040_pregunta.mp4",
+  "sha256": "c47b474646a391f0243a516dc2f97c1635de70c998b1c6d65d1b627808c5b054",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_2140_curso.mp4": {
+  "bytes": 1696312,
+  "nombre": "ac34a7e05e-2027-01-08_2140_curso.mp4",
+  "sha256": "ac34a7e05e3410016c83f0994b224f8f7fd3daa83e374951a4c95bd0f2e5311f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-08_2240_nuevo.mp4": {
+  "bytes": 4706267,
+  "nombre": "342cb7ef42-2027-01-08_2240_nuevo.mp4",
+  "sha256": "342cb7ef42acb3b803b74fa25d50e2734ee8963970b54a8c4344a6f0a36bfe91",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_0840_buenosdias.mp4": {
+  "bytes": 4850971,
+  "nombre": "4ca22588d8-2027-01-09_0840_buenosdias.mp4",
+  "sha256": "4ca22588d8f7c992846873adeb193adf28abf5eac0ab393b40a6859d3d6579d3",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_1140_pregunta.mp4": {
+  "bytes": 6720779,
+  "nombre": "bc1c57c00f-2027-01-09_1140_pregunta.mp4",
+  "sha256": "bc1c57c00f5267367c5c6f18afbb36ec92f21687dcf6ac6e0abb58654a61c3fa",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_1340_nuevo.mp4": {
+  "bytes": 4299923,
+  "nombre": "dc674e5191-2027-01-09_1340_nuevo.mp4",
+  "sha256": "dc674e5191ba967b19ac9e1e4491f3880d638e12e3a8ef85c733044e0a18c5ac",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_1640_tip.mp4": {
+  "bytes": 5334616,
+  "nombre": "e0c0898507-2027-01-09_1640_tip.mp4",
+  "sha256": "e0c08985077a6bbd4835b374f5fa8239328ccb71330e14dce05cf56b79f1b777",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_1940_nuevo.mp4": {
+  "bytes": 3370150,
+  "nombre": "a1dd09a0fb-2027-01-09_1940_nuevo.mp4",
+  "sha256": "a1dd09a0fb689523d0caf8c3d6050369b34d68a50b1a44b9cd7397408558052a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_2040_robot.mp4": {
+  "bytes": 3215813,
+  "nombre": "d39479745d-2027-01-09_2040_robot.mp4",
+  "sha256": "d39479745ddd4567aa289e5f55b07fe129513db6377fd54dcb166628f8462a5d",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_2140_curso.mp4": {
+  "bytes": 3929204,
+  "nombre": "a465a9f85e-2027-01-09_2140_curso.mp4",
+  "sha256": "a465a9f85ec91a256c0e40ba8bd9468569a6951ecf87da6fc302fc4c47f6c73a",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-09_2240_nuevo.mp4": {
+  "bytes": 2807140,
+  "nombre": "afaaba3653-2027-01-09_2240_nuevo.mp4",
+  "sha256": "afaaba36536c683ecd9c6760b606cdcf73e89186e0af9707c1405116802cdee4",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_0840_buenosdias.mp4": {
+  "bytes": 2840937,
+  "nombre": "a0b6f3c736-2027-01-10_0840_buenosdias.mp4",
+  "sha256": "a0b6f3c736bd696b10404f6b3503ce2967dae364a39fe949dffba0ae6af25300",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_1140_noterindas.mp4": {
+  "bytes": 2433247,
+  "nombre": "f5534d645e-2027-01-10_1140_noterindas.mp4",
+  "sha256": "f5534d645ed039818c79bc4dd305f82f03d51770c92785449ccf697ba91a7164",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_1340_nuevo.mp4": {
+  "bytes": 3752338,
+  "nombre": "deae08d01a-2027-01-10_1340_nuevo.mp4",
+  "sha256": "deae08d01a772a9cf051416781e12577c5be74ba23b8230620592d9f674e0064",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_1640_tip.mp4": {
+  "bytes": 2256930,
+  "nombre": "7cc5328f9d-2027-01-10_1640_tip.mp4",
+  "sha256": "7cc5328f9dcf8fde5c29664dea927e68013cdd0e109ba4f32666c80c9b243ea8",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_1940_nuevo.mp4": {
+  "bytes": 3393064,
+  "nombre": "0af1196776-2027-01-10_1940_nuevo.mp4",
+  "sha256": "0af1196776a46df92828f444a6eda1426a27eff8bec0961382d5b84d38545e8f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_2040_pregunta.mp4": {
+  "bytes": 7437337,
+  "nombre": "d90019b08c-2027-01-10_2040_pregunta.mp4",
+  "sha256": "d90019b08c28ad5be951efde81045de07903836ef9ab9e1cc838b27ff94455ec",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_2140_curso.mp4": {
+  "bytes": 2969770,
+  "nombre": "959b9a8676-2027-01-10_2140_curso.mp4",
+  "sha256": "959b9a8676d8c88585168bc8abb9b4de75daf2ae135af7fd776b147fd8922698",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2027-01-10_2240_nuevo.mp4": {
+  "bytes": 2340516,
+  "nombre": "805eb9eb09-2027-01-10_2240_nuevo.mp4",
+  "sha256": "805eb9eb0979f5a350dd02d847ac39785a29e108acd380f0744538743504a390",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-curso-1.mp4": {
+  "bytes": 1965121,
+  "nombre": "27b7306bea-d-curso-1.mp4",
+  "sha256": "27b7306bea1d43d335ce86cbddcdc9a659065395dd840c9963976a3ea0a9895d",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-curso-2.mp4": {
+  "bytes": 1936723,
+  "nombre": "e748a978c9-d-curso-2.mp4",
+  "sha256": "e748a978c91d3b82422beba30dd08c9009db87f17482a127a8f2676c2e6a92e0",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-curso-3.mp4": {
+  "bytes": 1962774,
+  "nombre": "96a15759d5-d-curso-3.mp4",
+  "sha256": "96a15759d543a5e533a8542fc130f5fb8b82cd26855cb24c9de2e3492346b235",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-curso-4.mp4": {
+  "bytes": 1853150,
+  "nombre": "cbd693803c-d-curso-4.mp4",
+  "sha256": "cbd693803cb7c46bc39c48633517df76f459c38aaed27dd801069c3ba8d3f952",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-empieza-1.mp4": {
+  "bytes": 2017822,
+  "nombre": "2cf0bcd01c-d-empieza-1.mp4",
+  "sha256": "2cf0bcd01c5b51ddb2f4adb0777706dc5383a163902ec3b421f2ae8e4ec4b56f",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-empieza-2.mp4": {
+  "bytes": 1852430,
+  "nombre": "a0b43e4e32-d-empieza-2.mp4",
+  "sha256": "a0b43e4e32b860a33711f1387f3347c52f1d948ec96011ffe28a71434b3db791",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-empieza-3.mp4": {
+  "bytes": 1906110,
+  "nombre": "0382677351-d-empieza-3.mp4",
+  "sha256": "038267735116ee469686f9bbbb382dd0243566d02c582e155818ad91980a73a4",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/destacadas/d-herr-1.mp4": {
+  "bytes": 1916148,
+  "nombre": "ca28f791c3-d-herr-1.mp4",
+  "sha256": "ca28f791c3eb64844bc535b8b2e70fa9379f747f5612562402f33f4d072f7ca5",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-29_1340_1-quienes-somos-01.mp4": {
+  "bytes": 3589009,
+  "nombre": "5c8e8e8490-2026-12-29_1340_1-quienes-somos-01.mp4",
+  "sha256": "5c8e8e8490bc3f8ce2d0b7f1e3754e2c57743a9a880e10df3c3601ef68508f03",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-29_1340_1-quienes-somos-02.mp4": {
+  "bytes": 2508321,
+  "nombre": "25adbad212-2026-12-29_1340_1-quienes-somos-02.mp4",
+  "sha256": "25adbad212382a4de15f7559c0ce604f757f210b17d33b81e8d8727ea25fff12",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-29_1340_1-quienes-somos-04.mp4": {
+  "bytes": 3850452,
+  "nombre": "db41cce33a-2026-12-29_1340_1-quienes-somos-04.mp4",
+  "sha256": "db41cce33aaa80f77534d50f2ced78d81d76356281093ff9a7b8a3350468f9c6",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-29_1940_1-quienes-somos-07.mp4": {
+  "bytes": 3739255,
+  "nombre": "66266b6792-2026-12-29_1940_1-quienes-somos-07.mp4",
+  "sha256": "66266b67921b5d5f39e19b8a53e0d186bd14c3e781c0b9efcb5906e825344413",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-29_1940_1-quienes-somos-10.mp4": {
+  "bytes": 2739446,
+  "nombre": "30bb9ead98-2026-12-29_1940_1-quienes-somos-10.mp4",
+  "sha256": "30bb9ead983cd6b0d2ff3bb3c83fdd12e891f24a4456fac2d6cd85cd4e35e29f",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4": {
+  "bytes": 2284970,
+  "nombre": "d3df2e43b9-2026-12-30_1340_2-por-que-la-ia-01.mp4",
+  "sha256": "d3df2e43b9359448ad23449470d81f9d5e4ddb485fec441c963c79a192405708",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4": {
+  "bytes": 1493359,
+  "nombre": "4c7066e40f-2026-12-30_1340_2-por-que-la-ia-03.mp4",
+  "sha256": "4c7066e40fa7ab43238be6266b6a4f62ce1d67918027199d912f5f44a9250ad4",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4": {
+  "bytes": 1862684,
+  "nombre": "bfa6565f97-2026-12-30_1340_2-por-que-la-ia-04.mp4",
+  "sha256": "bfa6565f9739ed76b80a9385dd517c5926a92700ed864cc89c462a2e879f4352",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4": {
+  "bytes": 3306626,
+  "nombre": "a2a7617fae-2026-12-30_1940_2-por-que-la-ia-06.mp4",
+  "sha256": "a2a7617faeaf96b80ef72770349106c1566e7cd53eb38651d26dcd691f0f5dd5",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4": {
+  "bytes": 2874080,
+  "nombre": "9da52725ba-2026-12-30_1940_2-por-que-la-ia-09.mp4",
+  "sha256": "9da52725ba8bfea33f99cdfa440291af328064d53f15740ba8a9237c5dc81953",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-01_1340_4-logros-01.mp4": {
+  "bytes": 2744703,
+  "nombre": "f1922b643b-2027-01-01_1340_4-logros-01.mp4",
+  "sha256": "f1922b643b3798a8fdf53b24e15ebaaf8b63e0a4bad31a417414e48b6d34ab83",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-01_1340_4-logros-02.mp4": {
+  "bytes": 2919636,
+  "nombre": "add7482495-2027-01-01_1340_4-logros-02.mp4",
+  "sha256": "add7482495e434f5b08117f1f4e1bbce6eb8218f49707dd87d4667a81c7d50b4",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-01_1340_4-logros-04.mp4": {
+  "bytes": 3318903,
+  "nombre": "db4ac6c376-2027-01-01_1340_4-logros-04.mp4",
+  "sha256": "db4ac6c3764aacb83bbdc452b394c1bf19e4dfaec6f1d62759f0efcd9dcbf9fb",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-01_1940_4-logros-06.mp4": {
+  "bytes": 5171651,
+  "nombre": "4dad07145e-2027-01-01_1940_4-logros-06.mp4",
+  "sha256": "4dad07145e5dcc135f3168a9bbd38fc97b5689f94c64f7af6019b2f37a40841d",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-01_1940_4-logros-08.mp4": {
+  "bytes": 3011052,
+  "nombre": "b8e5f130cd-2027-01-01_1940_4-logros-08.mp4",
+  "sha256": "b8e5f130cdf39016ae35c25f2e57ad45f03772f8053f5f7fc1799dd46a1fc74c",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-02_1340_5-unete-01.mp4": {
+  "bytes": 4608802,
+  "nombre": "a56c834712-2027-01-02_1340_5-unete-01.mp4",
+  "sha256": "a56c834712d5b21f395e85ed5959c81d12de8ad383f9b58f10b5e4ef180da485",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-02_1340_5-unete-03.mp4": {
+  "bytes": 1835934,
+  "nombre": "5cbe901a14-2027-01-02_1340_5-unete-03.mp4",
+  "sha256": "5cbe901a14096b8b9baaf0a0c138eae2a5b66e788a525ff23ab5ec5a4d6765db",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-02_1340_5-unete-05.mp4": {
+  "bytes": 2809945,
+  "nombre": "1828b9ff6b-2027-01-02_1340_5-unete-05.mp4",
+  "sha256": "1828b9ff6ba17c0d9b91f18a3d0a251a96c2b115d53a8b48fb68d0667cc3a4db",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2027-01-02_1940_5-unete-07.mp4": {
+  "bytes": 2075580,
+  "nombre": "762097d41b-2027-01-02_1940_5-unete-07.mp4",
+  "sha256": "762097d41b3edd0f64b446d275d308943566c8434d3d64f15642f613b2e38c02",
+  "tag": "medios-2026-12"
+ }
+}

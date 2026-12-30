@@ -14,8 +14,12 @@ Si la pieza lleva "facebook" o "tiktok" en "redes", justo después la sube tambi
     y aparece en la página del móvil: <MEDIA_BASE_URL>/movil/
   - YouTube: si está conectado, cada reel sale también como Short público en el canal,
     sin tener que poner "youtube" en "redes" ("youtube": false en la pieza lo evita).
+Si "redes" no incluye "instagram" (p. ej. ["tiktok"]), la pieza solo sale en las redes que ponga.
 El resultado de cada red se guarda en "estado_redes". Un fallo en Facebook,
 TikTok o YouTube nunca cambia el estado de Instagram.
+
+Los vídeos se envían a cada red desde aquí, byte a byte: no hace falta que estén en GitHub Pages.
+Si ya no están en el repo, se bajan del almacén (ver medios.py). Las imágenes sí se leen de Pages.
 
 Solo usa la librería estándar de Python 3.9+: no hay nada que instalar.
 
@@ -53,6 +57,8 @@ import csv, json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+import medios
 
 RAIZ = Path(__file__).resolve().parent.parent
 CAL = RAIZ / "04-calendario" / "calendario.json"
@@ -189,6 +195,41 @@ def esperar(contenedor):
     raise RuntimeError("El vídeo no terminó de procesarse a tiempo; se reintentará en la próxima ejecución.")
 
 
+def subir_bytes(url, ruta, token):
+    """Envía un vídeo a rupload.facebook.com (Instagram y Facebook usan el mismo sistema)."""
+    f = medios.local(ruta)
+    req = urllib.request.Request(url, data=f.read_bytes(), method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(f.stat().st_size),
+        "Content-Type": "application/octet-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            d = json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code} al enviar el vídeo: {e.read().decode(errors='replace')[:300]}") from None
+    except (OSError, ValueError) as e:
+        raise RuntimeError(f"Se cortó el envío del vídeo: {e}") from None
+    if not d.get("success"):
+        raise RuntimeError(f"El envío del vídeo no terminó: {str(d)[:300]}")
+
+
+def contenedor_video(ig_id, ruta, **params):
+    """Crea el contenedor de un vídeo y espera a que esté listo. Primero envía el archivo;
+    si falla y el vídeo sigue en Pages, prueba como antes, con su dirección pública."""
+    if IG_USER_ID:
+        try:
+            r = llamar("POST", f"{ig_id}/media", upload_type="resumable", **params)
+            subir_bytes(r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{r['id']}", ruta, os.environ["IG_TOKEN"])
+            esperar(r["id"])
+            return r["id"]
+        except RuntimeError as e:
+            if "collaborator" in str(e).lower() or not (RAIZ / ruta).exists():
+                raise
+            log("  ⚠️ el envío directo falló; pruebo con la dirección pública:", e)
+    c = crear_con_reintento("POST", f"{ig_id}/media", video_url=url_publica(ruta), **params)
+    esperar(c)
+    return c
+
+
 def crear(ig_id, it):
     pie = it["pie"] + ("\n\n" + it["hashtags"] if it.get("hashtags") else "")
     extra = {}
@@ -200,24 +241,21 @@ def crear(ig_id, it):
     archivos = it["archivos"]
     fmt = it["formato"]
     if fmt == "reel":
-        base = dict(media_type="REELS", video_url=url_publica(archivos[0]), caption=pie, share_to_feed="true", **extra)
+        base = dict(media_type="REELS", caption=pie, share_to_feed="true", **extra)
         if it.get("portada"):  # sin portada, Instagram enseña el primer fotograma (oscuro y sin titular)
             try:
-                c = crear_con_reintento("POST", f"{ig_id}/media", cover_url=url_publica(it["portada"]), **base)
-                esperar(c)
-                return c
+                return contenedor_video(ig_id, archivos[0], cover_url=url_publica(it["portada"]), **base)
             except RuntimeError as e:
                 log("  ⚠️ no salió con portada; la publico sin ella:", e)
-        c = crear_con_reintento("POST", f"{ig_id}/media", **base)
-        esperar(c)
-        return c
+        return contenedor_video(ig_id, archivos[0], **base)
     if fmt == "imagen":
         c = crear_con_reintento("POST", f"{ig_id}/media", image_url=url_publica(archivos[0]), caption=pie, **extra)
         esperar(c)
         return c
     if fmt == "historia":
-        clave = "video_url" if archivos[0].endswith(".mp4") else "image_url"
-        c = llamar("POST", f"{ig_id}/media", media_type="STORIES", **{clave: url_publica(archivos[0])})["id"]
+        if archivos[0].endswith(".mp4"):
+            return contenedor_video(ig_id, archivos[0], media_type="STORIES")
+        c = llamar("POST", f"{ig_id}/media", media_type="STORIES", image_url=url_publica(archivos[0]))["id"]
         esperar(c)
         return c
     if fmt == "carrusel":
@@ -226,10 +264,10 @@ def crear(ig_id, it):
         hijos = []
         for a in archivos:
             if a.endswith(".mp4"):
-                h = crear_con_reintento("POST", f"{ig_id}/media", media_type="VIDEO", is_carousel_item="true", video_url=url_publica(a))
+                h = contenedor_video(ig_id, a, media_type="VIDEO", is_carousel_item="true")
             else:
                 h = crear_con_reintento("POST", f"{ig_id}/media", is_carousel_item="true", image_url=url_publica(a))
-            esperar(h)
+                esperar(h)
             hijos.append(h)
         c = llamar("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(hijos), caption=pie, **extra)["id"]
         esperar(c)
@@ -272,16 +310,38 @@ def archivar(it):
     it["archivos"] = nuevos
 
 
+def en_instagram(it):
+    return "instagram" in (it.get("redes") or ["instagram"])
+
+
+def publicar_sin_instagram(it):
+    """Pieza que no va a Instagram (p. ej. "redes": ["tiktok"]). Devuelve 1 si alguna red falla."""
+    otras_redes(it)
+    errores = [f"{r}: {(it.get('estado_redes', {}).get(r) or {}).get('error', 'sin subir')}" for r in it["redes"]
+               if (it.get("estado_redes", {}).get(r) or {}).get("estado") not in ("publicado", "en-bandeja", "manual")]
+    if errores:
+        it["estado"] = "error"
+        it["notas"] = (it.get("notas", "") + f" [ERROR {datetime.now():%d/%m %H:%M}] " + "; ".join(errores)).strip()[:900]
+        return 1
+    it.update(estado="publicado", publicado_en=datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"))
+    archivar(it)
+    return 0
+
+
 def cmd_publicar(forzar_id=None):
     cal = cargar()
     cola = list(pendientes(cal, forzar_id))
     if not cola:
         log("Nada que publicar ahora.")
         return 0
-    ig_id = mi_id()
+    ig_id = mi_id() if any(en_instagram(it) for it in cola) else None
     fallos = 0
     for it in cola:
         log(f"Publicando {it['id']} · {it['formato']} · {it['titulo']}")
+        if not en_instagram(it):
+            fallos += publicar_sin_instagram(it)
+            guardar(cal)
+            continue
         try:
             cont = crear(ig_id, it)
             media = llamar("POST", f"{ig_id}/media_publish", creation_id=cont)["id"]
@@ -409,8 +469,14 @@ def publicar_facebook(it):
     arch = it["archivos"]
     if it["formato"] == "reel":
         vid = fb("POST", f"{page}/video_reels", upload_phase="start")["video_id"]
-        fb("POST", f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}",
-           cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(arch[0])})
+        destino = f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}"
+        try:
+            subir_bytes(destino, arch[0], fb_token())
+        except RuntimeError as e:
+            if not (RAIZ / arch[0]).exists():
+                raise
+            log("  ⚠️ facebook: el envío directo falló; pruebo con la dirección pública:", e)
+            fb("POST", destino, cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(arch[0])})
         for i in range(12):  # esperar a que Facebook descargue el vídeo
             st = fb("GET", vid, fields="status").get("status", {})
             fase = st.get("uploading_phase", {}).get("status")
@@ -487,7 +553,7 @@ def tt_token():
 def publicar_tiktok(it):
     if it["formato"] != "reel":
         raise RuntimeError("A TikTok solo se suben vídeos")
-    ruta = RAIZ / it["archivos"][0]
+    ruta = medios.local(it["archivos"][0])
     tam = ruta.stat().st_size
     MB = 1024 * 1024
     trozo = tam if tam <= 64 * MB else 10 * MB
@@ -594,7 +660,7 @@ def publicar_youtube(it):
     canal, canal_id = yt_canal()
     if canal_id != os.environ["YOUTUBE_CHANNEL_ID"]:
         raise RuntimeError(f"El permiso guardado es del canal «{canal}» ({canal_id}), no del de la marca: no subo nada")
-    ruta = RAIZ / it["archivos"][0]
+    ruta = medios.local(it["archivos"][0])
     tam = ruta.stat().st_size
     cab, _ = yt_abrir(urllib.request.Request(
         f"{YT}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
@@ -752,8 +818,36 @@ def cmd_revisar():
     for it in cal["items"]:
         if it["estado"] == "aprobado":
             for a in it["archivos"] + ([it["portada"]] if it.get("portada") else []):
-                if not (RAIZ / a).exists():
+                if not (medios.existe(a) if a.endswith(".mp4") else (RAIZ / a).exists()):
                     log("  ⚠️ falta archivo:", a)
+
+
+def cmd_probar_envio():
+    """Envía un vídeo a Instagram (reel e historia) y a Facebook SIN publicarlo: los contenedores
+    de Instagram caducan solos en 24 h y el de Facebook se queda sin terminar."""
+    ruta = min(((f.stat().st_size, r) for f, r in medios.videos()))[1]
+    print("Vídeo de prueba:", ruta)
+    ig_id, mal = mi_id(), 0
+    def prueba(nombre, f):
+        nonlocal mal
+        try:
+            f()
+            print(f"✅ {nombre}: recibido, sin publicar")
+        except Exception as e:  # noqa: BLE001
+            mal = 1
+            print(f"❌ {nombre}: {e}")
+    def instagram(**kw):
+        r = llamar("POST", f"{ig_id}/media", upload_type="resumable", **kw)
+        subir_bytes(r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{r['id']}", ruta, os.environ["IG_TOKEN"])
+        esperar(r["id"])
+    def facebook():
+        vid = fb("POST", f"{os.environ['FB_PAGE_ID']}/video_reels", upload_phase="start")["video_id"]
+        subir_bytes(f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}", ruta, fb_token())
+    prueba("Instagram, reel", lambda: instagram(media_type="REELS", caption="prueba"))
+    prueba("Instagram, historia", lambda: instagram(media_type="STORIES"))
+    if fb_listo():
+        prueba("Facebook, reel", facebook)
+    return mal
 
 
 def cmd_metricas(n=30):
@@ -834,6 +928,8 @@ def main():
         fid = args[args.index("--id") + 1] if "--id" in args else None
         red = args[args.index("--red") + 1] if "--red" in args else None
         sys.exit(cmd_redes(fid, red))
+    elif c == "probar-envio":
+        sys.exit(cmd_probar_envio())
     elif c == "metricas":
         cmd_metricas()
     elif c == "tiktok-enlace":

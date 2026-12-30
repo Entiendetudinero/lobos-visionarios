@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29",
+ "generado": "2026-12-30",
  "piezas": [
   {
    "id": "LV-001",
@@ -2585,17 +2585,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "¿Qué quieres lograr en 2027?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-30_reel_que-quieres-lograr-2027_v2.mp4"
+    "03-contenido/publicado/2026-12-30_reel_que-quieres-lograr-2027_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-30T13:43+01:00",
+     "id": "2738327879971552",
+     "enlace": "https://www.facebook.com/reel/2738327879971552/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-30T13:43+01:00",
+     "id": "v_inbox_file~v2.7725076641772226578",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-30T13:43+01:00",
+     "id": "WUL72ZqdGO0",
+     "enlace": "https://www.youtube.com/shorts/WUL72ZqdGO0",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhkrVmYhHEP/",
    "textos": {
     "tiktok": "\"Este año quiero ganar más dinero\" no es una meta. Por eso no se cumple 🎯\nUna meta de verdad cabe en una frase, tiene número, fecha y la ves cada día.\nNo te pido 20 propósitos. Te pido una.\nEscríbela en comentarios: lo que se escribe se cumple más, y te leo una por una 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "\"Este año quiero ganar más dinero\" no es una meta. Por eso no se cumple 🎯\nUna meta de verdad cabe en una frase, tiene número, fecha y la ves cada día.\nNo te pido 20 propósitos. Te pido una.\nEscríbela en comentarios: lo que se escribe se cumple más, y te leo una por una 👇\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -2607,15 +2627,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: ¿Qué quieres lograr en 2027?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-30_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-30_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063564296175996263",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2627,15 +2647,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063564574920811854",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2647,15 +2667,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-02.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-02.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063564840396716121",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2667,15 +2687,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063564922553366224",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2687,15 +2707,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063565202615357592",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2707,15 +2727,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-05.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-05.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063565423932597122",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2727,17 +2747,35 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Le pedí a la IA cómo será vender en 2027",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-30_reel_predicciones-2027.mp4"
+    "03-contenido/publicado/2026-12-30_reel_predicciones-2027.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-30T19:43+01:00",
+     "id": "41115834678061567",
+     "enlace": "https://www.facebook.com/reel/41115834678061567/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-30T19:44+01:00",
+     "id": "v_inbox_file~v2.7725169514643507220",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "error",
+     "en": "2026-12-30T19:44+01:00",
+     "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhlUh6BuXNP/",
    "textos": {
     "tiktok": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Le pregunté a la IA cómo va a ser vender en 2027. Esto me contestó 👇\n🔎 Tus clientes le preguntarán a la IA dónde comprar\n💬 Ganará quien responda al momento\n⚡ El contenido se hará en minutos, no en horas\nPara no quedarte atrás, empieza esta semana: un asistente que responda las dudas de siempre, tu contenido semanal con IA y una bio y web claras para que la IA te conozca.\nLa IA no adivina el futuro, pero te enseña hacia dónde va. Pregúntale tú: \"¿cómo será vender [lo tuyo] en 2027?\" y cuéntame en comentarios qué te dijo 🐺\n\n#2027 #inteligenciaartificial #ventasonline #emprendedores #lobosvisionarios"
@@ -2749,15 +2787,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PROMPT DEL DÍA: Ideas de producto",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-30_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-30_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063745773972896646",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2769,15 +2807,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "PREGUNTA A LA MANADA: ¿Cuál es tu meta 2027?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-30_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-30_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746027075309500",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2789,15 +2827,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-06.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746286879223400",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2809,15 +2847,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-07.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-07.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746545195786344",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2829,15 +2867,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746625104683474",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2849,15 +2887,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-09.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746710914733915",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2869,18 +2907,38 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Por qué la IA 10/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-10.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-30_1940_2-por-que-la-ia-10.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4063746970480451901",
    "textos": {
     "tiktok": "",
     "facebook": ""
+   }
+  },
+  {
+   "id": "LV-T01",
+   "fecha": "2026-12-30",
+   "hora": "21:00",
+   "formato": "reel",
+   "titulo": "¿Pasas mucho tiempo en TikTok?",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
+   ],
+   "redes": [
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍\n\n#negociosdigitales #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n¿Desde qué país nos ves? 🌍\n\n#negociosdigitales #emprendedores #lobosvisionarios"
    }
   },
   {
@@ -3390,8 +3448,8 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n3 pasos: pregúntale tú por tu producto y tu ciudad, pon en tu bio y tu web qué vendes, dónde y a qué precio, y pide reseñas con esas palabras.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios #aprendeentiktok",
-    "facebook": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n3 pasos: pregúntale tú por tu producto y tu ciudad, pon en tu bio y tu web qué vendes, dónde y a qué precio, y pide reseñas con esas palabras.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios"
+    "tiktok": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n\nCómo aparecer, en 3 pasos:\n1️⃣ Pregúntale tú por tu producto y tu ciudad.\n2️⃣ Pon en tu bio y en tu web qué vendes, dónde y a qué precio.\n3️⃣ Pide reseñas con esas mismas palabras.\n\nHaz la prueba hoy. ¿Sales?\nY si quieres vender con tu celular, comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n\nCómo aparecer, en 3 pasos:\n1️⃣ Pregúntale tú por tu producto y tu ciudad.\n2️⃣ Pon en tu bio y en tu web qué vendes, dónde y a qué precio.\n3️⃣ Pide reseñas con esas mismas palabras.\n\nHaz la prueba hoy. ¿Sales?\nY si quieres vender con tu celular, comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios"
    }
   },
   {
@@ -3639,8 +3697,8 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\nCursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum.\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\n\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios #aprendeentiktok",
-    "facebook": "👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\nCursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum.\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\n\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios"
+    "tiktok": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios #aprendeentiktok",
+    "facebook": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n¿Y después del certificado? Comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar.\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios"
    }
   },
   {
@@ -4091,8 +4149,8 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios #aprendeentiktok",
-    "facebook": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios"
+    "tiktok": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n\n5 frases que conectan (cambia lo que va entre paréntesis):\n1️⃣ «¿Cansado de (su problema) cada (cuándo le pasa)?»\n2️⃣ «Si ya probaste (lo de siempre) y no te funcionó, mira esto»\n3️⃣ «Para ti, que quieres (lo que busca) y no tienes tiempo»\n4️⃣ «Lo que me preguntan siempre antes de comprar (tu producto)»\n5️⃣ «Así se ve (su día a día) cuando ya no tienes (su problema)»\n\nGuárdalas 📌 Y comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Le preguntas a la IA de Instagram por unas zapatillas… y te salen anuncios de zapatillas 👟\nMeta anunció el 19 de diciembre que usará resúmenes de tus charlas con Muse, su IA, para personalizar contenido y anuncios en Instagram y Facebook (función «Interests»; anuncios no antes del 31 de marzo).\nEn cuentas nuevas viene activado y se puede quitar en ajustes; en las que ya tenías, solo si lo activas.\nComo cliente, cuida lo que cuentas. Como vendedor, habla con las palabras de tu cliente.\n\n5 frases que conectan (cambia lo que va entre paréntesis):\n1️⃣ «¿Cansado de (su problema) cada (cuándo le pasa)?»\n2️⃣ «Si ya probaste (lo de siempre) y no te funcionó, mira esto»\n3️⃣ «Para ti, que quieres (lo que busca) y no tienes tiempo»\n4️⃣ «Lo que me preguntan siempre antes de comprar (tu producto)»\n5️⃣ «Así se ve (su día a día) cuando ya no tienes (su problema)»\n\nGuárdalas 📌 Y comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#metaai #instagram #publicidaddigital #emprendedores #lobosvisionarios"
    }
   },
   {
@@ -4707,8 +4765,8 @@
    "estado_redes": {},
    "instagram": "",
    "textos": {
-    "tiktok": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
-    "facebook": "WhatsApp ya no será solo de la IA de Meta 📲\nEl regulador del Reino Unido (CMA) ordenó el 15 de diciembre abrir WhatsApp a las IAs rivales. Europa ya lo pidió en junio y Meta recurrió.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios"
+    "tiktok": "El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs 📲\nSu regulador (la CMA) lo ordenó el 15 de diciembre. Europa ya lo pidió en junio y Meta recurrió. En la mayoría de los demás países, Meta cerró la puerta a las IAs rivales el 14 de diciembre.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n\n3 IAs con plan gratis que ya puedes usar (con límites de uso):\n1️⃣ ChatGPT, para escribir las respuestas a tus clientes: chatgpt.com\n2️⃣ Gemini, para sacar ideas y textos de tu catálogo: gemini.google.com\n3️⃣ Claude, para resumir documentos y ordenar tus precios: claude.ai\n\nGuárdalo 📌 Y comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios #aprendeentiktok",
+    "facebook": "El Reino Unido obliga a Meta a abrir WhatsApp a otras IAs 📲\nSu regulador (la CMA) lo ordenó el 15 de diciembre. Europa ya lo pidió en junio y Meta recurrió. En la mayoría de los demás países, Meta cerró la puerta a las IAs rivales el 14 de diciembre.\nSi tus clientes te escriben por WhatsApp, esto te toca: prepara hoy tu catálogo y tus respuestas a las preguntas de siempre.\n\n3 IAs con plan gratis que ya puedes usar (con límites de uso):\n1️⃣ ChatGPT, para escribir las respuestas a tus clientes: chatgpt.com\n2️⃣ Gemini, para sacar ideas y textos de tu catálogo: gemini.google.com\n3️⃣ Claude, para resumir documentos y ordenar tus precios: claude.ai\n\nGuárdalo 📌 Y comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺\n\n#noticiasia #whatsapp #ia #ventasporinternet #lobosvisionarios"
    }
   },
   {

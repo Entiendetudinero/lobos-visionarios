@@ -1,5 +1,5 @@
 // Pantalla 4 · Misión: vídeo vertical arriba y, debajo, tarjetas que se deslizan como historias:
-// Ejemplo real → Prompt → Hazlo ahora → Reto. Marcar el reto desbloquea la misión siguiente.
+// Ejemplo real → Prompt → Hazlo ahora → Reto. Cada día se abre una misión nueva.
 import { crearPrompt } from './prompt.js';
 import { hecha, marcarHecha, marcarPaso, pasosHechos, situacion } from './progreso.js';
 import { preparar } from './sonido.js';
@@ -86,7 +86,7 @@ export function render(vista, { contenido, params, ir }) {
     <p class="reto-texto">${esc(mision.reto)}</p>
     ${yaHecho
       ? '<p class="reto-hecho">✓ Reto completado</p><button class="boton secundario" type="button" data-accion="ruta">Volver a la ruta</button>'
-      : '<button class="boton" type="button" data-accion="hecho">¡Reto hecho!</button><small class="reto-nota">Al marcarlo se abre la misión siguiente.</small>'}`;
+      : '<button class="boton" type="button" data-accion="hecho">¡Reto hecho!</button><small class="reto-nota">Mañana se abre la misión siguiente.</small>'}`;
   t('reto').addEventListener('click', (e) => {
     const accion = e.target.dataset.accion;
     if (accion === 'ruta') ir('ruta');

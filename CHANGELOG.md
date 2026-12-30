@@ -2,6 +2,22 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.64.0] · 2026-12-30 · Vídeos fuera de la web y acceso para varias apps
+### Añadido
+- `05-publicador/medios.py`: almacén de vídeos en releases de GitHub. El robot pasa allí lo publicado y lo que sale dentro de más de 2 días.
+- Acceso por app: `web/netlify/data/apps.mjs`, con pruebas en `web/netlify/tests/`.
+- `publicar.py probar-envio`: envía un vídeo a Instagram y Facebook sin publicarlo.
+### Cambiado
+- Los vídeos se envían directamente a Instagram y Facebook, sin pasar por GitHub Pages. Si falla y el vídeo sigue en Pages, se usa el camino anterior.
+### Corregido
+- Un segundo pago cancelado o devuelto ya no quita el acceso a quien tiene otra compra activa.
+
+## [1.63.0] · 2026-12-30 · Cuatro piezas dan lo que prometen, y vídeos solo para TikTok
+### Añadido
+- El publicador admite piezas que no van a Instagram (`"redes": ["tiktok"]`). Primera: `LV-T01`, vídeo de 12 s hecho con `reels-pro/tiktok-sofa.py`.
+### Cambiado
+- LV-026, LV-028, LV-041 y LV-066: lo que prometían va dentro de la pieza, y «Comenta IA» entrega la guía de /gratis.
+
 ## [1.62.0] · 2026-12-29 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
 ### Añadido
 - Guiones `animar-fotos.json` y `entrevista-ia.json` (entrevista a dos voces), sin clips de otros vídeos.
