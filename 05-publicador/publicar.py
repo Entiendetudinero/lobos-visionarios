@@ -218,21 +218,18 @@ def subir_bytes(url, ruta, token):
 
 
 def contenedor_video(ig_id, ruta, **params):
-    """Crea el contenedor de un vídeo y espera a que esté listo. Primero envía el archivo, dos veces
-    si hace falta (Meta falla a ratos: LV-047, 30 dic); si no, usa su dirección pública, que es la
-    de Pages o, si el vídeo ya no está aquí, la del almacén."""
-    for intento in range(2 if IG_USER_ID else 0):
-        try:
-            return enviar_video(ig_id, ruta, **params)
-        except RuntimeError as e:
-            if "collaborator" in str(e).lower():
-                raise
-            log("  ⚠️ el envío directo falló;", "reintento en 20 s:" if intento == 0 else "pruebo con la dirección pública:", e)
-            if intento == 0:
-                time.sleep(20)
-    c = crear_con_reintento("POST", f"{ig_id}/media", video_url=url_publica(ruta), **params)
-    esperar(c)
-    return c
+    """Crea el contenedor de un vídeo y espera a que esté listo. Instagram baja el vídeo de su
+    dirección pública: la de Pages o, si ya no está aquí, la del almacén. Si no puede, se le envía
+    el archivo. (En este orden: el 30 dic el envío falló 5 de 6 veces y el almacén, ninguna de 3.)"""
+    try:
+        c = crear_con_reintento("POST", f"{ig_id}/media", video_url=url_publica(ruta), **params)
+        esperar(c)
+        return c
+    except RuntimeError as e:
+        if "collaborator" in str(e).lower() or not IG_USER_ID:
+            raise
+        log("  ⚠️ Instagram no pudo con la dirección pública; le envío el archivo:", e)
+    return enviar_video(ig_id, ruta, **params)
 
 
 def enviar_video(ig_id, ruta, **params):
