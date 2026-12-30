@@ -1,17 +1,17 @@
-# 📊 Analítica Lobo · 2026-12-30
+# 📊 Analítica Lobo · 2026-12-31
 
 ## Nuestras cuentas
 | Cuenta | Seguidores | Desde ayer | 7 días | Mediana vistas | Posts/sem |
 |---|---|---|---|---|---|
-| instagram | 17 | 0 | +13 | 28 | 25,6 |
-| facebook | 15 | +1 | +15 | 16 | 18,9 |
-| principal | 4.782 | 0 | -3 | 658 | 0,1 |
+| instagram | 17 | 0 | +13 | 26 | 25,2 |
+| facebook | 15 | 0 | +15 | 16 | 18,7 |
+| principal | 4.781 | -1 | -4 | 658 | 0,1 |
 
 ### Últimas piezas · instagram
 | Fecha | Vistas | Likes | Com. | Pieza |
 |---|---|---|---|---|
 | 2026-12-30 | 3 | 2 | 0 | [Le pregunté a la IA cómo va a ser vender en 2027. Esto me co](https://www.instagram.com/reel/DhlUh6BuXNP/) |
-| 2026-12-30 | 0 | 0 | 0 | ["Este año quiero ganar más dinero" no es una meta. Por eso n](https://www.instagram.com/reel/DhkrVmYhHEP/) |
+| 2026-12-30 | 1 | 0 | 0 | ["Este año quiero ganar más dinero" no es una meta. Por eso n](https://www.instagram.com/reel/DhkrVmYhHEP/) |
 | 2026-12-29 | 9 | 0 | 0 | [Tu producto no es feo: la foto sí 📸 No le digas a la IA «haz](https://www.instagram.com/reel/DhiwdQmT2Wn/) |
 | 2026-12-29 | – | 0 | 0 | [30 días. Un paso pequeño cada día. Tu primer producto, en la](https://www.instagram.com/p/DhiwCJwpANV/) |
 | 2026-12-29 | 129 | 0 | 0 | [Mito: para vender un producto digital tienes que ser experto](https://www.instagram.com/reel/DhiGphexOnO/) |
@@ -54,32 +54,32 @@
 ## Referentes
 | Cuenta | Seguidores | 7 días | Mediana vistas | Interacción | Posts/sem | Palabra clave | Pide enviar |
 |---|---|---|---|---|---|---|---|
-| @maxmaxdata | 2.623.911 | +2.934 | 1.527.351 | 1,81 % | 1,1 | 16 % | 96 % |
-| @dotcsv | 108.065 | +138 | 38.466 | 0,96 % | 0,4 | 0 % | 0 % |
-| @davidg.o | 51.747 | +13.055 | 20.446 | 0,27 % | 17,1 | 68 % | 0 % |
-| @jurgenklaric | 2.208.120 | -1.046 | 128.516 | 0,21 % | 0,5 | 20 % | 0 % |
-| @claudeai | 3.143.751 | +143.517 | 253.922 | 0,18 % | 12,5 | 0 % | 0 % |
-| @danielmarote | 179.129 | +3.432 | 37.329 | 0,16 % | 9,1 | 96 % | 4 % |
-| @melisaescobarta | 565.711 | – | 10.721 | 0,07 % | 9,6 | 20 % | 0 % |
-| @awakpenn | 252.110 | +569 | 15.918 | 0,06 % | 9,6 | 96 % | 0 % |
-| @alamin.8020ai | 117.887 | – | 1.905 | 0,05 % | 21,4 | 96 % | 0 % |
-| @jonhernandezia | 270.652 | +3.872 | 6.287 | 0,03 % | 21,4 | 100 % | 0 % |
-| @handlytech | 991.071 | -882 | 2.768 | 0,01 % | 13,2 | 96 % | 8 % |
-| @danmartell | 3.330.649 | +12.523 | 26.088 | 0,01 % | 54,4 | 12 % | 0 % |
-| @mavgpt | 1.696.986 | +27.329 | 9.805 | 0,01 % | 53,2 | 100 % | 0 % |
-| @jeremyjamesco | 645.314 | -251 | 39.794 | 0 % | 1,7 | 4 % | 0 % |
-| @sabrina_ramonov | 1.230.474 | +3.393 | 716 | 0 % | 58,3 | 88 % | 0 % |
+| @maxmaxdata | 2.623.939 | +1.895 | 1.527.747 | 1,81 % | 1,1 | 16 % | 96 % |
+| @dotcsv | 108.066 | +116 | 38.466 | 0,96 % | 0,4 | 0 % | 0 % |
+| @jurgenklaric | 2.208.109 | -948 | 128.521 | 0,21 % | 0,5 | 20 % | 0 % |
+| @davidg.o | 51.783 | +13.009 | 19.299 | 0,2 % | 18,6 | 68 % | 0 % |
+| @claudeai | 3.145.525 | +123.781 | 257.336 | 0,18 % | 12,4 | 0 % | 0 % |
+| @danielmarote | 179.195 | +3.216 | 37.332 | 0,17 % | 9,1 | 96 % | 4 % |
+| @melisaescobarta | 565.778 | – | 10.765 | 0,07 % | 9,5 | 20 % | 0 % |
+| @awakpenn | 252.119 | +521 | 15.930 | 0,06 % | 9,5 | 96 % | 0 % |
+| @alamin.8020ai | 117.924 | – | 1.910 | 0,05 % | 21,1 | 96 % | 0 % |
+| @jonhernandezia | 270.800 | +3.862 | 6.448 | 0,03 % | 21,1 | 100 % | 0 % |
+| @handlytech | 991.053 | -872 | 2.769 | 0,01 % | 13,1 | 96 % | 8 % |
+| @danmartell | 3.330.891 | +11.552 | 17.277 | 0,01 % | 60,7 | 20 % | 0 % |
+| @mavgpt | 1.697.520 | +23.219 | 9.875 | 0,01 % | 51,4 | 100 % | 0 % |
+| @jeremyjamesco | 645.308 | -225 | 39.794 | 0 % | 1,7 | 4 % | 0 % |
+| @sabrina_ramonov | 1.230.518 | +3.098 | 678 | 0 % | 59,8 | 88 % | 0 % |
 
 ## Piezas que se salen (≥2 veces la mediana de su cuenta, últimos 14 días)
-- **307x** · @davidg.o · 6.280.375 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
-- **180x** · @davidg.o · 3.672.042 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/Dhbtq0IOLva/)
-- **136x** · @sabrina_ramonov · 97.100 vistas · 2026-12-27 · [Comment “CHIHUAHUA” and I’ll send you everything 👇 What’s the SIMPLEST way to make money o](https://www.instagram.com/reel/Dhd0PjqNiAv/)
-- **69,8x** · @mavgpt · 684.666 vistas · 2026-12-28 · [Comment “Safe” and I’ll send you 200 more codes 👇 5 secret ChatGPT codes that protect you ](https://www.instagram.com/reel/DheNl8_hPbD/)
-- **58,1x** · @davidg.o · 1.187.315 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
-- **38x** · @mavgpt · 372.179 vistas · 2026-12-29 · [Comment “Trade” and I’ll send you the full guide 👇 #ai #claude #stockmarket #daytrading #a](https://www.instagram.com/reel/DhhgltXh_cF/)
-- **35,4x** · @sabrina_ramonov · 25.353 vistas · 2026-12-28 · [Comment “CANVA” and I’ll send you everything 👇 200 Canva designs in 10 minutes? I made the](https://www.instagram.com/reel/Dhf9j0ABVr5/)
-- **28,7x** · @danmartell · 749.318 vistas · 2026-12-28 · [He couldn’t believe it🧪](https://www.instagram.com/reel/DhfzRyABHpL/)
-- **26,4x** · @sabrina_ramonov · 18.943 vistas · 2026-12-28 · [AI is building robot guide dogs for people who can't see. And what's crazy is that they're](https://www.instagram.com/reel/DhgZB6qRAtz/)
-- **21x** · @sabrina_ramonov · 15.016 vistas · 2026-12-29 · [Comment “MARKETING” and I’ll DM you the link to Blotato 👇](https://www.instagram.com/reel/Dhiia4_hmTV/)
-- **18,5x** · @mavgpt · 181.473 vistas · 2026-12-29 · [Comment “Design” and I’ll send you the full setup 👇 Claude just killed front-end designers](https://www.instagram.com/reel/Dhg5Z2htyQY/)
-- **15,9x** · @mavgpt · 156.162 vistas · 2026-12-29 · [Comment “Apple” and I’ll send you the full guide 👇 #ai #claude #iphone #claudeai #iphoneti](https://www.instagram.com/reel/Dhhgu05BjT_/)
+- **326x** · @davidg.o · 6.283.131 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/DhbuLofOxxk/)
+- **192x** · @davidg.o · 3.712.083 vistas · 2026-12-27 · [Por algo duermen todo el día: de noche nos cuidan. 🌙🐾 Mientras mi novia y yo dormimos, Kir](https://www.instagram.com/reel/Dhbtq0IOLva/)
+- **70x** · @mavgpt · 690.938 vistas · 2026-12-28 · [Comment “Safe” and I’ll send you 200 more codes 👇 5 secret ChatGPT codes that protect you ](https://www.instagram.com/reel/DheNl8_hPbD/)
+- **61,6x** · @davidg.o · 1.188.499 vistas · 2026-12-25 · [Por algo en Colombia le decimos el Niño Dios. 🇨🇴 👉 ¿Quieres aprender a hacer esto? El link](https://www.instagram.com/reel/DhWrsdqueHw/)
+- **43,6x** · @danmartell · 752.753 vistas · 2026-12-28 · [He couldn’t believe it🧪](https://www.instagram.com/reel/DhfzRyABHpL/)
+- **38,5x** · @mavgpt · 380.250 vistas · 2026-12-29 · [Comment “Trade” and I’ll send you the full guide 👇 #ai #claude #stockmarket #daytrading #a](https://www.instagram.com/reel/DhhgltXh_cF/)
+- **37,8x** · @sabrina_ramonov · 25.624 vistas · 2026-12-28 · [Comment “CANVA” and I’ll send you everything 👇 200 Canva designs in 10 minutes? I made the](https://www.instagram.com/reel/Dhf9j0ABVr5/)
+- **28,1x** · @sabrina_ramonov · 19.047 vistas · 2026-12-28 · [AI is building robot guide dogs for people who can't see. And what's crazy is that they're](https://www.instagram.com/reel/DhgZB6qRAtz/)
+- **26,5x** · @sabrina_ramonov · 17.979 vistas · 2026-12-30 · [Comment “STUDY” and I’ll send you everything 👇 ChatGPT made these handwritten study notes.](https://www.instagram.com/reel/DhlinNkB4DP/)
+- **22,7x** · @sabrina_ramonov · 15.393 vistas · 2026-12-29 · [Comment “MARKETING” and I’ll DM you the link to Blotato 👇](https://www.instagram.com/reel/Dhiia4_hmTV/)
+- **18,7x** · @mavgpt · 185.032 vistas · 2026-12-29 · [Comment “Design” and I’ll send you the full setup 👇 Claude just killed front-end designers](https://www.instagram.com/reel/Dhg5Z2htyQY/)
+- **17,7x** · @sabrina_ramonov · 11.977 vistas · 2026-12-30 · [AI is saving elephants from speeding trains. And what's crazy is that it can detect elepha](https://www.instagram.com/reel/DhlMXdQChDg/)
