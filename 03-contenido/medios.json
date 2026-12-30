@@ -305,6 +305,12 @@
   "sha256": "5836d44a02f1820aeba036b9354955fa9d15cf7cb84870df9eb1a4065190333e",
   "tag": "medios-2026-12"
  },
+ "2026-12-30_reel_que-quieres-lograr-2027_v2.mp4": {
+  "bytes": 23157829,
+  "nombre": "369d1e0f43-2026-12-30_reel_que-quieres-lograr-2027_v2.mp4",
+  "sha256": "369d1e0f43ee3565f91d517fbcddfa1fe948041ee6d416f1b3d0407490c8f6be",
+  "tag": "medios-2026-12"
+ },
  "2027-01-01_reel_cliente-pregunta-ia.mp4": {
   "bytes": 13501928,
   "nombre": "49645f3aa6-2027-01-01_reel_cliente-pregunta-ia.mp4",
@@ -717,6 +723,12 @@
   "bytes": 1966229,
   "nombre": "0ab1db1733-2026-12-29_1941_manada.mp4",
   "sha256": "0ab1db173325c7103dacf8c3305a01558b1d85781c69ab08e5d158ccb2726db1",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-30_1340_nuevo.mp4": {
+  "bytes": 1899054,
+  "nombre": "60fd0746e9-2026-12-30_1340_nuevo.mp4",
+  "sha256": "60fd0746e91a63570105f2242791138d9bc4e8c815ba38cdfe52c973836ad06a",
   "tag": "medios-2026-12"
  },
  "historias-animadas/2027-01-01_1340_nuevo.mp4": {
@@ -1245,6 +1257,24 @@
   "bytes": 2739446,
   "nombre": "30bb9ead98-2026-12-29_1940_1-quienes-somos-10.mp4",
   "sha256": "30bb9ead983cd6b0d2ff3bb3c83fdd12e891f24a4456fac2d6cd85cd4e35e29f",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4": {
+  "bytes": 2284970,
+  "nombre": "d3df2e43b9-2026-12-30_1340_2-por-que-la-ia-01.mp4",
+  "sha256": "d3df2e43b9359448ad23449470d81f9d5e4ddb485fec441c963c79a192405708",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4": {
+  "bytes": 1493359,
+  "nombre": "4c7066e40f-2026-12-30_1340_2-por-que-la-ia-03.mp4",
+  "sha256": "4c7066e40fa7ab43238be6266b6a4f62ce1d67918027199d912f5f44a9250ad4",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4": {
+  "bytes": 1862684,
+  "nombre": "bfa6565f97-2026-12-30_1340_2-por-que-la-ia-04.mp4",
+  "sha256": "bfa6565f9739ed76b80a9385dd517c5926a92700ed864cc89c462a2e879f4352",
   "tag": "medios-2026-12"
  },
  "historias-destacadas/2027-01-01_1340_4-logros-01.mp4": {
