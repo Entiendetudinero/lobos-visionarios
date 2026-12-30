@@ -1,0 +1,106 @@
+[
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tono": "calma",
+  "tag": "DESPUÉS DEL TURNO",
+  "big": "«Mañana empiezo»",
+  "size": 125,
+  "sub": "¿Cuántas veces lo has *dicho*?",
+  "text": "Mañana empiezo",
+  "voz": "Sales de trabajar, sin energía. | Y te dices lo de siempre… | {golpe} mañana empiezo.",
+  "sonido": {
+   "arranque": "alarma",
+   "ambiente": "oficina",
+   "energia": 0.2
+  },
+  "clip": "clips/an-cocina",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "limpio": true,
+  "fondoTodo": "ondas",
+  "tonoTodo": "valor",
+  "musica": "cine",
+  "cortes": [
+   {
+    "t": 0,
+    "clip": "clips/an-cocina",
+    "n": 180,
+    "luz": "fria"
+   },
+   {
+    "f": 1,
+    "clip": "clips/an-cansada",
+    "n": 180,
+    "luz": "fria"
+   }
+  ]
+ },
+ {
+  "tipo": "titulo",
+  "dur": 7,
+  "tono": "cercano",
+  "tag": "A MÍ ME PASÓ",
+  "big": "Lo guardé en un cajón",
+  "size": 118,
+  "sub": "Camarero, cocinero, *repartidor*",
+  "text": "Valencia, 2022",
+  "voz": "A mí me pasó. | Llegué a Valencia, y trabajé de camarero, de cocinero y de repartidor. | {golpe} Lo digital… se quedó en un cajón.",
+  "sonido": {
+   "energia": 0.3
+  },
+  "clip": "clips/an-pensando",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7
+ },
+ {
+  "tipo": "titulo",
+  "dur": 6,
+  "tono": "ilusion",
+  "tag": "POR ESO LO HICE PEQUEÑO",
+  "big": "15 minutos al día",
+  "size": 140,
+  "sub": "7 misiones · *desde tu móvil*",
+  "text": "Un paso pequeño",
+  "voz": "Por eso hice este curso en pasos pequeños: | siete misiones de unos quince minutos, | desde el móvil.",
+  "sonido": {
+   "energia": 0.8
+  },
+  "clip": "clips/an-manos",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tono": "ilusion",
+  "tag": "DOMINA LA IA PRO · EDICIÓN LOBO",
+  "big": "14,99 USD",
+  "size": 148,
+  "sub": "Pago único · *7 días de garantía*",
+  "text": "Una sola vez",
+  "voz": "Catorce dólares con noventa y nueve, | una sola vez. | {cercano} Y tienes siete días de garantía.",
+  "sonido": {
+   "energia": 1
+  },
+  "clip": "clips/an-sonrie",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "tono": "cercano",
+  "pill": "Toca el botón 👇",
+  "kicker": "🐺 No camines solo",
+  "text": "Empieza hoy",
+  "voz": "Toca el botón, | y haz hoy tu primera misión.",
+  "sonido": {
+   "energia": 1
+  }
+ }
+]

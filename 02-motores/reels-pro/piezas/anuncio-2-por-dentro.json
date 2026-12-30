@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "pantalla",
+  "dur": 5,
+  "tono": "intriga",
+  "img": "capturas/curso-d1.jpg",
+  "focos": [
+   {
+    "t": 0.4,
+    "x": 50,
+    "y": 32,
+    "z": 1,
+    "r": 0,
+    "txt": "No es un PDF ni *10 horas de vídeo*",
+    "ty": 1430
+   }
+  ],
+  "text": "Míralo por dentro",
+  "voz": "Esto no es otro curso de diez horas. | {cercano} Es una app, en tu móvil. Mírala por dentro.",
+  "sonido": {
+   "arranque": "mensaje",
+   "energia": 0.4
+  },
+  "fondoTodo": "ondas",
+  "tonoTodo": "venta",
+  "musica": "house",
+  "limpio": true
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 4,
+  "tono": "cercano",
+  "img": "capturas/curso-d6.jpg",
+  "focos": [
+   {
+    "t": 0.4,
+    "x": 50,
+    "y": 32,
+    "z": 1,
+    "r": 0,
+    "txt": "5 preguntas y sabes *por dónde empezar*",
+    "ty": 1430
+   }
+  ],
+  "text": "Tu punto de partida",
+  "voz": "Contestas cinco preguntas, | y te dice por dónde empezar.",
+  "sonido": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 5,
+  "tono": "ilusion",
+  "img": "capturas/curso-r2-full.jpg",
+  "focos": [
+   {
+    "t": 0.4,
+    "x": 50,
+    "y": 20,
+    "z": 1,
+    "r": 0,
+    "txt": "*7 misiones*, un paso cada día",
+    "ty": 1430
+   }
+  ],
+  "text": "Tu ruta de lobo",
+  "voz": "Sigues tu ruta: | siete misiones, un paso cada día.",
+  "sonido": {
+   "energia": 0.8
+  },
+  "scroll": 600,
+  "s0": 1,
+  "sd": 3
+ },
+ {
+  "tipo": "pantalla",
+  "dur": 5,
+  "tono": "cercano",
+  "img": "capturas/curso-m3-prompt.jpg",
+  "focos": [
+   {
+    "t": 0.4,
+    "x": 50,
+    "y": 32,
+    "z": 1,
+    "r": 0,
+    "txt": "*Prompts listos* para copiar y pegar",
+    "ty": 1430
+   }
+  ],
+  "text": "Copias, pegas y haces",
+  "voz": "Con los prompts ya escritos, | para copiarlos y pegarlos en tu I A.",
+  "sonido": {
+   "energia": 0.8
+  }
+ },
+ {
+  "tipo": "titulo",
+  "dur": 5,
+  "tono": "ilusion",
+  "tag": "DOMINA LA IA PRO · EDICIÓN LOBO",
+  "big": "14,99 USD",
+  "size": 148,
+  "sub": "Pago único · *7 días de garantía*",
+  "text": "Una sola vez",
+  "voz": "Catorce dólares con noventa y nueve, | una sola vez. | {cercano} Y tienes siete días de garantía.",
+  "sonido": {
+   "energia": 1
+  },
+  "clip": "clips/an-parque",
+  "clipN": 180,
+  "clipColor": false,
+  "clipOscuro": 0.7
+ },
+ {
+  "tipo": "outro",
+  "dur": 4,
+  "tono": "cercano",
+  "pill": "Toca el botón 👇",
+  "kicker": "🐺 Domina la IA PRO",
+  "text": "Entra a la manada",
+  "voz": "Toca el botón, | y entra a la manada.",
+  "sonido": {
+   "energia": 1
+  }
+ }
+]
