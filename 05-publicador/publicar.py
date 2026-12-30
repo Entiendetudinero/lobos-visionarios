@@ -14,6 +14,7 @@ Si la pieza lleva "facebook" o "tiktok" en "redes", justo después la sube tambi
     y aparece en la página del móvil: <MEDIA_BASE_URL>/movil/
   - YouTube: si está conectado, cada reel sale también como Short público en el canal,
     sin tener que poner "youtube" en "redes" ("youtube": false en la pieza lo evita).
+Si "redes" no incluye "instagram" (p. ej. ["tiktok"]), la pieza solo sale en las redes que ponga.
 El resultado de cada red se guarda en "estado_redes". Un fallo en Facebook,
 TikTok o YouTube nunca cambia el estado de Instagram.
 
@@ -272,16 +273,38 @@ def archivar(it):
     it["archivos"] = nuevos
 
 
+def en_instagram(it):
+    return "instagram" in (it.get("redes") or ["instagram"])
+
+
+def publicar_sin_instagram(it):
+    """Pieza que no va a Instagram (p. ej. "redes": ["tiktok"]). Devuelve 1 si alguna red falla."""
+    otras_redes(it)
+    errores = [f"{r}: {(it.get('estado_redes', {}).get(r) or {}).get('error', 'sin subir')}" for r in it["redes"]
+               if (it.get("estado_redes", {}).get(r) or {}).get("estado") not in ("publicado", "en-bandeja", "manual")]
+    if errores:
+        it["estado"] = "error"
+        it["notas"] = (it.get("notas", "") + f" [ERROR {datetime.now():%d/%m %H:%M}] " + "; ".join(errores)).strip()[:900]
+        return 1
+    it.update(estado="publicado", publicado_en=datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"))
+    archivar(it)
+    return 0
+
+
 def cmd_publicar(forzar_id=None):
     cal = cargar()
     cola = list(pendientes(cal, forzar_id))
     if not cola:
         log("Nada que publicar ahora.")
         return 0
-    ig_id = mi_id()
+    ig_id = mi_id() if any(en_instagram(it) for it in cola) else None
     fallos = 0
     for it in cola:
         log(f"Publicando {it['id']} · {it['formato']} · {it['titulo']}")
+        if not en_instagram(it):
+            fallos += publicar_sin_instagram(it)
+            guardar(cal)
+            continue
         try:
             cont = crear(ig_id, it)
             media = llamar("POST", f"{ig_id}/media_publish", creation_id=cont)["id"]

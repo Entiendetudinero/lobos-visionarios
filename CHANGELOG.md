@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.63.0] · 2026-12-30 · Cuatro piezas dan lo que prometen, y vídeos solo para TikTok
+### Añadido
+- El publicador admite piezas que no van a Instagram (`"redes": ["tiktok"]`). Primera: `LV-T01`, vídeo de 12 s hecho con `reels-pro/tiktok-sofa.py`.
+### Cambiado
+- LV-026, LV-028, LV-041 y LV-066: lo que prometían va dentro de la pieza, y «Comenta IA» entrega la guía de /gratis.
+
 ## [1.62.0] · 2026-12-29 · Canal de YouTube lleno antes de la rutina, y dos vídeos largos nuevos
 ### Añadido
 - Guiones `animar-fotos.json` y `entrevista-ia.json` (entrevista a dos voces), sin clips de otros vídeos.
