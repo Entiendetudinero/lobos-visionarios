@@ -3130,22 +3130,42 @@
       "gancho": "Escríbelo aquí y te lo recuerdo",
       "cta": "Comenta tu meta",
       "archivos": [
-        "03-contenido/aprobado/2026-12-30_reel_que-quieres-lograr-2027_v2.mp4"
+        "03-contenido/publicado/2026-12-30_reel_que-quieres-lograr-2027_v2.mp4"
       ],
       "pie": "\"Este año quiero ganar más dinero\" no es una meta. Por eso no se cumple 🎯\nUna meta de verdad cabe en una frase, tiene número, fecha y la ves cada día.\nNo te pido 20 propósitos. Te pido una.\nEscríbela en comentarios: lo que se escribe se cumple más, y te leo una por una 👇",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhkrVmYhHEP/",
+      "publicado_id": "17922158274472029",
+      "publicado_en": "2026-12-30T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-30T13:43+01:00",
+          "id": "2738327879971552",
+          "enlace": "https://www.facebook.com/reel/2738327879971552/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-30T13:43+01:00",
+          "id": "v_inbox_file~v2.7725076641772226578",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-30T13:43+01:00",
+          "id": "WUL72ZqdGO0",
+          "enlace": "https://www.youtube.com/shorts/WUL72ZqdGO0",
+          "privacidad": "public"
+        }
+      },
       "formula": "Antes-Después-Puente",
       "portada": "03-contenido/aprobado/portadas/LV-047.jpg",
       "titulo_youtube": "Tu meta de 2027 está mal escrita. Hazla así",
@@ -3169,15 +3189,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-30_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-30_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4063564296175996263",
+      "publicado_id": "18096362741709173",
+      "publicado_en": "2026-12-30T13:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7185,15 +7205,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-01.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4063564574920811854",
+      "publicado_id": "17984889267134173",
+      "publicado_en": "2026-12-30T13:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7213,15 +7233,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-02.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-02.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4063564840396716121",
+      "publicado_id": "18137656117833597",
+      "publicado_en": "2026-12-30T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7241,15 +7261,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-03.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4063564922553366224",
+      "publicado_id": "17887787136534293",
+      "publicado_en": "2026-12-30T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7269,15 +7289,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-04.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4063565202615357592",
+      "publicado_id": "18399719770228705",
+      "publicado_en": "2026-12-30T13:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7297,15 +7317,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-05.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-30_1340_2-por-que-la-ia-05.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4063565423932597122",
+      "publicado_id": "17926163673556270",
+      "publicado_en": "2026-12-30T13:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
