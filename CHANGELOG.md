@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.65.1] · 2026-12-30 · Instagram baja los vídeos del almacén
+### Corregido
+- El envío directo a Instagram falla a menudo con los reels (HTTP 400). Ahora Instagram baja el vídeo de su dirección pública, la de Pages o la del almacén, y el envío directo queda como segunda vía. Facebook, al revés: envío directo y, si falla, la dirección.
+### Cambiado
+- `publicar.py probar-envio` prueba las dos vías con tres reels pendientes reales, sin publicarlos.
+
 ## [1.65.0] · 2026-12-30 · Tercera tanda en YouTube y títulos nuevos
 ### Cambiado
 - «La historia de Jhon» y «Ese abogado que te arregla los papeles» programados en YouTube.
