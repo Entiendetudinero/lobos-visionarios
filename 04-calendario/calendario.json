@@ -8553,6 +8553,38 @@
     },
     {
       "id": "LV-093",
+      "fecha": "2027-01-04",
+      "hora": "16:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "Una tienda gigante se hizo viral diciendo NO a la IA",
+      "gancho": "5 millones de vistas por decir «NO es IA»",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/borradores/radar-31dic/r45-no-es-ia.mp4"
+      ],
+      "pie": "La IA no te va a quitar clientes. Sonar a robot, sí 🤖\nUna de las tiendas más grandes de Latinoamérica se hizo viral (5 millones de vistas) con una frase: «¿Inteligencia artificial? No: inteligencia artesanal».\nUsa la IA para el trabajo pesado y pon tú lo que nadie puede copiar. Mis 3 reglas:\n1. Tus fotos, reales, aunque sean del móvil.\n2. Tu voz en los audios a tus clientes.\n3. Tu historia, contada por ti.\nGuárdalo y mándaselo a ese amigo que ya no sube ni una foto suya 🐺\n(Personas e imágenes del vídeo generadas con IA)",
+      "hashtags": "#inteligenciaartificial #emprendedores #marcapersonal #ventasonline #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "31 dic: radar del 31 dic, idea 1, aprobada como idea por Anderson en la tarjeta del radar (31 dic 20:12). Respaldo: Short de Falabella Perú «¿Inteligencia artificial? No, ¡inteligencia artesanal!», 5,0 M de vistas en 66 h (https://www.youtube.com/watch?v=iZAHxiNo83M). Sin imágenes del anuncio ni nombre de la marca en pantalla. CTA «Guárdalo» porque no hay flujo HUMANO. La semana del 4 ene tiene las 3 franjas llenas: va en una franja extra a las 16:40 (10:40 en Colombia), sin YouTube. El vídeo está pendiente del aprobado de Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA",
+      "youtube": false
+    },
+    {
+      "id": "LV-094",
       "fecha": "2027-01-01",
       "hora": "15:40",
       "zona": "Europe/Madrid",
@@ -8583,7 +8615,7 @@
       "pie_facebook": "Ni cámara, ni equipo caro, ni un curso de 10 horas. Para empezar te bastan tu teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota\n\n¿Qué te ha frenado hasta hoy: la cámara, el tiempo o el dinero? Te leo 👇"
     },
     {
-      "id": "LV-094",
+      "id": "LV-095",
       "fecha": "2027-01-01",
       "hora": "16:40",
       "zona": "Europe/Madrid",
@@ -8613,7 +8645,7 @@
       "formula": "AIDA",
       "pie_facebook": "Lo tenía todo pensado: el nombre, los colores, la lista de pendientes. Menos empezar. 📝\n\nPara el primer paso bastan un teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota_video\n\n¿Qué tachas hoy de tu lista? Te leo 👇",
       "youtube": false,
-      "portada": "03-contenido/aprobado/portadas/LV-094.jpg"
+      "portada": "03-contenido/aprobado/portadas/LV-095.jpg"
     }
   ],
   "franjas": {

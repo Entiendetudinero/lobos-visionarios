@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.67.0] · 2026-12-31 · Radar del 31 dic: «No es IA» (borrador)
+### Añadido
+- LV-093 «Una tienda gigante se hizo viral diciendo NO a la IA», el 4 ene a las 16:40 como franja extra y sin YouTube.
+
 ## [1.66.0] · 2026-12-31 · «Todavía despierto», primer reel con la voz de Anderson
 ### Añadido
 - LV-092 «Todavía despierto», 1 ene, 22:40. Montaje reutilizable en `02-motores/hyperframes/todavia-despierto`.
