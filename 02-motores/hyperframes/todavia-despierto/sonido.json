@@ -1,0 +1,11 @@
+[
+{"tipo":"escena","dur":4.3,"musica":"cine","voz":"todavia despierto","sonido":{"arranque":"llaves","ambiente":"plato","energia":0.08}},
+{"tipo":"escena","dur":7.8,"sonido":{"ambiente":"plato","energia":0.2,"paso":false}},
+{"tipo":"escena","dur":4.9,"sonido":{"energia":0.2,"ambiente":"plato","paso":"paso_grave"}},
+{"tipo":"escena","dur":5.8,"sonido":{"energia":0.12,"fx":[["golpe",4.15,0.45]],"paso":false}},
+{"tipo":"escena","dur":6.9,"sonido":{"ambiente":"ciudad","energia":0.3,"paso":false}},
+{"tipo":"escena","dur":7.5,"musica":"lofi","sonido":{"energia":0.85,"fx":[["aviso",2.2,0.8],["enviar",2.65,0.9],["paso_foto",3.4,0.8]],"paso":"paso_grave"}},
+{"tipo":"escena","dur":7.8,"sonido":{"energia":0.75,"paso":false}},
+{"tipo":"escena","dur":4.7,"musica":"cine","sonido":{"energia":1,"silencio":[[3.7,4.6]],"fx":[["llaves",0.2,0.5]],"paso":false}},
+{"tipo":"escena","dur":7.0,"sonido":{"energia":0.8,"fx":[["golpe",0.05,0.5],["aullido",4.5,0.8]],"paso":false}}
+]

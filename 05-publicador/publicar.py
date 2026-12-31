@@ -58,6 +58,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from concurrent.futures import ThreadPoolExecutor
+
 import medios
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -166,7 +168,10 @@ def url_publica(ruta):
     if not base:
         sys.exit("Falta MEDIA_BASE_URL (la web pública de GitHub Pages del repo).")
     if not (RAIZ / ruta).exists():
-        raise RuntimeError(f"No existe el archivo {ruta}")
+        m = medios.indice().get(medios.clave(ruta))
+        if not m:
+            raise RuntimeError(f"No existe el archivo {ruta}")
+        return medios.enlace(m)
     return base + "/" + urllib.parse.quote(ruta)
 
 
@@ -213,21 +218,25 @@ def subir_bytes(url, ruta, token):
 
 
 def contenedor_video(ig_id, ruta, **params):
-    """Crea el contenedor de un vídeo y espera a que esté listo. Primero envía el archivo;
-    si falla y el vídeo sigue en Pages, prueba como antes, con su dirección pública."""
-    if IG_USER_ID:
-        try:
-            r = llamar("POST", f"{ig_id}/media", upload_type="resumable", **params)
-            subir_bytes(r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{r['id']}", ruta, os.environ["IG_TOKEN"])
-            esperar(r["id"])
-            return r["id"]
-        except RuntimeError as e:
-            if "collaborator" in str(e).lower() or not (RAIZ / ruta).exists():
-                raise
-            log("  ⚠️ el envío directo falló; pruebo con la dirección pública:", e)
-    c = crear_con_reintento("POST", f"{ig_id}/media", video_url=url_publica(ruta), **params)
-    esperar(c)
-    return c
+    """Crea el contenedor de un vídeo y espera a que esté listo. Instagram baja el vídeo de su
+    dirección pública: la de Pages o, si ya no está aquí, la del almacén. Si no puede, se le envía
+    el archivo. (En este orden: el 30 dic el envío falló 5 de 6 veces y el almacén, ninguna de 3.)"""
+    try:
+        c = crear_con_reintento("POST", f"{ig_id}/media", video_url=url_publica(ruta), **params)
+        esperar(c)
+        return c
+    except RuntimeError as e:
+        if "collaborator" in str(e).lower() or not IG_USER_ID:
+            raise
+        log("  ⚠️ Instagram no pudo con la dirección pública; le envío el archivo:", e)
+    return enviar_video(ig_id, ruta, **params)
+
+
+def enviar_video(ig_id, ruta, **params):
+    r = llamar("POST", f"{ig_id}/media", upload_type="resumable", **params)
+    subir_bytes(r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{r['id']}", ruta, os.environ["IG_TOKEN"])
+    esperar(r["id"])
+    return r["id"]
 
 
 def crear(ig_id, it):
@@ -473,8 +482,6 @@ def publicar_facebook(it):
         try:
             subir_bytes(destino, arch[0], fb_token())
         except RuntimeError as e:
-            if not (RAIZ / arch[0]).exists():
-                raise
             log("  ⚠️ facebook: el envío directo falló; pruebo con la dirección pública:", e)
             fb("POST", destino, cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(arch[0])})
         for i in range(12):  # esperar a que Facebook descargue el vídeo
@@ -823,30 +830,44 @@ def cmd_revisar():
 
 
 def cmd_probar_envio():
-    """Envía un vídeo a Instagram (reel e historia) y a Facebook SIN publicarlo: los contenedores
-    de Instagram caducan solos en 24 h y el de Facebook se queda sin terminar."""
-    ruta = min(((f.stat().st_size, r) for f, r in medios.videos()))[1]
-    print("Vídeo de prueba:", ruta)
+    """Envía reels reales pendientes a Instagram y Facebook SIN publicarlos, con su portada y su pie:
+    los contenedores de Instagram caducan solos en 24 h y el de Facebook se queda sin terminar.
+    Prueba las dos vías: el envío directo y la dirección del almacén."""
+    its = [it for it in cargar()["items"] if it["estado"] == "aprobado" and it["formato"] == "reel" and it.get("portada")
+           and not (RAIZ / it["archivos"][0]).exists() and medios.existe(it["archivos"][0])][:3]
+    if not its:
+        print("No hay reels pendientes en el almacén con los que probar.")
+        return 0
     ig_id, mal = mi_id(), 0
     def prueba(nombre, f):
         nonlocal mal
         try:
             f()
-            print(f"✅ {nombre}: recibido, sin publicar")
+            print(f"✅ {nombre}: recibido, sin publicar", flush=True)
         except Exception as e:  # noqa: BLE001
             mal = 1
-            print(f"❌ {nombre}: {e}")
-    def instagram(**kw):
-        r = llamar("POST", f"{ig_id}/media", upload_type="resumable", **kw)
-        subir_bytes(r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{r['id']}", ruta, os.environ["IG_TOKEN"])
-        esperar(r["id"])
-    def facebook():
+            print(f"❌ {nombre}: {e}", flush=True)
+    def por_url(ruta, kw):
+        esperar(llamar("POST", f"{ig_id}/media", video_url=url_publica(ruta), **kw)["id"])
+    def facebook(ruta, url=False):
         vid = fb("POST", f"{os.environ['FB_PAGE_ID']}/video_reels", upload_phase="start")["video_id"]
-        subir_bytes(f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}", ruta, fb_token())
-    prueba("Instagram, reel", lambda: instagram(media_type="REELS", caption="prueba"))
-    prueba("Instagram, historia", lambda: instagram(media_type="STORIES"))
-    if fb_listo():
-        prueba("Facebook, reel", facebook)
+        destino = f"https://rupload.facebook.com/video-upload/{FB_VER}/{vid}"
+        if url:
+            fb("POST", destino, cabeceras={"Authorization": "OAuth {token}", "file_url": url_publica(ruta)})
+        else:
+            subir_bytes(destino, ruta, fb_token())
+    def probar(it):
+        ruta = it["archivos"][0]
+        kw = dict(media_type="REELS", caption=it["pie"], share_to_feed="true", is_ai_generated="true")
+        con = dict(kw, cover_url=url_publica(it["portada"]))
+        prueba(f"{it['id']} Instagram, directo con portada", lambda: enviar_video(ig_id, ruta, **con))
+        prueba(f"{it['id']} Instagram, directo sin portada", lambda: enviar_video(ig_id, ruta, **kw))
+        prueba(f"{it['id']} Instagram, dirección del almacén", lambda: por_url(ruta, con))
+        if fb_listo():
+            prueba(f"{it['id']} Facebook, directo", lambda: facebook(ruta))
+            prueba(f"{it['id']} Facebook, dirección del almacén", lambda: facebook(ruta, True))
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(probar, its))
     return mal
 
 

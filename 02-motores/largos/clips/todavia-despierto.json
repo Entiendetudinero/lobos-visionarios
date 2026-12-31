@@ -1,0 +1,182 @@
+{
+ "abre_puertaa": {
+  "q": "man opening door home night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abre_puertab": {
+  "q": "coming home door",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abre_puertac": {
+  "q": "hand door handle",
+  "videos": 6,
+  "fotos": 2
+ },
+ "pasilloa": {
+  "q": "dark hallway house",
+  "videos": 6,
+  "fotos": 2
+ },
+ "pasillob": {
+  "q": "light under door night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "nino_duermea": {
+  "q": "child sleeping bed",
+  "videos": 6,
+  "fotos": 2
+ },
+ "nino_duermeb": {
+  "q": "boy sleeping night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "nino_duermec": {
+  "q": "kid asleep",
+  "videos": 6,
+  "fotos": 2
+ },
+ "besoa": {
+  "q": "father kissing child",
+  "videos": 6,
+  "fotos": 2
+ },
+ "besob": {
+  "q": "father sleeping child bed",
+  "videos": 6,
+  "fotos": 2
+ },
+ "besoc": {
+  "q": "dad bedtime",
+  "videos": 6,
+  "fotos": 2
+ },
+ "sofa_dormidoa": {
+  "q": "man sleeping sofa",
+  "videos": 6,
+  "fotos": 2
+ },
+ "sofa_dormidob": {
+  "q": "tired father couch",
+  "videos": 6,
+  "fotos": 2
+ },
+ "sofa_dormidoc": {
+  "q": "man asleep couch",
+  "videos": 6,
+  "fotos": 2
+ },
+ "facturasa": {
+  "q": "man bills table",
+  "videos": 6,
+  "fotos": 2
+ },
+ "facturasb": {
+  "q": "man worried paperwork",
+  "videos": 6,
+  "fotos": 2
+ },
+ "facturasc": {
+  "q": "counting bills home",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cocinaa": {
+  "q": "cook restaurant kitchen",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cocinab": {
+  "q": "chef frying pan",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cocinac": {
+  "q": "kitchen worker",
+  "videos": 6,
+  "fotos": 2
+ },
+ "repartoa": {
+  "q": "delivery man bicycle",
+  "videos": 6,
+  "fotos": 2
+ },
+ "repartob": {
+  "q": "courier night city",
+  "videos": 6,
+  "fotos": 2
+ },
+ "repartoc": {
+  "q": "food delivery scooter",
+  "videos": 6,
+  "fotos": 2
+ },
+ "obraa": {
+  "q": "construction worker",
+  "videos": 6,
+  "fotos": 2
+ },
+ "obrab": {
+  "q": "bricklayer",
+  "videos": 6,
+  "fotos": 2
+ },
+ "obrac": {
+  "q": "worker helmet building",
+  "videos": 6,
+  "fotos": 2
+ },
+ "movil_nochea": {
+  "q": "man smartphone home",
+  "videos": 6,
+  "fotos": 2
+ },
+ "movil_nocheb": {
+  "q": "man phone table evening",
+  "videos": 6,
+  "fotos": 2
+ },
+ "movil_nochec": {
+  "q": "man typing phone night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "correa": {
+  "q": "child running home",
+  "videos": 6,
+  "fotos": 2
+ },
+ "correb": {
+  "q": "boy running to father",
+  "videos": 6,
+  "fotos": 2
+ },
+ "correc": {
+  "q": "kid running hallway",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abrazoa": {
+  "q": "father hugging son",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abrazob": {
+  "q": "dad hug child",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abrazoc": {
+  "q": "father son laughing",
+  "videos": 6,
+  "fotos": 2
+ },
+ "abrazod": {
+  "q": "father lifting child",
+  "videos": 6,
+  "fotos": 2
+ }
+}

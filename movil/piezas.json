@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30",
+ "generado": "2026-12-31",
  "piezas": [
   {
    "id": "LV-001",
@@ -2927,14 +2927,21 @@
    "hora": "21:00",
    "formato": "reel",
    "titulo": "¿Pasas mucho tiempo en TikTok?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
+    "03-contenido/publicado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
    ],
    "redes": [
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-30T22:50+01:00",
+     "id": "v_inbox_file~v2.7725217369164957714",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
    "instagram": "",
    "textos": {
     "tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍\n\n#negociosdigitales #emprendedores #lobosvisionarios #aprendeentiktok",
@@ -3590,6 +3597,28 @@
    "textos": {
     "tiktok": "",
     "facebook": ""
+   }
+  },
+  {
+   "id": "LV-092",
+   "fecha": "2027-01-01",
+   "hora": "22:40",
+   "formato": "reel",
+   "titulo": "Todavía despierto",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-01_reel_todavia-despierto.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Tu jefe sabe a qué hora llegas. Tu hijo, no. 🌙\nLlegas, le das un beso bajito y piensas: el domingo sí.\nY el domingo estás tan cansado que el que se queda dormido eres tú.\nNo eres mal padre ni mala madre. Estás pagando las facturas con lo único que no vuelve: tu tiempo.\nLo sé porque he trabajado a turnos: cocina, reparto, obra.\nNo te prometo que mañana dejas tu trabajo. Te enseño a empezar pequeño: media hora y el móvil que ya tienes.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n¿A qué hora llegas tú a casa? 👇\n\n#padrespresentes #familia #trabajoporturnos #inteligenciaartificial #lobosvisionarios #aprendeentiktok",
+    "facebook": "Tu jefe sabe a qué hora llegas. Tu hijo, no. 🌙\nLlegas, le das un beso bajito y piensas: el domingo sí.\nY el domingo estás tan cansado que el que se queda dormido eres tú.\nNo eres mal padre ni mala madre. Estás pagando las facturas con lo único que no vuelve: tu tiempo.\nLo sé porque he trabajado a turnos: cocina, reparto, obra.\nNo te prometo que mañana dejas tu trabajo. Te enseño a empezar pequeño: media hora y el móvil que ya tienes.\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n¿A qué hora llegas tú a casa? 👇\n\n#padrespresentes #familia #trabajoporturnos #inteligenciaartificial #lobosvisionarios"
    }
   },
   {

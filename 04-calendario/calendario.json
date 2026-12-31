@@ -8411,6 +8411,40 @@
       ]
     },
     {
+      "id": "LV-092",
+      "fecha": "2027-01-01",
+      "hora": "22:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "valor",
+      "titulo": "Todavía despierto",
+      "gancho": "Tu jefe sabe a qué hora llegas. Tu hijo, no",
+      "cta": "Comenta IA",
+      "archivos": [
+        "03-contenido/aprobado/2027-01-01_reel_todavia-despierto.mp4"
+      ],
+      "pie": "Tu jefe sabe a qué hora llegas. Tu hijo, no. 🌙\nLlegas, le das un beso bajito y piensas: el domingo sí.\nY el domingo estás tan cansado que el que se queda dormido eres tú.\nNo eres mal padre ni mala madre. Estás pagando las facturas con lo único que no vuelve: tu tiempo.\nLo sé porque he trabajado a turnos: cocina, reparto, obra.\nNo te prometo que mañana dejas tu trabajo. Te enseño a empezar pequeño: media hora y el móvil que ya tienes.\nComenta IA y te mando la guía gratis 🐺\n¿A qué hora llegas tú a casa? 👇",
+      "hashtags": "#padrespresentes #familia #trabajoporturnos #inteligenciaartificial #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "aprobado",
+      "notas": "30-31 dic: primer reel con la voz clonada de Anderson (Qwen3-TTS), sin el «shhh», y efectos de HyperFrames. Guion de publico-dolores. Aprobado por Anderson el 31 dic 2026 (07:18): «Ahora si!». Sin historia de aviso.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "PAS",
+      "portada": "03-contenido/aprobado/portadas/LV-092.jpg",
+      "titulo_youtube": "Tu jefe sabe a qué hora llegas. Tu hijo, no",
+      "youtube": false
+    },
+    {
       "id": "LV-T01",
       "fecha": "2026-12-30",
       "hora": "21:00",
@@ -8423,20 +8457,27 @@
       "gancho": "¿Pasas mucho tiempo en TikTok?",
       "cta": "¿Desde qué país nos ves?",
       "archivos": [
-        "03-contenido/aprobado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
+        "03-contenido/publicado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
       ],
       "pie": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍",
       "hashtags": "#negociosdigitales #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
+      "estado": "publicado",
       "notas": "Solo TikTok. 12 s, prueba fuera del mínimo de 30 s. Aprobado por Anderson el 30 dic, 08:07.",
       "publicado_id": "",
-      "publicado_en": "",
+      "publicado_en": "2026-12-30T22:50+01:00",
       "ia": true,
       "redes": [
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-30T22:50+01:00",
+          "id": "v_inbox_file~v2.7725217369164957714",
+          "tiktok": "SEND_TO_USER_INBOX"
+        }
+      },
       "youtube": false,
       "pie_tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍"
     }

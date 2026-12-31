@@ -58,6 +58,7 @@ jobs:
       - name: Enviar un vídeo a Instagram y Facebook sin publicarlo
         if: contains(github.event.head_commit.message, '[probar-envio]')
         env:
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://entiendetudinero.github.io/lobos-visionarios' }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
