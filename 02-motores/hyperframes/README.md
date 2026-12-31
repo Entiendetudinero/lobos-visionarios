@@ -7,3 +7,5 @@ Motor gratuito de HeyGen (Apache 2.0) que convierte HTML en vídeo. Sirve para g
 
 Lleva la telemetría apagada. Las piezas que usan la nube de HeyGen (avatares, voces) sí gastan créditos: no usarlas sin preguntar.
 Los clips del ejemplo salen de `reels-pro/clips/an-*`, que no van en el repositorio: hay que bajarlos antes.
+
+`anuncio-nota/montar.sh /tmp/hf suspira-2.mp4 salida.mp4`: anuncio de 12 s con la nota que se escribe y se tacha sola (el clip está en `largos/clips/variacion-nota.creditos.txt`). `sonido.py` hace el lápiz, los tachones y la música.
