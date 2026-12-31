@@ -2,6 +2,12 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.66.0] · 2026-12-31 · «Todavía despierto», primer reel con la voz de Anderson
+### Añadido
+- LV-092 «Todavía despierto», 1 ene, 22:40. Montaje reutilizable en `02-motores/hyperframes/todavia-despierto`.
+- `voz-musica/limpia-clon.py`: quita el «shhh» que deja la voz clonada al empezar cada trozo.
+- `sonido-cine.py`: arranque `llaves` y opción `"paso"` para elegir o quitar el sonido de cambio de escena.
+
 ## [1.65.1] · 2026-12-30 · Instagram baja los vídeos del almacén
 ### Corregido
 - El envío directo a Instagram falla a menudo con los reels (HTTP 400). Ahora Instagram baja el vídeo de su dirección pública, la de Pages o la del almacén, y el envío directo queda como segunda vía. Facebook, al revés: envío directo y, si falla, la dirección.
