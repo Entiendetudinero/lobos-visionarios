@@ -2954,17 +2954,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Reyes y la prima: la última ola del año",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_reel_reyes-y-prima.mp4"
+    "03-contenido/publicado/2026-12-31_reel_reyes-y-prima.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T13:43+01:00",
+     "id": "1914451532900505",
+     "enlace": "https://www.facebook.com/reel/1914451532900505/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-31T13:44+01:00",
+     "id": "v_inbox_file~v2.7725447462418548742",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-31T13:44+01:00",
+     "id": "68Gss7yN30o",
+     "enlace": "https://www.youtube.com/shorts/68Gss7yN30o",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhnQC2PvksI/",
    "textos": {
     "tiktok": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Ahora estoy aprendiendo a vender con el móvil y la IA, y te lo enseño.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios #aprendeentiktok",
     "facebook": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Ahora estoy aprendiendo a vender con el móvil y la IA, y te lo enseño.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios"
@@ -2976,15 +2996,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289180841429192",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2996,15 +3016,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-02.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-02.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289587152400463",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3016,15 +3036,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-03.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-03.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289657928023348",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3036,15 +3056,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289942376177719",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3056,15 +3076,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064290436138310525",
    "textos": {
     "tiktok": "",
     "facebook": ""
