@@ -1,20 +1,42 @@
 [
  {
   "tono": "intriga",
-  "clip": "e4-f1",
+  "clip": "mesa-0",
   "frases": [
    "Tienes cincuenta años. Treinta trabajando."
   ],
   "entrada": 0.5,
   "cola": 0.02,
-  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "luz": "eq=gamma=1.1",
   "k": "a1",
   "son": {
    "arranque": "llamada",
    "energia": 0.1,
    "ambiente": "noche"
   },
-  "musica": "cine"
+  "musica": "cine",
+  "sinsub": true,
+  "pronto": true,
+  "hf": {
+   "t": "entrada",
+   "lineas": [
+    [
+     "50 años.",
+     "#ffcf5c",
+     200,
+     330
+    ],
+    [
+     "30 trabajando.",
+     "#ffffff",
+     118,
+     570
+    ]
+   ],
+   "seg": [
+    2.05
+   ]
+  }
  },
  {
   "tono": "intriga",
@@ -25,7 +47,19 @@
   "entrada": 0.02,
   "cola": 1.5,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a1"
+  "k": "a1",
+  "sinsub": true,
+  "lento": 1.7,
+  "cifras": [
+   [
+    "0",
+    "llamadas",
+    0,
+    0.45,
+    "#ff5f6d"
+   ]
+  ],
+  "lado": "izq"
  },
  {
   "tono": "intriga",

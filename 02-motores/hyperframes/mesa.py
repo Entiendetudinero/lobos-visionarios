@@ -93,6 +93,11 @@ def hacer(e, dst, hf):
             J.append(f'tl.fromTo("#r{i}",{{opacity:0,y:-26}},{{opacity:1,y:0,duration:.3,ease:"power3.out"}},{en[i]:.2f});')
         y = 205 + 132 * (len(q["filas"]) - 1); H.append(trazo("M40 70C60 -14 780 -34 960 40C1010 128 640 168 300 160C40 152 -30 110 60 40", en[-1] + max(.5, F[q["en"][-1]][1] * .7), "#c2392f" if q.get("malo") else "#1d6fc4", 9, .7, f"left:22px;top:{y+10}px"))
         H.append("</div>"); J.append(f'tl.fromTo("#tk",{{rotationX:22,rotationZ:3,y:150,scale:.95}},{{rotationX:5,rotationZ:.9,y:0,scale:1,duration:1.1,ease:"power3.out"}},0);tl.to("#tk",{{rotationZ:-.8,scale:1.03,duration:{max(1,D-1.1):.2f},ease:"sine.inOut"}},1.1);')
+    if T == "entrada":  # primer fotograma con la cara y el titular ya puestos; la segunda línea entra al decirse
+        H.append('<div class="full" id="ft" style="background:url(assets/entrada.jpg) center/cover"></div><div class="full" style="background:linear-gradient(90deg,#0a1018 0,#0a1018 22%,rgba(10,16,24,.82) 38%,rgba(10,16,24,0) 60%)"></div>')
+        for i, (l, col, tam, y) in enumerate(q["lineas"]): H.append(f'<div id="l{i}" style="position:absolute;left:110px;top:{y}px;font-weight:900;font-size:{tam}px;line-height:1;letter-spacing:-6px;white-space:pre;color:{col};text-shadow:0 10px 60px rgba(0,0,0,.7);transform-origin:0 60%">{es(l)}</div>')
+        J.append(f'tl.fromTo("#ft",{{scale:1}},{{scale:1.1,transformOrigin:"66% 42%",duration:{D},ease:"none"}},0);tl.fromTo("#l0",{{scale:1.06}},{{scale:1,duration:.5,ease:"power3.out"}},0);')
+        for i, t in enumerate(q["seg"], 1): J.append(f'tl.fromTo("#l{i}",{{opacity:0,scale:1.35,filter:"blur(12px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.22,ease:"power4.out"}},{t});')
     H.append("</div>")
     (dst / "index.html").write_text(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1920, height=1080"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="{D}" data-width="1920" data-height="1080">{"".join(H)}</div><script>const tl=gsap.timeline({{paused:true}});{"".join(J)}window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script></body></html>', encoding="utf-8")
 if __name__ == "__main__":
@@ -107,7 +112,7 @@ if __name__ == "__main__":
         if not e.get("hf") or (solo and i not in solo): continue
         P = C / f"p{i}"; (P / "assets").mkdir(parents=True, exist_ok=True); (P / "hyperframes.json").write_text('{"name":"mesa"}')
         for f in (M / "reels-pro/Montserrat.woff2", M.parent / "01-marca/fuentes/Caveat.ttf", hf / "cli/node_modules/gsap/dist/gsap.min.js"): shutil.copy(f, P / "assets")
-        for f, n in F: shutil.copy(f, P / "assets" / n)
+        for f, n in F + [(C / "entrada.jpg", "entrada.jpg")]: f.exists() and shutil.copy(f, P / "assets" / n)
         out = C / f"{e.get('clip') or 'hf-%d' % i}.mp4"
         hacer(e, P, hf)
         if os.environ.get("SOLO_HTML") or out.exists(): continue
