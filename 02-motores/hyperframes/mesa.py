@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Escenas «sobre la mesa de la cocina» para vídeos largos (1920x1080) con HyperFrames: calendario, chat, cuaderno, oferta, currículum, mensaje y ticket.
-Uso: mesa.py tiempos.json carpeta-hf /tmp/hf [solo n]   -> carpeta-hf/hf-<n>.mp4, una por escena con "hf", con la duración y los tiempos de la voz.
+Uso: mesa.py tiempos.json carpeta-hf /tmp/hf [solo n]   -> carpeta-hf/<clip>.mp4, una por escena con "hf", con la duración y los tiempos de la voz.
 Fondo: carpeta-hf/fondo-mesa.jpg y fondo-madera.jpg (fotos de Pixabay, van en los créditos)."""
 import html, json, os, re, shutil, subprocess, sys
 from pathlib import Path
@@ -102,6 +102,6 @@ if __name__ == "__main__":
         if not e.get("hf") or (solo and i not in solo): continue
         P = C / f"p{i}"; (P / "assets").mkdir(parents=True, exist_ok=True); (P / "hyperframes.json").write_text('{"name":"mesa"}')
         for f in (M / "reels-pro/Montserrat.woff2", M.parent / "01-marca/fuentes/Caveat.ttf", hf / "cli/node_modules/gsap/dist/gsap.min.js", C / "fondo-mesa.jpg", C / "fondo-madera.jpg"): shutil.copy(f, P / "assets")
-        hacer(e, P, hf); out = C / f"hf-{i}.mp4"
+        hacer(e, P, hf); out = C / f"{e.get('clip') or 'hf-%d' % i}.mp4"
         if os.environ.get("SOLO_HTML"): continue
         r = subprocess.run([str(hf / "cli/node_modules/.bin/hyperframes"), "render", "-o", str(out)], cwd=P, env=env, capture_output=True, text=True); print(i, e["hf"]["t"], "ok" if out.exists() else (r.stdout + r.stderr)[-800:], flush=True)

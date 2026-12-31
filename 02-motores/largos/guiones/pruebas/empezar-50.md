@@ -3,7 +3,7 @@
 
 ## Encargo 1. «Hazme diez preguntas, de una en una, para descubrir qué sé hacer. Pregúntame por problemas que he resuelto, no por mis puestos. No me halagues.»
 1. **Piensa en la última vez que alguien llegó enfadado al mostrador. ¿Qué había pasado, y qué hiciste tú, paso a paso?** (Antes había preguntado dónde trabajaba: «veintidós años en el mostrador de una tienda de muebles».)
-   - Gloria: un 23 de diciembre llegó roto el sofá de una familia con doce invitados al día siguiente. Llamé al almacén, vi que el de la exposición era igual y convencí a un repartidor que ya se iba a casa. A las nueve de la noche estaba en su salón.
+   - Gloria: la víspera de Nochebuena llegó roto el sofá de una familia con doce invitados al día siguiente. Llamé al almacén, vi que el de la exposición era igual y convencí a un repartidor que ya se iba a casa. A las nueve de la noche estaba en su salón.
 2. **¿Qué te pedían siempre a ti, y no a los demás?** Las cuentas que no cuadraban. No me levanto hasta que encuentro el error.
 3. **¿Qué pasaba un día malo con las entregas, y cómo lo ordenabas?** Tres furgonetas, unas cuarenta entregas a la semana. Agrupaba por barrios y llamaba la tarde anterior.
 4. **¿Alguien te ha debido dinero? ¿Cómo lo cobraste?** Clientes que pagaban a plazos. Llamaba, preguntaba primero cómo iba todo y proponía una fecha. Casi todos volvían a comprar.
@@ -15,7 +15,7 @@
 10. **¿De qué estás orgullosa, y no se lo has contado a nadie?** De que la tienda siguiera abierta el año en que el jefe estuvo enfermo.
 
 ## Encargo 2. «Con mis respuestas, haz una lista de cinco cosas que sé resolver. Al lado de cada una, la historia que lo demuestra. Si algo no lo he contado, no lo pongas.»
-1. Calmar a un cliente enfadado: el sofá del 23 de diciembre.
+1. Calmar a un cliente enfadado: el sofá de la víspera de Nochebuena.
 2. Coordinar entregas que no cuadran: tres furgonetas, cuarenta a la semana.
 3. Cobrar una deuda sin perder al cliente: los pagos a plazos.
 4. Enseñar el oficio a gente nueva: dos compañeras. No he puesto «dirigir equipos», porque no lo has contado.
@@ -28,7 +28,7 @@
 - Currículum: «22 años de mostrador y teléfono. Agenda de entregas, incidencias y cobros. Tres furgonetas y unas 40 entregas a la semana. Formación de dos compañeras. Dos programas de gestión de tienda.» Sin edad ni foto: no son obligatorias.
 
 ## Encargo 4. «Escribe un mensaje de cinco líneas para la persona que lleva esa clínica. Cuenta una sola historia mía. Termina con una pregunta fácil de contestar.»
-Hola. He visto que buscáis a alguien para recepción. / Un 23 de diciembre encontré un sofá para una familia con doce invitados. Llegó a las nueve de la noche. / Vengo de una tienda, no de una clínica. / Pero sé qué hacer cuando alguien llega nervioso. / ¿Puedo pasarme diez minutos esta semana?
+Hola. He visto que buscáis a alguien para recepción. / Unas Navidades conseguí un sofá para una familia con doce invitados. A las nueve de la noche estaba en su salón. / Vengo de una tienda, no de una clínica. / Pero sé qué hacer cuando alguien llega nervioso. / ¿Puedo pasarme diez minutos esta semana?
 
 **Ensayo de entrevista** («hazme una pregunta dura cada vez, espera mi respuesta y dime qué ha quedado flojo»). Primera pregunta: «¿No se va a aburrir aquí, con tanta experiencia?».
 

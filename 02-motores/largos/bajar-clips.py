@@ -35,7 +35,7 @@ if sys.argv[1] == "ver":
     json.dump({c["n"]: c for c in C}, open(sal / "candidatos.json", "w"), ensure_ascii=False, indent=1); print(len(C), "candidatos")
 else:
     C, G, T = json.load(open(sys.argv[2])), json.load(open(sys.argv[3])), Path(sys.argv[4]) / "clips"; T.mkdir(parents=True, exist_ok=True)
-    elegidos = [C[n] for n in dict.fromkeys(e["clip"] for e in G if e.get("clip"))]
+    elegidos = [C[n] for n in dict.fromkeys(e["clip"] for e in G if e.get("clip") and not e.get("hf"))]
     def baja(c):
         f = T / f'{c["n"]}.mp4'
         if f.exists(): return

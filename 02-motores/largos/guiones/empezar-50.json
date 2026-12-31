@@ -1,0 +1,2947 @@
+[
+ {
+  "tono": "intriga",
+  "clip": "e4-f1",
+  "frases": [
+   "Tienes cincuenta años. Treinta trabajando."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a1",
+  "son": {
+   "arranque": "llamada",
+   "energia": 0.1,
+   "ambiente": "noche"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "intriga",
+  "clip": "g6-2",
+  "frases": [
+   "{golpe}Y hoy nadie te ha llamado."
+  ],
+  "entrada": 0.02,
+  "cola": 1.5,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "a2-5",
+  "frases": [
+   "Miras el móvil, por si se ha quedado sin volumen.",
+   "No. Tiene volumen."
+  ],
+  "entrada": 0.5,
+  "cola": 1.2,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n11-f3",
+  "frases": [
+   "No te falta experiencia."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a3",
+  "son": {
+   "energia": 0.2
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d2-f1",
+  "frases": [
+   "Te falta que alguien te enseñe la herramienta nueva."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a3"
+ },
+ {
+  "tono": "cercano",
+  "clip": "q16-4",
+  "frases": [
+   "Quédate conmigo. Siete días. Una hora al día."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a4",
+  "son": {
+   "energia": 0.4,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "q7-2",
+  "frases": [
+   "Y vamos a ver qué se puede construir. Sin promesas. Con el trabajo a la vista."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "a5-6",
+  "frases": [
+   "En España, más de la mitad de los parados de más de cincuenta años llevan más de un año buscando."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a5",
+  "son": {
+   "energia": 0.2,
+   "ambiente": "oficina"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "a5-f3",
+  "frases": [
+   "Lo dicen los datos del propio servicio de empleo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "a7-3",
+  "frases": [
+   "Así que no, no te lo estás imaginando."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "a6-4",
+  "frases": [
+   "En un vídeo sobre emigrar, una persona de cincuenta y cinco años dejó este comentario."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a6",
+  "son": {
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "a6-f2",
+  "frases": [
+   "En Colombia ya era viejo para trabajar.",
+   "Más de mil personas le dieron a me gusta."
+  ],
+  "entrada": 0.02,
+  "cola": 0.6,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a6"
+ },
+ {
+  "tono": "calma",
+  "clip": "n30-1",
+  "frases": [
+   "Más de mil personas que leyeron esa frase, y pensaron: yo también."
+  ],
+  "entrada": 0.5,
+  "cola": 1.4,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "a7",
+  "son": {
+   "energia": 0.12
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "q12-3",
+  "frases": [
+   "No te voy a decir que sé lo que sientes."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b1",
+  "son": {
+   "energia": 0.3,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "a6-f3",
+  "frases": [
+   "Pero sé lo que es empezar en un sitio donde nadie conoce tu nombre."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b1"
+ },
+ {
+  "tono": "cercano",
+  "clip": "b1-2",
+  "frases": [
+   "He trabajado en cocina, en reparto y en obra. Y he llegado a casa sin nada que dar."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b1"
+ },
+ {
+  "tono": "cercano",
+  "clip": "b2-f1",
+  "frases": [
+   "Y si algo he aprendido de empezar de cero, es esto."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b2",
+  "son": {
+   "energia": 0.45,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "q14-1",
+  "frases": [
+   "{golpe}De cero no empieza nadie."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n16-5",
+  "frases": [
+   "Empiezas con todo lo que ya sabes. Lo que pasa es que nadie te lo ha ordenado."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "b3-4",
+  "frases": [
+   "Eso es lo que vamos a hacer hoy. Ordenarlo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b3",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Tres reglas",
+   "items": [
+    "Se puede hacer gratis, con el móvil",
+    "Gloria es un ejemplo. Las pruebas, no",
+    "Si algo no funciona, te lo cuento"
+   ],
+   "en": [
+    1,
+    2,
+    4
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Antes de empezar, tres reglas.",
+   "Una. Todo lo de hoy se puede hacer gratis, y con el móvil.",
+   "Dos. La mujer del ejemplo se llama Gloria, y es inventada.",
+   "Los encargos a la inteligencia artificial, no. Los hemos probado con Claude, y vas a ver lo que contestó.",
+   "Y tres. Si algo no funciona, también te lo cuento."
+  ],
+  "cola": 0.8,
+  "clip": "mesa-1",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "a3-f1",
+  "frases": [
+   "Gloria tiene cincuenta y cinco años."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c2",
+  "son": {
+   "energia": 0.25,
+   "ambiente": "oficina"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n21-f3",
+  "frases": [
+   "Ha pasado veintidós en el mostrador de una tienda de muebles."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n31-f2",
+  "frases": [
+   "La tienda cerró en marzo. Y ella se cerró un poco con la tienda."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c2"
+ },
+ {
+  "tono": "intriga",
+  "clip": "c3-2",
+  "frases": [
+   "Ha mandado cuarenta currículums. Le han contestado dos."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "c3",
+  "son": {
+   "energia": 0.1,
+   "ambiente": "lluvia"
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "d2-5",
+  "frases": [
+   "Las dos veces, un mensaje automático."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "c3"
+ },
+ {
+  "tono": "intriga",
+  "clip": "c3-f3",
+  "frases": [
+   "Y una noche se lo pregunta en voz baja.",
+   "{calma}¿Y si ya es tarde para mí?"
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "c3"
+ },
+ {
+  "tono": "cercano",
+  "clip": "c4-f3",
+  "frases": [
+   "Vamos a contestarle. Pero con hechos."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c4",
+  "son": {
+   "energia": 0.5,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d2-1",
+  "frases": [
+   "Y si ahora mismo estás pensando: yo con la tecnología no puedo. Espera."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c5",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n3-f1",
+  "frases": [
+   "Hace unos años no sabías mandar un audio. Hoy mandas audios de cuatro minutos.",
+   "No aprendiste con un manual. Aprendiste porque al otro lado había alguien que te importaba."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d8-f1",
+  "frases": [
+   "Aquí es igual. Solo que esta vez, al otro lado estás tú."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c5"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 1,
+   "titulo": "Que te pregunte ella"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día uno. Hoy no se busca trabajo."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-2",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d1-f3",
+  "frases": [
+   "Casi todo el mundo empieza por el currículum."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "d1",
+  "son": {
+   "energia": 0.4
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d1-5",
+  "frases": [
+   "Y el currículum te hace la peor pregunta de todas. ¿Qué puestos has tenido?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "d1"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n23-6",
+  "frases": [
+   "Gloria escribe: dependienta.",
+   "Una palabra. Veintidós años, en una palabra."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "d1"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d2-2",
+  "frases": [
+   "Así que le damos la vuelta. Que pregunte la máquina."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "f1b-1",
+  "frases": [
+   "Si nunca lo has hecho, tranquilidad. Te descargas la aplicación. ChatGPT, Gemini o Claude. La que quieras."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "q1-3",
+  "frases": [
+   "La versión gratis sirve. Abajo hay un hueco para escribir. Y ya está."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d8-6",
+  "frases": [
+   "No hay nada que puedas romper."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d2"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Hazme diez preguntas, de una en una, para descubrir qué sé hacer. Pregúntame por problemas que he resuelto, no por mis puestos. No me halagues.",
+   "desde": 1,
+   "marca": 4
+  },
+  "tono": "cercano",
+  "frases": [
+   "Copia esto.",
+   "Hazme diez preguntas, de una en una, para descubrir qué sé hacer.",
+   "Pregúntame por problemas que he resuelto, no por mis puestos.",
+   "Y no me halagues.",
+   "Esa última frase importa. Si no se la dices, te va a contestar que todo es maravilloso."
+  ],
+  "cola": 0.8,
+  "clip": "mesa-3",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Hazme diez preguntas, de una en una…",
+   "r": "Primera. Piensa en la última vez que alguien llegó enfadado al mostrador. ¿Qué había pasado, y qué hiciste tú, paso a paso?",
+   "rdesde": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "Mira la primera pregunta que hizo.",
+   "Piensa en la última vez que alguien llegó enfadado al mostrador.",
+   "¿Qué había pasado, y qué hiciste tú, paso a paso?"
+  ],
+  "cola": 0.9,
+  "clip": "mesa-4",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n7-2",
+  "frases": [
+   "Y Gloria se acuerda.",
+   "La víspera de Nochebuena. Un sofá que llega roto."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5",
+  "son": {
+   "energia": 0.35,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d6-f3",
+  "frases": [
+   "Y una familia con doce invitados al día siguiente."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n15-3",
+  "frases": [
+   "Gloria no les da un formulario.",
+   "Llama al almacén. Queda uno igual, el de la exposición."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n17-f1",
+  "frases": [
+   "Y convence a un repartidor que ya se iba a casa."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n29-1",
+  "frases": [
+   "{ilusion}A las nueve de la noche, el sofá estaba en su salón."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "calma",
+  "clip": "d6-f1",
+  "frases": [
+   "En su currículum, eso no existe."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6",
+  "son": {
+   "energia": 0.75,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "d6-3",
+  "frases": [
+   "En la memoria de aquella familia, sí."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d6b-2",
+  "frases": [
+   "Otra de las preguntas. ¿Qué te pedían siempre a ti, y no a los demás?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6b",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d6b-f1",
+  "frases": [
+   "A Gloria, las cuentas que no cuadraban. Siempre. Nadie sabía por qué."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n37-f2",
+  "frases": [
+   "Ella, sí. Porque no se levantaba de la silla hasta encontrar el error."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6b"
+ },
+ {
+  "tono": "calma",
+  "clip": "d6c-f1",
+  "frases": [
+   "Y la que más le costó.",
+   "¿De qué te sientes orgullosa, sin habérselo contado a nadie?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6c"
+ },
+ {
+  "tono": "calma",
+  "clip": "n11-2",
+  "frases": [
+   "Tardó un buen rato en contestar. Tú también vas a tardar."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6c"
+ },
+ {
+  "tono": "calma",
+  "clip": "d6c-f2",
+  "frases": [
+   "No la saltes. Ahí suele estar lo bueno."
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6c"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d2-3",
+  "frases": [
+   "Y un truco, si te cuesta escribir. No escribas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d7"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n8-f1",
+  "frases": [
+   "Dale al micrófono, y cuéntalo como se lo contarías a una amiga."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d7"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d7-f2",
+  "frases": [
+   "Con los silencios. Con los enredos. La máquina ordena. Tú, recuerda."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d7"
+ },
+ {
+  "tono": "calma",
+  "clip": "d8-f2",
+  "frases": [
+   "Una hora. Diez preguntas. Y para.",
+   "Que recordar también cansa."
+  ],
+  "entrada": 0.5,
+  "cola": 1.3,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d8"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 2,
+   "titulo": "Tu lista de verdad"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día dos. De recuerdos, a herramientas."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-5",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "e1-f1",
+  "frases": [
+   "Ahora tienes diez historias sueltas.",
+   "Y una historia suelta no paga una factura. Hay que ponerle nombre."
+  ],
+  "entrada": 0.5,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Con mis respuestas, haz una lista de cinco cosas que sé resolver. Al lado de cada una, la historia que lo demuestra. Si algo no lo he contado, no lo pongas.",
+   "desde": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "Segundo encargo.",
+   "Con mis respuestas, haz una lista de cinco cosas que sé resolver.",
+   "Al lado de cada una, la historia que lo demuestra.",
+   "Si algo no lo he contado, no lo pongas."
+  ],
+  "cola": 0.8,
+  "clip": "mesa-6",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Lo que Gloria sabe resolver",
+   "items": [
+    "Calmar a un cliente enfadado",
+    "Coordinar entregas que no cuadran",
+    "Cobrar una deuda sin perder al cliente",
+    "Enseñar el oficio a gente nueva",
+    "Encontrar el error antes de que salga"
+   ],
+   "en": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Y con las respuestas de Gloria, salió esto.",
+   "Calmar a un cliente enfadado.",
+   "Coordinar entregas que no cuadran.",
+   "Cobrar una deuda, sin perder al cliente.",
+   "Enseñar el oficio a gente nueva.",
+   "Y encontrar el error, antes de que salga por la puerta."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-7",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "q8-3",
+  "frases": [
+   "Léela otra vez. Despacio.",
+   "¿Tú ves ahí la palabra dependienta?",
+   "{golpe}No está. Porque nunca fue solo eso."
+  ],
+  "entrada": 0.5,
+  "cola": 1.5,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e4",
+  "son": {
+   "energia": 0.8
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "e5-f1",
+  "frases": [
+   "Ahora, cuidado. Aquí es donde estas máquinas se vienen arriba."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e5",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "n18-6",
+  "frases": [
+   "Gloria ha enseñado el oficio a dos compañeras. Y una máquina puede convertir eso en: jefa de equipo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e5"
+ },
+ {
+  "tono": "alerta",
+  "clip": "q3-f2",
+  "frases": [
+   "Bórralo. Siempre."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e5"
+ },
+ {
+  "tono": "alerta",
+  "clip": "f6-1",
+  "frases": [
+   "Porque en la entrevista te van a preguntar por ese equipo. Y te vas a quedar en blanco, por una mentira que ni siquiera es tuya."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e5"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "e5b-2",
+  "frases": [
+   "Con la lista limpia, ponle a cada cosa una dirección. ¿Quién tiene hoy ese problema?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5b",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "q18-f2",
+  "frases": [
+   "Calmar a un cliente enfadado. Una clínica. Un taller. Un hotel."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n19-4",
+  "frases": [
+   "Coordinar entregas. Una floristería. Una empresa de reformas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "e5b-6",
+  "frases": [
+   "De pronto ya no buscas trabajo de dependienta. Buscas sitios con ese problema. Y son muchos más."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5b"
+ },
+ {
+  "tono": "calma",
+  "clip": "n8-f2",
+  "frases": [
+   "Y haz una cosa más, que no lleva inteligencia artificial.",
+   "Enséñale la lista a alguien que haya trabajado contigo. Y pregúntale: ¿qué falta?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e6"
+ },
+ {
+  "tono": "calma",
+  "clip": "n39-f3",
+  "frases": [
+   "Casi siempre falta lo mejor.",
+   "Eso que haces tan fácil, que ya ni lo ves."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n37-f3",
+  "frases": [
+   "Antes de seguir, tres fallos que comete casi todo el mundo. Y son fáciles de arreglar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e7",
+  "son": {
+   "energia": 0.4
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "q2-5",
+  "frases": [
+   "El primero. Pedirlo todo de golpe, en una sola frase."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e7"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n12-f2",
+  "frases": [
+   "Hazme un currículum. Y sale uno que podría ser de cualquiera."
+  ],
+  "entrada": 0.02,
+  "cola": 0.6,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e7"
+ },
+ {
+  "hf": {
+   "t": "compara",
+   "quien": "Lo que le escribes",
+   "a": [
+    "FLOJO",
+    "Hazme un currículum."
+   ],
+   "b": [
+    "MEJOR",
+    "Hazme un currículum para esta oferta, con estas cinco cosas.",
+    "Pregúntame lo que te falte."
+   ],
+   "en": [
+    0,
+    1
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Compáralo. Hazme un currículum.",
+   "Con esto otro. Hazme un currículum para esta oferta, con estas cinco cosas. Y pregúntame lo que te falte.",
+   "Pregúntame lo que te falte. Guárdate esa frase. Vale para todo."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-8",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "e5-2",
+  "frases": [
+   "El segundo. Quedarse con la primera respuesta."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e8"
+ },
+ {
+  "tono": "cercano",
+  "clip": "q16-3",
+  "frases": [
+   "La primera es un borrador. Dile: más corto. Dile: más sencillo. Dile: así no hablo yo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e8"
+ },
+ {
+  "tono": "cercano",
+  "clip": "a4-5",
+  "frases": [
+   "No se cansa. Y no se ofende."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e8"
+ },
+ {
+  "tono": "alerta",
+  "clip": "q3-5",
+  "frases": [
+   "Y el tercero. Contárselo todo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e9",
+  "son": {
+   "energia": 0.2
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "j3b-f2",
+  "frases": [
+   "Tu número de documento, tu cuenta del banco, tu historia médica. Eso no hace falta, nunca."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e9"
+ },
+ {
+  "tono": "alerta",
+  "clip": "k5-1",
+  "frases": [
+   "Para escribir un buen currículum le sobra con saber lo que sabes hacer."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "e9"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 3,
+   "titulo": "Una oferta, no cuarenta"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día tres. Ahora sí, el currículum."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-9",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "house"
+ },
+ {
+  "tono": "cercano",
+  "clip": "f1-4",
+  "frases": [
+   "Busca una oferta. Una. No cuarenta.",
+   "Una que puedas hacer, aunque no cumplas todo lo que pide."
+  ],
+  "entrada": 0.5,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f1",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "f1b-f1",
+  "frases": [
+   "Y no busques tu puesto de antes. Busca lo que sabes hacer."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f1b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n21-2",
+  "frases": [
+   "Recepción. Atención al cliente. Coordinación. Administración."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f1b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n23-4",
+  "frases": [
+   "Pídele a la máquina diez nombres distintos para lo mismo. Hay trabajos tuyos escondidos detrás de una palabra que no conoces."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f1b"
+ },
+ {
+  "hf": {
+   "t": "oferta",
+   "titulo": "Recepción en clínica dental",
+   "items": [
+    "Atender teléfono y mostrador",
+    "Llevar la agenda de citas",
+    "Cobrar a los pacientes",
+    "Experiencia en clínicas"
+   ],
+   "mal": 3,
+   "en": [
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Gloria elige esta. Recepción, en una clínica dental.",
+   "Atender el teléfono, llevar la agenda, y cobrar.",
+   "Y piden experiencia en clínicas. Gloria no la tiene.",
+   "Aquí es donde mucha gente cierra la página."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-10",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "f3-2",
+  "frases": [
+   "Pero mira bien lo que hay debajo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f3"
+ },
+ {
+  "tono": "cercano",
+  "clip": "f7-f2",
+  "frases": [
+   "Gente nerviosa en un mostrador. Una agenda que no cuadra. Y cobrar, sin que nadie se enfade.",
+   "{ilusion}¿Te suena?"
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f3"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Esta es mi lista y esta es la oferta. Dime qué cumplo, qué no cumplo, y qué pregunta incómoda me van a hacer. Después, escribe mi currículum en una página. Sin inventar nada.",
+   "desde": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tercer encargo.",
+   "Esta es mi lista, y esta es la oferta. Dime qué cumplo y qué no cumplo.",
+   "Y qué pregunta incómoda me van a hacer.",
+   "Después, escribe mi currículum en una página. Sin inventar nada."
+  ],
+  "cola": 0.8,
+  "clip": "mesa-11",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "compara",
+   "a": [
+    "ANTES",
+    "Dependienta. 22 años.",
+    "Tareas propias del puesto."
+   ],
+   "b": [
+    "DESPUÉS",
+    "22 años de mostrador y teléfono.",
+    "Agenda de entregas, incidencias y cobros."
+   ],
+   "en": [
+    0,
+    1
+   ]
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Antes ponía esto. Dependienta. Tareas propias del puesto.",
+   "Y ahora pone esto. Veintidós años de mostrador y teléfono. Agenda de entregas, incidencias y cobros.",
+   "Es la misma mujer. Son las mismas manos.",
+   "Lo que cambia es que ahora se ve."
+  ],
+  "cola": 1.3,
+  "clip": "mesa-12",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "f6-f3",
+  "frases": [
+   "¿Y la pregunta incómoda? También salió."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h6-4",
+  "frases": [
+   "Nunca ha usado un programa de citas de clínica. ¿Qué se hace con eso?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "f6-f1",
+  "frases": [
+   "Se dice. Tal cual.",
+   "No he usado el vuestro. He usado otros dos, y el último lo tenía dominado en una semana."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6"
+ },
+ {
+  "tono": "calma",
+  "clip": "f6b-f1",
+  "frases": [
+   "¿Y si hay un hueco? Dos años en los que no trabajabas, porque cuidabas a tu madre."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6b",
+  "son": {
+   "energia": 0.25
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "f6b-f2",
+  "frases": [
+   "{calma}No es un hueco. Son dos años trabajando sin sueldo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6b"
+ },
+ {
+  "tono": "calma",
+  "clip": "f6b-f3",
+  "frases": [
+   "Se pone en una línea, y sin pedir perdón. Cuidado de un familiar. Y las fechas."
+  ],
+  "entrada": 0.02,
+  "cola": 1.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f6b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "f7-f3",
+  "frases": [
+   "Y una duda que sale siempre. ¿Pongo la edad?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f7",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "c2-f1",
+  "frases": [
+   "En España nadie te obliga a poner la edad en el currículum. Ni la foto.",
+   "No es esconderse. Es elegir por dónde te conocen primero."
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f7"
+ },
+ {
+  "tono": "calma",
+  "clip": "f8-3",
+  "frases": [
+   "Una página. Una oferta. Una hora."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f8"
+ },
+ {
+  "tono": "calma",
+  "clip": "n13-5",
+  "frases": [
+   "Y a dormir."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f8"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 4,
+   "titulo": "Que alguien lo lea"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día cuatro. Que alguien lo lea."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-13",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "g1-f2",
+  "frases": [
+   "Un currículum solo, en un buzón con trescientos más, es una botella en el mar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "g1",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n23-2",
+  "frases": [
+   "Necesita una mano que lo lleve."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "g1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Escribe un mensaje de cinco líneas para la persona que lleva esa clínica. Cuenta una sola historia mía. Termina con una pregunta fácil de contestar.",
+   "desde": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "Cuarto encargo.",
+   "Escribe un mensaje de cinco líneas para la persona que lleva esa clínica.",
+   "Cuenta una sola historia mía.",
+   "Y termina con una pregunta fácil de contestar."
+  ],
+  "cola": 0.7,
+  "clip": "mesa-14",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "mensaje",
+   "lineas": [
+    "Hola. He visto que buscáis a alguien para recepción.",
+    "Unas Navidades conseguí un sofá para una familia con doce invitados. A las nueve de la noche estaba en su salón.",
+    "Vengo de una tienda, no de una clínica. Pero sé qué hacer cuando alguien llega nervioso.",
+    "¿Puedo pasarme diez minutos esta semana?"
+   ],
+   "en": [
+    0,
+    1,
+    3,
+    5
+   ]
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Hola. He visto que buscáis a alguien para recepción.",
+   "Unas Navidades conseguí un sofá, para una familia con doce invitados.",
+   "A las nueve de la noche estaba en su salón.",
+   "Vengo de una tienda, no de una clínica.",
+   "Pero sé qué hacer cuando alguien llega nervioso.",
+   "¿Puedo pasarme diez minutos esta semana?"
+  ],
+  "cola": 1.5,
+  "clip": "mesa-15",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "g4-1",
+  "frases": [
+   "Ahora léelo en voz alta."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "g4-f1",
+  "frases": [
+   "Si hay una palabra que tú no dirías, cámbiala."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "k5-6",
+  "frases": [
+   "Si pone: me dirijo a usted, fuera. Tú no te diriges a nadie. Tú hablas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n11-3",
+  "frases": [
+   "Y antes de ir, ensaya. Que la máquina haga de jefa."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4b",
+  "son": {
+   "energia": 0.4
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "a4-4",
+  "frases": [
+   "Pídele que te haga una pregunta dura cada vez, que espere tu respuesta, y que te diga qué ha quedado flojo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h4b-6",
+  "frases": [
+   "A nosotros nos hizo esta. ¿No se va a aburrir aquí, con tanta experiencia?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "q7-f3",
+  "frases": [
+   "Duele, ¿verdad? Pues mejor que te duela hoy, en tu cocina."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "k3-f1",
+  "frases": [
+   "Y la respuesta no te la escribe nadie. La tienes tú.",
+   "Me aburría en casa. Aquí hay gente."
+  ],
+  "entrada": 0.5,
+  "cola": 1.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g4c",
+  "son": {
+   "energia": 0.75
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "n26-3",
+  "frases": [
+   "Ahora viene lo que más cuesta. Y ninguna máquina lo hace por ti."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5",
+  "son": {
+   "energia": 0.3,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "n26-f3",
+  "frases": [
+   "Mandarlo. O mejor todavía, ir."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5"
+ },
+ {
+  "tono": "calma",
+  "clip": "n26-1",
+  "frases": [
+   "Puede que te digan que no. Puede que no te digan nada."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5"
+ },
+ {
+  "tono": "calma",
+  "clip": "q11-3",
+  "frases": [
+   "Pero hoy no has mandado un papel. Has contado quién eres."
+  ],
+  "entrada": 0.02,
+  "cola": 1.3,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "g5b-f3",
+  "frases": [
+   "¿Y si no contestan? Espera cinco días, y escribe una vez más. Una."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5b",
+  "son": {
+   "energia": 0.65,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "d2-6",
+  "frases": [
+   "Hola, soy Gloria, la del sofá. ¿Pudiste ver mi mensaje?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n29-3",
+  "frases": [
+   "La del sofá. Nadie se olvida de la del sofá."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g5b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h4b-f2",
+  "frases": [
+   "Y avisa a tu gente. A cinco personas que te hayan visto trabajar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "g6-4",
+  "frases": [
+   "No les pidas trabajo. Pídeles algo más fácil."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g6"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n25-f1",
+  "frases": [
+   "Si oyes algo de esto, acuérdate de mí."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g6"
+ },
+ {
+  "tono": "calma",
+  "clip": "m1-1",
+  "frases": [
+   "Para un momento. Respira."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "m1",
+  "son": {
+   "energia": 0.35,
+   "ambiente": "noche"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "calma",
+  "clip": "q14-5",
+  "frases": [
+   "Hasta aquí, todo depende de que alguien te abra una puerta."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "m1"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "q14-f1",
+  "frases": [
+   "¿Y si mientras tanto, te haces una pequeña?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "m2",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "h1-4",
+  "frases": [
+   "Pequeña de verdad. Del tamaño de una mesa de cocina."
+  ],
+  "entrada": 0.02,
+  "cola": 1.3,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "m2"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 5,
+   "titulo": "Algo que puedas cobrar"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día cinco. Algo que puedas cobrar."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-16",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h1-3",
+  "frases": [
+   "No hablo de montar una empresa. Ni de dejarlo todo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h1",
+  "son": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n20-6",
+  "frases": [
+   "Hablo de un problema de otra persona, que tú resuelves en unas horas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "De mi lista, propón tres servicios pequeños para negocios de mi barrio. Que se hagan con un móvil, en menos de dos horas al día. Dime también qué puede salir mal.",
+   "desde": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "Quinto encargo.",
+   "De mi lista, propón tres servicios pequeños para negocios de mi barrio.",
+   "Que se hagan con un móvil, en menos de dos horas al día.",
+   "Y dime también qué puede salir mal."
+  ],
+  "cola": 0.7,
+  "clip": "mesa-17",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Tres servicios pequeños",
+   "items": [
+    "Contestar mensajes y citas",
+    "Llamar a quien pidió precio y no volvió",
+    "Reclamar facturas, con buenas maneras"
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Uno. Contestar los mensajes y las citas de un negocio que no da abasto.",
+   "Dos. Llamar a quien pidió precio, y no volvió.",
+   "Y tres. Reclamar facturas atrasadas, con buenas maneras."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-18",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "h4-2",
+  "frases": [
+   "Piensa en la peluquería de tu calle."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "i7-2",
+  "frases": [
+   "Las manos en la cabeza de una clienta. Y el móvil, sonando."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "q1-1",
+  "frases": [
+   "Cada mensaje que no contesta, puede ser una cita que se va a otro sitio."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n21-f1",
+  "frases": [
+   "Gloria elige ese. Contestar mensajes.",
+   "Lo ha hecho veintidós años. Solo que de pie."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h5-1",
+  "frases": [
+   "¿Y dónde entra la inteligencia artificial? En lo que se repite."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h5-6",
+  "frases": [
+   "El horario. Los precios. Cómo llegar. Le das esos datos una vez, y te prepara las respuestas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h5-f3",
+  "frases": [
+   "Gloria las lee, las cambia, y las manda."
+  ],
+  "entrada": 0.02,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "h5b-f3",
+  "frases": [
+   "Pero si alguien escribe: me habéis quemado el pelo, y me caso el sábado…",
+   "Ahí la máquina no toca nada. Ahí entra Gloria."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "h5b",
+  "son": {
+   "energia": 0.25
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "n16-6",
+  "frases": [
+   "Lo repetitivo, la máquina. Lo delicado, la persona."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "h5b"
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Una hora de Gloria",
+   "items": [
+    "9:00  Lee los mensajes de la noche",
+    "9:15  La máquina prepara respuestas",
+    "9:30  Ella revisa, cambia y envía",
+    "9:50  Anota las citas y avisa a Marisa"
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Mira cómo sería una mañana. A las nueve, lee los mensajes que llegaron de noche.",
+   "A las nueve y cuarto, la máquina prepara un borrador para los que se repiten.",
+   "A y media, ella revisa, cambia y envía.",
+   "A menos diez, apunta las citas, y avisa a Marisa de lo raro.",
+   "Y a las diez, el día es suyo."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-19",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "h6-f1",
+  "frases": [
+   "¿Y qué puede salir mal? Lo primero que avisó: los datos de los clientes."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h6",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "h6-6",
+  "frases": [
+   "Nombres, teléfonos, lo que te cuentan. Eso no se copia en una inteligencia artificial, si el negocio no te ha dado permiso."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h6"
+ },
+ {
+  "tono": "alerta",
+  "clip": "h6-f3",
+  "frases": [
+   "Quita los nombres. Se trabaja igual de bien."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h6"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 6,
+   "titulo": "La cuenta, delante de ti"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día seis. La cuenta, delante de ti."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-20",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "i1-f1",
+  "frases": [
+   "Aquí es donde más gente se hace daño. Pone el precio con miedo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i1",
+  "son": {
+   "energia": 0.2
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "n37-6",
+  "frases": [
+   "Cobra poco, para que no le digan que no."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "n28-f3",
+  "frases": [
+   "Y acaba trabajando más horas que antes, por menos."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i1"
+ },
+ {
+  "hf": {
+   "t": "cuenta",
+   "filas": [
+    [
+     "1 hora al día, 5 días",
+     "5 h"
+    ],
+    [
+     "Preparar y revisar",
+     "+ 1 h"
+    ],
+    [
+     "Por 4 semanas",
+     "24 h al mes"
+    ],
+    [
+     "A 15 USD la hora",
+     "360 USD"
+    ]
+   ],
+   "en": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Vamos a hacerla juntos. Con números de ejemplo. Tú, pon los tuyos.",
+   "Una hora al día, cinco días. Cinco horas.",
+   "Más una, para preparar y revisar. Seis a la semana.",
+   "Por cuatro semanas. Veinticuatro horas al mes.",
+   "A quince dólares la hora, son trescientos sesenta."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-21",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "cuenta",
+   "filas": [
+    [
+     "Lo que cobras",
+     "360 USD"
+    ],
+    [
+     "Impuestos y gastos, 30 %",
+     "− 108 USD"
+    ],
+    [
+     "Lo que te queda",
+     "252 USD"
+    ],
+    [
+     "Entre 24 horas",
+     "10,50 USD la hora"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "malo": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "{golpe}Pero eso no es lo que te queda.",
+   "Aparta, por ejemplo, un treinta por ciento para impuestos y gastos. Ciento ocho.",
+   "Te quedan doscientos cincuenta y dos.",
+   "Entre veinticuatro horas, son diez dólares y medio la hora.",
+   "Esa es la verdad de tu precio."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-22",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "i4-4",
+  "frases": [
+   "¿Te compensa? Eso solo lo sabes tú."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i4",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n2-f1",
+  "frases": [
+   "Si la respuesta es no, sube el precio, o baja las horas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n28-2",
+  "frases": [
+   "Pero decídelo hoy. No dentro de tres meses, y con el cuerpo roto."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i4"
+ },
+ {
+  "tono": "alerta",
+  "clip": "i5-2",
+  "frases": [
+   "Y una cosa seria. Cobrar por tu cuenta tiene sus normas, y cambian en cada país."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "q3-1",
+  "frases": [
+   "Si recibes una ayuda o un subsidio, pregunta antes de facturar nada."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5"
+ },
+ {
+  "tono": "alerta",
+  "clip": "n24-3",
+  "frases": [
+   "Una mañana preguntando te puede ahorrar un disgusto de un año."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5"
+ },
+ {
+  "tono": "alerta",
+  "clip": "n37-2",
+  "frases": [
+   "Y esto no se lo preguntes solo a la máquina. Aquí, una persona. Una asesoría, o tu oficina de empleo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5"
+ },
+ {
+  "hf": {
+   "t": "mensaje",
+   "para": "Marisa, peluquería",
+   "lineas": [
+    "Hola, Marisa. ¿Te quito de encima los mensajes de la mañana?",
+    "Cinco días. Tú cortas el pelo, y yo contesto.",
+    "La primera semana, a mitad de precio.",
+    "Si te sirve, seguimos. Y si no, tan amigas."
+   ],
+   "en": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Y la oferta cabe en cuatro frases.",
+   "Hola, Marisa. ¿Te quito de encima los mensajes de la mañana?",
+   "Cinco días. Tú cortas el pelo, y yo contesto.",
+   "La primera semana, a mitad de precio.",
+   "Si te sirve, seguimos. Y si no, tan amigas."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-23",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "h4-f3",
+  "frases": [
+   "Fíjate. No dice inteligencia artificial por ninguna parte."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "i7-f1",
+  "frases": [
+   "A Marisa le da igual cómo lo hagas. Marisa quiere las manos libres."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7"
+ },
+ {
+  "tono": "cercano",
+  "clip": "d2-4",
+  "frases": [
+   "Y ponlo por escrito. No hace falta un abogado. Hace falta un mensaje."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "i5-5",
+  "frases": [
+   "Qué hago. Qué días. Cuánto cuesta. Y qué no entra en el precio."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "n24-2",
+  "frases": [
+   "Esa última línea evita casi todas las discusiones. Porque el favor pequeñito de hoy, el mes que viene, es otra hora."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7b"
+ },
+ {
+  "tono": "intriga",
+  "clip": "n27-f1",
+  "frases": [
+   "Y ahora, la escena que nadie cuenta.",
+   "Gloria, delante de la peluquería. Con la mano en la puerta. Y sin entrar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i7c",
+  "son": {
+   "energia": 0.12,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "q11-2",
+  "frases": [
+   "{calma}Da una vuelta a la manzana. Y luego, otra."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i7c"
+ },
+ {
+  "tono": "intriga",
+  "clip": "i4-3",
+  "frases": [
+   "Es normal. Lleva meses oyendo que no."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "i7c"
+ },
+ {
+  "tono": "intriga",
+  "clip": "q4-f1",
+  "frases": [
+   "{ilusion}A la tercera vuelta, entra. Eso también cuenta como trabajo."
+  ],
+  "entrada": 0.02,
+  "cola": 1.5,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i7c"
+ },
+ {
+  "tono": "cercano",
+  "clip": "i8-f2",
+  "frases": [
+   "¿Y si te dice que no? Pregúntale una cosa. ¿Qué es lo que más tiempo te quita?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i8",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n39-f2",
+  "frases": [
+   "Y calla. Lo que te conteste, puede ser tu próximo servicio."
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i8"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 7,
+   "titulo": "Lo que sí, y lo que no"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Día siete. Qué ha salido bien, y qué no."
+  ],
+  "cola": 1.4,
+  "clip": "mesa-24",
+  "sinsub": true,
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "intriga",
+  "clip": "j1-f1",
+  "frases": [
+   "Domingo. Un café. Y la verdad."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j1",
+  "son": {
+   "energia": 0.45
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "j3b-f3",
+  "frases": [
+   "Ahora vendría la parte en la que a Gloria la llaman al día siguiente."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "j1b-4",
+  "frases": [
+   "Y gana una fortuna, desde una playa."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j1"
+ },
+ {
+  "tono": "cercano",
+  "clip": "j1b-6",
+  "frases": [
+   "{golpe}No te lo voy a contar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j1b",
+  "son": {
+   "energia": 0.15,
+   "ambiente": "plato"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "j1b-5",
+  "frases": [
+   "Gloria es inventada. Y la vida no funciona así."
+  ],
+  "entrada": 0.02,
+  "cola": 1.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j1b"
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Lo que sí hay",
+   "items": [
+    "Cinco cosas que sabe resolver, con su prueba",
+    "Un currículum para una oferta concreta",
+    "Un mensaje que suena a ella",
+    "Un servicio pequeño, con su precio hecho"
+   ],
+   "en": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "bien": 1
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Lo que hay de verdad, después de siete horas, es esto.",
+   "Una lista de cinco cosas que sabe resolver, con su prueba.",
+   "Un currículum de una página, para una oferta concreta.",
+   "Un mensaje que suena a ella.",
+   "Y un servicio pequeño, con su precio hecho."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-25",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Lo que no hay",
+   "items": [
+    "Un trabajo garantizado",
+    "Un cliente, todavía",
+    "Una máquina que no se equivoque"
+   ],
+   "en": [
+    1,
+    2,
+    3
+   ],
+   "mal": 1
+  },
+  "tono": "cercano",
+  "frases": [
+   "¿Y lo que no hay? También te lo digo.",
+   "No hay ningún trabajo garantizado.",
+   "No hay ningún cliente, todavía.",
+   "Y no hay una máquina que no se equivoque. Por eso, cada línea la lee una persona antes de salir."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-26",
+  "sinsub": true,
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "j3b-4",
+  "frases": [
+   "Y una advertencia, porque cuando uno busca con prisa, hay quien lo huele."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j3b",
+  "son": {
+   "energia": 0.2,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "i1-5",
+  "frases": [
+   "Si para darte trabajo te piden dinero, no es un trabajo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j3b"
+ },
+ {
+  "tono": "alerta",
+  "clip": "j3b-3",
+  "frases": [
+   "Si te piden una foto de tu documento antes de saber ni tu nombre, tampoco."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j3b"
+ },
+ {
+  "tono": "alerta",
+  "clip": "n8-1",
+  "frases": [
+   "Cierra, y cuéntaselo a alguien."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "j3b"
+ },
+ {
+  "tono": "cercano",
+  "clip": "j4-4",
+  "frases": [
+   "¿Qué haría yo la semana siguiente? Tres cosas, y pequeñas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4",
+  "son": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "f1-f2",
+  "frases": [
+   "Tres ofertas más. Una al día, y bien hecha."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "g5-6",
+  "frases": [
+   "Cinco negocios visitados. En persona."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "c3-f2",
+  "frases": [
+   "Y media hora cada noche con la herramienta. Solo media."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n24-5",
+  "frases": [
+   "Haz la cuenta conmigo, que esta sí es bonita."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4b",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n24-4",
+  "frases": [
+   "Media hora al día son tres horas y media a la semana."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n33-4",
+  "frases": [
+   "Son quince horas al mes. Y más de ciento ochenta al año."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "j4-f1",
+  "frases": [
+   "Dentro de un año vas a tener un año más, hagas lo que hagas."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n33-f3",
+  "frases": [
+   "{golpe}La pregunta es si vas a tener también esas ciento ochenta horas."
+  ],
+  "entrada": 0.02,
+  "cola": 1.5,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j4b"
+ },
+ {
+  "tono": "calma",
+  "clip": "j5-3",
+  "frases": [
+   "Y si en un mes no se ha movido nada, no es que no valgas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j5",
+  "son": {
+   "energia": 0.45
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "j5-f2",
+  "frases": [
+   "Es que hay que cambiar algo. El barrio, la oferta, o el mensaje.",
+   "Cambia una cosa cada vez. Así sabrás cuál era."
+  ],
+  "entrada": 0.02,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "j5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "k1-f3",
+  "frases": [
+   "Volvamos a la cocina. A la pregunta de Gloria.",
+   "{calma}¿Y si ya es tarde para mí?"
+  ],
+  "entrada": 0.5,
+  "cola": 1.6,
+  "luz": "eq=brightness=-.05:saturation=.55,colorbalance=rs=-.10:bs=.13",
+  "k": "k1",
+  "son": {
+   "energia": 0.1,
+   "ambiente": "noche"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "cercano",
+  "clip": "k2-1",
+  "frases": [
+   "Tarde, ¿para qué? ¿Para tener veinte años? Sí. Para eso, sí."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k2",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "k2-5",
+  "frases": [
+   "{ilusion}Para que alguien respire tranquilo porque estás tú al otro lado del mostrador, para eso no hay edad."
+  ],
+  "entrada": 0.02,
+  "cola": 1.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k2"
+ },
+ {
+  "tono": "calma",
+  "clip": "a4-2",
+  "frases": [
+   "La máquina escribe más rápido que tú."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "n6-f1",
+  "frases": [
+   "{golpe}Pero nunca ha encontrado un sofá a las nueve de la noche."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3"
+ },
+ {
+  "tono": "calma",
+  "clip": "k3b-f1",
+  "frases": [
+   "Y hay algo que se nos olvida a todos."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3b",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "q2-1",
+  "frases": [
+   "Alguien te enseñó a ti. Una jefa, un compañero, tu padre."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3b"
+ },
+ {
+  "tono": "calma",
+  "clip": "q10-6",
+  "frases": [
+   "Alguien se sentó a tu lado y te dijo: mira, se hace así."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3b"
+ },
+ {
+  "tono": "calma",
+  "clip": "k3-f3",
+  "frases": [
+   "{calma}Treinta años después, esa persona puedes ser tú."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k3b"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n9-f3",
+  "frases": [
+   "Y si esto te devuelve una tarde a la semana, gástala bien."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k4",
+  "son": {
+   "energia": 0.85
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n34-f1",
+  "frases": [
+   "Una cerveza con un amigo. Una película entera, sin mirar el móvil."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "n14-4",
+  "frases": [
+   "{calma}Nos quedan menos martes de los que creemos."
+  ],
+  "entrada": 0.02,
+  "cola": 1.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "k5-4",
+  "frases": [
+   "Ahora te toca a ti. Escribe en los comentarios una cosa que sabes resolver. Solo una."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k5",
+  "son": {
+   "energia": 0.8
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "n13-2",
+  "frases": [
+   "Y si conoces a alguien que hoy está mirando un móvil que no suena, mándale este vídeo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "j1-f3",
+  "frases": [
+   "La guía gratis para empezar está en la descripción."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "k5"
+ },
+ {
+  "escena": "final",
+  "tono": "ilusion",
+  "cta": "Guía gratis: lobosvisionarios.es/yt",
+  "cta2": "Instagram: @lobosvisionariosia",
+  "frases": [
+   "Que la máquina haga lo repetitivo.",
+   "{golpe}Y tú, vuelve a vivir."
+  ],
+  "cola": 4.5,
+  "son": {
+   "energia": 1,
+   "firma": true
+  }
+ }
+]
