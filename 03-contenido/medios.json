@@ -323,6 +323,12 @@
   "sha256": "369d1e0f43ee3565f91d517fbcddfa1fe948041ee6d416f1b3d0407490c8f6be",
   "tag": "medios-2026-12"
  },
+ "2026-12-31_reel_lejos-nochevieja.mp4": {
+  "bytes": 48361956,
+  "nombre": "e7653c9092-2026-12-31_reel_lejos-nochevieja.mp4",
+  "sha256": "e7653c9092db2aa970706d62c04eea4d6d08a2da8c0da36141eaa5bf5a0ea837",
+  "tag": "medios-2026-12"
+ },
  "2026-12-31_reel_mama-soy-yo.mp4": {
   "bytes": 19961974,
   "nombre": "f1506b9fc2-2026-12-31_reel_mama-soy-yo.mp4",
@@ -771,6 +777,18 @@
   "bytes": 2263687,
   "nombre": "5a5200f6bc-2026-12-31_1640_nuevo.mp4",
   "sha256": "5a5200f6bc0883e8fb0727847fae82832bc5523d1bf845cf7ace7f85bf8997a5",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-31_1940_tip.mp4": {
+  "bytes": 1815156,
+  "nombre": "d0ba8043b4-2026-12-31_1940_tip.mp4",
+  "sha256": "d0ba8043b410e9a013ff1eee4119a7eee39a1fb8c04859671a7adf14f7bcd3ea",
+  "tag": "medios-2026-12"
+ },
+ "historias-animadas/2026-12-31_1941_manada.mp4": {
+  "bytes": 1779990,
+  "nombre": "c5bb67cbe7-2026-12-31_1941_manada.mp4",
+  "sha256": "c5bb67cbe7b39e8c825cc327e3c7ffb01dc2e5c4bbc75b0e4a1143d8a4813679",
   "tag": "medios-2026-12"
  },
  "historias-animadas/2027-01-01_1340_nuevo.mp4": {
@@ -1347,6 +1365,18 @@
   "bytes": 1201094,
   "nombre": "143aba4ec0-2026-12-31_1340_3-herramientas-05.mp4",
   "sha256": "143aba4ec0d6b8830b1252083382d2217f6e3fcf8f841618f83aa2a5e194e329",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4": {
+  "bytes": 2437918,
+  "nombre": "dbede131db-2026-12-31_1940_3-herramientas-07.mp4",
+  "sha256": "dbede131dbe598b11a04ae59a9f4f39c954646d479dd413335f93254feadd238",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4": {
+  "bytes": 2706078,
+  "nombre": "83e4d37eb6-2026-12-31_1940_3-herramientas-10.mp4",
+  "sha256": "83e4d37eb6a2fc899db0b5a1016f678aeb75cfd4850e7224d44e2b50a6460273",
   "tag": "medios-2026-12"
  },
  "historias-destacadas/2027-01-01_1340_4-logros-01.mp4": {
