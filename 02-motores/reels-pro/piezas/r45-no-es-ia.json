@@ -1,0 +1,132 @@
+[
+ {
+  "tipo": "ultimahora",
+  "dur": 5,
+  "musica": "noticiero",
+  "fondoTodo": "tunel",
+  "tonoTodo": "noticia",
+  "tono": "alerta",
+  "clip": "clips/ia-h-collage",
+  "clipN": 240,
+  "clipColor": true,
+  "clipOscuro": 0.55,
+  "hora": "DIC · 2026",
+  "titular": "*5 millones* de vistas por decir «NO es IA»",
+  "faldon": "Short de una gran tienda de Latinoamérica · YouTube",
+  "ticker": "LO MÁS VISTO EN ESPAÑOL",
+  "text": "5 millones de vistas",
+  "voz": "{golpe} Cinco millones de vistas… | {alerta} por decir: esto no es inteligencia artificial."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 7,
+  "tono": "intriga",
+  "clip": "clips/ia-h-collage",
+  "clipN": 240,
+  "clipColor": true,
+  "clipOscuro": 0.75,
+  "tag": "LA FRASE",
+  "big": "«No: inteligencia artesanal»",
+  "size": 104,
+  "sub": "una de las tiendas más grandes de *Latinoamérica*",
+  "text": "Inteligencia artesanal",
+  "voz": "Una de las tiendas más grandes de Latinoamérica se hizo viral con una frase: | {intriga} ¿Inteligencia artificial? No… inteligencia artesanal."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 8,
+  "tono": "intriga",
+  "clip": "clips/ia-h-cansada",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.62,
+  "tag": "POR QUÉ FUNCIONÓ",
+  "big": "Lo perfecto aburre",
+  "size": 130,
+  "sub": "y lo humano, ahora, *llama la atención*",
+  "text": "Lo perfecto aburre",
+  "voz": "¿Por qué funcionó? | {calma} Porque estamos hartos de lo perfecto, y de lo falso. | {intriga} Lo humano, ahora, es lo que llama la atención."
+ },
+ {
+  "tipo": "titulo",
+  "dur": 7,
+  "tono": "golpe",
+  "clip": "clips/ia-h-cansada",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "tag": "LA TRAMPA",
+  "big": "IA para todo",
+  "size": 140,
+  "sub": "y tu marca acaba sonando a *robot*",
+  "text": "La trampa",
+  "voz": "Y aquí está la trampa: | {golpe} usar la I A para todo… | y que tu marca acabe sonando a robot."
+ },
+ {
+  "tipo": "antesdespues",
+  "dur": 9,
+  "tono": "cercano",
+  "clip": "clips/ia-h-manos",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.78,
+  "h": "LA FÓRMULA DEL LOBO",
+  "t2": 3.4,
+  "la": "IA PARA TODO",
+  "lb": "IA + TÚ",
+  "antes": "Post genérico con foto de catálogo falsa",
+  "despues": "*Tu foto real* con el texto que te ayudó a escribir la IA",
+  "text": "IA para lo pesado, tú para lo que no se copia",
+  "voz": "La fórmula del lobo: | {cercano} la I A hace el trabajo pesado: ideas, textos, horarios. | {ilusion} Y tú pones lo que nadie puede copiar: tus manos, tu voz, tu historia."
+ },
+ {
+  "tipo": "lista",
+  "dur": 12,
+  "tono": "ilusion",
+  "clip": "clips/ia-h-orgullo",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.82,
+  "h": "3 COSAS QUE NUNCA LE DEJO A LA IA",
+  "icons": [
+   "📸",
+   "🎙️",
+   "📖"
+  ],
+  "items": [
+   "Tus fotos|Reales, aunque sean del móvil",
+   "Tu voz|En los audios a tus clientes",
+   "Tu historia|Lo que te pasó, contado por ti"
+  ],
+  "sfx": [
+   {
+    "t": 2.0,
+    "k": "ding"
+   },
+   {
+    "t": 5.2,
+    "k": "ding"
+   },
+   {
+    "t": 8.4,
+    "k": "ding"
+   }
+  ],
+  "text": "Tres cosas",
+  "voz": "Tres cosas que nunca le dejo a la I A. | Una: tus fotos. Reales, aunque sean del móvil. | Dos: tu voz, en los audios a tus clientes. | Tres: tu historia, contada por ti."
+ },
+ {
+  "tipo": "outro",
+  "dur": 5,
+  "tono": "cercano",
+  "clip": "clips/ia-h-empaca",
+  "clipN": 240,
+  "clipColor": false,
+  "clipOscuro": 0.7,
+  "pill": "Guárdalo 📌",
+  "kicker": "🐺 Lo humano vende",
+  "text": "Mándaselo a quien publica fotos de catálogo",
+  "voz": "Guárdalo, para que no se te olvide. | Y mándaselo a ese amigo que ya no sube ni una foto suya.",
+  "nota": "Personas e imágenes generadas con IA"
+ }
+]

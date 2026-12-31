@@ -8550,6 +8550,38 @@
       },
       "youtube": false,
       "pie_tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍"
+    },
+    {
+      "id": "LV-093",
+      "fecha": "2027-01-04",
+      "hora": "16:40",
+      "zona": "Europe/Madrid",
+      "red": "instagram",
+      "cuenta": "lobosvisionariosia",
+      "formato": "reel",
+      "pilar": "noticia",
+      "titulo": "Una tienda gigante se hizo viral diciendo NO a la IA",
+      "gancho": "5 millones de vistas por decir «NO es IA»",
+      "cta": "Guárdalo",
+      "archivos": [
+        "03-contenido/borradores/radar-31dic/r45-no-es-ia.mp4"
+      ],
+      "pie": "La IA no te va a quitar clientes. Sonar a robot, sí 🤖\nUna de las tiendas más grandes de Latinoamérica se hizo viral (5 millones de vistas) con una frase: «¿Inteligencia artificial? No: inteligencia artesanal».\nUsa la IA para el trabajo pesado y pon tú lo que nadie puede copiar. Mis 3 reglas:\n1. Tus fotos, reales, aunque sean del móvil.\n2. Tu voz en los audios a tus clientes.\n3. Tu historia, contada por ti.\nGuárdalo y mándaselo a ese amigo que ya no sube ni una foto suya 🐺\n(Personas e imágenes del vídeo generadas con IA)",
+      "hashtags": "#inteligenciaartificial #emprendedores #marcapersonal #ventasonline #lobosvisionarios",
+      "colaboradores": [],
+      "estado": "borrador",
+      "notas": "31 dic: radar del 31 dic, idea 1, aprobada como idea por Anderson en la tarjeta del radar (31 dic 20:12). Respaldo: Short de Falabella Perú «¿Inteligencia artificial? No, ¡inteligencia artesanal!», 5,0 M de vistas en 66 h (https://www.youtube.com/watch?v=iZAHxiNo83M). Sin imágenes del anuncio ni nombre de la marca en pantalla. CTA «Guárdalo» porque no hay flujo HUMANO. La semana del 4 ene tiene las 3 franjas llenas: va en una franja extra a las 16:40 (10:40 en Colombia), sin YouTube. El vídeo está pendiente del aprobado de Anderson.",
+      "publicado_id": "",
+      "publicado_en": "",
+      "ia": true,
+      "redes": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "estado_redes": {},
+      "formula": "AIDA",
+      "youtube": false
     }
   ],
   "franjas": {
