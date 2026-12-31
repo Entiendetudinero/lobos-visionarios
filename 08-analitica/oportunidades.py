@@ -1,12 +1,10 @@
 """Vídeos largos que triunfan en canales pequeños (muchas más vistas que suscriptores): ideas con demanda probada.
 Solo usa la API oficial de YouTube y datos públicos. Imprime una línea JSON por vídeo."""
-import json, os, re, urllib.parse, urllib.request
+import json, os, re, time, urllib.parse, urllib.request
 CLAVE = os.environ["YOUTUBE_API_KEY"]; BASE = "https://www.googleapis.com/youtube/v3/"
 FICHA = "mi2wUjaNUtI"
-BUSQUEDAS = [("en", q) for q in ("how to use AI to start a small business beginner full course", "AI automation for small business step by step", "sell digital products with AI beginner",
-             "Claude AI full tutorial for beginners", "ChatGPT for people over 50", "starting over at 50 with no money", "side business after work while working full time",
-             "money lessons after divorce starting over", "build an app with AI no code beginner", "AI agents explained for beginners")] + \
-            [("es", q) for q in ("curso inteligencia artificial desde cero completo", "negocio con inteligencia artificial paso a paso", "empezar de cero a los 50 años")]
+BUSQUEDAS = [("es", q) for q in ("empezar de cero a los 50 años", "inteligencia artificial para mayores de 50", "me despidieron a los 50 trabajo")] + \
+            [("en", q) for q in ("I gave AI a business experiment", "AI for people over 50 beginner")]
 
 
 def pedir(ruta, **p):
@@ -26,6 +24,7 @@ for x in v:
                                "min": minutos(x["contentDetails"]["duration"]), "subs": c.get("subscriberCount"), "desc": x["snippet"]["description"][:1200]}, ensure_ascii=False))
 vistos = set()
 for idioma, q in BUSQUEDAS:
+    time.sleep(3)
     try:
         ids = [i["id"]["videoId"] for i in pedir("search", part="id", q=q, type="video", maxResults=50, videoDuration="long", relevanceLanguage=idioma,
                                                   order="viewCount" if idioma == "es" else "relevance", publishedAfter="2026-01-01T00:00:00Z")]
