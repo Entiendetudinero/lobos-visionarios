@@ -1,0 +1,19 @@
+# Lee una cuenta profesional de Instagram con la API oficial para aprender de ella. No publica ni guarda nada.
+name: Radiografía de cuenta
+on:
+  push:
+    branches: [claude/project-thread-32v3n8]
+    paths: ["08-analitica/cuenta.py", ".github/workflows/cuenta.yml"]
+permissions:
+  contents: read
+jobs:
+  cuenta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: "blob:none", sparse-checkout: 08-analitica }
+      - run: python3 08-analitica/cuenta.py maxmaxdata
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416502900523' }}
