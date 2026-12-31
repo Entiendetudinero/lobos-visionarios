@@ -5951,22 +5951,42 @@
       "gancho": "Mamá, soy yo",
       "cta": "Mándaselo a tu madre",
       "archivos": [
-        "03-contenido/aprobado/2026-12-31_reel_mama-soy-yo.mp4"
+        "03-contenido/publicado/2026-12-31_reel_mama-soy-yo.mp4"
       ],
       "pie": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)",
       "hashtags": "#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "27 dic: tanda 3 del ritmo de enero, más variada. Clips reales de Pixabay de fondo. A YouTube va este: el mejor reel del día. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»). https://www.instagram.com/reel/DhnktYVtIHc/",
+      "publicado_id": "18021106166994063",
+      "publicado_en": "2026-12-31T16:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-31T16:44+01:00",
+          "id": "1161564920017135",
+          "enlace": "https://www.facebook.com/reel/1161564920017135/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-31T16:45+01:00",
+          "id": "v_inbox_file~v2.7725494266970081286",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-31T16:45+01:00",
+          "id": "MNYtBXcrK9Y",
+          "enlace": "https://www.youtube.com/shorts/MNYtBXcrK9Y",
+          "privacidad": "public"
+        }
+      },
       "formula": "PAS",
       "portada": "03-contenido/aprobado/portadas/LV-080.jpg",
       "titulo_youtube": "«Mamá, soy yo»: la estafa de la voz clonada con IA",
@@ -6396,15 +6416,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-31_1640_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-31_1640_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "27 dic: tanda 3. Vídeo real de Pixabay de fondo, 7 s con música. Aprobado por Anderson el 28 dic 2026 (14:29). Adelantado del 8 ene al 31 dic, 16:40 (Anderson, 28 dic: «Perfecto adelantarlo!»). https://www.instagram.com/stories/lobosvisionariosia/4064380460013792432",
+      "publicado_id": "18119353031177324",
+      "publicado_en": "2026-12-31T16:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
