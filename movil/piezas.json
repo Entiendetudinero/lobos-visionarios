@@ -3161,16 +3161,23 @@
    "hora": "19:40",
    "formato": "imagen",
    "titulo": "Feliz año, manada",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_imagen_feliz-2027.jpg"
+    "03-contenido/publicado/2026-12-31_imagen_feliz-2027.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:41+01:00",
+     "id": "1527975407061901_122112276825578854",
+     "enlace": ""
+    }
+   },
+   "instagram": "https://www.instagram.com/p/Dhn5OWUjTNj/",
    "textos": {
     "tiktok": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
@@ -3182,17 +3189,37 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Lejos de casa: uvas en Valencia, maleta en Colombia",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_reel_lejos-nochevieja.mp4"
+    "03-contenido/publicado/2026-12-31_reel_lejos-nochevieja.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:43+01:00",
+     "id": "1488486530144115",
+     "enlace": "https://www.facebook.com/reel/1488486530144115/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-31T19:44+01:00",
+     "id": "v_inbox_file~v2.7725540081452451848",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:44+01:00",
+     "id": "TcESfodPTeU",
+     "enlace": "https://www.youtube.com/shorts/TcESfodPTeU",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhn5QlUqVXO/",
    "textos": {
     "tiktok": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)\n\n#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios #aprendeentiktok",
     "facebook": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)\n\n#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios"
@@ -3204,15 +3231,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Sin salir a cámara",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-31_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-31_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064470432076794982",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3224,15 +3251,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "ÚLTIMO DÍA DE 2026: Gracias, manada",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-31_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-31_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064470830158339930",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3244,15 +3271,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471230463172053",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3264,15 +3291,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471397634192845",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3284,15 +3311,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471792483107977",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3304,15 +3331,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471913430090562",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3324,15 +3351,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 10/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064472068182567692",
    "textos": {
     "tiktok": "",
     "facebook": ""

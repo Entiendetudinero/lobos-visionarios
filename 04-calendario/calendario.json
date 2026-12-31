@@ -3392,21 +3392,28 @@
       "gancho": "Feliz 2027",
       "cta": "Comparte",
       "archivos": [
-        "03-contenido/aprobado/2026-12-31_imagen_feliz-2027.jpg"
+        "03-contenido/publicado/2026-12-31_imagen_feliz-2027.jpg"
       ],
       "pie": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨",
       "hashtags": "#manada #emprendimientodigital #comunidad #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/Dhn5OWUjTNj/",
+      "publicado_id": "18184739011384980",
+      "publicado_en": "2026-12-31T19:41+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-31T19:41+01:00",
+          "id": "1527975407061901_122112276825578854",
+          "enlace": ""
+        }
+      },
       "formula": "Pertenencia"
     },
     {
@@ -3422,22 +3429,42 @@
       "gancho": "En España, 12 uvas. En Colombia, la maleta por la cuadra.",
       "cta": "Mándaselo",
       "archivos": [
-        "03-contenido/aprobado/2026-12-31_reel_lejos-nochevieja.mp4"
+        "03-contenido/publicado/2026-12-31_reel_lejos-nochevieja.mp4"
       ],
       "pie": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)",
       "hashtags": "#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "26 dic: serie «Lejos de casa» (Anderson dijo «Si» a la propuesta del hilo de analítica; la videollamada de Nochebuena fue récord con 136 vistas). Historia ilustrativa, sin detalles personales de Anderson. Extra 31 dic 19:40 junto a LV-025. Borrador pendiente de su aprobado. Aprobado por Anderson el 26 dic 22:46.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "26 dic: serie «Lejos de casa» (Anderson dijo «Si» a la propuesta del hilo de analítica; la videollamada de Nochebuena fue récord con 136 vistas). Historia ilustrativa, sin detalles personales de Anderson. Extra 31 dic 19:40 junto a LV-025. Borrador pendiente de su aprobado. Aprobado por Anderson el 26 dic 22:46. https://www.instagram.com/reel/Dhn5QlUqVXO/",
+      "publicado_id": "18141249976661568",
+      "publicado_en": "2026-12-31T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2026-12-31T19:43+01:00",
+          "id": "1488486530144115",
+          "enlace": "https://www.facebook.com/reel/1488486530144115/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2026-12-31T19:44+01:00",
+          "id": "v_inbox_file~v2.7725540081452451848",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2026-12-31T19:44+01:00",
+          "id": "TcESfodPTeU",
+          "enlace": "https://www.youtube.com/shorts/TcESfodPTeU",
+          "privacidad": "public"
+        }
+      },
       "formula": "PASTOR",
       "portada": "03-contenido/aprobado/portadas/LV-065.jpg",
       "titulo_youtube": "Dos nocheviejas en una noche: uvas en España, maleta en Colombia",
@@ -3461,15 +3488,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-31_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-31_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4064470432076794982",
+      "publicado_id": "18114877601189787",
+      "publicado_en": "2026-12-31T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -3489,15 +3516,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2026-12-31_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2026-12-31_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4064470830158339930",
+      "publicado_id": "18126055229091580",
+      "publicado_en": "2026-12-31T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7693,15 +7720,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4064471230463172053",
+      "publicado_id": "18357951049270458",
+      "publicado_en": "2026-12-31T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7721,15 +7748,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4064471397634192845",
+      "publicado_id": "18154557073602167",
+      "publicado_en": "2026-12-31T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7749,15 +7776,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4064471792483107977",
+      "publicado_id": "18156940366599582",
+      "publicado_en": "2026-12-31T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7777,15 +7804,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
+        "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4064471913430090562",
+      "publicado_id": "17996772575861866",
+      "publicado_en": "2026-12-31T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7805,15 +7832,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
+        "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4064472068182567692",
+      "publicado_id": "18440832955153580",
+      "publicado_en": "2026-12-31T19:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
