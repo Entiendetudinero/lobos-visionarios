@@ -2927,14 +2927,21 @@
    "hora": "21:00",
    "formato": "reel",
    "titulo": "¿Pasas mucho tiempo en TikTok?",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
+    "03-contenido/publicado/2026-12-30_reel_pasas-tiempo-en-tiktok.mp4"
    ],
    "redes": [
     "tiktok"
    ],
-   "estado_redes": {},
+   "estado_redes": {
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-30T22:50+01:00",
+     "id": "v_inbox_file~v2.7725217369164957714",
+     "tiktok": "SEND_TO_USER_INBOX"
+    }
+   },
    "instagram": "",
    "textos": {
     "tiktok": "¿Pasas mucho tiempo en TikTok? 🤔 Ese rato también sirve para crear tu negocio digital desde casa.\nLleva trabajo. El primer paso te lo doy gratis: comenta IA en mi Instagram @lobosvisionariosia 🐺\n¿Desde qué país nos ves? 🌍\n\n#negociosdigitales #emprendedores #lobosvisionarios #aprendeentiktok",
