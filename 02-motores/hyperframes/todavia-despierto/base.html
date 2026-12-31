@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Mont";src:url("assets/fonts/Montserrat.woff2");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05080f;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Mont",sans-serif;color:#fff;background:#05080f}
+.full{position:absolute;inset:0}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#sombra{z-index:30;background:linear-gradient(180deg,rgba(5,8,15,.5) 0,rgba(5,8,15,.34) 30%,rgba(5,8,15,0) 44%,rgba(5,8,15,.06) 53%,rgba(5,8,15,.56) 63%,rgba(5,8,15,.66) 80%,rgba(5,8,15,.92) 100%)}
+.t{z-index:60;position:absolute;left:120px;width:768px;font-weight:900;line-height:1.04;letter-spacing:-2px;text-shadow:0 4px 34px rgba(0,0,0,.75)}
+.w{display:inline-block;white-space:nowrap}
+em{font-style:normal;color:#4fb3ff}
+.cal em{color:#ffd9a0}
+.sub{z-index:60;position:absolute;left:120px;width:768px;top:1070px;height:170px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:54px;line-height:1.16;letter-spacing:-.5px;text-shadow:0 3px 24px rgba(0,0,0,.95)}
+#stage{perspective:1900px;z-index:40}
+#phone{position:absolute;left:240px;top:620px;width:528px;height:1110px;border-radius:66px;transform-style:preserve-3d}
+.cara{position:absolute;inset:0;border-radius:66px;background:#0b0f18;border:4px solid #7f9bc4;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 120px rgba(47,155,255,.4)}
+.canto{position:absolute;inset:0;border-radius:66px;background:#24344f;border:3px solid #3c506f}
+#pant{position:absolute;inset:15px;border-radius:52px;overflow:hidden;background:#070b12}
+#pant img{position:absolute;left:0;top:0;width:498px;height:auto;display:block}
+#brillo{position:absolute;top:-10%;left:-60%;width:40%;height:120%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent)}
+.parp{z-index:50;position:absolute;left:-10%;width:120%;height:1100px;background:#03050a}
+#pa{top:-1100px;border-radius:0 0 50% 50%/0 0 260px 260px}#pb{top:1920px;border-radius:50% 50% 0 0/260px 260px 0 0}
+.fac{position:absolute;left:150px;width:470px;padding:26px 34px;background:#f4f1ea;color:#1b2230;font-weight:800;font-size:50px;border-radius:8px;box-shadow:0 26px 60px rgba(0,0,0,.6)}
+.fac i{display:block;font-style:normal;font-weight:600;font-size:30px;color:#b3382c;margin-top:2px}
+#luz{z-index:55;background:radial-gradient(1200px 1300px at 55% 50%,#fff3da 0,#ffc777 45%,rgba(255,160,70,.75) 100%)}
+#negro{z-index:54;background:#03050a}
+#v9w{z-index:31;position:absolute;left:0;top:680px;width:1080px;height:1240px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%)}
+#v9w video{height:1240px}
+#fin9{z-index:20;background:radial-gradient(1000px 900px at 50% 40%,#17406e 0,#0a1c38 55%,#05080f 100%)}
+#s9pie{z-index:32;background:linear-gradient(180deg,rgba(5,8,15,0) 70%,rgba(5,8,15,.8) 100%)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="FIN_" data-width="1080" data-height="1920">
+<!--PLANOS-->
+<div id="sombra" class="full"></div>
+<div id="h1" class="clip t" style="top:300px;font-size:84px" data-start="0" data-duration="4.3" data-track-index="12"><div id="h1i">Tu jefe sabe<br>a qué hora llegas.<br><span id="h1b" class="w" style="font-size:132px;margin-top:10px;transform-origin:left center"><em>Tu hijo, no.</em></span></div></div>
+<div id="facs" class="clip full" style="z-index:45" data-start="18.9" data-duration="2.4" data-track-index="13">
+<div class="fac" id="f0" style="top:330px">Alquiler<i>vence el día 1</i></div><div class="fac" id="f1" style="top:500px;left:330px">Luz<i>vence el día 5</i></div><div class="fac" id="f2" style="top:670px;left:180px">La compra<i>otra vez</i></div></div>
+<div id="stage" class="clip full" data-start="29.7" data-duration="7.5" data-track-index="14"><div id="phone"><div id="cantos"></div><div class="cara"><div id="pant"><img id="panel" src="assets/panel.png"><div id="brillo"></div></div></div></div></div>
+<div id="pars" class="clip full" style="z-index:50" data-start="14.6" data-duration="2.5" data-track-index="15"><div id="pa" class="parp"></div><div id="pb" class="parp"></div></div>
+<div id="luz" class="full"></div><div id="negro" class="full"></div>
+<div id="c9" class="full" style="z-index:58"><div id="c9i" class="full">
+<div id="fin9" class="full"></div>
+<div id="v9w"><video id="v9" class="vid clip" muted playsinline src="assets/s9.mp4" data-start="49.7" data-duration="7" data-track-index="3"></video></div><div id="s9pie" class="full"></div>
+<img id="logo" src="assets/lobo-real.png" style="z-index:60;position:absolute;left:120px;top:330px;width:200px;height:200px;object-fit:contain">
+<div class="t" style="left:345px;width:543px;top:318px;font-size:66px" id="c1"><span class="w">Comenta</span><br><span id="ia" class="w" style="font-size:176px;line-height:.95;transform-origin:left center"><em>IA</em></span></div>
+<div class="t" style="top:566px;font-size:62px;text-align:center" id="c2"><span class="w">y</span> <span class="w">te</span> <span class="w">mando</span> <span class="w">la</span><br><span class="w"><em>guía</em></span> <span class="w"><em>gratis.</em></span></div>
+</div></div>
+<audio id="mus" src="assets/mezcla.wav" data-start="0" data-duration="FIN_" data-track-index="20" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+const c=document.getElementById("cantos");for(let i=1;i<=9;i++){const d=document.createElement("div");d.className="canto";d.style.transform=`translateZ(${-i*3}px)`;c.appendChild(d)}
+const pal=(s,t)=>tl.fromTo(s,{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.18,stagger:.07,ease:"power4.out"},t);
+/*MOV*/
+// menos sombra en las escenas cálidas
+tl.set("#sombra",{opacity:.75},0);tl.to("#sombra",{opacity:1,duration:.5},4.3);tl.to("#sombra",{opacity:.6,duration:.2},8.8);tl.to("#sombra",{opacity:1,duration:.3},11.7);tl.to("#sombra",{opacity:.6,duration:.3},47.4);
+// 1: el titular entero ya está; al decir «Tu hijo, no» la segunda frase da el golpe
+tl.fromTo("#h1b",{scale:1},{scale:1.07,duration:.14,ease:"power2.out"},2.05);tl.to("#h1b",{scale:1,duration:.4,ease:"power2.inOut"},2.2);
+tl.to("#ws1",{scale:1.35,filter:"blur(10px)",duration:.3,ease:"power2.in",overwrite:"auto"},4.05);
+tl.fromTo("#vs2a",{filter:"blur(10px)"},{filter:"blur(0px)",duration:.5,ease:"power2.out"},4.35);
+// 2: destello cálido del domingo
+tl.set("#luz",{opacity:0},0);tl.set("#negro",{opacity:0},0);
+tl.to("#luz",{opacity:.9,duration:.2,ease:"power2.in"},8.7);tl.to("#luz",{opacity:0,duration:.7,ease:"power2.out"},8.92);
+tl.fromTo("#vs2b",{filter:"saturate(1) brightness(1) blur(0px)"},{immediateRender:false,filter:"saturate(.1) brightness(.35) blur(8px)",duration:.5,ease:"power2.in"},11.55);
+// 3: se le cierran los ojos
+tl.to("#pa",{y:560,duration:.7,ease:"power1.inOut"},14.7);tl.to("#pb",{y:-560,duration:.7,ease:"power1.inOut"},14.7);
+tl.to("#pa",{y:260,duration:.35,ease:"power1.out"},15.45);tl.to("#pb",{y:-260,duration:.35,ease:"power1.out"},15.45);
+tl.to("#pa",{y:1090,duration:.7,ease:"power2.in"},15.85);tl.to("#pb",{y:-1090,duration:.7,ease:"power2.in"},15.85);
+tl.set("#negro",{opacity:1},16.6);tl.to("#negro",{opacity:0,duration:.35},17.0);
+// 4: facturas que caen y se las lleva el tiempo
+[["#f0",18.95,-5],["#f1",19.35,4],["#f2",19.75,-3]].forEach(([s,t,r])=>tl.fromTo(s,{y:-900,rotation:r*5},{y:0,rotation:r,duration:.45,ease:"back.out(1.1)"},t));
+tl.to(".fac",{x:1100,rotation:25,filter:"blur(14px)",opacity:0,duration:.32,stagger:.04,ease:"power3.in"},20.82);
+// 6: el móvil
+tl.fromTo("#phone",{y:1500,rotationY:-140,rotationX:18,scale:.9},{y:0,rotationY:-16,rotationX:6,scale:1,duration:1.15,ease:"expo.out"},29.75);
+tl.to("#phone",{rotationY:12,rotationX:3,duration:3.2,ease:"power2.inOut"},31);tl.to("#phone",{rotationY:-6,duration:2.4,ease:"power2.inOut"},34.3);
+tl.fromTo("#panel",{y:0},{y:-1330,duration:4.6,ease:"power1.inOut"},31.7);
+tl.fromTo("#brillo",{x:0},{x:900,duration:.8,ease:"power2.inOut"},31.2);
+tl.to("#phone",{scale:5,rotationY:0,rotationX:0,filter:"blur(14px)",opacity:0,duration:.4,ease:"power3.in"},36.8);
+// 8: cruza la puerta
+tl.to("#ws8a",{scale:1.7,filter:"blur(9px)",duration:.35,ease:"power2.in",overwrite:"auto"},47.2);
+tl.to("#luz",{opacity:.8,duration:.18,ease:"power2.in"},47.35);tl.to("#luz",{opacity:0,duration:.6,ease:"power2.out"},47.55);
+// 9: cierre
+tl.fromTo("#c9i",{opacity:0},{opacity:1,duration:.3},49.7);
+tl.fromTo("#v9w",{scale:1.08},{scale:1,duration:7,ease:"none"},49.7);
+tl.fromTo("#logo",{scale:.3,opacity:0},{scale:1,opacity:1,duration:.6,ease:"back.out(1.3)"},49.8);
+pal("#c1 .w",50);tl.to("#ia",{scale:1.12,duration:.16,ease:"power2.out"},51.5);tl.to("#ia",{scale:1,duration:.45,ease:"power2.inOut"},51.68);
+pal("#c2 .w",52.4);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script></body></html>
