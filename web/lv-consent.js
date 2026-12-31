@@ -91,6 +91,10 @@ function lvConfigurarCookies() {
     try { navigator.sendBeacon('/api/embudo', JSON.stringify({ e: paso, p: location.pathname, s: origen })); } catch (e) {}
   }
   contar('visita');
+  // Los robots (por ejemplo, los que revisan los anuncios) abren la página pero no la tocan
+  ['touchstart', 'wheel', 'pointerdown', 'keydown'].forEach(function (t) {
+    addEventListener(t, function () { contar('persona'); }, { passive: true, capture: true, once: true });
+  });
   document.addEventListener('click', function (ev) {
     if (ev.target.closest && ev.target.closest('a[href*="pay.hotmart.com"]')) contar('comprar');
   }, true);

@@ -1,4 +1,4 @@
-// POST /api/embudo  { e: 'visita' | 'oferta' | 'comprar', p: '/pagina', s: 'origen' }  → suma uno
+// POST /api/embudo  { e: 'visita' | 'persona' | 'oferta' | 'comprar', p: '/pagina', s: 'origen' }  → suma uno
 // GET  /api/embudo?dias=30  → los totales, cifrados: las cifras del negocio no son públicas
 import { getStore } from '@netlify/blobs';
 import { CERT } from '../data/embudo-cert.mjs';
