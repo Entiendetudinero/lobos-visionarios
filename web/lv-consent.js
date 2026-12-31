@@ -72,3 +72,33 @@ function lvConfigurarCookies() {
     });
   });
 })();
+
+/* 4) Contador propio: visitas, si se llega a ver la oferta y clics en comprar, por página y origen.
+      Solo suma en nuestro servidor. No usa cookies, no guarda la IP y no identifica a nadie.
+      Para no contar nuestras propias visitas en un móvil u ordenador: abrir una vez lobosvisionarios.es/?yo=1 */
+(function () {
+  if (!/^(www\.)?lobosvisionarios\.es$/.test(location.hostname) || navigator.webdriver) return;
+  try {
+    if (new URLSearchParams(location.search).get('yo') === '1') localStorage.setItem('lv_yo', '1');
+    if (localStorage.getItem('lv_yo')) return;
+  } catch (e) {}
+  if (location.pathname.indexOf('/app') === 0) return;
+  var origen = 'directo', hechos = {};
+  try { origen = sessionStorage.getItem('lv_src') || origen; } catch (e) {}
+  function contar(paso) {
+    if (hechos[paso]) return;
+    hechos[paso] = 1;
+    try { navigator.sendBeacon('/api/embudo', JSON.stringify({ e: paso, p: location.pathname, s: origen })); } catch (e) {}
+  }
+  contar('visita');
+  document.addEventListener('click', function (ev) {
+    if (ev.target.closest && ev.target.closest('a[href*="pay.hotmart.com"]')) contar('comprar');
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var oferta = document.querySelector('#cta a[href*="pay.hotmart.com"]');
+    if (!oferta || !window.IntersectionObserver) return;
+    new IntersectionObserver(function (vistos, obs) {
+      if (vistos.some(function (v) { return v.isIntersecting; })) { contar('oferta'); obs.disconnect(); }
+    }).observe(oferta);
+  });
+})();

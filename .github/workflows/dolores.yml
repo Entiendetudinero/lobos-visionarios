@@ -1,0 +1,19 @@
+# Lee comentarios públicos de YouTube para conocer los problemas reales del público. No publica ni guarda nada.
+name: Dolores del público
+on:
+  push:
+    branches: [claude/project-thread-32v3n8]
+    paths: ["08-analitica/dolores.py", ".github/workflows/dolores.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dolores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: "blob:none", sparse-checkout: 08-analitica }
+      - run: python3 08-analitica/dolores.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
