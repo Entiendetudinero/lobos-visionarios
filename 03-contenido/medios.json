@@ -323,6 +323,12 @@
   "sha256": "369d1e0f43ee3565f91d517fbcddfa1fe948041ee6d416f1b3d0407490c8f6be",
   "tag": "medios-2026-12"
  },
+ "2026-12-31_reel_reyes-y-prima.mp4": {
+  "bytes": 47322658,
+  "nombre": "04d2ddc649-2026-12-31_reel_reyes-y-prima.mp4",
+  "sha256": "04d2ddc649547d24a53f81e84a43f31d4956b12f14cbff5f4949e2fbfe2cd6d9",
+  "tag": "medios-2026-12"
+ },
  "2027-01-01_reel_cliente-pregunta-ia.mp4": {
   "bytes": 13501928,
   "nombre": "49645f3aa6-2027-01-01_reel_cliente-pregunta-ia.mp4",
@@ -1311,6 +1317,24 @@
   "bytes": 2874080,
   "nombre": "9da52725ba-2026-12-30_1940_2-por-que-la-ia-09.mp4",
   "sha256": "9da52725ba8bfea33f99cdfa440291af328064d53f15740ba8a9237c5dc81953",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4": {
+  "bytes": 2128675,
+  "nombre": "24265255db-2026-12-31_1340_3-herramientas-01.mp4",
+  "sha256": "24265255db6f0b79317f609c4e1160f0320c909440d903295fac22e537572fa8",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4": {
+  "bytes": 2038721,
+  "nombre": "a067c59d37-2026-12-31_1340_3-herramientas-04.mp4",
+  "sha256": "a067c59d37a2acc202c5d2f0f47c8a0cc9b73f558fea27405abd3c0b4e9bb060",
+  "tag": "medios-2026-12"
+ },
+ "historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4": {
+  "bytes": 1201094,
+  "nombre": "143aba4ec0-2026-12-31_1340_3-herramientas-05.mp4",
+  "sha256": "143aba4ec0d6b8830b1252083382d2217f6e3fcf8f841618f83aa2a5e194e329",
   "tag": "medios-2026-12"
  },
  "historias-destacadas/2027-01-01_1340_4-logros-01.mp4": {
