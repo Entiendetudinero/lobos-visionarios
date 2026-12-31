@@ -40,6 +40,6 @@ for t, f in pend:
         ritmo = len(a) / sr / len(h); raro = ritmo > .115 and len(h) > 25  # toma arrastrada o con cola
         nota = (r > .95, not raro, -len(malas), r)
         if mejor is None or nota > mejor[0]: mejor = (nota, a, oido, malas, ritmo)
-        if r > .95 and not malas and not raro: break
+        if r > float(os.environ.get("EXIGE", ".95")) and not malas and not raro: break
     sf.write(f, mejor[1], sr); print(f"{mejor[0][3]:.2f} {len(mejor[1])/sr:.1f}s r{mejor[4]:.3f} {time.time()-t0:.0f}s {t} => {mejor[2]}{'  ⚠️ ' + str(mejor[3]) if mejor[3] else ''}{'' if mejor[0][0] else '  ⚠️ TEXTO'}", flush=True)
 print("FIN")

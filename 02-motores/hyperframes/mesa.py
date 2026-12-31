@@ -18,7 +18,7 @@ def hacer(e, dst, hf):
         if en[i] <= en[i - 1] + .05: en[i] = en[i - 1] + .75
     fondo = "fondo-madera.jpg" if T in ("lista", "oferta", "compara", "cuenta") else "fondo-mesa.jpg"
     frio = q.get("mal") == 1 or q.get("malo")
-    H.append(f'<div id="fondo" class="full" style="background-image:url(assets/{fondo});filter:blur({3 if "madera" in fondo else 9}px) brightness(.62) saturate({.55 if frio else .95})"></div><div class="full" style="background:radial-gradient(1300px 900px at 38% 34%,{"rgba(120,170,230,.10)" if frio else "rgba(255,214,150,.22)"},rgba(5,10,22,.66) 78%)"></div><div id="esc" class="full">')
+    H.append(f'<div id="fondo" class="full" style="background-image:url(assets/{"frio-" if frio else ""}{fondo})"></div><div class="full" style="background:radial-gradient(1300px 900px at 38% 34%,{"rgba(120,170,230,.10)" if frio else "rgba(255,214,150,.22)"},rgba(5,10,22,.66) 78%)"></div><div id="esc" class="full">')
     J.append(f'tl.fromTo("#fondo",{{scale:1.02,x:0}},{{scale:1.1,x:-24,duration:{D},ease:"none"}},0);')
     pal = lambda t, c="w": " ".join(f'<span class="{c}">{es(p)}</span>' for p in t.split())
     def trazo(d, t, col, w=9, dur=.35, st=""):
@@ -56,7 +56,7 @@ def hacer(e, dst, hf):
             k = q.get("rdesde", 1); t0 = F[k][0]; dur = F[-1][0] + F[-1][1] - t0; J.append(f'tl.fromTo("#bar",{{scaleY:0}},{{scaleY:1,transformOrigin:"50% 0",duration:{dur:.2f},ease:"none"}},{t0-.4:.2f});tl.fromTo("#rp .w",{{opacity:0,y:8}},{{opacity:1,y:0,duration:.14,stagger:{dur*.93/len(r.split()):.3f},ease:"none"}},{max(.1,t0-.4):.2f});')
         H.append("</div>"); J.append(f'tl.fromTo("#tab",{{rotationX:14,rotationY:-9,y:70,scale:.95}},{{rotationX:3,rotationY:-3,y:0,scale:1,duration:1.3,ease:"power3.out"}},0);tl.to("#tab",{{rotationY:3,rotationX:1,duration:{max(1,D-1.4):.2f},ease:"sine.inOut"}},1.3);')
     if T == "lista":
-        I = q["items"]; tam = 84 if len(I) < 5 else 76; paso = 122 if len(I) < 5 else 104; ini = 250
+        I = q["items"]; tam = 84 if len(I) < 5 else 76; paso = 122 if len(I) < 5 else 104; ini = 250; tam = min(tam, int(1120 / (max(map(len, I)) * .37)))
         H.append('<div class="obj papel" id="cua" style="left:300px;top:90px;width:1320px;height:860px;border-radius:14px;background:repeating-linear-gradient(#fbf7ec 0 %dpx,#c9d8ea %dpx %dpx)">' % (paso - 3, paso - 3, paso))
         H.append('<div style="position:absolute;left:118px;top:0;width:4px;height:860px;background:#e9a5a0"></div>' + "".join(f'<div style="position:absolute;left:-26px;top:{y}px;width:74px;height:20px;border-radius:10px;background:linear-gradient(#5f6b7d,#e6ebf2,#5f6b7d)"></div>' for y in range(60, 830, 74)))
         H.append(f'<div class="mano" style="position:absolute;left:165px;top:{ini-150}px;font-size:104px;color:#1d5fae;line-height:1">{es(q["titulo"])}</div>')
@@ -98,10 +98,17 @@ def hacer(e, dst, hf):
 if __name__ == "__main__":
     d = json.load(open(sys.argv[1])); C = Path(sys.argv[2]).resolve(); hf = Path(sys.argv[3]).resolve(); solo = [int(x) for x in sys.argv[4].split(",")] if len(sys.argv) > 4 else None
     env = {**os.environ, "HYPERFRAMES_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1"}
+    F = []
+    for n, bl in (("mesa", 9), ("madera", 3)):  # el desenfoque se hace una vez en la foto: en vivo multiplica el tiempo de render
+        for pre, sat in (("", 95), ("frio-", 55)):
+            f = C / f"{pre}listo-{n}.jpg"; F.append((f, f"{pre}fondo-{n}.jpg"))
+            subprocess.run(["convert", str(C / f"fondo-{n}.jpg"), "-resize", "2040x1200^", "-gravity", "center", "-extent", "2040x1200", "-blur", f"0x{bl}", "-modulate", f"62,{sat}", "-quality", "92", str(f)], check=True)
     for i, e in enumerate(d["escenas"]):
         if not e.get("hf") or (solo and i not in solo): continue
         P = C / f"p{i}"; (P / "assets").mkdir(parents=True, exist_ok=True); (P / "hyperframes.json").write_text('{"name":"mesa"}')
-        for f in (M / "reels-pro/Montserrat.woff2", M.parent / "01-marca/fuentes/Caveat.ttf", hf / "cli/node_modules/gsap/dist/gsap.min.js", C / "fondo-mesa.jpg", C / "fondo-madera.jpg"): shutil.copy(f, P / "assets")
-        hacer(e, P, hf); out = C / f"{e.get('clip') or 'hf-%d' % i}.mp4"
-        if os.environ.get("SOLO_HTML"): continue
-        r = subprocess.run([str(hf / "cli/node_modules/.bin/hyperframes"), "render", "-o", str(out)], cwd=P, env=env, capture_output=True, text=True); print(i, e["hf"]["t"], "ok" if out.exists() else (r.stdout + r.stderr)[-800:], flush=True)
+        for f in (M / "reels-pro/Montserrat.woff2", M.parent / "01-marca/fuentes/Caveat.ttf", hf / "cli/node_modules/gsap/dist/gsap.min.js"): shutil.copy(f, P / "assets")
+        for f, n in F: shutil.copy(f, P / "assets" / n)
+        out = C / f"{e.get('clip') or 'hf-%d' % i}.mp4"
+        hacer(e, P, hf)
+        if os.environ.get("SOLO_HTML") or out.exists(): continue
+        r = subprocess.run([str(hf / "cli/node_modules/.bin/hyperframes"), "render", "-w", "4", "-o", str(out)], cwd=P, env=env, capture_output=True, text=True); print(i, e["hf"]["t"], "ok" if out.exists() else (r.stdout + r.stderr)[-800:], flush=True)

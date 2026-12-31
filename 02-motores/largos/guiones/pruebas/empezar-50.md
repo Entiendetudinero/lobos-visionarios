@@ -21,14 +21,14 @@
 4. Enseñar el oficio a gente nueva: dos compañeras. No he puesto «dirigir equipos», porque no lo has contado.
 5. Encontrar el error antes de que salga: las cuentas y la dirección leída en voz alta.
 
-## Encargo 3. La lista + oferta de ejemplo (recepción en clínica dental: teléfono y mostrador, agenda, cobros, experiencia en clínicas). «Dime qué cumplo, qué no cumplo, y qué pregunta incómoda me van a hacer. Después, escribe mi currículum en una página. Sin inventar nada.»
+## Encargo 3. La lista + oferta de ejemplo (recepción en clínica dental: teléfono y mostrador, agenda, cobros, experiencia en clínicas). «Dime qué cumplo y qué no cumplo. Dime también qué pregunta difícil me van a hacer. Después, escribe mi currículum en una página. Sin inventar nada.»
 - Cumples: teléfono y mostrador, agenda (la tuya era de entregas), cobros.
 - No cumples: experiencia en clínicas. Dilo antes de que lo pregunten.
 - Pregunta incómoda: «Nunca ha usado un programa de citas de clínica. ¿Cómo lo va a hacer?». Tienes una respuesta cierta: has aprendido dos programas y el último en una semana.
 - Currículum: «22 años de mostrador y teléfono. Agenda de entregas, incidencias y cobros. Tres furgonetas y unas 40 entregas a la semana. Formación de dos compañeras. Dos programas de gestión de tienda.» Sin edad ni foto: no son obligatorias.
 
 ## Encargo 4. «Escribe un mensaje de cinco líneas para la persona que lleva esa clínica. Cuenta una sola historia mía. Termina con una pregunta fácil de contestar.»
-Hola. He visto que buscáis a alguien para recepción. / Unas Navidades conseguí un sofá para una familia con doce invitados. A las nueve de la noche estaba en su salón. / Vengo de una tienda, no de una clínica. / Pero sé qué hacer cuando alguien llega nervioso. / ¿Puedo pasarme diez minutos esta semana?
+Hola. He visto que hace falta alguien en recepción. / Unas Navidades conseguí un sofá para una familia con doce invitados. A las nueve de la noche estaba en su salón. / Vengo de una tienda, no de una clínica. / Pero sé qué hacer cuando alguien llega nervioso. / ¿Puedo pasarme diez minutos esta semana?
 
 **Ensayo de entrevista** («hazme una pregunta dura cada vez, espera mi respuesta y dime qué ha quedado flojo»). Primera pregunta: «¿No se va a aburrir aquí, con tanta experiencia?».
 
