@@ -106,5 +106,23 @@
   "pct_con_voz": 0,
   "palabras_por_minuto": 0,
   "pulso_musica": 99
+ },
+ {
+  "codigo": "DhfzRyABHpL",
+  "usuario": "danmartell",
+  "enlace": "https://www.instagram.com/reel/DhfzRyABHpL/",
+  "publicado": "2026-12-28",
+  "desmontado": "2026-12-31",
+  "vistas": 757353,
+  "likes": 28610,
+  "comentarios": 124,
+  "duracion": 74.0,
+  "cortes": 6,
+  "segundos_por_plano": 10.6,
+  "cortes_primeros_3s": 0,
+  "idioma": "en",
+  "pct_con_voz": 91,
+  "palabras_por_minuto": 134,
+  "pulso_musica": 136
  }
 ]
