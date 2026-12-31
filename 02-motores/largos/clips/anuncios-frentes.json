@@ -1,0 +1,9 @@
+{
+ "papel": {"q": "blank paper pen desk", "videos": 0, "fotos": 12},
+ "agenda": {"q": "blank planner notebook table", "videos": 0, "fotos": 12},
+ "ventana": {"q": "man window night phone", "videos": 4, "fotos": 8},
+ "cocina": {"q": "man kitchen table laptop night", "videos": 6, "fotos": 8},
+ "bus": {"q": "man bus night tired", "videos": 8, "fotos": 6},
+ "calle": {"q": "man walking home night street", "videos": 10, "fotos": 0},
+ "movil": {"q": "man smartphone home evening", "videos": 10, "fotos": 8}
+}
