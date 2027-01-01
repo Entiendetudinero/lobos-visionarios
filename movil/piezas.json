@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31",
+ "generado": "2027-01-01",
  "piezas": [
   {
    "id": "LV-001",
@@ -3371,17 +3371,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "El primer paso de 2027 (5 minutos)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2027-01-01_reel_primer-paso-5-minutos_v2.mp4"
+    "03-contenido/publicado/2027-01-01_reel_primer-paso-5-minutos_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2027-01-01T13:42+01:00",
+     "id": "1730748432049779",
+     "enlace": "https://www.facebook.com/reel/1730748432049779/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2027-01-01T13:43+01:00",
+     "id": "v_inbox_file~v2.7725818416992536594",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2027-01-01T13:43+01:00",
+     "id": "v2BlExzTPeo",
+     "enlace": "https://www.youtube.com/shorts/v2BlExzTPeo",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhp01L6OdZD/",
    "textos": {
     "tiktok": "Tu 2027 empieza con 5 minutos, no con 20 propósitos ⏱️\nAbre una IA gratis, pregúntale qué podrías vender con lo que sabes y apunta una idea. Solo una. El prompt exacto está en el vídeo.\nImagina repetirlo 365 días.\nMañana, otros 5. Guárdalo y empieza hoy 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Tu 2027 empieza con 5 minutos, no con 20 propósitos ⏱️\nAbre una IA gratis, pregúntale qué podrías vender con lo que sabes y apunta una idea. Solo una. El prompt exacto está en el vídeo.\nImagina repetirlo 365 días.\nMañana, otros 5. Guárdalo y empieza hoy 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -3393,15 +3413,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: El primer paso de 2027 (5 minutos)",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-01_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-01_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065013709749448041",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3413,15 +3433,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Logros 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065014606417695435",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3433,15 +3453,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Logros 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-02.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-02.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065015356366450819",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3453,15 +3473,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Logros 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-03.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-03.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065015755075009246",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3473,15 +3493,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Logros 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065015850791825847",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3493,15 +3513,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Logros 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-05.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-05.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065016253097441028",
    "textos": {
     "tiktok": "",
     "facebook": ""

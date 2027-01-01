@@ -3544,22 +3544,42 @@
       "gancho": "Haz esto hoy y empiezas el año vendiendo",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2027-01-01_reel_primer-paso-5-minutos_v2.mp4"
+        "03-contenido/publicado/2027-01-01_reel_primer-paso-5-minutos_v2.mp4"
       ],
       "pie": "Tu 2027 empieza con 5 minutos, no con 20 propósitos ⏱️\nAbre una IA gratis, pregúntale qué podrías vender con lo que sabes y apunta una idea. Solo una. El prompt exacto está en el vídeo.\nImagina repetirlo 365 días.\nMañana, otros 5. Guárdalo y empieza hoy 📌",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/Dhp01L6OdZD/",
+      "publicado_id": "18125472430966627",
+      "publicado_en": "2027-01-01T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-01T13:42+01:00",
+          "id": "1730748432049779",
+          "enlace": "https://www.facebook.com/reel/1730748432049779/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2027-01-01T13:43+01:00",
+          "id": "v_inbox_file~v2.7725818416992536594",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2027-01-01T13:43+01:00",
+          "id": "v2BlExzTPeo",
+          "enlace": "https://www.youtube.com/shorts/v2BlExzTPeo",
+          "privacidad": "public"
+        }
+      },
       "formula": "AIDA",
       "portada": "03-contenido/aprobado/portadas/LV-049.jpg",
       "titulo_youtube": "Haz esto 5 minutos hoy y empieza 2027 con una idea para vender",
@@ -3583,15 +3603,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-01_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-01_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065013709749448041",
+      "publicado_id": "18224923177351436",
+      "publicado_en": "2027-01-01T13:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7860,15 +7880,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-01.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-01.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065014606417695435",
+      "publicado_id": "18453618844179639",
+      "publicado_en": "2027-01-01T13:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7888,15 +7908,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-02.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-02.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065015356366450819",
+      "publicado_id": "18123412187123705",
+      "publicado_en": "2027-01-01T13:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7916,15 +7936,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-03.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-03.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065015755075009246",
+      "publicado_id": "18110062472457498",
+      "publicado_en": "2027-01-01T13:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7944,15 +7964,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-04.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-04.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065015850791825847",
+      "publicado_id": "18241801045321148",
+      "publicado_en": "2027-01-01T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -7972,15 +7992,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1340_4-logros-05.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1340_4-logros-05.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065016253097441028",
+      "publicado_id": "18451551202177478",
+      "publicado_en": "2027-01-01T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
