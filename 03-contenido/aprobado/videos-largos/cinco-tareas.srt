@@ -1,0 +1,595 @@
+1
+00:00:00,500 --> 00:00:02,849
+Tu jefe sabe a qué hora llegas.
+
+2
+00:00:03,562 --> 00:00:04,635
+Tu hijo, no.
+
+3
+00:00:07,318 --> 00:00:12,062
+Una semana después, es sábado. Y ese niño pregunta lo de siempre. ¿Hoy te quedas?
+
+4
+00:00:14,176 --> 00:00:18,038
+Y su padre, por primera vez en meses, no mira el móvil.
+
+5
+00:00:20,221 --> 00:00:23,829
+Tiene el mismo trabajo. El mismo jefe. Las mismas horas.
+
+6
+00:00:24,582 --> 00:00:29,857
+Pero ha soltado cinco tareas. Y la quinta le quitó un peso que ni siquiera era suyo.
+
+7
+00:00:31,672 --> 00:00:36,479
+¿Qué le contesta? La respuesta la tienes al final. Y puede ser la tuya.
+
+8
+00:00:38,693 --> 00:00:40,619
+Pero esa semana empezó así.
+
+9
+00:00:42,832 --> 00:00:45,246
+Sales tarde. Llegas tarde.
+
+10
+00:00:46,000 --> 00:00:52,044
+Y cuando por fin te sientas, todavía queda la cena, el papel del colegio, y ese mensaje que no sabes contestar.
+
+11
+00:00:54,058 --> 00:00:56,171
+Abres la puerta de su cuarto despacio.
+
+12
+00:00:56,737 --> 00:00:57,621
+Ya se ha dormido.
+
+13
+00:01:00,246 --> 00:01:03,430
+Hoy no vamos a hablar de ganar más. Vamos a hablar de llegar antes.
+
+14
+00:01:03,847 --> 00:01:09,081
+Cinco tareas que la inteligencia artificial te quita de encima. Gratis, y con el móvil.
+
+15
+00:01:10,659 --> 00:01:13,456
+Y no te creas nada. Las hemos probado una por una.
+
+16
+00:01:13,958 --> 00:01:17,452
+Te enseño el encargo, lo que contestó, y dónde hay que tener cuidado.
+
+17
+00:01:17,954 --> 00:01:21,439
+La última tarea no la hace ninguna máquina. Y es la que más vale.
+
+18
+00:01:23,301 --> 00:01:27,689
+Este es Julián. Treinta y seis años. Trabaja por turnos, cargando cajas.
+
+19
+00:01:28,190 --> 00:01:30,814
+Julián es inventado. Su cansancio, no.
+
+20
+00:01:32,676 --> 00:01:36,100
+Tiene un hijo de siete años. Se llama Mateo.
+
+21
+00:01:36,854 --> 00:01:40,077
+Y Mateo ha dejado de preguntar si hoy llega a tiempo.
+
+22
+00:01:42,791 --> 00:01:48,295
+Coge el móvil. Abre la aplicación que quieras. ChatGPT, Gemini o Claude.
+
+23
+00:01:48,798 --> 00:01:53,862
+Nosotros hemos usado Claude. La versión gratis de cualquiera te sirve para empezar.
+
+24
+00:01:54,364 --> 00:01:55,566
+Y vamos a por la primera.
+
+25
+00:01:57,328 --> 00:01:59,669
+Tarea uno. La pregunta de todos los días.
+
+26
+00:02:01,831 --> 00:02:06,097
+Ocho y media. Abres la nevera. La cierras. La vuelves a abrir.
+
+27
+00:02:06,599 --> 00:02:11,351
+No es cocinar lo que cansa. Es decidir. Todos los días, y con la cabeza ya vacía.
+
+28
+00:02:13,113 --> 00:02:13,856
+Copia esto.
+
+29
+00:02:14,319 --> 00:02:17,078
+Haz cinco cenas para tres, de lunes a viernes.
+
+30
+00:02:17,541 --> 00:02:19,126
+Veinte minutos como mucho.
+
+31
+00:02:19,588 --> 00:02:21,853
+En casa tengo huevos, arroz y pollo.
+
+32
+00:02:22,316 --> 00:02:24,328
+Dame la lista de la compra por pasillos.
+
+33
+00:02:24,790 --> 00:02:27,355
+Y antes de empezar, pregúntame si hay alergias.
+
+34
+00:02:29,217 --> 00:02:30,943
+Lunes, tortilla de calabacín.
+
+35
+00:02:31,321 --> 00:02:32,997
+Martes, arroz salteado con pollo.
+
+36
+00:02:33,375 --> 00:02:36,016
+Miércoles, pasta con atún y tomate.
+
+37
+00:02:36,394 --> 00:02:38,860
+Jueves, tortitas de pollo y queso.
+
+38
+00:02:39,238 --> 00:02:42,061
+Y el viernes, pizza casera. Esa la hace Mateo.
+
+39
+00:02:43,839 --> 00:02:47,495
+La lista sale ordenada. Fruta con fruta, y nevera con nevera.
+
+40
+00:02:47,998 --> 00:02:51,628
+Entras, coges, y sales. Sin dar tres vueltas por la leche.
+
+41
+00:02:53,290 --> 00:02:57,352
+Cuidado con una cosa. Si en tu casa hay una alergia, mira tú las etiquetas.
+
+42
+00:02:57,686 --> 00:03:01,228
+La máquina ayuda. Pero la que responde de tu mesa no es ella.
+
+43
+00:03:02,921 --> 00:03:07,828
+La siguiente tarea no pesa nada. Y te puede quitar un domingo entero.
+
+44
+00:03:10,042 --> 00:03:12,808
+Tarea dos. El mensaje que te amarga la noche.
+
+45
+00:03:14,970 --> 00:03:17,955
+Domingo. Nueve y cuarenta de la noche.
+
+46
+00:03:18,709 --> 00:03:21,037
+Mañana ven una hora antes. Urge.
+
+47
+00:03:21,791 --> 00:03:23,963
+No hay un por favor. No hay una pregunta.
+
+48
+00:03:24,717 --> 00:03:28,667
+Lo lees cinco veces. Escribes, borras, y vuelves a escribir.
+
+49
+00:03:30,881 --> 00:03:32,942
+El mensaje dura dos segundos.
+
+50
+00:03:33,696 --> 00:03:35,365
+Pero te ha quitado el domingo.
+
+51
+00:03:38,047 --> 00:03:41,029
+Pega el mensaje, sin nombres, y debajo pones esto.
+
+52
+00:03:41,491 --> 00:03:42,720
+Mi jefe me escribe esto.
+
+53
+00:03:43,182 --> 00:03:45,221
+Mañana no puedo ir antes, pero el martes sí.
+
+54
+00:03:45,685 --> 00:03:47,556
+Ayúdame a decirlo en tres frases.
+
+55
+00:03:48,018 --> 00:03:51,017
+Educado, firme y sin pedir perdón.
+
+56
+00:03:51,479 --> 00:03:52,812
+No inventes ningún motivo.
+
+57
+00:03:54,675 --> 00:03:55,537
+Y salió esto.
+
+58
+00:03:55,999 --> 00:03:57,960
+Hola. Mañana no puedo entrar antes.
+
+59
+00:03:58,422 --> 00:04:01,323
+El martes sí puedo llegar una hora antes, si te sirve.
+
+60
+00:04:01,786 --> 00:04:03,527
+Dime algo y me organizo.
+
+61
+00:04:05,589 --> 00:04:07,376
+Sin rabia. Sin rodillas.
+
+62
+00:04:07,878 --> 00:04:11,902
+Lo que necesitabas no era escribir mejor. Era escribir sin el corazón a mil.
+
+63
+00:04:12,403 --> 00:04:16,682
+Antes de mandarlo, dilo en voz alta. Si no suena a ti, cambia la frase.
+
+64
+00:04:18,445 --> 00:04:21,911
+Y ahora, el móvil boca abajo. Que el domingo todavía es tuyo.
+
+65
+00:04:24,136 --> 00:04:27,013
+Tarea tres. Las cuatro páginas del colegio.
+
+66
+00:04:29,175 --> 00:04:33,413
+Sale del fondo de la mochila. Arrugado, y con una mancha de plátano.
+
+67
+00:04:33,914 --> 00:04:37,082
+Cuatro páginas. Y en alguna parte, una fecha que se te va a pasar.
+
+68
+00:04:38,844 --> 00:04:42,971
+Hazle una foto. Tapa nombres, teléfonos y direcciones. Y escribe.
+
+69
+00:04:43,433 --> 00:04:45,141
+Te paso la foto de una circular.
+
+70
+00:04:45,603 --> 00:04:46,775
+Dime solo tres cosas.
+
+71
+00:04:47,237 --> 00:04:50,084
+Qué tengo que hacer, antes de qué día, y qué hay que llevar.
+
+72
+00:04:50,546 --> 00:04:52,551
+Copia la frase exacta donde lo pone.
+
+73
+00:04:54,414 --> 00:04:56,178
+Cuatro páginas se quedaron en esto.
+
+74
+00:04:56,640 --> 00:04:58,520
+Firmar el permiso de la excursión.
+
+75
+00:04:58,983 --> 00:05:00,353
+Antes del viernes quince.
+
+76
+00:05:00,814 --> 00:05:03,191
+Y llevar agua, gorra y calzado cómodo.
+
+77
+00:05:04,953 --> 00:05:08,957
+¿Por qué le pedimos la frase exacta? Porque a veces se equivoca, y lo dice muy segura.
+
+78
+00:05:09,291 --> 00:05:12,801
+Con la frase delante, tardas diez segundos en comprobarlo.
+
+79
+00:05:13,136 --> 00:05:17,994
+Esto sirve para una circular, para un seguro, o para las normas de la comunidad.
+
+80
+00:05:18,328 --> 00:05:23,046
+Si es una multa, un contrato o algo de salud, que lo mire también una persona que sepa.
+
+81
+00:05:24,740 --> 00:05:27,207
+Mateo fue a la excursión. Con gorra.
+
+82
+00:05:27,625 --> 00:05:30,891
+Parece poca cosa. Pregúntale a un niño que se quedó en clase.
+
+83
+00:05:33,069 --> 00:05:36,171
+La cuarta descubrió un hueco que nadie había visto.
+
+84
+00:05:38,385 --> 00:05:41,640
+Tarea cuatro. Los turnos, y quién recoge al niño.
+
+85
+00:05:43,803 --> 00:05:47,939
+Dos trabajos. Un colegio. Y un calendario lleno de flechas.
+
+86
+00:05:48,441 --> 00:05:52,349
+Siempre hay un día que no encaja. Y siempre te das cuenta ese mismo día.
+
+87
+00:05:54,111 --> 00:05:55,304
+El niño sale a las cinco.
+
+88
+00:05:55,766 --> 00:05:59,766
+Yo trabajo de siete a tres, pero miércoles y viernes, de tres a once.
+
+89
+00:06:00,228 --> 00:06:02,634
+Su madre termina a las seis lunes y miércoles.
+
+90
+00:06:03,096 --> 00:06:04,552
+El resto, a las cuatro.
+
+91
+00:06:05,014 --> 00:06:07,001
+Dime quién puede recogerlo cada día.
+
+92
+00:06:07,463 --> 00:06:08,972
+Avísame si un día no cuadra.
+
+93
+00:06:10,834 --> 00:06:12,286
+Lunes, Julián.
+
+94
+00:06:13,000 --> 00:06:15,481
+Martes y jueves, cualquiera de los dos.
+
+95
+00:06:16,195 --> 00:06:17,709
+Viernes, su madre.
+
+96
+00:06:18,424 --> 00:06:20,921
+Y el miércoles, nadie. De cinco a seis.
+
+97
+00:06:23,603 --> 00:06:26,996
+Una hora. Un niño mirando la puerta del colegio.
+
+98
+00:06:27,750 --> 00:06:31,341
+Mejor saberlo el domingo, que el miércoles a las cinco.
+
+99
+00:06:33,555 --> 00:06:39,060
+Con tres días por delante, hay solución. Un vecino, una tía, el comedor.
+
+100
+00:06:39,477 --> 00:06:42,931
+O el abuelo, que lleva meses esperando que alguien se lo pida.
+
+101
+00:06:45,210 --> 00:06:48,633
+Y queda la quinta. La del peso que no era suyo.
+
+102
+00:06:50,847 --> 00:06:53,096
+Tarea cinco. Todo lo que llevas en la cabeza.
+
+103
+00:06:55,258 --> 00:06:57,200
+Te acuestas. Apagas la luz.
+
+104
+00:06:57,955 --> 00:06:59,784
+Y tu cabeza abre la tienda.
+
+105
+00:07:00,538 --> 00:07:04,558
+El seguro. El dentista. Las bombillas. Lo de Luis.
+
+106
+00:07:06,672 --> 00:07:09,246
+Pulsa el micrófono del teclado. Y habla.
+
+107
+00:07:09,708 --> 00:07:11,957
+Te voy a soltar todo lo que tengo en la cabeza.
+
+108
+00:07:12,419 --> 00:07:13,815
+Sepáralo en tres listas.
+
+109
+00:07:14,277 --> 00:07:14,683
+Hoy.
+
+110
+00:07:15,146 --> 00:07:15,836
+Esta semana.
+
+111
+00:07:16,298 --> 00:07:17,270
+Y lo que no es mío.
+
+112
+00:07:19,232 --> 00:07:23,944
+Julián habló dos minutos, andando hacia el autobús. Desordenado, como hablamos todos.
+
+113
+00:07:25,606 --> 00:07:27,423
+Para hoy, el parte del turno.
+
+114
+00:07:27,885 --> 00:07:32,247
+Y llamar a su madre. No tenía fecha. Pero la había nombrado tres veces.
+
+115
+00:07:32,710 --> 00:07:35,512
+Para esta semana, el seguro, antes del viernes.
+
+116
+00:07:35,974 --> 00:07:37,901
+El dentista, y las bombillas.
+
+117
+00:07:39,862 --> 00:07:42,720
+Y quedaba la tercera lista. Lo que no es mío.
+
+118
+00:07:43,434 --> 00:07:45,405
+Buscarle un sustituto a Luis.
+
+119
+00:07:46,119 --> 00:07:48,357
+Y arreglar la impresora de la oficina.
+
+120
+00:07:49,072 --> 00:07:52,283
+Llevaba semanas cargando con dos cosas que no eran suyas.
+
+121
+00:07:54,796 --> 00:07:58,726
+Esa noche llamó a su madre. Hablaron de nada. Cuarenta minutos.
+
+122
+00:08:01,252 --> 00:08:05,672
+¿Y cuánto tiempo es todo esto? Vamos a hacer la cuenta. Con números de ejemplo.
+
+123
+00:08:07,333 --> 00:08:10,029
+Veinte minutos a la semana, pensando cenas y compra.
+
+124
+00:08:10,491 --> 00:08:12,883
+Veinte, entre mensajes y papeles.
+
+125
+00:08:13,345 --> 00:08:16,367
+Y veinte más, cuadrando turnos y pendientes.
+
+126
+00:08:16,829 --> 00:08:17,419
+Una hora.
+
+127
+00:08:19,281 --> 00:08:20,798
+Una hora a la semana parece poco.
+
+128
+00:08:21,216 --> 00:08:23,715
+Pero son cincuenta y dos horas al año.
+
+129
+00:08:24,133 --> 00:08:27,839
+Más de dos días enteros con tu hijo. Con sus noches.
+
+130
+00:08:30,821 --> 00:08:35,556
+Mide la tuya. Esta semana, apunta cuánto tardas. La que viene, con ayuda.
+
+131
+00:08:36,058 --> 00:08:40,230
+Si no ganas tiempo con una tarea, quítala. No hay que usar la máquina para todo.
+
+132
+00:08:41,991 --> 00:08:46,501
+Y ahora viene la trampa. Vas a recuperar una hora, y alguien va a querer llenarla.
+
+133
+00:08:46,835 --> 00:08:50,181
+Otro recado. Otro favor. Otro rato de pantalla.
+
+134
+00:08:51,775 --> 00:08:54,233
+Así que ponle nombre antes de tenerla.
+
+135
+00:08:54,736 --> 00:08:59,204
+En el calendario. Con rotulador. Miércoles, siete de la tarde. Mateo.
+
+136
+00:09:01,266 --> 00:09:04,031
+¿Te acuerdas de la tarea que no hace ninguna máquina?
+
+137
+00:09:06,146 --> 00:09:07,064
+Estar.
+
+138
+00:09:07,986 --> 00:09:11,746
+La inteligencia artificial te hace la lista, el mensaje y el calendario.
+
+139
+00:09:12,312 --> 00:09:15,593
+Pero no conoce el olor del pelo de tu hijo, cuando sale de la ducha.
+
+140
+00:09:18,218 --> 00:09:22,659
+Viernes. Julián llega a las once y media. La casa huele a pizza.
+
+141
+00:09:23,223 --> 00:09:26,461
+Mateo se ha quedado dormido en el sofá, con harina en la nariz.
+
+142
+00:09:28,586 --> 00:09:32,027
+Pero el sábado no hay lista que hacer. Ni mensaje que contestar.
+
+143
+00:09:32,445 --> 00:09:36,557
+Hay una peli, una manta, y un niño que pregunta: ¿hoy te quedas?
+
+144
+00:09:36,975 --> 00:09:37,675
+Hoy me quedo.
+
+145
+00:09:40,553 --> 00:09:44,349
+Elige una tarea. Solo una. Y haz la prueba esta noche.
+
+146
+00:09:44,851 --> 00:09:49,908
+Los cinco encargos están en la descripción, para copiar y pegar. Y también la guía gratis.
+
+147
+00:09:50,410 --> 00:09:54,218
+Y dime en los comentarios: si mañana te regalan una hora, ¿con quién la pasas?
+
+148
+00:09:56,081 --> 00:09:57,978
+Que la máquina haga lo repetitivo.
+
+149
+00:09:58,356 --> 00:09:59,988
+Y tú, vuelve a vivir.

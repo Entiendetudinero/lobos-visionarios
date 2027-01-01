@@ -1,0 +1,1291 @@
+1
+00:00:00,120 --> 00:00:03,844
+Esta mujer lleva diez minutos delante de una puerta.
+
+2
+00:00:04,928 --> 00:00:06,887
+Y no se atreve a abrirla.
+
+3
+00:00:08,889 --> 00:00:11,684
+Da una vuelta a la manzana. Y luego, otra.
+
+4
+00:00:13,019 --> 00:00:16,695
+En el bolsillo lleva un papel doblado. Le tiemblan las manos.
+
+5
+00:00:18,429 --> 00:00:20,235
+A la tercera vuelta, entra.
+
+6
+00:00:21,835 --> 00:00:23,954
+Minutos después, sale sonriendo.
+
+7
+00:00:25,788 --> 00:00:29,786
+¿Qué pone en ese papel? Lo vas a saber. Y vas a escribir el tuyo.
+
+8
+00:00:31,220 --> 00:00:34,225
+Siete días. Una hora al día. Nada más.
+
+9
+00:00:35,459 --> 00:00:38,747
+Quédate hasta el final, porque esa puerta también es la tuya.
+
+10
+00:00:40,380 --> 00:00:43,974
+Pero hace una semana, esta mujer no salía ni de la cocina.
+
+11
+00:00:45,608 --> 00:00:47,145
+Siete días antes.
+
+12
+00:00:49,360 --> 00:00:52,338
+Tienes cincuenta años. Treinta trabajando.
+
+13
+00:00:53,092 --> 00:00:54,739
+Y hoy nadie te ha llamado.
+
+14
+00:00:57,621 --> 00:01:00,721
+Miras el móvil, por si se ha quedado sin volumen.
+
+15
+00:01:01,435 --> 00:01:02,949
+No. Tiene volumen.
+
+16
+00:01:05,363 --> 00:01:06,549
+No te falta experiencia.
+
+17
+00:01:07,051 --> 00:01:09,248
+Te falta que alguien te enseñe la herramienta nueva.
+
+18
+00:01:10,530 --> 00:01:14,635
+Y vamos a ver qué se puede construir. Sin promesas. Con el trabajo a la vista.
+
+19
+00:01:16,597 --> 00:01:22,009
+En España, más de la mitad de los parados de más de cincuenta años llevan más de un año buscando.
+
+20
+00:01:22,512 --> 00:01:25,197
+Lo dicen los datos del propio servicio de empleo.
+
+21
+00:01:25,699 --> 00:01:27,902
+Así que no. No te lo estás imaginando.
+
+22
+00:01:29,665 --> 00:01:34,888
+En un vídeo sobre emigrar, una persona de cincuenta y cinco años dejó este comentario.
+
+23
+00:01:35,643 --> 00:01:38,606
+En Colombia ya era viejo para trabajar.
+
+24
+00:01:39,319 --> 00:01:42,189
+Más de mil personas le dieron a me gusta.
+
+25
+00:01:44,004 --> 00:01:47,811
+Más de mil personas que leyeron esa frase, y pensaron: yo también.
+
+26
+00:01:50,235 --> 00:01:52,304
+No te voy a decir que sé lo que sientes.
+
+27
+00:01:52,807 --> 00:01:56,440
+Pero sé lo que es empezar en un sitio donde nadie conoce tu nombre.
+
+28
+00:01:56,942 --> 00:02:01,243
+He trabajado en cocina, en reparto y en obra. Y he llegado a casa sin nada que dar.
+
+29
+00:02:03,005 --> 00:02:06,288
+Y si algo he aprendido de empezar de cero, es esto.
+
+30
+00:02:06,789 --> 00:02:08,987
+De cero no empieza nadie.
+
+31
+00:02:09,910 --> 00:02:13,513
+Empiezas con todo lo que ya sabes. Lo que pasa es que nadie te lo ha ordenado.
+
+32
+00:02:15,274 --> 00:02:17,795
+Y eso vamos a hacer hoy. Ordenarlo.
+
+33
+00:02:19,658 --> 00:02:21,279
+Antes de empezar, tres reglas.
+
+34
+00:02:21,741 --> 00:02:25,392
+Regla uno. Todo lo de hoy se puede hacer gratis, y con el móvil.
+
+35
+00:02:25,854 --> 00:02:29,539
+Dos. La mujer del ejemplo se llama Gloria, y es inventada.
+
+36
+00:02:30,001 --> 00:02:35,607
+Los encargos a la inteligencia artificial, no. Los hemos probado con Claude, y vas a ver lo que contestó.
+
+37
+00:02:36,070 --> 00:02:38,825
+Y tres. Si algo no funciona, también te lo cuento.
+
+38
+00:02:40,587 --> 00:02:42,584
+Gloria tiene cincuenta y cinco años.
+
+39
+00:02:43,087 --> 00:02:45,840
+Ha pasado veintidós en el mostrador de una tienda de muebles.
+
+40
+00:02:46,343 --> 00:02:50,023
+La tienda cerró en marzo. Y ella se cerró un poco con la tienda.
+
+41
+00:02:51,885 --> 00:02:55,885
+Ha mandado cuarenta currículums. Le han contestado dos.
+
+42
+00:02:56,639 --> 00:02:59,269
+Las dos veces, un mensaje automático.
+
+43
+00:03:00,022 --> 00:03:02,416
+Y una noche se lo pregunta en voz baja.
+
+44
+00:03:03,130 --> 00:03:04,408
+¿Y si ya es tarde para mí?
+
+45
+00:03:07,033 --> 00:03:09,441
+Vamos a contestarle. Pero con hechos.
+
+46
+00:03:11,404 --> 00:03:14,957
+Y si ahora mismo piensas: yo con la tecnología no puedo. Espera.
+
+47
+00:03:15,460 --> 00:03:19,984
+Hace unos años no sabías mandar un audio. Hoy mandas audios de cuatro minutos.
+
+48
+00:03:20,446 --> 00:03:25,042
+No aprendiste con un manual. Aprendiste porque al otro lado había alguien que te importaba.
+
+49
+00:03:25,544 --> 00:03:28,307
+Esto es igual. Solo que ahora, lo haces por ti.
+
+50
+00:03:30,469 --> 00:03:32,459
+Día uno. Hoy no se busca trabajo.
+
+51
+00:03:34,820 --> 00:03:36,994
+Casi todo el mundo empieza por el currículum.
+
+52
+00:03:37,496 --> 00:03:41,880
+Y el currículum te hace la peor pregunta de todas. ¿Qué puestos has tenido?
+
+53
+00:03:42,382 --> 00:03:44,281
+Gloria escribe: dependienta.
+
+54
+00:03:44,743 --> 00:03:47,846
+Una palabra. Veintidós años, en una palabra.
+
+55
+00:03:49,808 --> 00:03:52,701
+Así que le damos la vuelta. Que pregunte la máquina.
+
+56
+00:03:53,204 --> 00:04:00,346
+Si nunca lo has hecho, tranquilidad. Te descargas la aplicación. ChatGPT, Gemini o Claude. La que quieras.
+
+57
+00:04:00,847 --> 00:04:05,276
+La versión gratis sirve. Abajo hay un hueco para escribir. Y ya está.
+
+58
+00:04:05,778 --> 00:04:07,390
+No hay nada que puedas romper.
+
+59
+00:04:09,052 --> 00:04:09,795
+Copia esto.
+
+60
+00:04:10,258 --> 00:04:14,160
+Hazme diez preguntas, de una en una, para descubrir qué sé hacer.
+
+61
+00:04:14,622 --> 00:04:17,901
+Pregúntame por problemas que he resuelto, no por mis puestos.
+
+62
+00:04:18,363 --> 00:04:19,223
+Y no me halagues.
+
+63
+00:04:19,685 --> 00:04:24,433
+Esa última frase importa. Si no se la dices, te va a contestar que todo es maravilloso.
+
+64
+00:04:26,195 --> 00:04:27,755
+Mira la primera pregunta que hizo.
+
+65
+00:04:28,218 --> 00:04:31,433
+Piensa en la última vez que alguien llegó enfadado al mostrador.
+
+66
+00:04:31,895 --> 00:04:35,164
+¿Qué había pasado, y qué hiciste tú, paso a paso?
+
+67
+00:04:37,028 --> 00:04:38,046
+Y Gloria se acuerda.
+
+68
+00:04:38,507 --> 00:04:41,323
+La víspera de Nochebuena. Un sofá que llega roto.
+
+69
+00:04:41,825 --> 00:04:44,310
+Y una familia con doce invitados al día siguiente.
+
+70
+00:04:44,812 --> 00:04:46,286
+Gloria no les da un formulario.
+
+71
+00:04:46,748 --> 00:04:49,866
+Busca en la tienda. Queda uno igual, el de la exposición.
+
+72
+00:04:50,368 --> 00:04:53,121
+Y convence a un repartidor que ya se iba a casa.
+
+73
+00:04:53,623 --> 00:04:56,200
+A las nueve de la noche, el sofá estaba en su salón.
+
+74
+00:04:58,080 --> 00:05:00,038
+En su currículum, eso no existe.
+
+75
+00:05:00,602 --> 00:05:03,097
+En la memoria de aquella familia, sí.
+
+76
+00:05:05,724 --> 00:05:09,519
+Otra de las preguntas. ¿Qué te pedían siempre a ti, y no a los demás?
+
+77
+00:05:10,021 --> 00:05:14,585
+A Gloria, las cuentas que no cuadraban. Siempre. Nadie sabía por qué.
+
+78
+00:05:15,087 --> 00:05:18,503
+Ella, sí. Porque no se levantaba de la silla hasta encontrar el error.
+
+79
+00:05:20,366 --> 00:05:21,799
+Y la que más le costó.
+
+80
+00:05:22,324 --> 00:05:25,584
+¿De qué te sientes orgullosa, sin habérselo contado a nadie?
+
+81
+00:05:26,149 --> 00:05:29,140
+Tardó un buen rato en contestar. Tú también vas a tardar.
+
+82
+00:05:29,705 --> 00:05:31,943
+No la saltes. Ahí suele estar lo bueno.
+
+83
+00:05:34,069 --> 00:05:36,505
+Y un truco, si te cuesta escribir. No escribas.
+
+84
+00:05:37,008 --> 00:05:40,620
+Dale al micrófono, y cuéntalo como se lo contarías a una amiga.
+
+85
+00:05:41,122 --> 00:05:45,631
+Con los silencios. Con los enredos. La máquina ordena. Tú, recuerda.
+
+86
+00:05:47,293 --> 00:05:49,823
+Una hora. Diez preguntas. Y para.
+
+87
+00:05:50,347 --> 00:05:51,775
+Que recordar también cansa.
+
+88
+00:05:53,720 --> 00:06:00,365
+Mañana, la máquina le va a devolver cinco líneas. Y hay una palabra que Gloria no va a encontrar por ninguna parte.
+
+89
+00:06:02,580 --> 00:06:05,688
+Día dos. De recuerdos, a herramientas.
+
+90
+00:06:08,051 --> 00:06:10,420
+Ahora tienes diez historias sueltas.
+
+91
+00:06:10,882 --> 00:06:14,353
+Y una historia suelta no paga una factura. Hay que ponerle nombre.
+
+92
+00:06:15,914 --> 00:06:16,832
+Segundo encargo.
+
+93
+00:06:17,295 --> 00:06:20,726
+Con mis respuestas, haz una lista de cinco cosas que sé resolver.
+
+94
+00:06:21,187 --> 00:06:24,187
+Al lado de cada una, la historia que lo demuestra.
+
+95
+00:06:24,649 --> 00:06:26,633
+Si algo no lo he contado, no lo pongas.
+
+96
+00:06:28,395 --> 00:06:30,522
+Y con las respuestas de Gloria, salió esto.
+
+97
+00:06:30,900 --> 00:06:32,330
+Calmar a un cliente enfadado.
+
+98
+00:06:32,708 --> 00:06:35,051
+Coordinar entregas que no cuadran.
+
+99
+00:06:35,429 --> 00:06:38,210
+Cobrar una deuda, sin perder al cliente.
+
+100
+00:06:38,588 --> 00:06:40,299
+Enseñar el oficio a gente nueva.
+
+101
+00:06:40,677 --> 00:06:43,456
+Y encontrar el error, antes de que salga por la puerta.
+
+102
+00:06:45,534 --> 00:06:47,507
+Otra vez. Despacio.
+
+103
+00:06:47,969 --> 00:06:50,072
+¿Tú ves ahí la palabra dependienta?
+
+104
+00:06:50,534 --> 00:06:53,170
+No está. Porque nunca fue solo eso.
+
+105
+00:06:56,052 --> 00:06:59,469
+Ahora, cuidado. Aquí es donde estas máquinas se vienen arriba.
+
+106
+00:06:59,803 --> 00:07:05,613
+Gloria ha enseñado el oficio a dos compañeras. Y una máquina puede convertir eso en: jefa de equipo.
+
+107
+00:07:05,947 --> 00:07:07,143
+Bórralo. Siempre.
+
+108
+00:07:07,477 --> 00:07:13,837
+Porque en la entrevista te van a preguntar por ese equipo. Y te vas a quedar en blanco, por una mentira que ni siquiera es tuya.
+
+109
+00:07:15,432 --> 00:07:20,001
+Con la lista limpia, ponle a cada cosa una dirección. ¿Quién tiene hoy ese problema?
+
+110
+00:07:20,419 --> 00:07:24,870
+Calmar a un cliente enfadado. Una clínica. Un taller. Un hotel.
+
+111
+00:07:25,288 --> 00:07:29,087
+Coordinar entregas. Una floristería. Una empresa de reformas.
+
+112
+00:07:29,505 --> 00:07:34,667
+De pronto ya no buscas trabajo de dependienta. Buscas sitios con ese problema. Y son muchos más.
+
+113
+00:07:36,546 --> 00:07:39,619
+Y haz una cosa más, que no lleva inteligencia artificial.
+
+114
+00:07:40,143 --> 00:07:45,191
+Enséñale la lista a alguien que haya trabajado contigo. Y pregúntale: ¿qué falta?
+
+115
+00:07:45,756 --> 00:07:47,224
+Casi siempre falta lo mejor.
+
+116
+00:07:47,749 --> 00:07:49,989
+Eso que haces tan fácil, que ya ni lo ves.
+
+117
+00:07:52,214 --> 00:07:57,124
+Antes de seguir, tres fallos que comete casi todo el mundo. Y son fáciles de arreglar.
+
+118
+00:07:57,626 --> 00:08:01,051
+El primero. Pedirlo todo de golpe, en una sola frase.
+
+119
+00:08:01,554 --> 00:08:04,794
+Hazme un currículum. Y sale uno que podría ser de cualquiera.
+
+120
+00:08:06,355 --> 00:08:08,266
+Compáralo. Hazme un currículum.
+
+121
+00:08:08,729 --> 00:08:14,914
+Con esto otro. Hazme un currículum para esta oferta, con estas cinco cosas. Y pregúntame lo que te falte.
+
+122
+00:08:15,377 --> 00:08:19,410
+Pregúntame lo que te falte. Guárdate esa frase. Vale para todo.
+
+123
+00:08:21,272 --> 00:08:23,784
+El segundo. Quedarse con la primera respuesta.
+
+124
+00:08:24,287 --> 00:08:31,179
+La primera es un borrador. Dile: más corto. Dile: más sencillo. Dile: así no hablo yo.
+
+125
+00:08:31,682 --> 00:08:33,541
+No se cansa. Y no se ofende.
+
+126
+00:08:35,203 --> 00:08:36,860
+Y el tercero. Contárselo todo.
+
+127
+00:08:37,193 --> 00:08:42,021
+Tu número de documento, tu cuenta del banco, tu historia médica. Eso no hace falta, nunca.
+
+128
+00:08:42,356 --> 00:08:46,170
+Para escribir un buen currículum le sobra con saber lo que sabes hacer.
+
+129
+00:08:47,584 --> 00:08:51,097
+Y ahora, la oferta. Piden algo que Gloria no tiene.
+
+130
+00:08:53,310 --> 00:08:55,527
+Día tres. Ahora sí, el currículum.
+
+131
+00:08:57,891 --> 00:09:00,591
+Busca una oferta. Una. No cuarenta.
+
+132
+00:09:01,052 --> 00:09:04,088
+Una que puedas hacer, aunque no cumplas todo lo que pide.
+
+133
+00:09:05,650 --> 00:09:08,727
+Y no busques tu puesto de antes. Busca lo que sabes hacer.
+
+134
+00:09:09,229 --> 00:09:13,502
+Recepción. Atención al cliente. Coordinación. Administración.
+
+135
+00:09:14,004 --> 00:09:20,462
+Pídele a la máquina diez nombres distintos para lo mismo. Hay trabajos tuyos escondidos detrás de una palabra que no conoces.
+
+136
+00:09:22,224 --> 00:09:25,768
+Gloria elige esta. Recepción, en una clínica dental.
+
+137
+00:09:26,230 --> 00:09:28,572
+Atender el teléfono, llevar la agenda, y cobrar.
+
+138
+00:09:29,034 --> 00:09:32,688
+Y piden experiencia en clínicas. Gloria no la tiene.
+
+139
+00:09:33,150 --> 00:09:35,255
+Aquí es donde mucha gente cierra la página.
+
+140
+00:09:37,116 --> 00:09:38,951
+Pero mira bien lo que hay debajo.
+
+141
+00:09:39,454 --> 00:09:44,421
+Gente nerviosa en un mostrador. Una agenda que no cuadra. Y cobrar, sin que nadie se enfade.
+
+142
+00:09:44,884 --> 00:09:45,450
+¿Te suena?
+
+143
+00:09:47,428 --> 00:09:48,387
+Tercer encargo.
+
+144
+00:09:48,849 --> 00:09:52,917
+Esta es mi lista, y esta es la oferta. Dime qué cumplo y qué no cumplo.
+
+145
+00:09:53,379 --> 00:09:55,686
+Dime también qué pregunta difícil me van a hacer.
+
+146
+00:09:56,148 --> 00:10:00,057
+Después, escribe mi currículum en una página. Sin inventar nada.
+
+147
+00:10:01,819 --> 00:10:05,676
+Antes ponía esto. Dependienta. Tareas propias del puesto.
+
+148
+00:10:06,055 --> 00:10:11,973
+Y ahora pone esto. Veintidós años de mostrador y teléfono. Agenda de entregas, incidencias y cobros.
+
+149
+00:10:12,351 --> 00:10:14,940
+Es la misma mujer. Son las mismas manos.
+
+150
+00:10:15,318 --> 00:10:16,920
+Lo que cambia es que ahora se ve.
+
+151
+00:10:19,098 --> 00:10:21,221
+¿Y la pregunta incómoda? También salió.
+
+152
+00:10:21,722 --> 00:10:25,687
+Nunca ha usado un programa de citas de clínica. ¿Qué se hace con eso?
+
+153
+00:10:26,189 --> 00:10:27,890
+Se dice. Tal cual.
+
+154
+00:10:28,352 --> 00:10:33,818
+No he usado el vuestro. He usado otros dos, y el último lo tenía dominado en una semana.
+
+155
+00:10:35,680 --> 00:10:39,915
+¿Y si hay un hueco? Dos años en los que no trabajabas, porque cuidabas a tu madre.
+
+156
+00:10:40,480 --> 00:10:43,937
+No es un hueco. Son dos años trabajando sin sueldo.
+
+157
+00:10:44,502 --> 00:10:50,168
+Se pone en una línea, y sin pedir perdón. Cuidado de un familiar. Y las fechas.
+
+158
+00:10:52,593 --> 00:10:54,892
+Y una duda que sale siempre. ¿Pongo la edad?
+
+159
+00:10:55,395 --> 00:10:59,665
+En España nadie te obliga a poner la edad en el currículum. Ni la foto.
+
+160
+00:11:00,127 --> 00:11:03,751
+No es esconderse. Es elegir por dónde te conocen primero.
+
+161
+00:11:05,813 --> 00:11:09,689
+Una sola página. Una sola oferta. Una hora.
+
+162
+00:11:10,255 --> 00:11:11,244
+Y a dormir.
+
+163
+00:11:13,089 --> 00:11:16,323
+Ya tiene currículum. Falta lo que da miedo de verdad.
+
+164
+00:11:18,537 --> 00:11:20,294
+Día cuatro. Que alguien lo lea.
+
+165
+00:11:22,656 --> 00:11:27,128
+Un currículum solo, en un buzón con trescientos más, es una botella en el mar.
+
+166
+00:11:27,631 --> 00:11:29,617
+Necesita una mano que lo lleve.
+
+167
+00:11:31,479 --> 00:11:32,668
+Cuarto encargo.
+
+168
+00:11:33,130 --> 00:11:36,680
+Escribe un mensaje de cinco líneas para la persona que lleva esa clínica.
+
+169
+00:11:37,142 --> 00:11:38,680
+Cuenta una sola historia mía.
+
+170
+00:11:39,142 --> 00:11:41,370
+Y termina con una pregunta fácil de contestar.
+
+171
+00:11:43,032 --> 00:11:45,911
+Hola. He visto que hace falta alguien en recepción.
+
+172
+00:11:46,289 --> 00:11:50,508
+Unas Navidades conseguí un sofá, para una familia con doce invitados.
+
+173
+00:11:50,886 --> 00:11:53,178
+A las nueve de la noche estaba en su salón.
+
+174
+00:11:53,556 --> 00:11:55,922
+Vengo de una tienda, no de una clínica.
+
+175
+00:11:56,300 --> 00:11:58,839
+Pero sé qué hacer cuando alguien llega nervioso.
+
+176
+00:11:59,218 --> 00:12:01,298
+¿Puedo pasarme diez minutos esta semana?
+
+177
+00:12:03,676 --> 00:12:06,742
+Ahora, en voz alta. Como si se lo dijeras a la cara.
+
+178
+00:12:07,243 --> 00:12:09,659
+Si hay una palabra que tú no dirías, cámbiala.
+
+179
+00:12:10,161 --> 00:12:14,635
+Si pone: me dirijo a usted, fuera. Tú no te diriges a nadie. Tú hablas.
+
+180
+00:12:16,397 --> 00:12:19,465
+Y antes de ir, ensaya. Que la máquina haga de jefa.
+
+181
+00:12:19,966 --> 00:12:25,427
+Pídele que te haga una pregunta dura cada vez, que espere tu respuesta, y que te diga qué ha quedado flojo.
+
+182
+00:12:25,930 --> 00:12:29,455
+A nosotros nos hizo esta. ¿No se va a aburrir aquí, con tanta experiencia?
+
+183
+00:12:29,958 --> 00:12:33,202
+Duele, ¿verdad? Pues mejor que te duela hoy, en tu cocina.
+
+184
+00:12:35,064 --> 00:12:38,151
+Y la respuesta no te la escribe nadie. La tienes tú.
+
+185
+00:12:38,529 --> 00:12:40,967
+Me aburría en casa. Aquí hay gente.
+
+186
+00:12:43,246 --> 00:12:46,889
+Ahora viene lo que más cuesta. Y ninguna máquina lo hace por ti.
+
+187
+00:12:47,453 --> 00:12:50,214
+Mandarlo. O mejor todavía, ir.
+
+188
+00:12:50,780 --> 00:12:53,666
+Puede que te digan que no. Puede que no te digan nada.
+
+189
+00:12:54,231 --> 00:12:57,340
+Pero hoy no has mandado un papel. Has contado quién eres.
+
+190
+00:12:59,665 --> 00:13:04,223
+¿Y si no contestan? Espera cinco días, y escribe una vez más. Una.
+
+191
+00:13:04,641 --> 00:13:07,621
+Hola, soy Gloria, la del sofá. ¿Pudiste ver mi mensaje?
+
+192
+00:13:08,039 --> 00:13:10,742
+¿Ves? Nadie se olvida de una historia así.
+
+193
+00:13:12,821 --> 00:13:16,412
+Y avisa a tu gente. A cinco personas que te hayan visto trabajar.
+
+194
+00:13:16,914 --> 00:13:19,446
+No les pidas trabajo. Pídeles algo más fácil.
+
+195
+00:13:19,947 --> 00:13:22,040
+Si oyes algo de esto, acuérdate de mí.
+
+196
+00:13:24,003 --> 00:13:25,902
+Para un momento. Respira.
+
+197
+00:13:26,467 --> 00:13:29,756
+Hasta aquí, todo depende de que alguien te abra una puerta.
+
+198
+00:13:31,981 --> 00:13:34,063
+¿Y si mientras tanto, te haces una pequeña?
+
+199
+00:13:34,481 --> 00:13:37,486
+Pequeña de verdad. Del tamaño de una mesa de cocina.
+
+200
+00:13:39,664 --> 00:13:41,902
+Día cinco. Algo que puedas cobrar.
+
+201
+00:13:44,264 --> 00:13:46,818
+No hablo de montar una empresa. Ni de dejarlo todo.
+
+202
+00:13:47,320 --> 00:13:50,212
+Hablo de un problema de otra persona, que tú resuelves en unas horas.
+
+203
+00:13:51,874 --> 00:13:52,889
+Quinto encargo.
+
+204
+00:13:53,351 --> 00:13:56,938
+De mi lista, propón tres servicios pequeños para negocios de mi barrio.
+
+205
+00:13:57,400 --> 00:14:00,076
+Que se hagan con un móvil, en menos de dos horas al día.
+
+206
+00:14:00,538 --> 00:14:02,444
+Y dime también qué puede salir mal.
+
+207
+00:14:04,106 --> 00:14:08,300
+Uno. Contestar los mensajes y las citas de un negocio que no da abasto.
+
+208
+00:14:08,762 --> 00:14:11,512
+Dos. Llamar a quien pidió precio, y no volvió.
+
+209
+00:14:11,975 --> 00:14:15,401
+Y tres. Reclamar facturas atrasadas, con buenas maneras.
+
+210
+00:14:17,262 --> 00:14:18,829
+Piensa en la peluquería de tu calle.
+
+211
+00:14:19,332 --> 00:14:22,728
+Las manos en la cabeza de una clienta. Y el móvil, sonando.
+
+212
+00:14:23,230 --> 00:14:26,315
+Cada mensaje que no contesta, puede ser una cita que se va a otro sitio.
+
+213
+00:14:28,078 --> 00:14:31,005
+Gloria se queda con el primero. Contestar mensajes.
+
+214
+00:14:31,383 --> 00:14:34,373
+Lo ha hecho veintidós años. Solo que de pie.
+
+215
+00:14:36,251 --> 00:14:39,265
+¿Y dónde entra la inteligencia artificial? En lo que se repite.
+
+216
+00:14:39,767 --> 00:14:45,660
+El horario. Los precios. Cómo llegar. Le das esos datos una vez, y te prepara las respuestas.
+
+217
+00:14:46,163 --> 00:14:49,212
+Gloria las lee, las cambia, y las manda.
+
+218
+00:14:50,774 --> 00:14:54,680
+Pero si alguien escribe: me habéis quemado el pelo, y me caso el sábado…
+
+219
+00:14:55,394 --> 00:14:58,956
+Ahí la máquina no toca nada. Ahí entra Gloria.
+
+220
+00:14:59,710 --> 00:15:04,477
+Lo repetitivo, la máquina. Lo delicado, la persona.
+
+221
+00:15:06,692 --> 00:15:11,298
+Mira cómo sería una mañana. A las nueve, lee los mensajes que llegaron de noche.
+
+222
+00:15:11,760 --> 00:15:15,778
+A las nueve y cuarto, la máquina prepara un borrador para los que se repiten.
+
+223
+00:15:16,240 --> 00:15:18,946
+A y media, ella revisa, cambia y envía.
+
+224
+00:15:19,408 --> 00:15:23,989
+A menos diez, apunta las citas. Y si ha pasado algo raro, avisa a Marisa.
+
+225
+00:15:24,450 --> 00:15:26,760
+Y a las diez, el día es suyo.
+
+226
+00:15:28,723 --> 00:15:32,243
+¿Y qué puede salir mal? Lo primero de su lista: los datos de los clientes.
+
+227
+00:15:32,577 --> 00:15:39,497
+Nombres, teléfonos, lo que te cuentan. Eso no se copia en una inteligencia artificial, si el negocio no te ha dado permiso.
+
+228
+00:15:39,831 --> 00:15:41,780
+Quita los nombres. Se trabaja igual de bien.
+
+229
+00:15:43,094 --> 00:15:47,202
+Queda una pregunta, y casi todos la contestan mal. ¿Cuánto vale tu tiempo?
+
+230
+00:15:49,416 --> 00:15:51,462
+Día seis. La cuenta, delante de ti.
+
+231
+00:15:53,825 --> 00:15:57,900
+En este punto mucha gente se hace daño. Pone el precio con miedo.
+
+232
+00:15:58,653 --> 00:16:00,795
+Cobra poco, para que no le digan que no.
+
+233
+00:16:01,549 --> 00:16:04,260
+Y acaba trabajando más horas que antes, por menos.
+
+234
+00:16:06,274 --> 00:16:10,391
+Vamos a hacerla juntos. Con números de ejemplo. Tú, pon los tuyos.
+
+235
+00:16:10,853 --> 00:16:13,084
+Una hora al día, cinco días. Cinco horas.
+
+236
+00:16:13,546 --> 00:16:16,918
+Más una, para preparar y revisar. Seis a la semana.
+
+237
+00:16:17,380 --> 00:16:20,858
+Multiplica por cuatro semanas. Son veinticuatro horas al mes.
+
+238
+00:16:21,320 --> 00:16:23,658
+A quince dólares la hora, son trescientos sesenta.
+
+239
+00:16:25,521 --> 00:16:27,325
+Pero eso no es lo que te queda.
+
+240
+00:16:28,208 --> 00:16:32,233
+Aparta, por ejemplo, un treinta por ciento para impuestos y gastos. Ciento ocho.
+
+241
+00:16:32,696 --> 00:16:34,402
+Te quedan doscientos cincuenta y dos.
+
+242
+00:16:34,863 --> 00:16:38,239
+Entre veinticuatro horas, son diez dólares y medio la hora.
+
+243
+00:16:38,702 --> 00:16:40,482
+Esa es la verdad de tu precio.
+
+244
+00:16:42,644 --> 00:16:44,632
+¿Te compensa? Eso solo lo sabes tú.
+
+245
+00:16:45,134 --> 00:16:48,461
+Si la respuesta es no, sube el precio, o baja las horas.
+
+246
+00:16:48,963 --> 00:16:53,343
+Pero decídelo hoy. No dentro de tres meses, y con el cuerpo roto.
+
+247
+00:16:55,306 --> 00:17:00,196
+Y una cosa seria. Cobrar por tu cuenta tiene sus normas, y cambian en cada país.
+
+248
+00:17:00,530 --> 00:17:04,455
+Si recibes una ayuda o un subsidio, pregunta antes de facturar nada.
+
+249
+00:17:04,790 --> 00:17:08,124
+Una mañana preguntando te puede ahorrar un disgusto de un año.
+
+250
+00:17:08,457 --> 00:17:14,610
+Y esto no se lo preguntes solo a la máquina. Aquí, una persona. Una asesoría, o tu oficina de empleo.
+
+251
+00:17:16,304 --> 00:17:18,509
+Y la oferta cabe en cuatro frases.
+
+252
+00:17:18,887 --> 00:17:21,666
+Hola, Marisa. ¿Te quito de encima los mensajes de la mañana?
+
+253
+00:17:22,045 --> 00:17:24,564
+Cinco días. Tú cortas el pelo, y yo contesto.
+
+254
+00:17:24,941 --> 00:17:27,148
+La primera semana, a mitad de precio.
+
+255
+00:17:27,527 --> 00:17:30,756
+Si te sirve, seguimos. Y si no, tan amigas.
+
+256
+00:17:32,633 --> 00:17:35,847
+Fíjate. No dice inteligencia artificial por ninguna parte.
+
+257
+00:17:36,350 --> 00:17:39,955
+A Marisa le da igual cómo lo hagas. Marisa quiere las manos libres.
+
+258
+00:17:41,917 --> 00:17:45,798
+Y ponlo por escrito. No hace falta un abogado. Hace falta un mensaje.
+
+259
+00:17:46,300 --> 00:17:50,553
+Qué hago. Qué días. Cuánto cuesta. Y qué no entra en el precio.
+
+260
+00:17:51,055 --> 00:17:57,211
+Esa última línea evita casi todas las discusiones. Porque el favor pequeñito de hoy, el mes que viene, es otra hora.
+
+261
+00:17:58,692 --> 00:18:02,531
+Dóblalo. Y al bolsillo. Ese es el papel del principio.
+
+262
+00:18:04,365 --> 00:18:06,767
+Y ahora ya sabes de quién era la puerta.
+
+263
+00:18:08,601 --> 00:18:12,988
+Gloria, delante de la peluquería. Con la mano en el pomo. Y sin entrar.
+
+264
+00:18:14,622 --> 00:18:17,068
+Da una vuelta a la manzana. Y luego, otra.
+
+265
+00:18:18,213 --> 00:18:21,271
+Es normal. Lleva meses oyendo que no.
+
+266
+00:18:22,805 --> 00:18:26,430
+A la tercera vuelta, entra. Eso también cuenta como trabajo.
+
+267
+00:18:27,927 --> 00:18:31,548
+Marisa coge el papel. Lo lee. Y se queda callada.
+
+268
+00:18:34,831 --> 00:18:39,515
+¿Y si te dice que no? Pregúntale una cosa. ¿Qué es lo que más tiempo te quita?
+
+269
+00:18:40,018 --> 00:18:43,560
+Y calla. Lo que te conteste, puede ser tu próximo servicio.
+
+270
+00:18:45,622 --> 00:18:48,047
+Día siete. Qué ha salido bien, y qué no.
+
+271
+00:18:50,409 --> 00:18:53,246
+Domingo. Un café. Y la verdad.
+
+272
+00:18:54,000 --> 00:18:57,665
+Ahora vendría la parte en la que a Gloria la llaman al día siguiente.
+
+273
+00:18:58,419 --> 00:19:01,019
+Y gana una fortuna, desde una playa.
+
+274
+00:19:02,934 --> 00:19:04,472
+No te lo voy a contar.
+
+275
+00:19:05,394 --> 00:19:08,497
+Gloria es inventada. Y la vida no funciona así.
+
+276
+00:19:10,859 --> 00:19:13,561
+Lo que hay de verdad, después de siete horas, es esto.
+
+277
+00:19:13,940 --> 00:19:16,848
+Una lista de cinco cosas que sabe resolver, con su prueba.
+
+278
+00:19:17,226 --> 00:19:20,263
+Un currículum de una página, para una oferta concreta.
+
+279
+00:19:20,641 --> 00:19:22,158
+Un mensaje que suena a ella.
+
+280
+00:19:22,536 --> 00:19:25,002
+Y un servicio pequeño, con su precio hecho.
+
+281
+00:19:26,880 --> 00:19:28,590
+¿Y lo que no hay? También te lo digo.
+
+282
+00:19:29,052 --> 00:19:30,953
+No hay ningún trabajo garantizado.
+
+283
+00:19:31,415 --> 00:19:33,441
+No hay ningún cliente, todavía.
+
+284
+00:19:33,903 --> 00:19:39,153
+Y no hay una máquina que no se equivoque. Por eso, cada línea la lee una persona antes de salir.
+
+285
+00:19:40,735 --> 00:19:47,255
+¿Y Marisa? En nuestra historia, termina de leer, levanta la vista, y dice: déjame pensarlo hasta el lunes.
+
+286
+00:19:48,790 --> 00:19:50,191
+No es un sí.
+
+287
+00:19:52,225 --> 00:19:58,236
+Pero Gloria sale a la calle, y sonríe. Porque esta vez no ha ido a pedir. Ha ido a ofrecer.
+
+288
+00:20:00,715 --> 00:20:04,341
+Y una advertencia, porque cuando uno busca con prisa, hay quien lo huele.
+
+289
+00:20:04,675 --> 00:20:07,336
+Si para darte trabajo te piden dinero, no es un trabajo.
+
+290
+00:20:07,670 --> 00:20:11,842
+Si te piden una foto de tu documento antes de saber ni tu nombre, tampoco.
+
+291
+00:20:12,176 --> 00:20:13,889
+Cierra, y cuéntaselo a alguien.
+
+292
+00:20:15,683 --> 00:20:19,273
+¿Qué haría yo la semana siguiente? Tres cosas, y pequeñas.
+
+293
+00:20:19,775 --> 00:20:22,882
+Tres ofertas más. Una al día, y bien hecha.
+
+294
+00:20:23,385 --> 00:20:25,819
+Cinco negocios visitados. En persona.
+
+295
+00:20:26,320 --> 00:20:29,485
+Y media hora cada noche con la herramienta. Solo media.
+
+296
+00:20:31,248 --> 00:20:33,968
+Haz la cuenta conmigo, que esta sí es bonita.
+
+297
+00:20:34,386 --> 00:20:37,066
+Media hora al día son tres horas y media a la semana.
+
+298
+00:20:37,484 --> 00:20:40,451
+Son quince horas al mes. Y más de ciento ochenta al año.
+
+299
+00:20:40,868 --> 00:20:44,216
+Dentro de un año vas a tener un año más, hagas lo que hagas.
+
+300
+00:20:44,635 --> 00:20:48,131
+La pregunta es si vas a tener también esas ciento ochenta horas.
+
+301
+00:20:51,013 --> 00:20:53,853
+Y si en un mes no se ha movido nada, no es que no valgas.
+
+302
+00:20:54,418 --> 00:20:57,748
+Es que hay que cambiar algo. El barrio, la oferta, o el mensaje.
+
+303
+00:20:58,274 --> 00:21:00,939
+Cambia una cosa cada vez. Así sabrás cuál era.
+
+304
+00:21:03,165 --> 00:21:06,283
+Volvamos a la cocina. A la pregunta de Gloria.
+
+305
+00:21:06,998 --> 00:21:08,276
+¿Y si ya es tarde para mí?
+
+306
+00:21:10,900 --> 00:21:14,637
+Tarde, ¿para qué? ¿Para tener veinte años? Sí. Para eso, sí.
+
+307
+00:21:15,139 --> 00:21:20,347
+Para que alguien respire tranquilo porque estás tú al otro lado del mostrador, para eso no hay edad.
+
+308
+00:21:22,626 --> 00:21:26,289
+¿Te acuerdas del comentario del principio? El de ya era viejo para trabajar.
+
+309
+00:21:26,707 --> 00:21:30,560
+Lo termina contando que hoy tiene trabajo. Y que nadie le pregunta la edad.
+
+310
+00:21:32,737 --> 00:21:34,776
+La máquina escribe más rápido que tú.
+
+311
+00:21:35,341 --> 00:21:38,319
+Pero nunca ha encontrado un sofá a las nueve de la noche.
+
+312
+00:21:41,301 --> 00:21:43,298
+Y hay algo que se nos olvida a todos.
+
+313
+00:21:43,863 --> 00:21:47,458
+Alguien te enseñó a ti. Una jefa, un compañero, tu padre.
+
+314
+00:21:48,023 --> 00:21:50,829
+Alguien se sentó a tu lado y te dijo: mira, se hace así.
+
+315
+00:21:51,393 --> 00:21:53,862
+Treinta años después, esa persona puedes ser tú.
+
+316
+00:21:56,487 --> 00:21:59,674
+Y si esto te devuelve una tarde a la semana, gástala bien.
+
+317
+00:22:00,093 --> 00:22:04,908
+Una cerveza con un amigo. Una película entera, sin mirar el móvil.
+
+318
+00:22:05,326 --> 00:22:07,778
+Nos quedan menos martes de los que creemos.
+
+319
+00:22:10,603 --> 00:22:15,401
+Ahora te toca a ti. Escribe en los comentarios una cosa que sabes resolver. Solo una.
+
+320
+00:22:15,903 --> 00:22:20,128
+Y si conoces a alguien que hoy está mirando un móvil que no suena, mándale este vídeo.
+
+321
+00:22:20,630 --> 00:22:23,271
+La guía gratis para empezar está en la descripción.
+
+322
+00:22:25,233 --> 00:22:27,129
+Que la máquina haga lo repetitivo.
+
+323
+00:22:27,508 --> 00:22:29,140
+Y tú, vuelve a vivir.
