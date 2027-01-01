@@ -22,3 +22,12 @@
 - `"cifras": [["2 HORAS", "cada día", 2, 0.1, "#ff5f6d"]]`: número, qué es, frase, retraso y color.
 - `"lado": "izq"` o `"der"`: dónde se colocan. Por defecto, las burbujas a la derecha y las cifras a la izquierda.
 - Para usar el mismo clip en varias escenas con otro `ini`, copiarlo con otro nombre (`elena-1`, `elena-2`).
+
+## Vídeo largo con la voz clonada (receta del 31 dic 2026, «Empezar de cero a los 50», 20:50)
+1. `voz-clon.py guion.json 0 2` y `1 2` a la vez (unas 2 frases por minuto entre los dos; 300 frases, algo más de 2 h). Cambiar la frase si repite aviso.
+2. `voz-larga.py guion.json carpeta anderson` da los tiempos. `../hyperframes/mesa.py` anima las escenas con `"hf"` (3 s de espera por segundo de vídeo) y se copian a `carpeta/clips`.
+3. `sonido-largo.py carpeta mezcla.wav`: sonido sin aires, silencio antes de cada `{golpe}` (2 min).
+4. `render.js carpeta 4` (20 min) y unir con la mezcla. `"pronto": true` en la 1ª escena quita el fundido desde negro. Mirar los clips enteros: uno de un móvil acababa con una llamada entrante.
+
+### Suspenso (norma de Anderson, 1 ene 2027)
+Abrir con una escena del desenlace sin resolver, decir «quédate hasta el final», volver atrás y cerrar la pregunta solo al final; un gancho al acabar cada parte. Para añadir escenas a un vídeo ya montado no hace falta generarlo entero: se dibujan solo las nuevas (`SOLO=desde,hasta node render.js`), se cortan los tramos viejos por los límites de escena y se rehace el sonido completo.

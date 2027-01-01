@@ -1,0 +1,1566 @@
+[
+ {
+  "clip": "mesa-0",
+  "tono": "intriga",
+  "frases": [
+   "Tu jefe sabe a qué hora llegas.",
+   "{golpe}Tu hijo, no."
+  ],
+  "cola": 1.3,
+  "sinsub": true,
+  "pronto": true,
+  "luz": "eq=gamma=1.08",
+  "k": "a1",
+  "son": {
+   "arranque": "llamada",
+   "energia": 0.1,
+   "ambiente": null
+  },
+  "musica": "cine",
+  "hf": {
+   "t": "entrada",
+   "lineas": [
+    [
+     "Tu jefe sabe",
+     "#ffffff",
+     110,
+     240
+    ],
+    [
+     "a qué hora llegas.",
+     "#ffffff",
+     80,
+     378
+    ],
+    [
+     "Tu hijo, no.",
+     "#ffcf5c",
+     146,
+     560
+    ]
+   ],
+   "seg": [
+    0,
+    "F1"
+   ]
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "p8-f1",
+  "frases": [
+   "Una semana después, es sábado. Y ese niño pregunta lo de siempre. ¿Hoy te quedas?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z1",
+  "son": {
+   "energia": 0.5,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "p9-2",
+  "frases": [
+   "{golpe}Y su padre, por primera vez en meses, no mira el móvil."
+  ],
+  "entrada": 0.5,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z2"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l1-1",
+  "frases": [
+   "Tiene el mismo trabajo. El mismo jefe. Las mismas horas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z3",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "r2-1",
+  "frases": [
+   "Pero ha soltado cinco tareas. Y la quinta le quitó un peso que ni siquiera era suyo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z3"
+ },
+ {
+  "tono": "intriga",
+  "clip": "r3-f2",
+  "frases": [
+   "¿Qué le contesta? La respuesta la tienes al final. Y puede ser la tuya."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z4",
+  "son": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "r4-2",
+  "frases": [
+   "Pero esa semana empezó así."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "z5",
+  "son": {
+   "energia": 0.1,
+   "ambiente": "noche"
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "a2-5",
+  "frases": [
+   "Sales tarde. Llegas tarde."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "a2",
+  "son": {
+   "energia": 0.15,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "j7-1",
+  "frases": [
+   "Y cuando por fin te sientas, todavía queda la cena, el papel del colegio, y ese mensaje que no sabes contestar."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "a2"
+ },
+ {
+  "tono": "calma",
+  "clip": "i1-f1",
+  "frases": [
+   "Abres la puerta de su cuarto despacio."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "a3",
+  "son": {
+   "energia": 0.1,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "a3-f2",
+  "frases": [
+   "{calma}Ya se ha dormido."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a3"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "a4-f1",
+  "frases": [
+   "Hoy no vamos a hablar de ganar más. Vamos a hablar de llegar antes."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a4",
+  "son": {
+   "energia": 0.55,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "j2-2",
+  "frases": [
+   "Cinco tareas que la inteligencia artificial te quita de encima. Gratis, y con el móvil."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "a5-f2",
+  "frases": [
+   "Y no te creas nada. Las hemos probado una por una."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "l6-5",
+  "frases": [
+   "Te enseño el encargo, lo que contestó, y dónde hay que tener cuidado."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "i4-f1",
+  "frases": [
+   "La última tarea no la hace ninguna máquina. Y es la que más vale."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "a5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "l1-5",
+  "frases": [
+   "Este es Julián. Treinta y seis años. Trabaja por turnos, cargando cajas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "b1",
+  "son": {
+   "energia": 0.35,
+   "ambiente": "oficina"
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "k2-f2",
+  "frases": [
+   "Julián es inventado. Su cansancio, no."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "b1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "k4-3",
+  "frases": [
+   "Tiene un hijo de siete años. Se llama Mateo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b2",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "j1-f1",
+  "frases": [
+   "Y Mateo ha dejado de preguntar si hoy llega a tiempo."
+  ],
+  "entrada": 0.02,
+  "cola": 1.5,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "b2"
+ },
+ {
+  "tono": "cercano",
+  "clip": "b3-f3",
+  "frases": [
+   "Coge el móvil. Abre la aplicación que quieras. ChatGPT, Gemini o Claude."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b3",
+  "son": {
+   "energia": 0.55
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "a5-f3",
+  "frases": [
+   "Nosotros hemos usado Claude. La versión gratis de cualquiera te sirve para empezar."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b3"
+ },
+ {
+  "tono": "cercano",
+  "clip": "m5-4",
+  "frases": [
+   "Y vamos a por la primera."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "b3"
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 1,
+   "rot": "TAREA",
+   "previa": "CINCO<br>TAREAS",
+   "titulo": "Qué cenamos hoy"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tarea uno. La pregunta de todos los días."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-1",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "cercano",
+  "clip": "c1-5",
+  "frases": [
+   "Ocho y media. Abres la nevera. La cierras. La vuelves a abrir."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "c1",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "j7-2",
+  "frases": [
+   "No es cocinar lo que cansa. Es decidir. Todos los días, y con la cabeza ya vacía."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "c1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Haz cinco cenas para tres, de lunes a viernes. Veinte minutos como mucho. En casa tengo huevos, arroz y pollo. Dame la lista de la compra por pasillos. Y antes de empezar, pregúntame si hay alergias.",
+   "desde": 1,
+   "marca": 5
+  },
+  "tono": "cercano",
+  "frases": [
+   "Copia esto.",
+   "Haz cinco cenas para tres, de lunes a viernes.",
+   "Veinte minutos como mucho.",
+   "En casa tengo huevos, arroz y pollo.",
+   "Dame la lista de la compra por pasillos.",
+   "Y antes de empezar, pregúntame si hay alergias."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-2",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Las cenas de Julián",
+   "items": [
+    "Lunes: tortilla de calabacín",
+    "Martes: arroz salteado con pollo",
+    "Miércoles: pasta con atún y tomate",
+    "Jueves: tortitas de pollo y queso",
+    "Viernes: pizza casera"
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "tono": "ilusion",
+  "frases": [
+   "Lunes, tortilla de calabacín.",
+   "Martes, arroz salteado con pollo.",
+   "Miércoles, pasta con atún y tomate.",
+   "Jueves, tortitas de pollo y queso.",
+   "Y el viernes, pizza casera. Esa la hace Mateo."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-3",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "c4-f2",
+  "frases": [
+   "La lista sale ordenada. Fruta con fruta, y nevera con nevera."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c4",
+  "son": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "k1-4",
+  "frases": [
+   "Entras, coges, y sales. Sin dar tres vueltas por la leche."
+  ],
+  "entrada": 0.02,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c4"
+ },
+ {
+  "tono": "alerta",
+  "clip": "c5-f3",
+  "frases": [
+   "Cuidado con una cosa. Si en tu casa hay una alergia, mira tú las etiquetas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c5",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "c5-6",
+  "frases": [
+   "La máquina ayuda. Pero la que responde de tu mesa no es ella."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "c5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l5-f2",
+  "frases": [
+   "La siguiente tarea no pesa nada. Y te puede quitar un domingo entero."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y1",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 2,
+   "rot": "TAREA",
+   "titulo": "El mensaje del jefe"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tarea dos. El mensaje que te amarga la noche."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-4",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "house"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l4-f2",
+  "frases": [
+   "Domingo. Nueve y cuarenta de la noche."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "d1",
+  "son": {
+   "energia": 0.12,
+   "ambiente": "noche"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "intriga",
+  "clip": "d1-f2",
+  "frases": [
+   "Mañana ven una hora antes. Urge."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "d1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "k9-f1",
+  "frases": [
+   "No hay un por favor. No hay una pregunta."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "d1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "a5-6",
+  "frases": [
+   "Lo lees cinco veces. Escribes, borras, y vuelves a escribir."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "d1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l3-1",
+  "frases": [
+   "El mensaje dura dos segundos."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d2",
+  "son": {
+   "energia": 0.15
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "d2-3",
+  "frases": [
+   "{golpe}Pero te ha quitado el domingo."
+  ],
+  "entrada": 0.02,
+  "cola": 1.3,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "d2"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Mi jefe me escribe esto. Mañana no puedo ir antes, pero el martes sí. Ayúdame a decirlo en tres frases. Educado, firme y sin pedir perdón. No inventes ningún motivo.",
+   "desde": 1,
+   "marca": 5
+  },
+  "tono": "cercano",
+  "frases": [
+   "Pega el mensaje, sin nombres, y debajo pones esto.",
+   "Mi jefe me escribe esto.",
+   "Mañana no puedo ir antes, pero el martes sí.",
+   "Ayúdame a decirlo en tres frases.",
+   "Educado, firme y sin pedir perdón.",
+   "No inventes ningún motivo."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-5",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "mensaje",
+   "para": "Trabajo",
+   "lineas": [
+    "Hola. Mañana no puedo entrar antes.",
+    "El martes sí puedo llegar una hora antes, si te sirve.",
+    "Dime algo y me organizo."
+   ],
+   "en": [
+    1,
+    2,
+    3
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Y salió esto.",
+   "Hola. Mañana no puedo entrar antes.",
+   "El martes sí puedo llegar una hora antes, si te sirve.",
+   "Dime algo y me organizo."
+  ],
+  "cola": 1.1,
+  "clip": "mesa-6",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "k3-2",
+  "frases": [
+   "Sin rabia. Sin rodillas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5",
+  "son": {
+   "energia": 0.5,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "d1-4",
+  "frases": [
+   "Lo que necesitabas no era escribir mejor. Era escribir sin el corazón a mil."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "a5-f1",
+  "frases": [
+   "Antes de mandarlo, dilo en voz alta. Si no suena a ti, cambia la frase."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d5"
+ },
+ {
+  "tono": "calma",
+  "clip": "d6-f3",
+  "frases": [
+   "Y ahora, el móvil boca abajo. Que el domingo todavía es tuyo."
+  ],
+  "entrada": 0.5,
+  "cola": 1.2,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "d6",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 3,
+   "rot": "TAREA",
+   "titulo": "El papel que nadie lee"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tarea tres. Las cuatro páginas del colegio."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-7",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "cercano",
+  "clip": "e1-f1",
+  "frases": [
+   "Sale del fondo de la mochila. Arrugado, y con una mancha de plátano."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "e1",
+  "son": {
+   "energia": 0.45
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "e1-3",
+  "frases": [
+   "Cuatro páginas. Y en alguna parte, una fecha que se te va a pasar."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "e1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Te paso la foto de una circular. Dime solo tres cosas. Qué tengo que hacer, antes de qué día, y qué hay que llevar. Copia la frase exacta donde lo pone.",
+   "desde": 1,
+   "marca": 4
+  },
+  "tono": "cercano",
+  "frases": [
+   "Hazle una foto. Tapa nombres, teléfonos y direcciones. Y escribe.",
+   "Te paso la foto de una circular.",
+   "Dime solo tres cosas.",
+   "Qué tengo que hacer, antes de qué día, y qué hay que llevar.",
+   "Copia la frase exacta donde lo pone."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-8",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Cuatro páginas, tres líneas",
+   "items": [
+    "Firmar el permiso de la excursión",
+    "Antes del viernes 15",
+    "Llevar agua, gorra y calzado cómodo"
+   ],
+   "en": [
+    1,
+    2,
+    3
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Cuatro páginas se quedaron en esto.",
+   "Firmar el permiso de la excursión.",
+   "Antes del viernes quince.",
+   "Y llevar agua, gorra y calzado cómodo."
+  ],
+  "cola": 0.8,
+  "clip": "mesa-9",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "e4-f3",
+  "frases": [
+   "¿Por qué le pedimos la frase exacta? Porque a veces se equivoca, y lo dice muy segura."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e4",
+  "son": {
+   "energia": 0.4
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "e4-5",
+  "frases": [
+   "Con la frase delante, tardas diez segundos en comprobarlo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e4"
+ },
+ {
+  "tono": "alerta",
+  "clip": "e4-f1",
+  "frases": [
+   "Esto sirve para una circular, para un seguro, o para las normas de la comunidad."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e4"
+ },
+ {
+  "tono": "alerta",
+  "clip": "e4-6",
+  "frases": [
+   "Si es una multa, un contrato o algo de salud, que lo mire también una persona que sepa."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "f4-f2",
+  "frases": [
+   "Mateo fue a la excursión. Con gorra."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "f4-f1",
+  "frases": [
+   "Parece poca cosa. Pregúntale a un niño que se quedó en clase."
+  ],
+  "entrada": 0.02,
+  "cola": 1.3,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "e5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "r4-4",
+  "frases": [
+   "La cuarta descubrió un hueco que nadie había visto."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y2",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 4,
+   "rot": "TAREA",
+   "titulo": "El día que no cuadra"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tarea cuatro. Los turnos, y quién recoge al niño."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-10",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "house"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h6-f2",
+  "frases": [
+   "Dos trabajos. Un colegio. Y un calendario lleno de flechas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "f1",
+  "son": {
+   "energia": 0.45
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "h1-5",
+  "frases": [
+   "Siempre hay un día que no encaja. Y siempre te das cuenta ese mismo día."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "f1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "El niño sale a las cinco. Yo trabajo de siete a tres, pero miércoles y viernes, de tres a once. Su madre termina a las seis lunes y miércoles. El resto, a las cuatro. Dime quién puede recogerlo cada día. Avísame si un día no cuadra.",
+   "desde": 0,
+   "marca": 5
+  },
+  "tono": "cercano",
+  "frases": [
+   "El niño sale a las cinco.",
+   "Yo trabajo de siete a tres, pero miércoles y viernes, de tres a once.",
+   "Su madre termina a las seis lunes y miércoles.",
+   "El resto, a las cuatro.",
+   "Dime quién puede recogerlo cada día.",
+   "Avísame si un día no cuadra."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-11",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Quién recoge a Mateo",
+   "items": [
+    "Lunes: Julián",
+    "Martes y jueves: cualquiera de los dos",
+    "Viernes: su madre",
+    "Miércoles: nadie, de cinco a seis"
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "malos": [
+    3
+   ]
+  },
+  "tono": "intriga",
+  "frases": [
+   "Lunes, Julián.",
+   "Martes y jueves, cualquiera de los dos.",
+   "Viernes, su madre.",
+   "{golpe}Y el miércoles, nadie. De cinco a seis."
+  ],
+  "cola": 1.3,
+  "clip": "mesa-12",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "j1-f3",
+  "frases": [
+   "Una hora. Un niño mirando la puerta del colegio."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "f4",
+  "son": {
+   "energia": 0.12,
+   "ambiente": "ciudad"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "intriga",
+  "clip": "h6-f1",
+  "frases": [
+   "Mejor saberlo el domingo, que el miércoles a las cinco."
+  ],
+  "entrada": 0.02,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "f4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "k3-f3",
+  "frases": [
+   "Con tres días por delante, hay solución. Un vecino, una tía, el comedor."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f5",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "f5-f2",
+  "frases": [
+   "O el abuelo, que lleva meses esperando que alguien se lo pida."
+  ],
+  "entrada": 0.02,
+  "cola": 1.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "f5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "r6-f2",
+  "frases": [
+   "Y queda la quinta. La del peso que no era suyo."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y3",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
+ },
+ {
+  "hf": {
+   "t": "dia",
+   "n": 5,
+   "rot": "TAREA",
+   "titulo": "La cabeza llena"
+  },
+  "tono": "cercano",
+  "frases": [
+   "Tarea cinco. Todo lo que llevas en la cabeza."
+  ],
+  "cola": 1.2,
+  "clip": "mesa-13",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.6,
+   "ambiente": null
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "intriga",
+  "clip": "m3-3",
+  "frases": [
+   "Te acuestas. Apagas la luz."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "g1",
+  "son": {
+   "energia": 0.1,
+   "ambiente": "noche"
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "intriga",
+  "clip": "g1-6",
+  "frases": [
+   "Y tu cabeza abre la tienda."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "g1"
+ },
+ {
+  "tono": "intriga",
+  "clip": "k2-2",
+  "frases": [
+   "El seguro. El dentista. Las bombillas. Lo de Luis."
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "g1"
+ },
+ {
+  "hf": {
+   "t": "chat",
+   "p": "Te voy a soltar todo lo que tengo en la cabeza. Sepáralo en tres listas. Hoy. Esta semana. Y lo que no es mío.",
+   "desde": 1,
+   "marca": 5
+  },
+  "tono": "cercano",
+  "frases": [
+   "Pulsa el micrófono del teclado. Y habla.",
+   "Te voy a soltar todo lo que tengo en la cabeza.",
+   "Sepáralo en tres listas.",
+   "Hoy.",
+   "Esta semana.",
+   "Y lo que no es mío."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-14",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "l2-3",
+  "frases": [
+   "Julián habló dos minutos, andando hacia el autobús. Desordenado, como hablamos todos."
+  ],
+  "entrada": 0.5,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g3",
+  "son": {
+   "energia": 0.4,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Hoy, y esta semana",
+   "items": [
+    "Hoy: el parte del turno",
+    "Hoy: llamar a mamá",
+    "Esta semana: el seguro, antes del viernes",
+    "Esta semana: dentista y bombillas"
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Para hoy, el parte del turno.",
+   "Y llamar a su madre. No tenía fecha. Pero la había nombrado tres veces.",
+   "Para esta semana, el seguro, antes del viernes.",
+   "El dentista, y las bombillas."
+  ],
+  "cola": 1.0,
+  "clip": "mesa-15",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "hf": {
+   "t": "lista",
+   "titulo": "Lo que no es mío",
+   "items": [
+    "Buscarle sustituto a Luis",
+    "La impresora de la oficina"
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "mal": 1
+  },
+  "tono": "intriga",
+  "frases": [
+   "Y quedaba la tercera lista. Lo que no es mío.",
+   "Buscarle un sustituto a Luis.",
+   "Y arreglar la impresora de la oficina.",
+   "Llevaba semanas cargando con dos cosas que no eran suyas."
+  ],
+  "cola": 1.3,
+  "clip": "mesa-16",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "g6-f1",
+  "frases": [
+   "Esa noche llamó a su madre. Hablaron de nada. Cuarenta minutos."
+  ],
+  "entrada": 0.5,
+  "cola": 1.5,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "g6",
+  "son": {
+   "energia": 0.3,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "h3-3",
+  "frases": [
+   "¿Y cuánto tiempo es todo esto? Vamos a hacer la cuenta. Con números de ejemplo."
+  ],
+  "entrada": 0.5,
+  "cola": 0.7,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h1",
+  "son": {
+   "energia": 0.5
+  },
+  "musica": "lofi"
+ },
+ {
+  "hf": {
+   "t": "cuenta",
+   "filas": [
+    [
+     "Cenas y compra",
+     "20 min"
+    ],
+    [
+     "Mensajes y papeles",
+     "20 min"
+    ],
+    [
+     "Turnos y pendientes",
+     "20 min"
+    ],
+    [
+     "Cada semana",
+     "1 hora"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "tono": "cercano",
+  "frases": [
+   "Veinte minutos a la semana, pensando cenas y compra.",
+   "Veinte, entre mensajes y papeles.",
+   "Y veinte más, cuadrando turnos y pendientes.",
+   "Una hora."
+  ],
+  "cola": 0.9,
+  "clip": "mesa-17",
+  "sinsub": true,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "h1-1",
+  "frases": [
+   "Una hora a la semana parece poco."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h3",
+  "son": {
+   "energia": 0.7
+  }
+ },
+ {
+  "tono": "ilusion",
+  "clip": "l7-f2",
+  "frases": [
+   "Pero son cincuenta y dos horas al año."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h3"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "j2-f1",
+  "frases": [
+   "{golpe}Más de dos días enteros con tu hijo. Con sus noches."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h3"
+ },
+ {
+  "tono": "cercano",
+  "clip": "h4-f2",
+  "frases": [
+   "Mide la tuya. Esta semana, apunta cuánto tardas. La que viene, con ayuda."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4",
+  "son": {
+   "energia": 0.5
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "l6-f3",
+  "frases": [
+   "Si no ganas tiempo con una tarea, quítala. No hay que usar la máquina para todo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h4"
+ },
+ {
+  "tono": "alerta",
+  "clip": "h5-1",
+  "frases": [
+   "Y ahora viene la trampa. Vas a recuperar una hora, y alguien va a querer llenarla."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "h5",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "alerta",
+  "clip": "l5-f3",
+  "frases": [
+   "Otro recado. Otro favor. Otro rato de pantalla."
+  ],
+  "entrada": 0.02,
+  "cola": 0.8,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "h5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "l7-f1",
+  "frases": [
+   "Así que ponle nombre antes de tenerla."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h6",
+  "son": {
+   "energia": 0.55
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "k4-f1",
+  "frases": [
+   "En el calendario. Con rotulador. Miércoles, siete de la tarde. Mateo."
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "h6"
+ },
+ {
+  "tono": "intriga",
+  "clip": "i1-f2",
+  "frases": [
+   "¿Te acuerdas de la tarea que no hace ninguna máquina?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i1",
+  "son": {
+   "energia": 0.1,
+   "ambiente": null
+  },
+  "musica": "cine"
+ },
+ {
+  "tono": "calma",
+  "clip": "m1-f1",
+  "frases": [
+   "{golpe}Estar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i2",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "i5-1",
+  "ini": 8,
+  "frases": [
+   "La inteligencia artificial te hace la lista, el mensaje y el calendario."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i2"
+ },
+ {
+  "tono": "calma",
+  "clip": "j3-f3",
+  "frases": [
+   "Pero no conoce el olor del pelo de tu hijo, cuando sale de la ducha."
+  ],
+  "entrada": 0.02,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i2"
+ },
+ {
+  "tono": "calma",
+  "clip": "i3-1",
+  "frases": [
+   "Viernes. Julián llega a las once y media. La casa huele a pizza."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i3",
+  "son": {
+   "energia": 0.3
+  }
+ },
+ {
+  "tono": "calma",
+  "clip": "a3-f3",
+  "frases": [
+   "Mateo se ha quedado dormido en el sofá, con harina en la nariz."
+  ],
+  "entrada": 0.02,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i3"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "m8-f2",
+  "frases": [
+   "Pero el sábado no hay lista que hacer. Ni mensaje que contestar."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i4",
+  "son": {
+   "energia": 0.75
+  },
+  "musica": "lofi"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "l9-f1",
+  "frases": [
+   "Hay una peli, una manta, y un niño que pregunta: ¿hoy te quedas?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i4"
+ },
+ {
+  "tono": "ilusion",
+  "clip": "j2-f2",
+  "frases": [
+   "{ilusion}Hoy me quedo."
+  ],
+  "entrada": 0.02,
+  "cola": 2.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i4"
+ },
+ {
+  "tono": "cercano",
+  "clip": "i5-f1",
+  "frases": [
+   "Elige una tarea. Solo una. Y haz la prueba esta noche."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5",
+  "son": {
+   "energia": 0.75
+  }
+ },
+ {
+  "tono": "cercano",
+  "clip": "l5-5",
+  "frases": [
+   "Los cinco encargos están en la descripción, para copiar y pegar. Y también la guía gratis."
+  ],
+  "entrada": 0.02,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5"
+ },
+ {
+  "tono": "cercano",
+  "clip": "m6-5",
+  "frases": [
+   "Y dime en los comentarios: si mañana te regalan una hora, ¿con quién la pasas?"
+  ],
+  "entrada": 0.02,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "i5"
+ },
+ {
+  "escena": "final",
+  "tono": "ilusion",
+  "cta": "Guía gratis: lobosvisionarios.es/yt",
+  "cta2": "Instagram: @lobosvisionariosia",
+  "frases": [
+   "Que la máquina haga lo repetitivo.",
+   "{golpe}Y tú, vuelve a vivir."
+  ],
+  "cola": 4.5,
+  "son": {
+   "energia": 1,
+   "firma": true
+  }
+ }
+]
