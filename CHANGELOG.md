@@ -2,6 +2,13 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.68.0] · 2027-01-01 · YouTube: dos largos con suspenso y voz clonada
+### Añadido
+- «5 tareas que la IA te quita de encima hoy» (6 ene, 18:00) y «Empezar de cero a los 50» (10 ene, 18:00), aprobados y programados, con guiones, pruebas de los encargos y créditos.
+- Fichas, miniatura y subtítulos de la entrevista (1 ene).
+- `hyperframes/mesa.py` (libreta, chat, calendario, cuenta y entradas) y `largos/voz-clon.py` (voz clonada con comprobación de cada frase).
+- Norma de suspenso en `largos/LEEME.md`: empezar por el desenlace y cerrar la pregunta al final.
+
 ## [1.67.0] · 2026-12-31 · Radar del 31 dic: «No es IA» (borrador)
 ### Añadido
 - LV-093 «Una tienda gigante se hizo viral diciendo NO a la IA», el 4 ene a las 16:40 como franja extra y sin YouTube.

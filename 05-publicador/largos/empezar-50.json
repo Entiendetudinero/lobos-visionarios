@@ -15,5 +15,7 @@
  "partes": "03-contenido/aprobado/videos-largos/empezar-50.mp4.parte-*",
  "sha256": "7f9babf864c91a655026631bb5643da80c59d93719980307274ed6c48919d338",
  "aprobado": "2027-01-01 23:23",
- "publicar_en": "2027-01-10T18:00:00+01:00"
+ "publicar_en": "2027-01-10T18:00:00+01:00",
+ "youtube_id": "gDtn8H7CJhQ",
+ "miniatura_puesta": true
 }
