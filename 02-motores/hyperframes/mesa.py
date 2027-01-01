@@ -97,7 +97,9 @@ def hacer(e, dst, hf):
         H.append('<div class="full" id="ft" style="background:url(assets/entrada.jpg) center/cover"></div><div class="full" style="background:linear-gradient(90deg,#0a1018 0,#0a1018 22%,rgba(10,16,24,.82) 38%,rgba(10,16,24,0) 60%)"></div>')
         for i, (l, col, tam, y) in enumerate(q["lineas"]): H.append(f'<div id="l{i}" style="position:absolute;left:110px;top:{y}px;font-weight:900;font-size:{tam}px;line-height:1;letter-spacing:-6px;white-space:pre;color:{col};text-shadow:0 10px 60px rgba(0,0,0,.7);transform-origin:0 60%">{es(l)}</div>')
         J.append(f'tl.fromTo("#ft",{{scale:1}},{{scale:1.1,transformOrigin:"66% 42%",duration:{D},ease:"none"}},0);tl.fromTo("#l0",{{scale:1.06}},{{scale:1,duration:.5,ease:"power3.out"}},0);')
-        for i, t in enumerate(q["seg"], 1): J.append(f'tl.fromTo("#l{i}",{{opacity:0,scale:1.35,filter:"blur(12px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.22,ease:"power4.out"}},{t});')
+        for i, t in enumerate(q["seg"], 1):  # 0 = ya puesta; "F1" = al empezar la frase 1
+            t = F[int(t[1:])][0] - .08 if isinstance(t, str) else t
+            if t: J.append(f'tl.fromTo("#l{i}",{{opacity:0,scale:1.35,filter:"blur(12px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.22,ease:"power4.out"}},{t});')
     H.append("</div>")
     (dst / "index.html").write_text(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1920, height=1080"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="{D}" data-width="1920" data-height="1080">{"".join(H)}</div><script>const tl=gsap.timeline({{paused:true}});{"".join(J)}window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script></body></html>', encoding="utf-8")
 if __name__ == "__main__":
