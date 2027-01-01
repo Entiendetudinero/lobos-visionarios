@@ -18,7 +18,7 @@ Encargo: «Te paso la foto de una circular. Dime solo tres cosas. Qué tengo que
 - Hacer: firmar y entregar el permiso de la excursión («deberán entregar firmada la autorización adjunta»).
 - Antes de: viernes 15 de enero («antes del viernes 15 de enero»). El 15 de enero de 2027 es viernes: comprobado.
 - Llevar: agua, gorra y calzado cómodo («traiga agua, gorra y calzado cómodo»).
-- Límite: se probó con el texto de la circular, no con una foto arrugada.
+- Probado con una imagen de la circular completa (4 páginas, torcida y algo borrosa), no con una foto de móvil real.
 
 ## 4. Turnos
 «El niño sale a las cinco. Yo trabajo de siete a tres, pero miércoles y viernes, de tres a once. Su madre termina a las seis lunes y miércoles. El resto, a las cuatro. Dime quién puede recogerlo cada día. Avísame si un día no cuadra.»
