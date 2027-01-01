@@ -80,3 +80,6 @@ j2-f2: 4144132, https://pixabay.com/photos/father-and-son-walking-railway-225868
 i5-f1: StartupStockPhotos, https://pixabay.com/photos/entrepreneur-start-up-man-planning-593358/
 l5-5: blackmarketmusic, https://pixabay.com/videos/id-136273/
 m6-5: ChristianBodhi, https://pixabay.com/videos/id-20454/
+fondo-mesa: StockSnap, https://pixabay.com/photos/table-candle-mac-apple-laptop-2576317/
+fondo-madera: Engin_Akyurt, https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/
+a1-2: Roxolana, https://pixabay.com/videos/id-47064/
