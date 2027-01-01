@@ -1,0 +1,122 @@
+{
+ "vitrinaa": {
+  "q": "cake display bakery",
+  "videos": 6,
+  "fotos": 2
+ },
+ "vitrinab": {
+  "q": "bakery shop window",
+  "videos": 6,
+  "fotos": 2
+ },
+ "tartaa": {
+  "q": "woman baking cake",
+  "videos": 6,
+  "fotos": 2
+ },
+ "tartab": {
+  "q": "cake decorating hands",
+  "videos": 6,
+  "fotos": 2
+ },
+ "tartac": {
+  "q": "pastry chef kitchen",
+  "videos": 6,
+  "fotos": 2
+ },
+ "tartad": {
+  "q": "baker woman",
+  "videos": 6,
+  "fotos": 2
+ },
+ "vacioa": {
+  "q": "empty plate crumbs",
+  "videos": 6,
+  "fotos": 2
+ },
+ "vaciob": {
+  "q": "empty wallet",
+  "videos": 6,
+  "fotos": 2
+ },
+ "caja": {
+  "q": "coins hand counting",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cansadaa": {
+  "q": "tired woman kitchen",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cansadab": {
+  "q": "worried woman thinking",
+  "videos": 6,
+  "fotos": 2
+ },
+ "charlaa": {
+  "q": "two women talking kitchen",
+  "videos": 6,
+  "fotos": 2
+ },
+ "charlab": {
+  "q": "friends talking coffee table",
+  "videos": 6,
+  "fotos": 2
+ },
+ "harina": {
+  "q": "kneading dough flour",
+  "videos": 6,
+  "fotos": 2
+ },
+ "horno": {
+  "q": "oven baking cake",
+  "videos": 6,
+  "fotos": 2
+ },
+ "entrega": {
+  "q": "cake box delivery",
+  "videos": 6,
+  "fotos": 2
+ },
+ "reloj": {
+  "q": "clock night",
+  "videos": 6,
+  "fotos": 2
+ },
+ "movila": {
+  "q": "woman phone kitchen",
+  "videos": 6,
+  "fotos": 2
+ },
+ "movilb": {
+  "q": "woman smartphone smile",
+  "videos": 6,
+  "fotos": 2
+ },
+ "precio": {
+  "q": "price tag shop",
+  "videos": 6,
+  "fotos": 2
+ },
+ "carteles": {
+  "q": "writing chalkboard",
+  "videos": 6,
+  "fotos": 2
+ },
+ "feliza": {
+  "q": "happy woman apron",
+  "videos": 6,
+  "fotos": 2
+ },
+ "felizb": {
+  "q": "small business owner woman",
+  "videos": 6,
+  "fotos": 2
+ },
+ "cliente": {
+  "q": "customer buying bakery",
+  "videos": 6,
+  "fotos": 2
+ }
+}
