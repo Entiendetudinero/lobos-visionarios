@@ -1,5 +1,184 @@
 [
  {
+  "clip": "mesa-x0",
+  "frases": [
+   "Esta mujer lleva diez minutos delante de una puerta."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.25,
+  "luz": "eq=gamma=1.05",
+  "nuevo": 1,
+  "sinsub": true,
+  "pronto": true,
+  "hf": {
+   "t": "entrada",
+   "foto": "entrada-puerta.jpg",
+   "lineas": [
+    [
+     "10 minutos",
+     "#ffcf5c",
+     138,
+     210
+    ],
+    [
+     "delante de una puerta.",
+     "#ffffff",
+     70,
+     372
+    ]
+   ],
+   "seg": [
+    0
+   ]
+  },
+  "son": {
+   "arranque": "puerta",
+   "energia": 0.12,
+   "ambiente": null
+  },
+  "musica": "cine"
+ },
+ {
+  "clip": "o2-4",
+  "frases": [
+   "{golpe}Y no se atreve a abrirla."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
+ },
+ {
+  "clip": "o4-1",
+  "frases": [
+   "Da una vuelta a la manzana. Y luego, otra."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.5,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.2,
+   "ambiente": "ciudad"
+  }
+ },
+ {
+  "clip": "k8-f3",
+  "frases": [
+   "En el bolsillo lleva un papel doblado. Le tiemblan las manos."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.9,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
+ },
+ {
+  "clip": "i1-f3",
+  "frases": [
+   "{ilusion}A la tercera vuelta, entra."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.1,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.1,
+   "ambiente": null
+  }
+ },
+ {
+  "clip": "gloria-sol",
+  "frases": [
+   "Minutos después, sale sonriendo."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1,
+  "sinsub": true,
+  "son": {
+   "energia": 0.55
+  }
+ },
+ {
+  "clip": "o9-1",
+  "frases": [
+   "¿Qué pone en ese papel? Lo vas a saber. Y vas a escribir el tuyo."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1
+ },
+ {
+  "clip": "r4-5",
+  "frases": [
+   "Siete días. Una hora al día. Nada más."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.4,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1
+ },
+ {
+  "clip": "o3-f2",
+  "frases": [
+   "Quédate hasta el final, porque esa puerta también es la tuya."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1
+ },
+ {
+  "clip": "r5-f3",
+  "frases": [
+   "Pero hace una semana, esta mujer no salía ni de la cocina."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.8,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.12,
+   "ambiente": "noche"
+  }
+ },
+ {
+  "clip": "mesa-x1",
+  "frases": [
+   "Siete días antes."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=gamma=1.22:brightness=.02",
+  "nuevo": 1,
+  "sinsub": true,
+  "hf": {
+   "t": "dia",
+   "n": 7,
+   "rot": "DÍAS",
+   "previa": "HOY",
+   "previan": "HOY",
+   "titulo": "antes"
+  },
+  "son": {
+   "energia": 0.1,
+   "ambiente": null
+  }
+ },
+ {
   "tono": "intriga",
   "clip": "mesa-0",
   "frases": [
@@ -10,13 +189,10 @@
   "luz": "eq=gamma=1.1",
   "k": "a1",
   "son": {
-   "arranque": "llamada",
-   "energia": 0.1,
-   "ambiente": "noche"
+   "energia": 0.15,
+   "ambiente": null
   },
-  "musica": "cine",
   "sinsub": true,
-  "pronto": true,
   "hf": {
    "t": "entrada",
    "lineas": [
@@ -36,7 +212,8 @@
    "seg": [
     2.05
    ]
-  }
+  },
+  "v": 0
  },
  {
   "tono": "intriga",
@@ -59,7 +236,8 @@
     "#ff5f6d"
    ]
   ],
-  "lado": "izq"
+  "lado": "izq",
+  "v": 1
  },
  {
   "tono": "intriga",
@@ -71,7 +249,8 @@
   "entrada": 0.5,
   "cola": 1.2,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a2"
+  "k": "a2",
+  "v": 2
  },
  {
   "tono": "cercano",
@@ -85,7 +264,8 @@
   "k": "a3",
   "son": {
    "energia": 0.2
-  }
+  },
+  "v": 3
  },
  {
   "tono": "cercano",
@@ -96,22 +276,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a3"
- },
- {
-  "tono": "cercano",
-  "clip": "q16-4",
-  "frases": [
-   "Quédate conmigo. Siete días. Una hora al día."
-  ],
-  "entrada": 0.5,
-  "cola": 0.02,
-  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "a4",
-  "son": {
-   "energia": 0.4,
-   "ambiente": null
-  }
+  "k": "a3",
+  "v": 4
  },
  {
   "tono": "cercano",
@@ -122,7 +288,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "a4"
+  "k": "a4",
+  "v": 6
  },
  {
   "tono": "cercano",
@@ -137,7 +304,8 @@
   "son": {
    "energia": 0.2,
    "ambiente": "oficina"
-  }
+  },
+  "v": 7
  },
  {
   "tono": "cercano",
@@ -148,7 +316,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a5"
+  "k": "a5",
+  "v": 8
  },
  {
   "tono": "cercano",
@@ -159,7 +328,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a5"
+  "k": "a5",
+  "v": 9
  },
  {
   "tono": "intriga",
@@ -173,7 +343,8 @@
   "k": "a6",
   "son": {
    "ambiente": "ciudad"
-  }
+  },
+  "v": 10
  },
  {
   "tono": "intriga",
@@ -185,7 +356,8 @@
   "entrada": 0.02,
   "cola": 0.6,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "a6"
+  "k": "a6",
+  "v": 11
  },
  {
   "tono": "calma",
@@ -199,7 +371,8 @@
   "k": "a7",
   "son": {
    "energia": 0.12
-  }
+  },
+  "v": 12
  },
  {
   "tono": "cercano",
@@ -214,7 +387,8 @@
   "son": {
    "energia": 0.3,
    "ambiente": null
-  }
+  },
+  "v": 13
  },
  {
   "tono": "cercano",
@@ -225,7 +399,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "b1"
+  "k": "b1",
+  "v": 14
  },
  {
   "tono": "cercano",
@@ -236,7 +411,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "b1"
+  "k": "b1",
+  "v": 15
  },
  {
   "tono": "cercano",
@@ -251,7 +427,8 @@
   "son": {
    "energia": 0.45,
    "ambiente": "ciudad"
-  }
+  },
+  "v": 16
  },
  {
   "tono": "cercano",
@@ -263,7 +440,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "b2"
+  "k": "b2",
+  "v": 17
  },
  {
   "tono": "cercano",
@@ -274,7 +452,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "b2"
+  "k": "b2",
+  "v": 18
  },
  {
   "tono": "cercano",
@@ -289,7 +468,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 19
  },
  {
   "hf": {
@@ -320,7 +500,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 20
  },
  {
   "tono": "cercano",
@@ -335,7 +516,8 @@
   "son": {
    "energia": 0.25,
    "ambiente": "oficina"
-  }
+  },
+  "v": 21
  },
  {
   "tono": "cercano",
@@ -346,7 +528,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "c2"
+  "k": "c2",
+  "v": 22
  },
  {
   "tono": "cercano",
@@ -357,7 +540,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "c2"
+  "k": "c2",
+  "v": 23
  },
  {
   "tono": "intriga",
@@ -372,7 +556,8 @@
   "son": {
    "energia": 0.1,
    "ambiente": "lluvia"
-  }
+  },
+  "v": 24
  },
  {
   "tono": "intriga",
@@ -383,7 +568,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "c3"
+  "k": "c3",
+  "v": 25
  },
  {
   "tono": "intriga",
@@ -395,7 +581,8 @@
   "entrada": 0.02,
   "cola": 1.6,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "c3"
+  "k": "c3",
+  "v": 26
  },
  {
   "tono": "cercano",
@@ -410,7 +597,8 @@
   "son": {
    "energia": 0.5,
    "ambiente": null
-  }
+  },
+  "v": 27
  },
  {
   "tono": "cercano",
@@ -424,7 +612,8 @@
   "k": "c5",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 28
  },
  {
   "tono": "cercano",
@@ -436,7 +625,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "c5"
+  "k": "c5",
+  "v": 29
  },
  {
   "tono": "cercano",
@@ -447,7 +637,8 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "c5"
+  "k": "c5",
+  "v": 30
  },
  {
   "hf": {
@@ -467,7 +658,8 @@
    "energia": 0.6,
    "ambiente": null
   },
-  "musica": "lofi"
+  "musica": "lofi",
+  "v": 31
  },
  {
   "tono": "cercano",
@@ -481,7 +673,8 @@
   "k": "d1",
   "son": {
    "energia": 0.4
-  }
+  },
+  "v": 32
  },
  {
   "tono": "cercano",
@@ -492,7 +685,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "d1"
+  "k": "d1",
+  "v": 33
  },
  {
   "tono": "cercano",
@@ -504,7 +698,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "d1"
+  "k": "d1",
+  "v": 34
  },
  {
   "tono": "cercano",
@@ -515,7 +710,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d2"
+  "k": "d2",
+  "v": 35
  },
  {
   "tono": "cercano",
@@ -526,7 +722,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d2"
+  "k": "d2",
+  "v": 36
  },
  {
   "tono": "cercano",
@@ -537,7 +734,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d2"
+  "k": "d2",
+  "v": 37
  },
  {
   "tono": "cercano",
@@ -548,7 +746,8 @@
   "entrada": 0.02,
   "cola": 0.7,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d2"
+  "k": "d2",
+  "v": 38
  },
  {
   "hf": {
@@ -571,7 +770,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 39
  },
  {
   "hf": {
@@ -592,7 +792,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 40
  },
  {
   "tono": "cercano",
@@ -608,7 +809,8 @@
   "son": {
    "energia": 0.35,
    "ambiente": "ciudad"
-  }
+  },
+  "v": 41
  },
  {
   "tono": "cercano",
@@ -619,7 +821,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d5"
+  "k": "d5",
+  "v": 42
  },
  {
   "tono": "cercano",
@@ -631,7 +834,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d5"
+  "k": "d5",
+  "v": 43
  },
  {
   "tono": "cercano",
@@ -642,7 +846,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d5"
+  "k": "d5",
+  "v": 44
  },
  {
   "tono": "cercano",
@@ -653,7 +858,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d5"
+  "k": "d5",
+  "v": 45
  },
  {
   "tono": "calma",
@@ -668,7 +874,8 @@
   "son": {
    "energia": 0.75,
    "ambiente": null
-  }
+  },
+  "v": 46
  },
  {
   "tono": "calma",
@@ -679,7 +886,8 @@
   "entrada": 0.02,
   "cola": 1.6,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6"
+  "k": "d6",
+  "v": 47
  },
  {
   "tono": "cercano",
@@ -693,7 +901,8 @@
   "k": "d6b",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 48
  },
  {
   "tono": "cercano",
@@ -704,7 +913,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6b"
+  "k": "d6b",
+  "v": 49
  },
  {
   "tono": "cercano",
@@ -715,7 +925,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6b"
+  "k": "d6b",
+  "v": 50
  },
  {
   "tono": "calma",
@@ -727,7 +938,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6c"
+  "k": "d6c",
+  "v": 51
  },
  {
   "tono": "calma",
@@ -738,7 +950,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6c"
+  "k": "d6c",
+  "v": 52
  },
  {
   "tono": "calma",
@@ -749,7 +962,8 @@
   "entrada": 0.02,
   "cola": 1.1,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d6c"
+  "k": "d6c",
+  "v": 53
  },
  {
   "tono": "cercano",
@@ -760,7 +974,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d7"
+  "k": "d7",
+  "v": 54
  },
  {
   "tono": "cercano",
@@ -771,7 +986,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d7"
+  "k": "d7",
+  "v": 55
  },
  {
   "tono": "cercano",
@@ -782,7 +998,8 @@
   "entrada": 0.02,
   "cola": 0.7,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d7"
+  "k": "d7",
+  "v": 56
  },
  {
   "tono": "calma",
@@ -794,7 +1011,19 @@
   "entrada": 0.5,
   "cola": 1.3,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "d8"
+  "k": "d8",
+  "v": 57
+ },
+ {
+  "clip": "p4-f3",
+  "frases": [
+   "Mañana, la máquina le va a devolver cinco líneas. Y hay una palabra que Gloria no va a encontrar por ninguna parte."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
   "hf": {
@@ -813,7 +1042,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 58
  },
  {
   "tono": "cercano",
@@ -825,7 +1055,8 @@
   "entrada": 0.5,
   "cola": 0.6,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e1"
+  "k": "e1",
+  "v": 59
  },
  {
   "hf": {
@@ -846,7 +1077,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 60
  },
  {
   "hf": {
@@ -882,7 +1114,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 61
  },
  {
   "tono": "cercano",
@@ -898,7 +1131,8 @@
   "k": "e4",
   "son": {
    "energia": 0.8
-  }
+  },
+  "v": 62
  },
  {
   "tono": "alerta",
@@ -912,7 +1146,8 @@
   "k": "e5",
   "son": {
    "energia": 0.3
-  }
+  },
+  "v": 63
  },
  {
   "tono": "alerta",
@@ -923,7 +1158,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e5"
+  "k": "e5",
+  "v": 64
  },
  {
   "tono": "alerta",
@@ -934,7 +1170,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e5"
+  "k": "e5",
+  "v": 65
  },
  {
   "tono": "alerta",
@@ -945,7 +1182,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e5"
+  "k": "e5",
+  "v": 66
  },
  {
   "tono": "ilusion",
@@ -959,7 +1197,8 @@
   "k": "e5b",
   "son": {
    "energia": 0.7
-  }
+  },
+  "v": 67
  },
  {
   "tono": "ilusion",
@@ -970,7 +1209,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e5b"
+  "k": "e5b",
+  "v": 68
  },
  {
   "tono": "ilusion",
@@ -981,7 +1221,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e5b"
+  "k": "e5b",
+  "v": 69
  },
  {
   "tono": "ilusion",
@@ -992,7 +1233,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e5b"
+  "k": "e5b",
+  "v": 70
  },
  {
   "tono": "calma",
@@ -1004,7 +1246,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e6"
+  "k": "e6",
+  "v": 71
  },
  {
   "tono": "calma",
@@ -1016,7 +1259,8 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e6"
+  "k": "e6",
+  "v": 72
  },
  {
   "tono": "cercano",
@@ -1030,7 +1274,8 @@
   "k": "e7",
   "son": {
    "energia": 0.4
-  }
+  },
+  "v": 73
  },
  {
   "tono": "cercano",
@@ -1041,7 +1286,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e7"
+  "k": "e7",
+  "v": 74
  },
  {
   "tono": "cercano",
@@ -1052,7 +1298,8 @@
   "entrada": 0.02,
   "cola": 0.6,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e7"
+  "k": "e7",
+  "v": 75
  },
  {
   "hf": {
@@ -1084,7 +1331,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 76
  },
  {
   "tono": "cercano",
@@ -1095,7 +1343,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e8"
+  "k": "e8",
+  "v": 77
  },
  {
   "tono": "cercano",
@@ -1106,7 +1355,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e8"
+  "k": "e8",
+  "v": 78
  },
  {
   "tono": "cercano",
@@ -1117,7 +1367,8 @@
   "entrada": 0.02,
   "cola": 0.7,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "e8"
+  "k": "e8",
+  "v": 79
  },
  {
   "tono": "alerta",
@@ -1131,7 +1382,8 @@
   "k": "e9",
   "son": {
    "energia": 0.2
-  }
+  },
+  "v": 80
  },
  {
   "tono": "alerta",
@@ -1142,7 +1394,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e9"
+  "k": "e9",
+  "v": 81
  },
  {
   "tono": "alerta",
@@ -1153,7 +1406,19 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "e9"
+  "k": "e9",
+  "v": 82
+ },
+ {
+  "clip": "r7-f2",
+  "frases": [
+   "Y ahora, la oferta. Piden algo que Gloria no tiene."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
   "hf": {
@@ -1173,7 +1438,8 @@
    "energia": 0.6,
    "ambiente": null
   },
-  "musica": "house"
+  "musica": "house",
+  "v": 83
  },
  {
   "tono": "cercano",
@@ -1188,7 +1454,8 @@
   "k": "f1",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 84
  },
  {
   "tono": "cercano",
@@ -1199,7 +1466,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f1b"
+  "k": "f1b",
+  "v": 85
  },
  {
   "tono": "cercano",
@@ -1210,7 +1478,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f1b"
+  "k": "f1b",
+  "v": 86
  },
  {
   "tono": "cercano",
@@ -1221,7 +1490,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f1b"
+  "k": "f1b",
+  "v": 87
  },
  {
   "hf": {
@@ -1254,7 +1524,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 88
  },
  {
   "tono": "cercano",
@@ -1265,7 +1536,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f3"
+  "k": "f3",
+  "v": 89
  },
  {
   "tono": "cercano",
@@ -1277,7 +1549,8 @@
   "entrada": 0.02,
   "cola": 1.1,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f3"
+  "k": "f3",
+  "v": 90
  },
  {
   "hf": {
@@ -1298,7 +1571,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 91
  },
  {
   "hf": {
@@ -1331,7 +1605,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 92
  },
  {
   "tono": "cercano",
@@ -1342,7 +1617,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f6"
+  "k": "f6",
+  "v": 93
  },
  {
   "tono": "cercano",
@@ -1353,7 +1629,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f6"
+  "k": "f6",
+  "v": 94
  },
  {
   "tono": "cercano",
@@ -1365,7 +1642,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f6"
+  "k": "f6",
+  "v": 95
  },
  {
   "tono": "calma",
@@ -1379,7 +1657,8 @@
   "k": "f6b",
   "son": {
    "energia": 0.25
-  }
+  },
+  "v": 96
  },
  {
   "tono": "calma",
@@ -1390,7 +1669,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f6b"
+  "k": "f6b",
+  "v": 97
  },
  {
   "tono": "calma",
@@ -1401,7 +1681,8 @@
   "entrada": 0.02,
   "cola": 1.4,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f6b"
+  "k": "f6b",
+  "v": 98
  },
  {
   "tono": "cercano",
@@ -1415,7 +1696,8 @@
   "k": "f7",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 99
  },
  {
   "tono": "cercano",
@@ -1427,7 +1709,8 @@
   "entrada": 0.02,
   "cola": 1.1,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f7"
+  "k": "f7",
+  "v": 100
  },
  {
   "tono": "calma",
@@ -1438,7 +1721,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f8"
+  "k": "f8",
+  "v": 101
  },
  {
   "tono": "calma",
@@ -1449,7 +1733,19 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "f8"
+  "k": "f8",
+  "v": 102
+ },
+ {
+  "clip": "o2-1",
+  "frases": [
+   "Ya tiene currículum. Falta lo que da miedo de verdad."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
   "hf": {
@@ -1468,7 +1764,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 103
  },
  {
   "tono": "cercano",
@@ -1482,7 +1779,8 @@
   "k": "g1",
   "son": {
    "energia": 0.35
-  }
+  },
+  "v": 104
  },
  {
   "tono": "cercano",
@@ -1493,7 +1791,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "g1"
+  "k": "g1",
+  "v": 105
  },
  {
   "hf": {
@@ -1514,7 +1813,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 106
  },
  {
   "hf": {
@@ -1547,7 +1847,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 107
  },
  {
   "tono": "cercano",
@@ -1558,7 +1859,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4"
+  "k": "g4",
+  "v": 108
  },
  {
   "tono": "cercano",
@@ -1569,7 +1871,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4"
+  "k": "g4",
+  "v": 109
  },
  {
   "tono": "cercano",
@@ -1580,7 +1883,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4"
+  "k": "g4",
+  "v": 110
  },
  {
   "tono": "cercano",
@@ -1594,7 +1898,8 @@
   "k": "g4b",
   "son": {
    "energia": 0.4
-  }
+  },
+  "v": 111
  },
  {
   "tono": "cercano",
@@ -1605,7 +1910,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4b"
+  "k": "g4b",
+  "v": 112
  },
  {
   "tono": "cercano",
@@ -1616,7 +1922,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4b"
+  "k": "g4b",
+  "v": 113
  },
  {
   "tono": "cercano",
@@ -1627,7 +1934,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g4b"
+  "k": "g4b",
+  "v": 114
  },
  {
   "tono": "ilusion",
@@ -1642,7 +1950,8 @@
   "k": "g4c",
   "son": {
    "energia": 0.75
-  }
+  },
+  "v": 115
  },
  {
   "tono": "calma",
@@ -1657,7 +1966,8 @@
   "son": {
    "energia": 0.3,
    "ambiente": "ciudad"
-  }
+  },
+  "v": 116
  },
  {
   "tono": "calma",
@@ -1668,7 +1978,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g5"
+  "k": "g5",
+  "v": 117
  },
  {
   "tono": "calma",
@@ -1679,7 +1990,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g5"
+  "k": "g5",
+  "v": 118
  },
  {
   "tono": "calma",
@@ -1690,7 +2002,8 @@
   "entrada": 0.02,
   "cola": 1.3,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g5"
+  "k": "g5",
+  "v": 119
  },
  {
   "tono": "ilusion",
@@ -1705,7 +2018,8 @@
   "son": {
    "energia": 0.65,
    "ambiente": null
-  }
+  },
+  "v": 120
  },
  {
   "tono": "ilusion",
@@ -1716,7 +2030,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g5b"
+  "k": "g5b",
+  "v": 121
  },
  {
   "tono": "ilusion",
@@ -1727,7 +2042,8 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g5b"
+  "k": "g5b",
+  "v": 122
  },
  {
   "tono": "cercano",
@@ -1738,7 +2054,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g6"
+  "k": "g6",
+  "v": 123
  },
  {
   "tono": "cercano",
@@ -1749,7 +2066,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g6"
+  "k": "g6",
+  "v": 124
  },
  {
   "tono": "cercano",
@@ -1760,7 +2078,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "g6"
+  "k": "g6",
+  "v": 125
  },
  {
   "tono": "calma",
@@ -1776,7 +2095,8 @@
    "energia": 0.35,
    "ambiente": "noche"
   },
-  "musica": "cine"
+  "musica": "cine",
+  "v": 126
  },
  {
   "tono": "calma",
@@ -1787,7 +2107,8 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "m1"
+  "k": "m1",
+  "v": 127
  },
  {
   "tono": "ilusion",
@@ -1802,7 +2123,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 128
  },
  {
   "tono": "ilusion",
@@ -1813,7 +2135,8 @@
   "entrada": 0.02,
   "cola": 1.3,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "m2"
+  "k": "m2",
+  "v": 129
  },
  {
   "hf": {
@@ -1833,7 +2156,8 @@
    "energia": 0.6,
    "ambiente": null
   },
-  "musica": "lofi"
+  "musica": "lofi",
+  "v": 130
  },
  {
   "tono": "cercano",
@@ -1847,7 +2171,8 @@
   "k": "h1",
   "son": {
    "energia": 0.6
-  }
+  },
+  "v": 131
  },
  {
   "tono": "cercano",
@@ -1858,7 +2183,8 @@
   "entrada": 0.02,
   "cola": 0.7,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h1"
+  "k": "h1",
+  "v": 132
  },
  {
   "hf": {
@@ -1879,7 +2205,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 133
  },
  {
   "hf": {
@@ -1908,7 +2235,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 134
  },
  {
   "tono": "cercano",
@@ -1919,7 +2247,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h4"
+  "k": "h4",
+  "v": 135
  },
  {
   "tono": "cercano",
@@ -1930,7 +2259,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h4"
+  "k": "h4",
+  "v": 136
  },
  {
   "tono": "cercano",
@@ -1941,7 +2271,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h4"
+  "k": "h4",
+  "v": 137
  },
  {
   "tono": "ilusion",
@@ -1953,7 +2284,8 @@
   "entrada": 0.5,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h4b"
+  "k": "h4b",
+  "v": 138
  },
  {
   "tono": "cercano",
@@ -1964,7 +2296,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h5"
+  "k": "h5",
+  "v": 139
  },
  {
   "tono": "cercano",
@@ -1975,7 +2308,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h5"
+  "k": "h5",
+  "v": 140
  },
  {
   "tono": "cercano",
@@ -1986,7 +2320,8 @@
   "entrada": 0.02,
   "cola": 0.6,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h5"
+  "k": "h5",
+  "v": 141
  },
  {
   "tono": "intriga",
@@ -2001,7 +2336,8 @@
   "k": "h5b",
   "son": {
    "energia": 0.25
-  }
+  },
+  "v": 142
  },
  {
   "tono": "intriga",
@@ -2012,7 +2348,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "h5b"
+  "k": "h5b",
+  "v": 143
  },
  {
   "hf": {
@@ -2045,7 +2382,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 144
  },
  {
   "tono": "alerta",
@@ -2059,7 +2397,8 @@
   "k": "h6",
   "son": {
    "energia": 0.3
-  }
+  },
+  "v": 145
  },
  {
   "tono": "alerta",
@@ -2070,7 +2409,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h6"
+  "k": "h6",
+  "v": 146
  },
  {
   "tono": "alerta",
@@ -2081,7 +2421,19 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "h6"
+  "k": "h6",
+  "v": 147
+ },
+ {
+  "clip": "p7-f2",
+  "frases": [
+   "Queda una pregunta, y casi todos la contestan mal. ¿Cuánto vale tu tiempo?"
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
   "hf": {
@@ -2100,7 +2452,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 148
  },
  {
   "tono": "intriga",
@@ -2114,7 +2467,8 @@
   "k": "i1",
   "son": {
    "energia": 0.2
-  }
+  },
+  "v": 149
  },
  {
   "tono": "intriga",
@@ -2125,7 +2479,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i1"
+  "k": "i1",
+  "v": 150
  },
  {
   "tono": "intriga",
@@ -2136,7 +2491,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i1"
+  "k": "i1",
+  "v": 151
  },
  {
   "hf": {
@@ -2180,7 +2536,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 152
  },
  {
   "hf": {
@@ -2225,7 +2582,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 153
  },
  {
   "tono": "cercano",
@@ -2239,7 +2597,8 @@
   "k": "i4",
   "son": {
    "energia": 0.35
-  }
+  },
+  "v": 154
  },
  {
   "tono": "cercano",
@@ -2250,7 +2609,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i4"
+  "k": "i4",
+  "v": 155
  },
  {
   "tono": "cercano",
@@ -2261,7 +2621,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i4"
+  "k": "i4",
+  "v": 156
  },
  {
   "tono": "alerta",
@@ -2275,7 +2636,8 @@
   "k": "i5",
   "son": {
    "energia": 0.3
-  }
+  },
+  "v": 157
  },
  {
   "tono": "alerta",
@@ -2286,7 +2648,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i5"
+  "k": "i5",
+  "v": 158
  },
  {
   "tono": "alerta",
@@ -2297,7 +2660,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i5"
+  "k": "i5",
+  "v": 159
  },
  {
   "tono": "alerta",
@@ -2308,7 +2672,8 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i5"
+  "k": "i5",
+  "v": 160
  },
  {
   "hf": {
@@ -2341,7 +2706,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 161
  },
  {
   "tono": "cercano",
@@ -2355,7 +2721,8 @@
   "k": "i7",
   "son": {
    "energia": 0.7
-  }
+  },
+  "v": 162
  },
  {
   "tono": "cercano",
@@ -2366,7 +2733,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i7"
+  "k": "i7",
+  "v": 163
  },
  {
   "tono": "cercano",
@@ -2377,7 +2745,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i7b"
+  "k": "i7b",
+  "v": 164
  },
  {
   "tono": "cercano",
@@ -2388,7 +2757,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i7b"
+  "k": "i7b",
+  "v": 165
  },
  {
   "tono": "cercano",
@@ -2399,56 +2769,97 @@
   "entrada": 0.02,
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i7b"
+  "k": "i7b",
+  "v": 166
  },
  {
-  "tono": "intriga",
-  "clip": "n27-f1",
+  "clip": "o9-f2",
   "frases": [
-   "Y ahora, la escena que nadie cuenta.",
-   "Gloria, delante de la peluquería. Con la mano en la puerta. Y sin entrar."
+   "Dóblalo. Y al bolsillo. Ese es el papel del principio."
   ],
-  "entrada": 0.5,
-  "cola": 0.02,
-  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i7c",
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1,
   "son": {
-   "energia": 0.12,
-   "ambiente": "ciudad"
+   "energia": 0.5
   }
  },
  {
+  "clip": "o3-f1",
+  "frases": [
+   "Y ahora ya sabes de quién era la puerta."
+  ],
   "tono": "intriga",
-  "clip": "q11-2",
+  "entrada": 0.12,
+  "cola": 1.0,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.15,
+   "ambiente": "ciudad"
+  },
+  "musica": "cine"
+ },
+ {
+  "clip": "o2-4",
+  "frases": [
+   "Gloria, delante de la peluquería. Con la mano en el pomo. Y sin entrar."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.8,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
+ },
+ {
+  "clip": "o4-1",
   "frases": [
    "{calma}Da una vuelta a la manzana. Y luego, otra."
   ],
-  "entrada": 0.02,
-  "cola": 0.02,
-  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i7c"
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.5,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
-  "tono": "intriga",
-  "clip": "i4-3",
+  "clip": "gloria-frio",
   "frases": [
    "Es normal. Lleva meses oyendo que no."
   ],
-  "entrada": 0.02,
-  "cola": 0.02,
-  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "i7c"
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.7,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
-  "tono": "intriga",
-  "clip": "q4-f1",
+  "clip": "i1-f3",
   "frases": [
    "{ilusion}A la tercera vuelta, entra. Eso también cuenta como trabajo."
   ],
-  "entrada": 0.02,
-  "cola": 1.5,
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i7c"
+  "nuevo": 1,
+  "son": {
+   "energia": 0.1,
+   "ambiente": null
+  }
+ },
+ {
+  "clip": "p3-f2",
+  "frases": [
+   "{golpe}Marisa coge el papel. Lo lee. Y se queda callada."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.9,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
  },
  {
   "tono": "cercano",
@@ -2463,7 +2874,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 171
  },
  {
   "tono": "cercano",
@@ -2474,7 +2886,8 @@
   "entrada": 0.02,
   "cola": 1.1,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "i8"
+  "k": "i8",
+  "v": 172
  },
  {
   "hf": {
@@ -2494,7 +2907,8 @@
    "energia": 0.6,
    "ambiente": null
   },
-  "musica": "cine"
+  "musica": "cine",
+  "v": 173
  },
  {
   "tono": "intriga",
@@ -2508,7 +2922,8 @@
   "k": "j1",
   "son": {
    "energia": 0.45
-  }
+  },
+  "v": 174
  },
  {
   "tono": "intriga",
@@ -2519,7 +2934,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "j1"
+  "k": "j1",
+  "v": 175
  },
  {
   "tono": "intriga",
@@ -2530,7 +2946,8 @@
   "entrada": 0.02,
   "cola": 0.7,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "j1"
+  "k": "j1",
+  "v": 176
  },
  {
   "tono": "cercano",
@@ -2545,7 +2962,8 @@
   "son": {
    "energia": 0.15,
    "ambiente": "plato"
-  }
+  },
+  "v": 177
  },
  {
   "tono": "cercano",
@@ -2556,7 +2974,8 @@
   "entrada": 0.02,
   "cola": 1.4,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j1b"
+  "k": "j1b",
+  "v": 178
  },
  {
   "hf": {
@@ -2590,7 +3009,8 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 179
  },
  {
   "hf": {
@@ -2621,7 +3041,50 @@
   "luz": "eq=gamma=1.22:brightness=.02",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 180
+ },
+ {
+  "clip": "p3-f3",
+  "frases": [
+   "¿Y Marisa? En nuestra historia, termina de leer, levanta la vista, y dice: déjame pensarlo hasta el lunes."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 0.7,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.12,
+   "ambiente": null
+  },
+  "musica": "cine"
+ },
+ {
+  "clip": "r7-f3",
+  "frases": [
+   "No es un sí."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.2,
+  "luz": "eq=brightness=.02:gamma=1.08:saturation=.55,colorbalance=rm=-.07:bm=.09",
+  "nuevo": 1
+ },
+ {
+  "clip": "gloria-sol",
+  "frases": [
+   "{ilusion}Pero Gloria sale a la calle, y sonríe. Porque esta vez no ha ido a pedir. Ha ido a ofrecer."
+  ],
+  "tono": "intriga",
+  "entrada": 0.12,
+  "cola": 1.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "nuevo": 1,
+  "son": {
+   "energia": 0.75
+  },
+  "musica": "lofi"
  },
  {
   "tono": "alerta",
@@ -2636,7 +3099,8 @@
   "son": {
    "energia": 0.2,
    "ambiente": null
-  }
+  },
+  "v": 181
  },
  {
   "tono": "alerta",
@@ -2647,7 +3111,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "j3b"
+  "k": "j3b",
+  "v": 182
  },
  {
   "tono": "alerta",
@@ -2658,7 +3123,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "j3b"
+  "k": "j3b",
+  "v": 183
  },
  {
   "tono": "alerta",
@@ -2669,7 +3135,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
-  "k": "j3b"
+  "k": "j3b",
+  "v": 184
  },
  {
   "tono": "cercano",
@@ -2683,7 +3150,8 @@
   "k": "j4",
   "son": {
    "energia": 0.6
-  }
+  },
+  "v": 185
  },
  {
   "tono": "cercano",
@@ -2694,7 +3162,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4"
+  "k": "j4",
+  "v": 186
  },
  {
   "tono": "cercano",
@@ -2705,7 +3174,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4"
+  "k": "j4",
+  "v": 187
  },
  {
   "tono": "cercano",
@@ -2716,7 +3186,8 @@
   "entrada": 0.02,
   "cola": 0.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4"
+  "k": "j4",
+  "v": 188
  },
  {
   "tono": "ilusion",
@@ -2730,7 +3201,8 @@
   "k": "j4b",
   "son": {
    "energia": 0.7
-  }
+  },
+  "v": 189
  },
  {
   "tono": "ilusion",
@@ -2741,7 +3213,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4b"
+  "k": "j4b",
+  "v": 190
  },
  {
   "tono": "ilusion",
@@ -2752,7 +3225,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4b"
+  "k": "j4b",
+  "v": 191
  },
  {
   "tono": "ilusion",
@@ -2763,7 +3237,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4b"
+  "k": "j4b",
+  "v": 192
  },
  {
   "tono": "ilusion",
@@ -2774,7 +3249,8 @@
   "entrada": 0.02,
   "cola": 1.5,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j4b"
+  "k": "j4b",
+  "v": 193
  },
  {
   "tono": "calma",
@@ -2788,7 +3264,8 @@
   "k": "j5",
   "son": {
    "energia": 0.45
-  }
+  },
+  "v": 194
  },
  {
   "tono": "calma",
@@ -2800,7 +3277,8 @@
   "entrada": 0.02,
   "cola": 1.2,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "j5"
+  "k": "j5",
+  "v": 195
  },
  {
   "tono": "intriga",
@@ -2817,7 +3295,8 @@
    "energia": 0.1,
    "ambiente": "noche"
   },
-  "musica": "cine"
+  "musica": "cine",
+  "v": 196
  },
  {
   "tono": "cercano",
@@ -2832,7 +3311,8 @@
   "son": {
    "energia": 0.6,
    "ambiente": null
-  }
+  },
+  "v": 197
  },
  {
   "tono": "cercano",
@@ -2843,7 +3323,8 @@
   "entrada": 0.02,
   "cola": 1.4,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k2"
+  "k": "k2",
+  "v": 198
  },
  {
   "tono": "ilusion",
@@ -2854,7 +3335,8 @@
   "entrada": 0.5,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k2b"
+  "k": "k2b",
+  "v": 199
  },
  {
   "tono": "ilusion",
@@ -2865,7 +3347,8 @@
   "entrada": 0.02,
   "cola": 1.3,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k2b"
+  "k": "k2b",
+  "v": 200
  },
  {
   "tono": "calma",
@@ -2879,7 +3362,8 @@
   "k": "k3",
   "son": {
    "energia": 0.7
-  }
+  },
+  "v": 201
  },
  {
   "tono": "calma",
@@ -2890,7 +3374,8 @@
   "entrada": 0.02,
   "cola": 1.6,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k3"
+  "k": "k3",
+  "v": 202
  },
  {
   "tono": "calma",
@@ -2904,7 +3389,8 @@
   "k": "k3b",
   "son": {
    "energia": 0.5
-  }
+  },
+  "v": 203
  },
  {
   "tono": "calma",
@@ -2915,7 +3401,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k3b"
+  "k": "k3b",
+  "v": 204
  },
  {
   "tono": "calma",
@@ -2926,7 +3413,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k3b"
+  "k": "k3b",
+  "v": 205
  },
  {
   "tono": "calma",
@@ -2937,7 +3425,8 @@
   "entrada": 0.02,
   "cola": 1.6,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k3b"
+  "k": "k3b",
+  "v": 206
  },
  {
   "tono": "ilusion",
@@ -2952,7 +3441,8 @@
   "son": {
    "energia": 0.85
   },
-  "musica": "lofi"
+  "musica": "lofi",
+  "v": 207
  },
  {
   "tono": "ilusion",
@@ -2963,7 +3453,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k4"
+  "k": "k4",
+  "v": 208
  },
  {
   "tono": "ilusion",
@@ -2974,7 +3465,8 @@
   "entrada": 0.02,
   "cola": 1.8,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k4"
+  "k": "k4",
+  "v": 209
  },
  {
   "tono": "cercano",
@@ -2988,7 +3480,8 @@
   "k": "k5",
   "son": {
    "energia": 0.8
-  }
+  },
+  "v": 210
  },
  {
   "tono": "cercano",
@@ -2999,7 +3492,8 @@
   "entrada": 0.02,
   "cola": 0.02,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k5"
+  "k": "k5",
+  "v": 211
  },
  {
   "tono": "cercano",
@@ -3010,7 +3504,8 @@
   "entrada": 0.02,
   "cola": 1.0,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
-  "k": "k5"
+  "k": "k5",
+  "v": 212
  },
  {
   "escena": "final",
@@ -3025,6 +3520,7 @@
   "son": {
    "energia": 1,
    "firma": true
-  }
+  },
+  "v": 213
  }
 ]

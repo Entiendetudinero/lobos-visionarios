@@ -28,3 +28,6 @@
 2. `voz-larga.py guion.json carpeta anderson` da los tiempos. `../hyperframes/mesa.py` anima las escenas con `"hf"` (3 s de espera por segundo de vídeo) y se copian a `carpeta/clips`.
 3. `sonido-largo.py carpeta mezcla.wav`: sonido sin aires, silencio antes de cada `{golpe}` (2 min).
 4. `render.js carpeta 4` (20 min) y unir con la mezcla. `"pronto": true` en la 1ª escena quita el fundido desde negro. Mirar los clips enteros: uno de un móvil acababa con una llamada entrante.
+
+### Suspenso (norma de Anderson, 1 ene 2027)
+Abrir con una escena del desenlace sin resolver, decir «quédate hasta el final», volver atrás y cerrar la pregunta solo al final; un gancho al acabar cada parte. Para añadir escenas a un vídeo ya montado no hace falta generarlo entero: se dibujan solo las nuevas (`SOLO=desde,hasta node render.js`), se cortan los tramos viejos por los límites de escena y se rehace el sonido completo.

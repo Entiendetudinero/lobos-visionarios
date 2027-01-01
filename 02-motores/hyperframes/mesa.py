@@ -26,7 +26,7 @@ def hacer(e, dst, hf):
         return f'<svg style="{st}"><path id="{n}" pathLength="1" stroke-dasharray="1" d="{d}" stroke="{col}" stroke-width="{w}"/></svg>'
     if T == "dia":
         n = q["n"]; hoja = lambda k: f'<div style="height:112px;background:#1d6fc4;color:#fff;font-weight:900;font-size:58px;letter-spacing:14px;text-align:center;line-height:112px;text-indent:14px">{q.get("rot","DÍA")}</div><div style="font-weight:900;font-size:390px;line-height:420px;text-align:center;letter-spacing:-14px;color:#16233b">{k}</div>'
-        H.append(f'<div class="obj" id="cal" style="left:210px;top:250px;width:470px;height:560px"><div class="papel full" style="border-radius:10px;transform:rotate(1.6deg) translate(8px,10px)"></div><div class="papel full" style="border-radius:10px;overflow:hidden">{hoja(n)}</div><div id="vieja" class="papel full" style="border-radius:10px;overflow:hidden;transform-origin:50% 0">{hoja(n-1) if n>1 else UNA.replace("UNA<br>HORA<br>AL DÍA",q.get("previa","UNA<br>HORA<br>AL DÍA"))}</div>')
+        H.append(f'<div class="obj" id="cal" style="left:210px;top:250px;width:470px;height:560px"><div class="papel full" style="border-radius:10px;transform:rotate(1.6deg) translate(8px,10px)"></div><div class="papel full" style="border-radius:10px;overflow:hidden">{hoja(n)}</div><div id="vieja" class="papel full" style="border-radius:10px;overflow:hidden;transform-origin:50% 0">{hoja(n-1) if n>1 and not q.get("previa") else UNA.replace("UNA<br>HORA<br>AL DÍA",q.get("previa","UNA<br>HORA<br>AL DÍA"))}</div>')
         H.append("".join(f'<div style="position:absolute;top:-22px;left:{x}px;width:18px;height:58px;border-radius:9px;background:linear-gradient(90deg,#6b7687,#e8edf4,#6b7687)"></div>' for x in (90, 362)) + "</div>")
         H.append(f'<div style="position:absolute;left:800px;top:0;width:960px;height:1080px;display:flex;align-items:center"><div id="tit" style="font-weight:900;font-size:118px;line-height:1.06;letter-spacing:-3px;text-shadow:0 8px 50px rgba(0,0,0,.6)">{pal(q["titulo"])}</div></div>')
         J.append('tl.fromTo("#cal",{rotationY:16,rotationX:5,y:14},{rotationY:7,rotationX:2,y:0,duration:%s,ease:"power1.out"},0);' % D)
@@ -94,7 +94,7 @@ def hacer(e, dst, hf):
         y = 205 + 132 * (len(q["filas"]) - 1); H.append(trazo("M40 70C60 -14 780 -34 960 40C1010 128 640 168 300 160C40 152 -30 110 60 40", en[-1] + max(.5, F[q["en"][-1]][1] * .7), "#c2392f" if q.get("malo") else "#1d6fc4", 9, .7, f"left:22px;top:{y+10}px"))
         H.append("</div>"); J.append(f'tl.fromTo("#tk",{{rotationX:22,rotationZ:3,y:150,scale:.95}},{{rotationX:5,rotationZ:.9,y:0,scale:1,duration:1.1,ease:"power3.out"}},0);tl.to("#tk",{{rotationZ:-.8,scale:1.03,duration:{max(1,D-1.1):.2f},ease:"sine.inOut"}},1.1);')
     if T == "entrada":  # primer fotograma con la cara y el titular ya puestos; la segunda línea entra al decirse
-        H.append('<div class="full" id="ft" style="background:url(assets/entrada.jpg) center/cover"></div><div class="full" style="background:linear-gradient(90deg,#0a1018 0,#0a1018 22%,rgba(10,16,24,.82) 38%,rgba(10,16,24,0) 60%)"></div>')
+        H.append(f'<div class="full" id="ft" style="background:url(assets/{q.get("foto","entrada.jpg")}) center/cover"></div><div class="full" style="background:linear-gradient(90deg,#0a1018 0,#0a1018 22%,rgba(10,16,24,.82) 38%,rgba(10,16,24,0) 60%)"></div>')
         for i, (l, col, tam, y) in enumerate(q["lineas"]): H.append(f'<div id="l{i}" style="position:absolute;left:110px;top:{y}px;font-weight:900;font-size:{tam}px;line-height:1;letter-spacing:-6px;white-space:pre;color:{col};text-shadow:0 10px 60px rgba(0,0,0,.7);transform-origin:0 60%">{es(l)}</div>')
         J.append(f'tl.fromTo("#ft",{{scale:1}},{{scale:1.1,transformOrigin:"66% 42%",duration:{D},ease:"none"}},0);tl.fromTo("#l0",{{scale:1.06}},{{scale:1,duration:.5,ease:"power3.out"}},0);')
         for i, t in enumerate(q["seg"], 1):  # 0 = ya puesta; "F1" = al empezar la frase 1
@@ -114,7 +114,7 @@ if __name__ == "__main__":
         if not e.get("hf") or (solo and i not in solo): continue
         P = C / f"p{i}"; (P / "assets").mkdir(parents=True, exist_ok=True); (P / "hyperframes.json").write_text('{"name":"mesa"}')
         for f in (M / "reels-pro/Montserrat.woff2", M.parent / "01-marca/fuentes/Caveat.ttf", hf / "cli/node_modules/gsap/dist/gsap.min.js"): shutil.copy(f, P / "assets")
-        for f, n in F + [(C / "entrada.jpg", "entrada.jpg")]: f.exists() and shutil.copy(f, P / "assets" / n)
+        for f, n in F + [(x, x.name) for x in C.glob("entrada*.jpg")]: f.exists() and shutil.copy(f, P / "assets" / n)
         out = C / f"{e.get('clip') or 'hf-%d' % i}.mp4"
         hacer(e, P, hf)
         if os.environ.get("SOLO_HTML") or out.exists(): continue

@@ -1,3 +1,9 @@
+p8-f1: RachelBostwick, https://pixabay.com/photos/boy-cranky-sad-laying-down-couch-694763/
+p9-2: My_Walking_Diary, https://pixabay.com/videos/id-38045/
+l1-1: ListosParaRodar, https://pixabay.com/videos/id-197209/
+r2-1: u_87zyvw82yc, https://pixabay.com/videos/id-152203/
+r3-f2: JillWellington, https://pixabay.com/photos/girl-window-bed-bedroom-morning-8287666/
+r4-2: StefWithAnF, https://pixabay.com/videos/id-16346/
 a2-5: Expatsiam, https://pixabay.com/videos/id-31967/
 j7-1: muhammedguv, https://pixabay.com/videos/id-143162/
 i1-f1: Pexels, https://pixabay.com/photos/hallway-indoors-light-perspective-1845733/
@@ -20,6 +26,7 @@ c4-f2: Alexas_Fotos, https://pixabay.com/photos/shopping-corona-business-vegetab
 k1-4: Engin_Akyurt, https://pixabay.com/videos/id-47601/
 c5-f3: andibreit, https://pixabay.com/photos/meal-noodles-children-pasta-1583954/
 c5-6: AlekseiyPovar, https://pixabay.com/videos/id-14129/
+l5-f2: TheDigitalArtist, https://pixabay.com/photos/phone-business-communication-4293607/
 l4-f2: SFX_MUSIC_AND_PHOTOS, https://pixabay.com/photos/cozy-armchair-lamp-bookshelf-10508193/
 d1-f2: lizziechiquita, https://pixabay.com/photos/cellular-hand-smartphone-night-5114845/
 k9-f1: 1837081, https://pixabay.com/photos/male-night-darkness-light-2013929/
@@ -38,12 +45,14 @@ e4-f1: ds_30, https://pixabay.com/photos/glasses-magnifying-analyzing-5146199/
 e4-6: MaxMedyk, https://pixabay.com/videos/id-212508/
 f4-f2: KIMDAEJEUNG, https://pixabay.com/photos/child-summer-school-boy-childrens-3267812/
 f4-f1: KokoColey, https://pixabay.com/photos/child-school-girl-education-830988/
+r4-4: kostkarubika005, https://pixabay.com/videos/id-34499/
 h6-f2: F1Digitals, https://pixabay.com/photos/calendar-hand-days-cross-planner-7702632/
 h1-5: wastedgeneration, https://pixabay.com/videos/id-15629/
 j1-f3: Greyerbaby, https://pixabay.com/photos/boy-kid-child-fence-sad-unhappy-529067/
 h6-f1: F1Digitals, https://pixabay.com/photos/writing-hand-calendar-pen-dates-7702615/
 k3-f3: mdishakrahman, https://pixabay.com/photos/couple-cooking-kitchen-food-home-9998442/
 f5-f2: MabelAmber, https://pixabay.com/photos/person-man-child-people-3500815/
+r6-f2: Engin_Akyurt, https://pixabay.com/photos/togetherness-tying-teamwork-1792237/
 m3-3: Coverr-Free-Footage, https://pixabay.com/videos/id-102/
 g1-6: DespiertaYa, https://pixabay.com/videos/id-272656/
 k2-2: Engin_Akyurt, https://pixabay.com/videos/id-61290/

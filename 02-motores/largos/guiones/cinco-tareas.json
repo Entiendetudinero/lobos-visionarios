@@ -47,6 +47,86 @@
  },
  {
   "tono": "intriga",
+  "clip": "p8-f1",
+  "frases": [
+   "Una semana después, es sábado. Y ese niño pregunta lo de siempre. ¿Hoy te quedas?"
+  ],
+  "entrada": 0.5,
+  "cola": 0.9,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z1",
+  "son": {
+   "energia": 0.5,
+   "ambiente": null
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "p9-2",
+  "frases": [
+   "{golpe}Y su padre, por primera vez en meses, no mira el móvil."
+  ],
+  "entrada": 0.5,
+  "cola": 0.8,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z2"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l1-1",
+  "frases": [
+   "Tiene el mismo trabajo. El mismo jefe. Las mismas horas."
+  ],
+  "entrada": 0.5,
+  "cola": 0.02,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z3",
+  "son": {
+   "energia": 0.35
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "r2-1",
+  "frases": [
+   "Pero ha soltado cinco tareas. Y la quinta le quitó un peso que ni siquiera era suyo."
+  ],
+  "entrada": 0.02,
+  "cola": 0.6,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z3"
+ },
+ {
+  "tono": "intriga",
+  "clip": "r3-f2",
+  "frases": [
+   "¿Qué le contesta? La respuesta la tienes al final. Y puede ser la tuya."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
+  "k": "z4",
+  "son": {
+   "energia": 0.6
+  }
+ },
+ {
+  "tono": "intriga",
+  "clip": "r4-2",
+  "frases": [
+   "Pero esa semana empezó así."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "z5",
+  "son": {
+   "energia": 0.1,
+   "ambiente": "noche"
+  }
+ },
+ {
+  "tono": "intriga",
   "clip": "a2-5",
   "frases": [
    "Sales tarde. Llegas tarde."
@@ -399,6 +479,21 @@
   "cola": 0.9,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
   "k": "c5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "l5-f2",
+  "frases": [
+   "La siguiente tarea no pesa nada. Y te puede quitar un domingo entero."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y1",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
  },
  {
   "hf": {
@@ -772,6 +867,21 @@
   "k": "e5"
  },
  {
+  "tono": "intriga",
+  "clip": "r4-4",
+  "frases": [
+   "La cuarta descubrió un hueco que nadie había visto."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y2",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
+ },
+ {
   "hf": {
    "t": "dia",
    "n": 4,
@@ -928,6 +1038,21 @@
   "cola": 1.4,
   "luz": "colorbalance=rs=.07:gs=.02:bs=-.09,eq=saturation=1.12:brightness=.015",
   "k": "f5"
+ },
+ {
+  "tono": "intriga",
+  "clip": "r6-f2",
+  "frases": [
+   "Y queda la quinta. La del peso que no era suyo."
+  ],
+  "entrada": 0.5,
+  "cola": 1.0,
+  "luz": "eq=brightness=.03:gamma=1.12:saturation=.62,colorbalance=rm=-.07:bm=.08",
+  "k": "y3",
+  "son": {
+   "energia": 0.15,
+   "ambiente": null
+  }
  },
  {
   "hf": {
