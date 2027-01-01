@@ -2754,7 +2754,8 @@
    "redes": [
     "instagram",
     "facebook",
-    "tiktok"
+    "tiktok",
+    "youtube"
    ],
    "estado_redes": {
     "facebook": {
@@ -2770,9 +2771,11 @@
      "tiktok": "SEND_TO_USER_INBOX"
     },
     "youtube": {
-     "estado": "error",
-     "en": "2026-12-30T19:44+01:00",
-     "error": "YouTube HTTP 400 en inicio de subida: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+     "estado": "publicado",
+     "en": "2026-12-31T13:48+01:00",
+     "id": "oyG5GrJX20Y",
+     "enlace": "https://www.youtube.com/shorts/oyG5GrJX20Y",
+     "privacidad": "public"
     }
    },
    "instagram": "https://www.instagram.com/reel/DhlUh6BuXNP/",
@@ -2954,17 +2957,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "Reyes y la prima: la última ola del año",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_reel_reyes-y-prima.mp4"
+    "03-contenido/publicado/2026-12-31_reel_reyes-y-prima.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T13:43+01:00",
+     "id": "1914451532900505",
+     "enlace": "https://www.facebook.com/reel/1914451532900505/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-31T13:44+01:00",
+     "id": "v_inbox_file~v2.7725447462418548742",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-31T13:44+01:00",
+     "id": "68Gss7yN30o",
+     "enlace": "https://www.youtube.com/shorts/68Gss7yN30o",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhnQC2PvksI/",
    "textos": {
     "tiktok": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Ahora estoy aprendiendo a vender con el móvil y la IA, y te lo enseño.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios #aprendeentiktok",
     "facebook": "Navidad no es la última oportunidad de vender este año 👑\nEn España llegan los Reyes y en Colombia la gente acaba de cobrar la prima: gente con dinero buscando regalos y soluciones.\nSi no haces nada, llega la cuesta de enero. Si preparas tu oferta de Reyes esta semana, llegas a la última ola.\nYo llegué a Valencia en 2022 y trabajé de camarero, cocinero y repartidor. Ahora estoy aprendiendo a vender con el móvil y la IA, y te lo enseño.\n👉 Comenta CURSO en mi Instagram @lobosvisionariosia y te lo mando 📩\nO entra en el perfil de esta página: ahí tienes el enlace 🐺\n\n#reyesmagos #prima #colombianosenespaña #ventasonline #lobosvisionarios"
@@ -2976,15 +2999,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289180841429192",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -2996,15 +3019,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-02.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-02.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289587152400463",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3016,15 +3039,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-03.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-03.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289657928023348",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3036,15 +3059,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-04.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064289942376177719",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3056,15 +3079,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1340_3-herramientas-05.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064290436138310525",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3076,17 +3099,37 @@
    "hora": "16:40",
    "formato": "reel",
    "titulo": "«Mamá, soy yo»: la voz clonada y la palabra clave",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_reel_mama-soy-yo.mp4"
+    "03-contenido/publicado/2026-12-31_reel_mama-soy-yo.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T16:44+01:00",
+     "id": "1161564920017135",
+     "enlace": "https://www.facebook.com/reel/1161564920017135/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-31T16:45+01:00",
+     "id": "v_inbox_file~v2.7725494266970081286",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-31T16:45+01:00",
+     "id": "MNYtBXcrK9Y",
+     "enlace": "https://www.youtube.com/shorts/MNYtBXcrK9Y",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhnktYVtIHc/",
    "textos": {
     "tiktok": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios #aprendeentiktok",
     "facebook": "Esta noche, antes de las uvas, elegid una palabra secreta en familia 🔑\n«Mamá, soy yo. He tenido un accidente. Necesito dinero» 📞\nEs su voz. Pero no es ella.\nCon unos pocos segundos de audio, la IA puede copiar una voz. Lo avisa el Banco de España. Si te llaman así:\n🧊 Respira y cuelga: la prisa es el truco\n📞 Llama tú, a su número de siempre\n🔑 Pide la palabra clave que solo sabe tu familia\n¿No tenéis? Elegidla hoy, en la cena.\nMándaselo a tu madre. Hoy mismo ❤️\n(Llamada recreada. Fuente: Portal del Cliente Bancario, Banco de España)\n\n#estafas #ciberseguridad #inteligenciaartificial #familia #lobosvisionarios"
@@ -3098,15 +3141,15 @@
    "hora": "16:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: «Mamá, soy yo»",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-31_1640_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-31_1640_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064380460013792432",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3118,16 +3161,23 @@
    "hora": "19:40",
    "formato": "imagen",
    "titulo": "Feliz año, manada",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_imagen_feliz-2027.jpg"
+    "03-contenido/publicado/2026-12-31_imagen_feliz-2027.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:41+01:00",
+     "id": "1527975407061901_122112276825578854",
+     "enlace": ""
+    }
+   },
+   "instagram": "https://www.instagram.com/p/Dhn5OWUjTNj/",
    "textos": {
     "tiktok": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios #aprendeentiktok",
     "facebook": "¡Feliz 2027, manada! 🥂🐺\nGracias por cada comentario, cada mensaje y cada paso de este año.\nEste año no lo empiezas solo: lo hacemos juntos.\nComparte con quien quieres a tu lado en 2027 ✨\n\n#manada #emprendimientodigital #comunidad #lobosvisionarios"
@@ -3139,17 +3189,37 @@
    "hora": "19:40",
    "formato": "reel",
    "titulo": "Lejos de casa: uvas en Valencia, maleta en Colombia",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2026-12-31_reel_lejos-nochevieja.mp4"
+    "03-contenido/publicado/2026-12-31_reel_lejos-nochevieja.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:43+01:00",
+     "id": "1488486530144115",
+     "enlace": "https://www.facebook.com/reel/1488486530144115/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2026-12-31T19:44+01:00",
+     "id": "v_inbox_file~v2.7725540081452451848",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2026-12-31T19:44+01:00",
+     "id": "TcESfodPTeU",
+     "enlace": "https://www.youtube.com/shorts/TcESfodPTeU",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/Dhn5QlUqVXO/",
    "textos": {
     "tiktok": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)\n\n#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios #aprendeentiktok",
     "facebook": "En España, 12 uvas. En Colombia, la maleta por la cuadra. ¿Y si vives entre los dos? 🧳🍇\nA las 00:00 en Valencia te comes las uvas… y en Colombia todavía son las 18:00. A las 06:00, otra vez: videollamada, abrazos por la pantalla y el año nuevo por segunda vez.\nVivir entre dos países no es estar partido en dos: es tener el doble de familia.\nPara 2027, un propósito que dependa de ti: algo tuyo, desde el móvil.\nMándaselo a quien este año también celebra dos veces 🐺\n(Historia ilustrativa)\n\n#nochevieja #colombianosenespaña #añonuevo #lejosdecasa #lobosvisionarios"
@@ -3161,15 +3231,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Sin salir a cámara",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-31_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-31_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064470432076794982",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3181,15 +3251,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "ÚLTIMO DÍA DE 2026: Gracias, manada",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2026-12-31_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2026-12-31_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064470830158339930",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3201,15 +3271,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-06.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471230463172053",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3221,15 +3291,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-07.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471397634192845",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3241,15 +3311,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471792483107977",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3261,15 +3331,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-09.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064471913430090562",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3281,15 +3351,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Herramientas 10/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
+    "03-contenido/publicado/historias-destacadas/2026-12-31_1940_3-herramientas-10.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4064472068182567692",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3435,6 +3505,48 @@
    "textos": {
     "tiktok": "",
     "facebook": ""
+   }
+  },
+  {
+   "id": "LV-094",
+   "fecha": "2027-01-01",
+   "hora": "15:40",
+   "formato": "imagen",
+   "titulo": "Para empezar un negocio digital",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-01_imagen_nota-para-empezar.jpg"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Ni cámara, ni equipo caro, ni un curso de 10 horas. Para empezar te bastan tu teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEnlace en el perfil.\n\n¿Qué te ha frenado hasta hoy: la cámara, el tiempo o el dinero? Te leo 👇\n\n#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Ni cámara, ni equipo caro, ni un curso de 10 horas. Para empezar te bastan tu teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota\n\n¿Qué te ha frenado hasta hoy: la cámara, el tiempo o el dinero? Te leo 👇\n\n#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios"
+   }
+  },
+  {
+   "id": "LV-095",
+   "fecha": "2027-01-01",
+   "hora": "16:40",
+   "formato": "reel",
+   "titulo": "Lo tenía todo pensado. Menos empezar",
+   "estado": "aprobado",
+   "archivos": [
+    "03-contenido/aprobado/2027-01-01_reel_nota-menos-empezar.mp4"
+   ],
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado_redes": {},
+   "instagram": "",
+   "textos": {
+    "tiktok": "Lo tenía todo pensado: el nombre, los colores, la lista de pendientes. Menos empezar. 📝\n\nPara el primer paso bastan un teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEnlace en el perfil.\n\n¿Qué tachas hoy de tu lista? Te leo 👇\n\n#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios #aprendeentiktok",
+    "facebook": "Lo tenía todo pensado: el nombre, los colores, la lista de pendientes. Menos empezar. 📝\n\nPara el primer paso bastan un teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota_video\n\n¿Qué tachas hoy de tu lista? Te leo 👇\n\n#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios"
    }
   },
   {

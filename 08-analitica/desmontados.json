@@ -142,5 +142,23 @@
   "pct_con_voz": 99,
   "palabras_por_minuto": 217,
   "pulso_musica": 123
+ },
+ {
+  "codigo": "DhhgltXh_cF",
+  "usuario": "mavgpt",
+  "enlace": "https://www.instagram.com/reel/DhhgltXh_cF/",
+  "publicado": "2026-12-29",
+  "desmontado": "2026-12-31",
+  "vistas": 404841,
+  "likes": 4454,
+  "comentarios": 7320,
+  "duracion": 53.6,
+  "cortes": 8,
+  "segundos_por_plano": 6.0,
+  "cortes_primeros_3s": 1,
+  "idioma": "en",
+  "pct_con_voz": 101,
+  "palabras_por_minuto": 283,
+  "pulso_musica": 152
  }
 ]

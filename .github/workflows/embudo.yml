@@ -1,0 +1,14 @@
+# Lee los totales de la web (visitas, oferta vista y clics en comprar). Salen cifrados: el registro es público.
+# Se abren con: node 08-analitica/embudo.mjs REGISTRO CLAVE.pem
+name: Embudo de la web
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [embudo]
+permissions: {}
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: curl -fsS --max-time 30 "https://lobosvisionarios.es/api/embudo?dias=30"
