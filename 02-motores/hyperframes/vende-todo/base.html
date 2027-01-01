@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Mont";src:url("assets/fonts/Montserrat.woff2");font-weight:100 900}
+@font-face{font-family:"Mano";src:url("assets/fonts/Caveat.woff2");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05080f;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Mont",sans-serif;color:#fff;background:#05080f}
+.full{position:absolute;inset:0}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.med .vid,.med{height:900px;bottom:auto}
+#sombra{z-index:30;background:linear-gradient(180deg,rgba(5,8,15,.55) 0,rgba(5,8,15,.38) 36%,rgba(5,8,15,0) 46%,rgba(5,8,15,.06) 52%,rgba(5,8,15,.56) 62%,rgba(5,8,15,.66) 80%,rgba(5,8,15,.92) 100%)}
+.t{z-index:60;position:absolute;left:120px;width:768px;font-weight:900;line-height:1.04;letter-spacing:-2px;text-shadow:0 4px 34px rgba(0,0,0,.8)}
+.w{display:inline-block;white-space:nowrap}
+em{font-style:normal;color:#4fb3ff}
+.cal em{color:#ffd9a0}
+.sub{z-index:60;position:absolute;left:120px;width:768px;top:1070px;height:170px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:54px;line-height:1.16;letter-spacing:-.5px;text-shadow:0 3px 24px rgba(0,0,0,.95)}
+.ella,.ella em{color:#ffd24a}.ella>div{background:rgba(5,8,15,.82);padding:10px 30px;border-radius:22px}
+#chip{z-index:61;position:absolute;left:120px;top:288px;font-weight:700;font-size:30px;padding:9px 20px;border-radius:30px;background:rgba(5,8,15,.72);color:#fff}
+.mano{font-family:"Mano";font-weight:700;letter-spacing:0;line-height:1}
+.etq{z-index:40;position:absolute;left:140px;width:800px;text-align:center;color:#16233d}
+#hojaw{z-index:40}
+#hoja{position:absolute;left:60px;top:590px;width:960px;height:1500px;background:repeating-linear-gradient(180deg,transparent 0 117px,#a9c3dd 117px 120px),linear-gradient(90deg,#f8f4e8,#f1ead8);background-position:0 24px,0 0;border-radius:10px;box-shadow:0 -20px 90px rgba(0,0,0,.65);transform-origin:50% 20%;color:#1b3a72}
+#hoja:before{content:"";position:absolute;left:44px;top:0;bottom:0;width:3px;background:#e08d8d}
+.l{position:absolute;left:70px;width:750px;height:120px;font-size:100px;display:flex;justify-content:space-between;align-items:flex-end;white-space:nowrap}
+.rojo{color:#c62f2a}
+#stage{perspective:1900px;z-index:40}
+#phone{position:absolute;left:190px;top:640px;width:628px;height:1190px;border-radius:72px;transform-style:preserve-3d}
+.cara{position:absolute;inset:0;border-radius:72px;background:#0b0f18;border:4px solid #7f9bc4;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 110px rgba(255,190,110,.3)}
+.canto{position:absolute;inset:0;border-radius:72px;background:#24344f;border:3px solid #3c506f}
+#pant{position:absolute;inset:15px;border-radius:58px;overflow:hidden;background:#0d1524;font-weight:600;font-size:40px;line-height:1.26}
+#cab{padding:26px 34px 18px;font-size:30px;color:#a9bcd8;border-bottom:2px solid #22304a;display:flex;justify-content:space-between}
+.glo{position:absolute;border-radius:30px;padding:22px 28px}
+#yo{right:22px;top:104px;width:520px;background:#1f6fd0}
+#ia{left:22px;top:520px;width:556px;font-size:36px;background:#1b2740}
+#ia div{margin:3px 0}#ia b{font-weight:900;color:#ffd9a0;font-size:44px}
+#raya{z-index:41;position:absolute;left:380px;top:655px;width:310px;height:14px;border-radius:8px;background:#c62f2a;transform-origin:left center}
+#lobo{z-index:33;position:absolute;left:390px;top:700px;width:760px;height:1220px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 2.2%,#000 70%,transparent 96%);overflow:hidden}
+#lobo img{position:absolute;left:0;top:0;height:1850px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="FIN_" data-width="1080" data-height="1920">
+<!--PLANOS-->
+<div id="sombra" class="full"></div>
+<div id="chip" class="clip" data-start="0" data-duration="36.55" data-track-index="9">Historia de ejemplo</div>
+<div id="h1" class="clip t" style="top:360px;font-size:92px" data-start="0" data-duration="4.95" data-track-index="12">Lo vende todo.<br><span id="h1b" class="w" style="font-size:124px;margin-top:12px;transform-origin:left center"><em>Y no le<br>queda nada.</em></span></div>
+<div id="e1" class="clip mano etq" style="top:690px;font-size:280px" data-start="6.5" data-duration="1.75" data-track-index="12"><div id="e1i">20&nbsp;$</div></div>
+<div id="hojaw" class="clip full" data-start="11.35" data-duration="11.2" data-track-index="12"><div id="hoja" class="mano">
+<div class="l" id="l0" style="top:18px"><span>Una tarta</span><span>20&nbsp;$</span></div>
+<div class="l" id="l1" style="top:138px"><span>Ingredientes</span><span>− 8&nbsp;$</span></div>
+<div class="l" id="l2" style="top:258px"><span>Caja y reparto</span><span>− 3&nbsp;$</span></div>
+<div id="suma" style="position:absolute;left:70px;top:384px;width:750px;height:7px;border-radius:4px;background:#1b3a72;transform-origin:left"></div>
+<div class="l" id="l3" style="top:378px"><span>Quedan</span><span>9&nbsp;$</span></div>
+<div class="l" id="l4" style="top:498px"><span>Entre 3 horas</span><span id="tres" class="rojo" style="opacity:0">3&nbsp;$</span></div>
+<svg id="cir" style="position:absolute;left:640px;top:508px;overflow:visible" width="230" height="130" viewBox="0 0 230 130"><path id="cirp" d="M60 22C120 -8 222 8 218 68C214 122 96 132 42 108C-8 84 6 30 84 14" fill="none" stroke="#c62f2a" stroke-width="8" stroke-linecap="round" stroke-dasharray="620" stroke-dashoffset="620"/></svg>
+<div class="l rojo" id="l5" style="top:618px;justify-content:flex-end;font-size:88px"><span>la hora</span></div>
+</div></div>
+<div id="stage" class="clip full" data-start="26.15" data-duration="5.05" data-track-index="14"><div id="phone"><div id="cantos"></div><div class="cara"><div id="pant"><div id="cab"><span>Tu IA</span><span>recreación</span></div>
+<div id="yo" class="glo">Vendo una tarta a 20&nbsp;$. Gasto 8&nbsp;$ en ingredientes y 3&nbsp;$ en caja y reparto. Tardo 3 horas. Hazme la cuenta paso a paso.</div>
+<div id="ia" class="glo"><div id="i1">1. Gastos: 8 + 3 = 11&nbsp;$</div><div id="i2">2. Te quedan: 20 − 11 = 9&nbsp;$</div><div id="i3">3. Por hora: 9 ÷ 3 =<br><b>3&nbsp;$ la hora</b></div></div>
+</div></div></div></div>
+<div id="e2" class="clip full" style="z-index:40" data-start="31.2" data-duration="2.6" data-track-index="14"><div id="e2a" class="mano etq" style="top:570px;font-size:160px;color:#6c7688">20&nbsp;$</div><div id="raya"></div><div id="e2b" class="mano etq rojo" style="top:690px;font-size:230px">29&nbsp;$</div><div id="e2c" class="mano etq" style="top:915px;font-size:92px">29 − 11 = 18&nbsp;$</div><div id="e2d" class="mano etq" style="top:1005px;font-size:80px">18 ÷ 3 h = <span class="rojo">6&nbsp;$ la hora</span></div></div>
+<div id="c9" class="clip full" style="z-index:35" data-start="36.55" data-duration="3.62" data-track-index="14"><div id="lobo"><img src="assets/lobo3d-frente.png"></div>
+<div class="t cal" id="c1" style="top:330px;font-size:120px"><span class="w"><em>Mándaselo.</em></span></div>
+<div class="t" id="c2" style="top:480px;font-size:46px;letter-spacing:0">@lobosvisionariosia</div></div>
+<audio id="mus" src="assets/mezcla.wav" data-start="0" data-duration="FIN_" data-track-index="20" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+const c=document.getElementById("cantos");for(let i=1;i<=9;i++){const d=document.createElement("div");d.className="canto";d.style.transform=`translateZ(${-i*3}px)`;c.appendChild(d)}
+const pal=(s,t)=>tl.fromTo(s,{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.18,stagger:.07,ease:"power4.out"},t);
+const esc=(s,t,d)=>tl.fromTo(s,{clipPath:"inset(-20% 100% -20% 0%)"},{clipPath:"inset(-20% -5% -20% 0%)",duration:d,ease:"power1.inOut"},t);
+/*MOV*/
+tl.set("#sombra",{opacity:.9},0);tl.to("#sombra",{opacity:.45,duration:.2},6.5);tl.to("#sombra",{opacity:.9,duration:.2},8.2);tl.set("#sombra",{opacity:.3},11.35);tl.set("#sombra",{opacity:1},22.55);tl.set("#sombra",{opacity:.5},31.2);tl.set("#sombra",{opacity:.75},33.8);
+tl.fromTo("#h1b",{scale:1},{scale:1.06,duration:.14,ease:"power2.out"},3.55);tl.to("#h1b",{scale:1,duration:.4,ease:"power2.inOut"},3.7);
+esc("#e1i",6.7,.6);
+// la libreta: cada línea se escribe cuando se dice
+tl.fromTo("#hoja",{y:1300,rotation:5},{y:0,rotation:-1.6,duration:.6,ease:"power3.out"},11.35);
+esc("#l0",11.5,.01);esc("#l1",11.6,.8);esc("#l2",13.05,1.1);tl.fromTo("#suma",{scaleX:0},{scaleX:1,duration:.3,ease:"power2.inOut"},14.5);
+esc("#l3",14.95,1.1);esc("#l4",17.5,1.3);tl.set("#tres",{opacity:1},19.85);tl.fromTo("#tres",{scale:2.2},{scale:1,duration:.25,ease:"power4.out"},19.85);esc("#l5",20.4,.6);
+tl.to("#cirp",{strokeDashoffset:0,duration:.55,ease:"power2.inOut"},20.95);
+tl.to("#hoja",{scale:1.06,duration:2.4,ease:"sine.inOut"},20.1);
+// el móvil
+tl.fromTo("#phone",{y:1500,rotationY:-120,rotationX:16},{y:0,rotationY:-10,rotationX:4,duration:.95,ease:"expo.out"},26.15);
+tl.to("#phone",{rotationY:6,rotationX:2,duration:3.6,ease:"sine.inOut"},27.2);
+tl.fromTo("#yo",{scale:.6,opacity:0,transformOrigin:"100% 100%"},{scale:1,opacity:1,duration:.3,ease:"back.out(1.2)"},27);
+tl.fromTo("#ia",{opacity:0,y:30},{opacity:1,y:0,duration:.25},28.85);
+[["#i1",28.9],["#i2",29.5],["#i3",30.1]].forEach(([s,t])=>esc(s,t,.35));
+// el cartel corregido
+tl.fromTo("#raya",{scaleX:0,rotation:-8},{scaleX:1,rotation:-8,duration:.25,ease:"power2.inOut"},31.55);esc("#e2b",31.85,.4);
+esc("#e2c",32.3,.4);esc("#e2d",32.75,.5);
+// cierre
+tl.fromTo("#lobo",{x:260,opacity:0},{x:0,opacity:1,duration:.6,ease:"power3.out"},36.55);
+tl.to("#lobo img",{scale:1.03,transformOrigin:"50% 30%",duration:3,ease:"sine.inOut"},37.15);
+pal("#c1 .w",36.6);tl.fromTo("#c2",{opacity:0},{opacity:1,duration:.3},37.4);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script></body></html>
