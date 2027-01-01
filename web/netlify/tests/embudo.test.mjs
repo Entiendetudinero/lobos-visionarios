@@ -34,6 +34,7 @@ test('rechaza lo que no reconoce y no lo guarda', async () => {
   }
   assert.equal(datos.size, 0);
 });
+test('cuenta a las personas aparte de las visitas', () => assert.equal(fila({ e: 'persona', p: '/', s: 'ad_nota_es' }), '/|ad_nota_es|persona'));
 test('sin origen cuenta como directo', () => assert.equal(fila({ e: 'comprar', p: '/index.html' }), '/|directo|comprar'));
 test('los totales salen cifrados y solo los abre la clave', async () => {
   await enviar({ e: 'visita', p: '/' });

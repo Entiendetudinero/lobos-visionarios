@@ -2,7 +2,7 @@
 // por página y origen. Solo sumas por día: ni IP, ni cookies, ni nada que identifique a una persona.
 import { constants, createCipheriv, publicEncrypt, randomBytes, randomInt } from 'node:crypto';
 
-export const PASOS = ['visita', 'oferta', 'comprar'];
+export const PASOS = ['visita', 'persona', 'oferta', 'comprar'];
 const PARTES = 8;         // cada día se reparte en varias fichas para que no se pisen al llegar muchas visitas a la vez
 const MAX_FILAS = 400;    // tope por ficha: nadie puede llenarla de orígenes inventados
 const INTENTOS = 6;

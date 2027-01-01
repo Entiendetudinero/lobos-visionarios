@@ -16,13 +16,14 @@ for (const dia of Object.keys(datos).sort().slice(-dias)) {
   for (const [k, n] of Object.entries(datos[dia])) {
     const [pagina, origen, paso] = k.split('|');
     for (const nombre of [`${pagina} · TODO`, `${pagina} · ${origen}`]) {
-      tabla[nombre] ??= { visita: 0, oferta: 0, comprar: 0 };
+      tabla[nombre] ??= { visita: 0, persona: 0, oferta: 0, comprar: 0 };
       tabla[nombre][paso] += n;
     }
   }
 }
 for (const f of Object.values(tabla)) {
-  f['% ve oferta'] = f.visita ? Math.round((100 * f.oferta) / f.visita) : 0;
-  f['% clic'] = f.visita ? Math.round((100 * f.comprar) / f.visita) : 0;
+  // Sobre personas (tocaron la página), no sobre visitas: ahí también hay robots
+  f['% ve oferta'] = f.persona ? Math.round((100 * f.oferta) / f.persona) : null;
+  f['% clic'] = f.persona ? Math.round((100 * f.comprar) / f.persona) : null;
 }
 console.table(tabla);
