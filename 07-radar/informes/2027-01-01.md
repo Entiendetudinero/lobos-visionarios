@@ -1,22 +1,26 @@
 # 🐺 Radar Lobo · 01/01/2027
 
-_235 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face, GitHub y YouTube._
+_232 señales leídas de Google (Colombia y España), noticias, Reddit, Hacker News, Product Hunt, Hugging Face, GitHub y YouTube._
 
 🚀 se dispara · 📈 sube · ➡️ estable · 📉 baja · 🆕 primera vez
 
 ## ⚡ Lo más importante hoy: oportunidades de viralidad
 
-**🔥🔥🔥 ChatGPT / OpenAI** · [Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica?](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTV1eHpvWms5V0M2TUhQcVdXQ0hJc04yYVN1MUtwSjlwUkJGRUdRcndWbkVqa3loc1RxUWZabVh2Slg3VEs5MkZ6XzI5S3FmaXY3d1I5ZGMwZlZNTkpxWUJoSnB0UVUxUURaYlVIcXI3MGE0YUpGdlpwUmo1UXhGeWl3RE9OM3pMbnliMmtWN0Z4Mm5BcDVzZnlqQzRYZzFYeEhFVjVic0U5V29NR2lRaklVU0ZucERsV3AtV1BtUkhCRnB2VHU3U3JBZUswT0thMjBybzY1TzB1Vzd6OVBvWnByVm9UTlFaSXVtend30gHuAUFVX3lxTFBHdHBOWVdEcWN4LVRrenIzNW5fNlY5WWgzLUxReU9sUFUzLWdZaVZ2endnNjF1aWxTcUFVb1NNQkMwUHJKMW96WkFMMVhPQV9keEZIa1BkSWp0dmo3UjlKNG1xakFJdEdSYkZPcUhHWUVwQnVTeEcyMHM1SHU2Yi01b04wZGtOZnREUWxseVRGZjhzM0VmWEpNbUlIMlJWajNIQ2hfdTJFeVB0TWV0WmFDZ3FGUG9wYlhuYWFsaHdQWDVweDNPcFBlZDlwMUlkVnN2bzBXWTFnVjNtX1RBekY3NGZhTzlSaHk2TWdacXc?oc=5)
+**🔥🔥🔥 Agentes de IA** · [Los usuarios ya recurren a agentes de IA para resolver asuntos de servicio al cliente. Las empresas buscan ada](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWtYQjJXOHd0WHFXMWFzU2RkajFHZEVHOHd5Umt6ZlYxbmtYMWZobG1ROTBoWmVJYUVaTVY3c3dXLWEyNDVxLW9pTmtEV19EUUpSNDVqUHdOTHVkQWxLNUwySkJaLVBZaDcxcWltOGNPMWFiNHVSU3F5aUQ3MERJbVRKcGU3bmMxZW9uVFM1TFFCaTZUM1pRNnlJWEZjSXpFcE9fX1ByeWEzb3NoYlZHNXhtbjVfbXZsX3ZOaS1DcW5JNzhNQlJVZUZObjBSeHVRR1RySzZacjJiNDhGTWxNb3drbUxrSVRHUE5vWEtqUVQ?oc=5)
 
-Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 20 noticias en 24 h.
+Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 17 noticias en 24 h.
 
-**🔥🔥 Instagram (algoritmo y novedades)** · [🔵⚪️ Las piñatas de Keiko Fujimori, la ‘Chica iPhone 18’, Pamela López y el mosquito del dengue destacan entre ](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40M3I0UnpRbnk0LXg2Q1piZnM5TmVPRnU1eFdzREdYeW9SWlJ4Tm1sUG4xdVhlV25JS3Zmc1lwYXk5S0FMb3lzT0pZR00wS2piZ0E?oc=5)
+**🔥🔥 ChatGPT / OpenAI** · [¿ChatGPT va lento? Por qué va tan lento y cómo solucionarlo (2027)](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RRHhGak1oUmtnSlZNbTFBWmYzc0dvX1A1TmJRWU1HRkhhRFNSTklOaFB1QUJhUktzdloyS280VWtRc1EteTRHRDhzbnh5N2V5YWc?oc=5)
 
-Por qué: sube x1.3 frente a la semana; pega en Colombia y en España a la vez; 18 noticias en 24 h.
+Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 16 noticias en 24 h.
 
-**🔥🔥 Agentes de IA** · [Cómo reconocer agentes de IA en los logs y Google Analytics](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXlxQ1J0RHFaZEFsYmx4TTQ2aTJnZE5rQUN6SEpLRnNDVXlDUUE0X3k0RDJiLXZPeXRaTDd2VjIxeF9LRGNaWGdYZjBUNTlTb3pjNU84Y25xay1sOEZTY0toQ05GT0xtVDZKaXNRbGU3cGJRSXZOb0UyenF1VDhUOWF3OERmZGtnYjktTmtSdw?oc=5)
+**🔥🔥 Instagram (algoritmo y novedades)** · [💰 Cómo va a afectar el año nuevo al bolsillo. 📌Estas son las cosas que suben de precio en 2027... y las que no](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TNnFZWkJUbGtuRTRNRzdwcFhscmpLZWlNeWRycVZNSlRwX2hia3ZwVUgtSFNsM2lLRV9xUElYb1RDX2d3V2VJOWVUYnA0ZWxnVFBZUUVR?oc=5)
 
-Por qué: pega en Colombia y en España a la vez; ya se mueve en el mundo tech y empieza en medios hispanos; 15 noticias en 24 h.
+Por qué: pega en Colombia y en España a la vez; 17 noticias en 24 h.
+
+**🎯 Newsjacking: «virus gripe»** · [La "gripe sin gripe" que llena las Urgencias: el cóctel de virus que dispara un 22% las hospitalizaciones · La](https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/la-gripe-sin-que-llena-las-urgencias-el-coctel-de-virus-dispara-un-hospitalizaciones/369316_0.html)
+
+Por qué: tendencia en Google 🇪🇸 (500+ búsquedas); conéctalo con vender por internet o con IA.
 
 _Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._
 
@@ -24,118 +28,118 @@ _Ventana: 24-48 h. Lo primero que hay que publicar sale de aquí._
 
 _Ordenado por vistas por hora: lo que se está haciendo viral ahora. 🎬 = Short._
 
-- 🎬 **710 mil vistas** en 36 h 🇨🇴 · [Le dije a ChatGPT «repite después de mí» 🥴](https://www.youtube.com/watch?v=HbQCYEPkx4g) · Sabías Que No
-- 🎬 **787 mil vistas** en 47 h 🇨🇴🇪🇸 · [Le prometí la luna y no baja 🌙 ¿Con qué la jalo? #shorts #reto #humor #animacion #chatgpt #clau](https://www.youtube.com/watch?v=UBpRuqvwl_I) · Mira Esto
-- 🎬 **449 mil vistas** en 66 h 🇨🇴🇪🇸 · [🚨 Han HACKEADO a GOOGLE y nadie sabe quién ha sido](https://www.youtube.com/watch?v=ReMX3HQB4v4) · S4viSinFiltro
-- 🎬 **468 mil vistas** en 69 h 🇨🇴🇪🇸 · [🎃 Minecraft REALISTA con IA ⛏️😎 Minecraft en la VIDA REAL 🗿🍷 Comenta cuál te gustó más 🗣️🔥](https://www.youtube.com/watch?v=aPzIR97NlZY) · IA Play
-- 🎬 **242 mil vistas** en 42 h 🇨🇴🇪🇸 · [¿ACUSARON A UNA IA DE SER TRANS?|#shorts](https://www.youtube.com/watch?v=zYMa4tcYVaE) · Matel X
-- ▶️ **250 mil vistas** en 47 h 🇨🇴🇪🇸 · [Algo MUY EXTRAÑO pasa en ANTHROPIC: CLAUDE ya escribe el 90 % de su CÓDIGO @VisualEconomik](https://www.youtube.com/watch?v=C2SYxhozp6o) · VisualEconomik
-- 🎬 **213 mil vistas** en 40 h 🇨🇴🇪🇸 · [¡Nacimientos de MÉXICO superando la Inteligencia Artificial!](https://www.youtube.com/watch?v=cFEAk2VbUFs) · Greenver
-- 🎬 **184 mil vistas** en 37 h 🇨🇴🇪🇸 · [#youtubeshorts #jumanji #inteligenciaartificial #therock #jackblack #humor #viral #xd #memes #l](https://www.youtube.com/watch?v=oJeyZqDXqgo) · Niña Rata
-- ▶️ **216 mil vistas** en 69 h 🇨🇴🇪🇸 · [Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)](https://www.youtube.com/watch?v=5pB0UiZozHo) · Adrián Sáenz
-- 🎬 **196 mil vistas** en 67 h 🇨🇴🇪🇸 · [¿Batido de chocolate hecho por IA? 🤯🍫](https://www.youtube.com/watch?v=lDO6QI8WBiw) · TropiBlox
-- ▶️ **173 mil vistas** en 66 h 🇨🇴🇪🇸 · [UN AMOR DE INTELIGENCIA ARTIFICIAL ❤️🤖](https://www.youtube.com/watch?v=Hdp5BEPFeiA) · EL DE LOS MEMES 4K
-- 🎬 **44 mil vistas** en 19 h 🇨🇴🇪🇸 · [Mateo llama a mamá… pero está en el baño 😱 #shorts](https://www.youtube.com/watch?v=DXbRseYWXRQ) · Futuronautas
+- 🎬 **1,3 M vistas** en 55 h 🇨🇴🇪🇸 · [Le prometí la luna y no baja 🌙 ¿Con qué la jalo? #shorts #reto #humor #animacion #chatgpt #clau](https://www.youtube.com/watch?v=UBpRuqvwl_I) · Mira Esto
+- 🎬 **657 mil vistas** en 29 h 🇨🇴🇪🇸 · [PLAYSTATION SE PASÓ DE DESCARADO CON SU NUEVA POLÍTICA DE IA 🤡🔥](https://www.youtube.com/watch?v=WoDJLfAQu6U) · Magmuh
+- 🎬 **735 mil vistas** en 45 h 🇨🇴 · [Le dije a ChatGPT «repite después de mí» 🥴](https://www.youtube.com/watch?v=HbQCYEPkx4g) · Sabías Que No
+- 🎬 **257 mil vistas** en 51 h 🇨🇴🇪🇸 · [¿ACUSARON A UNA IA DE SER TRANS?|#shorts](https://www.youtube.com/watch?v=zYMa4tcYVaE) · Matel X
+- ▶️ **273 mil vistas** en 55 h 🇨🇴🇪🇸 · [Algo MUY EXTRAÑO pasa en ANTHROPIC: CLAUDE ya escribe el 90 % de su CÓDIGO @VisualEconomik](https://www.youtube.com/watch?v=C2SYxhozp6o) · VisualEconomik
+- 🎬 **217 mil vistas** en 49 h 🇨🇴🇪🇸 · [¡Nacimientos de MÉXICO superando la Inteligencia Artificial!](https://www.youtube.com/watch?v=cFEAk2VbUFs) · Greenver
+- 🎬 **202 mil vistas** en 46 h 🇨🇴🇪🇸 · [#youtubeshorts #jumanji #inteligenciaartificial #therock #jackblack #humor #viral #xd #memes #l](https://www.youtube.com/watch?v=oJeyZqDXqgo) · Niña Rata
+- ▶️ **114 mil vistas** en 55 h 🇨🇴🇪🇸 · [IA en 2027: Esto prometen los CEOs de las Big Tech](https://www.youtube.com/watch?v=7nvTMLwTNxQ) · iabro
+- 🎬 **80 mil vistas** en 50 h 🇨🇴🇪🇸 · [5 códigos secretos de imagen para ChatGPT 📸 #shorts](https://www.youtube.com/watch?v=uiUFu_6Kd9E) · José Siles
+- 🎬 **69 mil vistas** en 54 h 🇨🇴🇪🇸 · [Tu propio Jarvis gratis con Claude Code, paso a paso](https://www.youtube.com/watch?v=bN7GKwUfl_8) · Anton - IA para todos
+- 🎬 **40 mil vistas** en 61 h 🇨🇴🇪🇸 · [Pídele a ChatGPT que te haga ganar dinero 💸 #shorts](https://www.youtube.com/watch?v=75iYhUnwZ-g) · José Siles
+- ▶️ **5 mil vistas** en 11 h 🇨🇴🇪🇸 · [BRUTAL! El Mejor Generador de Videos con IA 100% GRATIS para 2027⚡](https://www.youtube.com/watch?v=TsG5wkdWn8E) · WINCASH
 
 ## 🌍 Lo que arrasa en OTROS idiomas (llegar antes a CO y ES)
 
 _Temas que aún no han llegado en español: se cuentan con guion y datos propios, nunca se traduce ni se resube el vídeo de otro. Claude traduce los títulos en la pasada de lunes y jueves._
 
-- 🎬 **6,5 M vistas** en 20 h · inglés · [ChatGPT CANNOT be real bro 😭😭🙏🙏🙏](https://www.youtube.com/watch?v=6RRzGn2XIOY) · RID
-- 🎬 **1,6 M vistas** en 22 h · inglés · [chatgpt did NOT sign up for this 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #lion](https://www.youtube.com/watch?v=4p0EcYo48CI) · Bobzzillaa
-- 🎬 **2,6 M vistas** en 47 h · inglés · [CHATGPT WON'T ACCEPT CHECKMATE 😭](https://www.youtube.com/watch?v=is07JdFkh5I) · Premove Clips
-- 🎬 **2,6 M vistas** en 49 h · hindi · [She WARNED Us Back in 2012! Nobody Listened! 'Stop ChatGPT' Tweet - Explained #shorts](https://www.youtube.com/watch?v=aPOI5awQKCU) · FactTechz
-- 🎬 **2,9 M vistas** en 61 h · inglés · [chatgpt CANNOT be real 😭😭🙏🙏🙏 (recipe in desc) #funny #chatgpt  #memes  #orca  #comedy](https://www.youtube.com/watch?v=PZ-_8EyC3Ss) · Bobzzillaa
-- 🎬 **482 mil vistas** en 10 h · inglés · [chatgpt is a MOM now 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #alien #comedy](https://www.youtube.com/watch?v=nTuROMHaTw4) · Bobzzillaa
-- 🎬 **2,1 M vistas** en 47 h · inglés · [ChatGPT larping chess using the malnourished cat gambit 😎🔥](https://www.youtube.com/watch?v=rU2VOFVbw4s) · Catsudon
-- 🎬 **2,2 M vistas** en 51 h · vi · [R.I.P CHAT GPT #xuhuong #hamstermientay #shorts #xuhuongshorts #virals #chatgpt #funny #haihuoc](https://www.youtube.com/watch?v=dmJfN9CATMw) · Hamster Miền Tây
-- 🎬 **2,4 M vistas** en 66 h · inglés · [ChatGPT Nearly Cost Bro a Million🥀 #chatgpt #ai #skit #memes #shorts](https://www.youtube.com/watch?v=HN5tWpdRrgM) · Project Bean
-- 🎬 **1,1 M vistas** en 37 h · inglés · [chatgpt NEEDS to go outside 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #bear #comedy](https://www.youtube.com/watch?v=q9D2gejorNY) · Bobzzillaa
+- 🎬 **9,0 M vistas** en 29 h · inglés · [ChatGPT CANNOT be real bro 😭😭🙏🙏🙏](https://www.youtube.com/watch?v=6RRzGn2XIOY) · RID
+- 🎬 **1,3 M vistas** en 19 h · inglés · [chatgpt is a MOM now 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #alien #comedy](https://www.youtube.com/watch?v=nTuROMHaTw4) · Bobzzillaa
+- 🎬 **2,1 M vistas** en 31 h · inglés · [chatgpt did NOT sign up for this 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #lion](https://www.youtube.com/watch?v=4p0EcYo48CI) · Bobzzillaa
+- 🎬 **3,6 M vistas** en 70 h · inglés · [chatgpt CANNOT be real 😭😭🙏🙏🙏 (recipe in desc) #funny #chatgpt  #memes  #orca  #comedy](https://www.youtube.com/watch?v=PZ-_8EyC3Ss) · Bobzzillaa
+- 🎬 **2,8 M vistas** en 56 h · inglés · [CHATGPT WON'T ACCEPT CHECKMATE 😭](https://www.youtube.com/watch?v=is07JdFkh5I) · Premove Clips
+- 🎬 **2,8 M vistas** en 57 h · hindi · [She WARNED Us Back in 2012! Nobody Listened! 'Stop ChatGPT' Tweet - Explained #shorts](https://www.youtube.com/watch?v=aPOI5awQKCU) · FactTechz
+- 🎬 **2,4 M vistas** en 55 h · inglés · [ChatGPT larping chess using the malnourished cat gambit 😎🔥](https://www.youtube.com/watch?v=rU2VOFVbw4s) · Catsudon
+- 🎬 **2,3 M vistas** en 59 h · vi · [R.I.P CHAT GPT #xuhuong #hamstermientay #shorts #xuhuongshorts #virals #chatgpt #funny #haihuoc](https://www.youtube.com/watch?v=dmJfN9CATMw) · Hamster Miền Tây
+- 🎬 **851 mil vistas** en 29 h · portugués · [😂 Eu tentando usar meu CHATGPT GRATUITO antes do limite acabar! 😅](https://www.youtube.com/watch?v=sKRTWwg8bm0) · Big Boss 2.0
+- 🎬 **1,3 M vistas** en 45 h · inglés · [chatgpt NEEDS to go outside 😭😭🙏🙏🙏 (recipe in desc) #funny #fyp #chatgpt #memes #bear #comedy](https://www.youtube.com/watch?v=q9D2gejorNY) · Bobzzillaa
 
 ## 🎯 Ideas para publicar en 48 h
 
-### 1. Esto que pasó con Instagram te puede hacer ganar (o perder) clientes en 2027
-**PAS** · Reel 30-45 s · tema: Instagram (algoritmo y novedades)
+### 1. Esto que pasó con Agentes de IA te puede hacer ganar (o perder) clientes en 2027
+**PAS** · Reel 30-45 s · tema: Agentes de IA
 
-Problema: «🔵⚪️ Las piñatas de Keiko Fujimori, la ‘Chica iPhone 18’, Pamela López y el mosquito del dengue destacan entre las noveda». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
+Problema: «Los usuarios ya recurren a agentes de IA para resolver asuntos de servicio al cliente. Las empresas buscan adaptarse». Agitación: mientras la mayoría solo lo comenta, otros ya lo están usando para vender o para que no les quiten clientes. Solución: qué significa para ti y 3 pasos para aprovecharlo hoy desde el celular.
 
 👉 CTA: Comenta IA y te paso los 3 pasos
-📌 Por qué hoy: 🔵⚪️ Las piñatas de Keiko Fujimori, la ‘Chica iPhone 18’, Pamela López y el mosquito del dengue destacan entre las novedades que ofrecen los comerciantes de Mesa Redonda y el jirón Huallaga para recibir el Año Nuevo 2027. Algunos modelos se vende (📰 noticias-CO)
+📌 Por qué hoy: Los usuarios ya recurren a agentes de IA para resolver asuntos de servicio al cliente. Las empresas buscan adaptarse (📰 noticias-CO)
 
 ### 2. Casi nadie en Colombia ni en España está hablando de esto: ChatGPT
 **AIDA** · Carrusel 7 láminas · tema: ChatGPT / OpenAI
 
-Atención: «Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica?» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
+Atención: «¿ChatGPT va lento? Por qué va tan lento y cómo solucionarlo (2027)» (lámina 1, titular grande). Interés: qué cambia y por qué ahora, en 2 láminas. Deseo: un caso de alguien en Colombia o España que ya lo aprovecha. Acción: guárdalo y prueba el paso 1 hoy.
 
 👉 CTA: Guárdalo para cuando lo necesites
-📌 Por qué hoy: Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica? (📰 noticias-CO)
+📌 Por qué hoy: ¿ChatGPT va lento? Por qué va tan lento y cómo solucionarlo (2027) (📰 noticias-CO)
 
 ### 3. Si vendes por internet, mira esto antes de que se haga viral
-**PASTOR** · Reel con historia 45-60 s · tema: Agentes de IA
+**PASTOR** · Reel con historia 45-60 s · tema: Instagram (algoritmo y novedades)
 
-Problema: «Cómo reconocer agentes de IA en los logs y Google Analytics». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Agentes de IA. Oferta: Edición Lobo. Respuesta: comenta CURSO.
+Problema: «💰 Cómo va a afectar el año nuevo al bolsillo. 📌Estas son las cosas que suben de precio en 2027... y las que no.». Amplificar: lo que cuesta quedarse quieto. Story: Anderson en Valencia, de camarero a vender con el móvil. Transformación: cómo se ve tu negocio usando Instagram. Oferta: Edición Lobo. Respuesta: comenta CURSO.
 
 👉 CTA: Comenta CURSO
-📌 Por qué hoy: Cómo reconocer agentes de IA en los logs y Google Analytics (📰 noticias-CO)
+📌 Por qué hoy: 💰 Cómo va a afectar el año nuevo al bolsillo. 📌Estas son las cosas que suben de precio en 2027... y las que no. (📰 noticias-CO)
 
-### 4. El error que todos van a cometer con Empleo e IA esta semana
-**Antes / Después (BAB)** · Reel antes-después 30 s · tema: Empleo e IA (miedo a perder el trabajo)
+### 4. El error que todos van a cometer con Gemini esta semana
+**Antes / Después (BAB)** · Reel antes-después 30 s · tema: Gemini / Google IA
 
-Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «IA en 2027: expertos prevén cambios en empleo, robots y soberanía digital»). Después: cómo lo hace un lobo con Empleo e IA. Puente: la herramienta o el truco exacto, en pantalla del móvil.
+Antes: cómo lo hace la mayoría (lento, a mano, sin enterarse de «¿ChatGPT, Claude y Gemini se están volviendo más tontos? Hay quejas y datos, pero falta la prueba»). Después: cómo lo hace un lobo con Gemini. Puente: la herramienta o el truco exacto, en pantalla del móvil.
 
 👉 CTA: Sígueme para el truco de mañana
-📌 Por qué hoy: IA en 2027: expertos prevén cambios en empleo, robots y soberanía digital (📰 noticias-CO)
+📌 Por qué hoy: ¿ChatGPT, Claude y Gemini se están volviendo más tontos? Hay quejas y datos, pero falta la prueba (📰 noticias-CO)
 
-### 5. Gemini: lo que puedes hacer HOY desde el celular
-**Mito vs realidad** · Reel con sello FALSO 30 s · tema: Gemini / Google IA
+### 5. Empleo e IA: lo que puedes hacer HOY desde el celular
+**Mito vs realidad** · Reel con sello FALSO 30 s · tema: Empleo e IA (miedo a perder el trabajo)
 
-Mito que la gente repite estos días sobre Gemini → sello FALSO → la realidad con el dato de «Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica?» → qué hacer tú esta semana.
+Mito que la gente repite estos días sobre Empleo e IA → sello FALSO → la realidad con el dato de «IA en 2027: cambios en empleo, robots y soberanía digital» → qué hacer tú esta semana.
 
 👉 CTA: Compártelo con quien se lo crea
-📌 Por qué hoy: Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica? (📰 noticias-CO)
+📌 Por qué hoy: IA en 2027: cambios en empleo, robots y soberanía digital (📰 noticias-CO)
 
 ## 📊 Temas del nicho, de más a menos caliente
 
 | | Tema | Puntos | Dónde | Titular top |
 |---|---|---|---|---|
-| 📈 | Instagram (algoritmo y novedades) | 72 (x1.3) | 🇨🇴🇪🇸 | [🔵⚪️ Las piñatas de Keiko Fujimori, la ‘Chica iPhone 18’, Pamela López y el mosqu](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40M3I0UnpRbnk0LXg2Q1piZnM5TmVPRnU1eFdzREdYeW9SWlJ4Tm1sUG4xdVhlV25JS3Zmc1lwYXk5S0FMb3lzT0pZR00wS2piZ0E?oc=5) |
-| ➡️ | ChatGPT / OpenAI | 87 (x1.1) | 🇨🇴🇪🇸🌍 | [Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes d](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTV1eHpvWms5V0M2TUhQcVdXQ0hJc04yYVN1MUtwSjlwUkJGRUdRcndWbkVqa3loc1RxUWZabVh2Slg3VEs5MkZ6XzI5S3FmaXY3d1I5ZGMwZlZNTkpxWUJoSnB0UVUxUURaYlVIcXI3MGE0YUpGdlpwUmo1UXhGeWl3RE9OM3pMbnliMmtWN0Z4Mm5BcDVzZnlqQzRYZzFYeEhFVjVic0U5V29NR2lRaklVU0ZucERsV3AtV1BtUkhCRnB2VHU3U3JBZUswT0thMjBybzY1TzB1Vzd6OVBvWnByVm9UTlFaSXVtend30gHuAUFVX3lxTFBHdHBOWVdEcWN4LVRrenIzNW5fNlY5WWgzLUxReU9sUFUzLWdZaVZ2endnNjF1aWxTcUFVb1NNQkMwUHJKMW96WkFMMVhPQV9keEZIa1BkSWp0dmo3UjlKNG1xakFJdEdSYkZPcUhHWUVwQnVTeEcyMHM1SHU2Yi01b04wZGtOZnREUWxseVRGZjhzM0VmWEpNbUlIMlJWajNIQ2hfdTJFeVB0TWV0WmFDZ3FGUG9wYlhuYWFsaHdQWDVweDNPcFBlZDlwMUlkVnN2bzBXWTFnVjNtX1RBekY3NGZhTzlSaHk2TWdacXc?oc=5) |
-| ➡️ | Agentes de IA | 70 (x0.9) | 🇨🇴🇪🇸🌍 | [Cómo reconocer agentes de IA en los logs y Google Analytics - Pasquale Pillitter](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXlxQ1J0RHFaZEFsYmx4TTQ2aTJnZE5rQUN6SEpLRnNDVXlDUUE0X3k0RDJiLXZPeXRaTDd2VjIxeF9LRGNaWGdYZjBUNTlTb3pjNU84Y25xay1sOEZTY0toQ05GT0xtVDZKaXNRbGU3cGJRSXZOb0UyenF1VDhUOWF3OERmZGtnYjktTmtSdw?oc=5) |
-| ➡️ | Empleo e IA (miedo a perder el trabajo) | 68 (x1.0) | 🇨🇴🇪🇸 | [IA en 2027: expertos prevén cambios en empleo, robots y soberanía digital - Euro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlNidUp4b2FZWHJJLWVWX0tobjF6OUhDVXZQT1VDWXFGc2xBdnZuQ095VUcxX3lrS0JzcWk3MW5QcGlBRHYxV0RHOHhLX3poRnlvU2lFcjgzS0V5Y2xidEE1dEFRX3daNHZXSFJZc2R2bVZvY1EtZF9Mc3dEYURseHlQc1ZTalc2WG5yc3FDb0pYNTg3X3JQem9KSkJmYzhGOExsaGdkYm9TZw?oc=5) |
-| ➡️ | Gemini / Google IA | 60 (x0.9) | 🇨🇴🇪🇸 | [Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes d](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTV1eHpvWms5V0M2TUhQcVdXQ0hJc04yYVN1MUtwSjlwUkJGRUdRcndWbkVqa3loc1RxUWZabVh2Slg3VEs5MkZ6XzI5S3FmaXY3d1I5ZGMwZlZNTkpxWUJoSnB0UVUxUURaYlVIcXI3MGE0YUpGdlpwUmo1UXhGeWl3RE9OM3pMbnliMmtWN0Z4Mm5BcDVzZnlqQzRYZzFYeEhFVjVic0U5V29NR2lRaklVU0ZucERsV3AtV1BtUkhCRnB2VHU3U3JBZUswT0thMjBybzY1TzB1Vzd6OVBvWnByVm9UTlFaSXVtend30gHuAUFVX3lxTFBHdHBOWVdEcWN4LVRrenIzNW5fNlY5WWgzLUxReU9sUFUzLWdZaVZ2endnNjF1aWxTcUFVb1NNQkMwUHJKMW96WkFMMVhPQV9keEZIa1BkSWp0dmo3UjlKNG1xakFJdEdSYkZPcUhHWUVwQnVTeEcyMHM1SHU2Yi01b04wZGtOZnREUWxseVRGZjhzM0VmWEpNbUlIMlJWajNIQ2hfdTJFeVB0TWV0WmFDZ3FGUG9wYlhuYWFsaHdQWDVweDNPcFBlZDlwMUlkVnN2bzBXWTFnVjNtX1RBekY3NGZhTzlSaHk2TWdacXc?oc=5) |
-| ➡️ | Vender por internet / e-commerce | 56 (x0.9) | 🇨🇴🇪🇸 | [El Reino Unido prohíbe vender tabaco a quienes cumplan 18 años desde este 1 de e](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSDJmNzl0dGE0MTRqZ0ZFVmdKNU14dFFyeE5DWHVrM05hM3JCY052VTRuaGEwWDFXTzM3akF5dmlYRklwdFA0OFFsLVZ0YlJNeFhqQl84eG5CWTZxWklELTRPMlpGQ1VaX0VGWDdWb0QzR1FDWGdSQ0stc2VoTjB4elNrUDVqb1AwUUdlaE9qbHItdEFyZm1DeHpsbVpCeF9zNFg2eXpFYnV3V19VV0c4SE42OEpsa2tfc2o4TUlWZUJXU3pTcGp6YkljamhOemMxNU1N0gHuAUFVX3lxTE4zTzRfWndrRTdKbU9SS3EySXdCLVZBNEVWMzhET21PT1NtWmRtUnE5TTdzLWJfZ3lqc3ZEZDJjOV9rWWx3S01jblZidExKR3ZzZUx4X25RTGN2cGg3SVRpVkZRY2ZtOWpOdmkyS1NOTFVKelBVTElGcXlGSmhuc2g0UHZfN0dxcmhCWEJBamFsN3RBYnlYOFg4UTVLc3lsMWZJYzZtdGxSYi02Z3doQ0lBQi1PZWNzUUlVT1VXaTIyX1k1MFEtbFZYU19ZdGM5VUtCSURFSk1ESm5Tb2lWaVphUUxvX0xRMW81dmxySmc?oc=5) |
-| ➡️ | Estafas y fraudes digitales | 52 (x0.9) | 🇨🇴🇪🇸 | [Las seis estafas de WhatsApp que han marcado 2026 y lo que deberías sabes para n](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVElKRXMzMlJQOHpLRkpDOFdCdmRUeXA1YzBVdGs0SlVxQV9RclJYVTdrRG5kT2c5bXc1YmdpZVlXX2dCM2RaQ2otM1dnYWRLSTRfelhibmhacDVPQV9iV21IYTlnSWVVM0VRRzgzYnN0TmtVaGEzM0RkcmNaQS01WnVlYjRQaW5kckFLTkR0VVNiNjRmcmFfSGs0LUY1ejdCc2lueFkwN08yQkE?oc=5) |
-| ➡️ | TikTok (Shop y algoritmo) | 40 (x0.9) | 🇨🇴 | [De TikTok a la IA, así busca sobrevivir el negocio de los libros físicos - Expan](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTFjUkttTlgyeUxiV0ZpbHdNOEJqVmFOeUtVTDJLRXFPdXQ1bl9hYjNDLUg0WTZuYkl3d0dOU1Frd2V1cjVxbnJ2MzVGMW5OYjd4MlJRU0NjanVlVW1yYTY4QXJtSGtOS2hRT2JmYklHREQyQl9zSGN0SkNFTDZITnFDTE5FdWpLTzA3cTM1YWhpOFh3T2ZNTFhhbV9qbWg5SkHSAa8BQVVfeXFMTkJuQnJreHl5WHlGNnZOOE9iUG1DQjI0WDZIOWkxVk8xTDQxaXFLcDd3QmU4QmZKbVVkaGl1eDB3MHhMYW53OHhmelQ0eTRzM09UNEtWUV9WWU9CZ3p3RVpEXzhvNFljTlZudWhpN3FJMUlkQjZWQkhxNUpmOGtWNTZ2QmdkNGhMR0QybmJGTU9JZ1BrLTJWTlhVczJBWmd0Y04xak82cGZpUmFJeGJyTQ?oc=5) |
-| ➡️ | WhatsApp para vender | 40 (x0.8) | 🇨🇴 | [El fin del miedo a los bots en WhatsApp: cómo las pymes rosarinas automatizan si](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeDRGTHVOTUNFaFJKMjRHbUdyamNUbEItalByNF81bjVzZUZpY2ZFMndJeFE4TjlGU0I1TXBPMUJ2UU1vVG1MUk45NzNWVHhnS1p1blIwZU5GYnQxQS1EYk8zOHFadzRmZjJ3c0tsVkYxQWZqRXRWaG54YTdMQ3VxREt1R2lQLVlyT21lb2JuQUgyeDdnZm5PUFlsazBKU044YXljRmZOVlQ2OHdIVmx0WE9wUmNOeUtTRE9XRnQ4dF9GMVRWc2hkSjk1bU1HQ1JtWThJZExFamxMZw?oc=5) |
-| ➡️ | Meta IA (WhatsApp, Instagram) | 36 (x0.9) | 🇨🇴 | [Un juez rechazó reincorporar a 25 exempleados de Meta que acusan a la IA de infl](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObmUzWnRiQVRvMHNRdlA1OHQxemxIZHhLam9hUnl2WHQ1bjRxRVZHQkVlM2N3TjYzeTB4NXRfYk5GcVA5UWFMX21FRWFzR1VOWjF0cUFhUmJDVy1nMlIxMDN4UlJIYUVvSElIdGFtMV9mZmN5YmJkbDcwSFo1SEpHUVpwTS13aEFlZC1NYlZZRjVPRlJTaGlpRVIwRzBfRlFSeERyWkJ1TkZXODBzMV85Tnp6QUxtc2RfRUgzaVAyNUd3Q1VwSzNPR0FsQ3pjdW1oWXpuQkJBWHozZ9IB9AFBVV95cUxNSnc3VzZiRHZtck1IZ1d5cDJZX2JIcmluTTRqWFlFeUFfLXgxODhCbFlDdkg0eEtoemtqc3V6TEcxMEp4T25aLW8yUm91azdLS2JvOTBwX25ReVBuaWtIYlhfOU5pd1p2blNIZlBpVzhqcHE1d2ptLUY1NDhNcTktNHRtWm9GRkl6dm9PTFkzU2MxSzJjRmRSdElZRktlbUJqb1h6LTJINTdITUZHR1dtV1RtTHFoWG9HQWV0UDFQWWxIV3AyZVFJSUpOSE1hY1oxdnhyR0wwczJXYkJCbDI3M3FtUmIteTlxX2VHTnFkUlRiYnZt?oc=5) |
-| 📉 | Automatización (n8n, Make, Zapier) | 19 (x0.5) | 🇨🇴🌍 | [La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos:](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjNzanVnU2d1YmVhMFloT2dNVWRCVnBFSGxkdkxIbFNyWWFnVzBGVklEQ1BRZF9sbVROYTNtN2dXNmlhOGtqc0U5SzB4ZzRqR3JWbHFwVmVGaHZNV1A2NG9kazR0dmE2U1hqVEhrQl82c05LanY0RTV1NG1DOWhlSXVqRjNPNjNLTTB4VmR0dEE5MFo5ZGU3Ny1ZMGIzVkFtLUFocENZZDIyb2RGZXZGZUdGY2dfbVg1VUlyQlZYN29LdklDaWfSAdoBQVVfeXFMTVF3SW4wNUE5TWRJaTBHNHA2NTYtaGdPQUdROFo1bk81UVozYS1wQm8xcFB4Z0tzN1o0RURtaGFldzJaRDRGYXdpZVJzTG9TLVFva0JYLU13Qi0yeDFQUmpHS1RqTjRUR2lRS2FFcnV2eG9kb0dZYko1UG1TNWtCUElQN0JKWmVqLWJyS2RtdGdNVkFNbHU3ZkgzdGdrVW1abmI4Vl9aM0R6SWwxeUszWm8tWlR2NnFoZ1NTbDd3TzhQdXBCNzRFeWNsY0NVZjhuY0tKZXJUTUQtUHc?oc=5) |
-| ➡️ | Claude / Anthropic | 15 (x1.0) | 🇨🇴🌍 | [Claude Sheets, ChatGPT Pages y AWS Quick son "juguetes" para Microsoft, que está](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2ItTHZKemUyT3pTbmxQeGF2M1VuR0dPd2lHSWtWb3VXc2xMN0pLZVctTlVTSm5hb05LWXR1RW15WU8zTnM0Z19QVWRNRFpZTGRTVUNKcEMwMks3Q3I2RFRZczNGdGNMREdkY19vZGQ1QU1WVnRDUDlESmtuZ0JrVTUwYkRCNFRkZEpCNWt2SVh4N054ZDlheWdEVm03S3NaWkNXaXBVRXJiQnlObDlweS1ZM1MtYkx5Rmh5SkZLTmx6RFc4TmRZaUxzb0IxR25ZWmRmWnIyeVJOZUV6N29nd2lrZWFqVzhTajNueXNQWUExdXRK?oc=5) |
+| ➡️ | Agentes de IA | 78 (x1.0) | 🇨🇴🇪🇸🌍 | [Los usuarios ya recurren a agentes de IA para resolver asuntos de servicio al cl](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWtYQjJXOHd0WHFXMWFzU2RkajFHZEVHOHd5Umt6ZlYxbmtYMWZobG1ROTBoWmVJYUVaTVY3c3dXLWEyNDVxLW9pTmtEV19EUUpSNDVqUHdOTHVkQWxLNUwySkJaLVBZaDcxcWltOGNPMWFiNHVSU3F5aUQ3MERJbVRKcGU3bmMxZW9uVFM1TFFCaTZUM1pRNnlJWEZjSXpFcE9fX1ByeWEzb3NoYlZHNXhtbjVfbXZsX3ZOaS1DcW5JNzhNQlJVZUZObjBSeHVRR1RySzZacjJiNDhGTWxNb3drbUxrSVRHUE5vWEtqUVQ?oc=5) |
+| ➡️ | ChatGPT / OpenAI | 71 (x0.9) | 🇨🇴🇪🇸🌍 | [¿ChatGPT va lento? Por qué va tan lento y cómo solucionarlo (2027) - Fello AI](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RRHhGak1oUmtnSlZNbTFBWmYzc0dvX1A1TmJRWU1HRkhhRFNSTklOaFB1QUJhUktzdloyS280VWtRc1EteTRHRDhzbnh5N2V5YWc?oc=5) |
+| ➡️ | Instagram (algoritmo y novedades) | 68 (x1.2) | 🇨🇴🇪🇸 | [💰 Cómo va a afectar el año nuevo al bolsillo. 📌Estas son las cosas que suben de ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TNnFZWkJUbGtuRTRNRzdwcFhscmpLZWlNeWRycVZNSlRwX2hia3ZwVUgtSFNsM2lLRV9xUElYb1RDX2d3V2VJOWVUYnA0ZWxnVFBZUUVR?oc=5) |
+| ➡️ | Gemini / Google IA | 64 (x1.0) | 🇨🇴🇪🇸 | [¿ChatGPT, Claude y Gemini se están volviendo más tontos? Hay quejas y datos, per](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYV9Ha1RsalRaYV9EeEtXd1dVMHZYaHVELTY3UGpFaXBOaEZxNGQ1MmhpVHdOYWw0RzU1QlBPRkhYRnVoeDlJMnZ6M1J5ck9PUGN3eXVMaGViQi1vcTJOZFphZUN1aFVTbzd1aXBVY2RhWmhLQThVOG1VNnVuX0hMQ2ZSLWptLU9KWnfSAY8BQVVfeXFMT1FtR1JxWm1idWEyRXJseVNnaUtJTmp4MnB2bUlxLUpDTXVGSFFwVWgyVi1qTGQwZDZvUFYxTHpNMUhKWXduMzJURWdIY1pINW5tYWpsNUdJeXR4dFZNMXFjdml1RnNmaGM1WXZYdFF1amNJZ0R0ZXBPSGpNSU5lVHZ6ZWpvUXlYVXhLNGgwYm8?oc=5) |
+| ➡️ | Empleo e IA (miedo a perder el trabajo) | 60 (x0.9) | 🇨🇴🇪🇸 | [IA en 2027: cambios en empleo, robots y soberanía digital - Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlNidUp4b2FZWHJJLWVWX0tobjF6OUhDVXZQT1VDWXFGc2xBdnZuQ095VUcxX3lrS0JzcWk3MW5QcGlBRHYxV0RHOHhLX3poRnlvU2lFcjgzS0V5Y2xidEE1dEFRX3daNHZXSFJZc2R2bVZvY1EtZF9Mc3dEYURseHlQc1ZTalc2WG5yc3FDb0pYNTg3X3JQem9KSkJmYzhGOExsaGdkYm9TZw?oc=5) |
+| ➡️ | Vender por internet / e-commerce | 60 (x0.9) | 🇨🇴🇪🇸 | [Nueve metros obligan a una estación de esquí italiana a vender solo online - Nev](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkN5R0Y0MmtlaTdkajdnOW9SeWV4bFNfdk5CMi0zSnNXVXNnTGlhMUZDa0QxVjRwMDl0YXpaNHRwelhwemdneGhCQUpoZnpoa1BzSFVQN1lkeVcwcjZQZ2NFVFNMOTZPeEhYZTBMOTNfa1ZvLUp4YjVuWUswTW9YeXVHVV82RkZOZVVVVHRTTVp4NUs0SGlTVVFuU21yZlZldWRtWG9qS2VhMDlNZFQ0NnV0b0wyNk16RHA5dQ?oc=5) |
+| ➡️ | TikTok (Shop y algoritmo) | 56 (x1.2) | 🇨🇴🇪🇸 | [Código Promocional TikTok Shop: hasta 50% en Enero 2027 - El Universal](https://news.google.com/rss/articles/CBMidkFVX3lxTE9Bc3l0MmRrRE9DLXZHUkpJRC1xX19wY291bmE3U1ZqaFVLc3ZyNGdTNTIwODFPaEpHNm5nVmFQRkY3cTRQLVFMbkV0V2pXVzRIV2M4Ym5sV2o2QVdFN1JOV1d6dG85NHRlYzBBWk14X1Z3T2ZzQUE?oc=5) |
+| ➡️ | Estafas y fraudes digitales | 56 (x0.9) | 🇨🇴🇪🇸 | [Las 6 estafas de WhatsApp a las que tenés que prestar atención en 2027 y cómo ev](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWwwTnhlcmF5ZDNFWVpYZk92Q3QwY19YUHc2TFBsT2JoUEJmUkhfQ3dPVndVRVZYQXVrUVdPVFR3ZHh0UVF0VFpqSGRxOUhVME50c3Mwdk90c3ZLWFRWN0hLOU9qOXhneC1LbW5OVVRNNmpxRnRtczFaVEFQeDNSdXFqMFM2STR1WXdTSVBOd3RUSUNvMEtuTkl0S1JoeGNoS1hPQmstUUwwRngxNFFaNTZmX0tyNjVNUkVsYldsSFVDQTlveW9CcDk4cmZ1Z9IB4gFBVV95cUxPY2hVVG43MWk0MVZONjl1MjR4RlpoaUZyVlItMjQxLWlRTlc1S3BCQl8xYzVDU0c5eWpkcHBVNi03NzBIQWZOYjhMeXJ6VG42Mk52UWI1cFJydmpOd3k0QWVlRGMzNVlKdF9tMS1wc0g0QkRfQ09md29tSVpyYVd6QWwyR21zLWRGQjNrSGNDVUhjQ1JWMnFfcktQMkFBUXR2N1ZjZDdISUNQaDhNZFowTmRjY2NvSEZrbEUtQnRJcXA1SjRXWXNPci1ncjh2bDNpNGN2ZjJ0QkVQWDcwOGRHTDhR?oc=5) |
+| ➡️ | Meta IA (WhatsApp, Instagram) | 28 (x0.7) | 🇨🇴 | [Publicidad digital 2026: AdCP, agentes de IA y editores - El Ecosistema Startup](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjVhOW5aSm1temJNM1ZtUUthMHpJdGNVejBRNmlvcUl1eVl6RzJaQzVxTWZxTlJkYkFIS19LY1BkRDQ3LTdWV3V0eHhHVEk0c2pwYWtSRkJZdXQzaVJJRmhDMlo1Nlp0dXZpMFJvWk5KdW9HV3dLNTJmeFRnVjZxbXBVTDU0andYdzRfSA?oc=5) |
+| 📉 | WhatsApp para vender | 28 (x0.6) | 🇨🇴 | [El fin del miedo a los bots en WhatsApp: cómo las pymes rosarinas automatizan si](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeDRGTHVOTUNFaFJKMjRHbUdyamNUbEItalByNF81bjVzZUZpY2ZFMndJeFE4TjlGU0I1TXBPMUJ2UU1vVG1MUk45NzNWVHhnS1p1blIwZU5GYnQxQS1EYk8zOHFadzRmZjJ3c0tsVkYxQWZqRXRWaG54YTdMQ3VxREt1R2lQLVlyT21lb2JuQUgyeDdnZm5PUFlsazBKU044YXljRmZOVlQ2OHdIVmx0WE9wUmNOeUtTRE9XRnQ4dF9GMVRWc2hkSjk1bU1HQ1JtWThJZExFamxMZw?oc=5) |
+| ➡️ | Claude / Anthropic | 19 (x1.2) | 🇨🇴🇪🇸🌍 | [Prisco alerta al Dow Jones del posible pinchazo de la IA: Anthropic amenaza al N](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVms0dHdkOVAxNmtkckVMUVBZVFRTZlpvenVMSm0yRDh3Rjdia05IYndPTk9YandRa0tVWUxIODc4LWJ3WDFGVVJxVnAzY1NYajFyYU96VHJhLUplemNoeFdCYU9GYUt3MjJoY3JMMUFCVnozRHltUFF2YXhMUFpKVllQaHNoWGl5akI4ZDJtekxfMjcyeVVqMnFxUnVtRWlDd0pQZ2VRajlSMmdkOHA1UmJZQUQzZG1fVEZsaHBtc1NPSkVoeElrM3FKdVluT2p3bjVGetIB2gFBVV95cUxPc0Z4YnhIVXZBNm91T0VyQi1SS3RpUXdlVklMZmhpdTFQYTh4WlJmb1o4MVNoMlhpTzFHMXdoaHpUUnhsX2wzLUJKLXFyUFZfMW1jM2xzeFoyWGJqOWNjZk5zZjNKaGFnRFpJOTZvQl8yUG02U2haSXF3dFE2VlNLNmNFSlhYekVfQ3p5a0VoR20tUWtONUgtalYxVmhxQmltYWF1dXdXS0dlTW1US3kwano1N1AxSEhaZUdmdW53cmtFRm0zRmxUT3l6M1FCeXVxVi1rRmk3c29lZw?oc=5) |
+| 📉 | Automatización (n8n, Make, Zapier) | 11 (x0.3) | 🇨🇴🌍 | [La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos:](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjNzanVnU2d1YmVhMFloT2dNVWRCVnBFSGxkdkxIbFNyWWFnVzBGVklEQ1BRZF9sbVROYTNtN2dXNmlhOGtqc0U5SzB4ZzRqR3JWbHFwVmVGaHZNV1A2NG9kazR0dmE2U1hqVEhrQl82c05LanY0RTV1NG1DOWhlSXVqRjNPNjNLTTB4VmR0dEE5MFo5ZGU3Ny1ZMGIzVkFtLUFocENZZDIyb2RGZXZGZUdGY2dfbVg1VUlyQlZYN29LdklDaWfSAdoBQVVfeXFMTVF3SW4wNUE5TWRJaTBHNHA2NTYtaGdPQUdROFo1bk81UVozYS1wQm8xcFB4Z0tzN1o0RURtaGFldzJaRDRGYXdpZVJzTG9TLVFva0JYLU13Qi0yeDFQUmpHS1RqTjRUR2lRS2FFcnV2eG9kb0dZYko1UG1TNWtCUElQN0JKWmVqLWJyS2RtdGdNVkFNbHU3ZkgzdGdrVW1abmI4Vl9aM0R6SWwxeUszWm8tWlR2NnFoZ1NTbDd3TzhQdXBCNzRFeWNsY0NVZjhuY0tKZXJUTUQtUHc?oc=5) |
 
 ## 🔎 Lo más buscado hoy en Google
 
-**🇨🇴 Colombia:** [neom sports club - al-ahli saudi](https://www.bbc.com/sport/football/live/cqp88k920pn1t), [millwall - wolves](https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live), [championship](https://www.skysports.com/darts/live-blog/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace), [delcy rodríguez venezuela](https://cnnespanol.cnn.com/2026/12/28/venezuela/ataque-eeuu-cuba-divide-opiniones-venezolanos-orix), [weather](https://www.autoblog.com/news/winter-storm-warnings-up-to-40-inches-of-snow-and-65-mph-gusts-through-saturday-night), [terremoto sismo temblor hoy epicentro](https://www.eltiempo.com/colombia/santander/temblor-hoy-en-colombia-sismo-de-magnitud-4-4-en-los-santos-santander-la-madrugada-del-martes-29-de-diciembre-epicentro-profundidad-y-detalles-3612431), [raúl castro](https://caracol.com.co/2026/12/29/raul-castro-habria-pedido-a-su-familia-evitar-que-estados-unidos-lo-capture-con-vida/), [último sorteo sinuano noche](https://emisoraatlantico.com.co/economia/loterias/resultado-sinuano-dia-noche-29-diciembre-2026/), [p](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/), [iran](https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html)
+**🇨🇴 Colombia:** [wizards - spurs](https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade), [liverpool football club](https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more), [calendario 2027 con festivos](https://www.teleantioquia.co/noticias/festivos-de-enero-de-2027-en-colombia-cuales-son-y-que-se-celebra-636268), [corea del norte](https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/), [steve stacey](https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies), [john leguizamo](https://latinamericanpost.com/life/colombian-actor-john-leguizamo-gets-discovered-again-more-than-100-movies-in/), [cristiano ronaldo](https://www.reutersconnect.com/item/al-nassr-v-al-hilal-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VkVL), [leeds - everton](https://www.bbc.com/sport/football/live/cr0jjne4v6nxt), [burnley - sheffield united](https://www.bbc.com/sport/football/live/ck3ww874z2zpt), [china](https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk)
 
-**🇪🇸 España:** [telefónica](https://tradersunion.com/es/news/stocks/show/4895848-kingdom-holding-cuts-citi/), [estrella gigante](https://www.nationalgeographic.com.es/ciencia/estrella-gigante-ha-devorado-a-otra-solo-7-vueltas-y-astronomos-han-podido-observarlo-por-primera-vez_30214), [ayuso](https://www.comunidad.madrid/noticias/2026/12/22/diaz-ayuso-anuncia-nuevas-ayudas-200000-euros-instalar-sistemas-seguridad-vigilancia-taxis), [servicio militar obligatorio](https://www.larazon.es/espana/defensa/25-anos-mili-espana-que-opinan-militares-recuperarla_202612296b33a610a7447d0a78cdc657.html), [itv](https://www.yahoo.com/entertainment/tv/articles/5-best-streaming-additions-today-073000798.html), [antónio damásio](https://karlobag.eu/en/technology/antonio-damasio-dies-at-82-neuroscientist-who-transformed-understanding-of-emoti-glytj/), [neom sports club - al-ahli saudi](https://www.bbc.com/sport/football/live/cqp88k920pn1t), [evacuación](https://trends.google.com/trends/explore?geo=ES&q=evacuaci%C3%B3n), [marc márquez](https://www.speedweek.com/en/a/motogp/marc-marquez-fire-drama-ducati-outraged), [filarmónica viena concierto año nuevo](https://united24media.com/world/lithuania-latvia-estonia-refuse-to-air-vienna-concert-over-russian-conductor-25717)
+**🇪🇸 España:** [action](https://www.imdb.com/news/ni66172828/?ref_=ttnw_art_perm), [luke littler](https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace), [noticias granada](https://euroweeklynews.com/spain-news/first-major-wildfire-of-2027-breaks-out-in-granada.html), [bombardeo aéreo](https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html), [virus gripe](https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/la-gripe-sin-que-llena-las-urgencias-el-coctel-de-virus-dispara-un-hospitalizaciones/369316_0.html) 🎯, [wizards - spurs](https://www.nbamaniacs.com/en/san-antonio-spurs-vs-washington-wizards-preview-stats-prediction/), [ciberataque bancos](https://www.bbc.com/mundo/articles/cmkggd4x4n57o), [primetime](https://as.com/meristation/cine/primetime-la-pelicula-con-la-que-robert-pattinson-apunta-al-oscar-llega-a-streaming-por-sorpresa-f202612-n/), [harrison ford](https://www.imdb.com/news/ni66172806/?ref_=ttnw_art_perm), [gran wyoming](https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/31/gran-wyoming-dueno-19-viviendas-subir-impuestos-perjudica-propietarios-como-yo-2078334.html)
 
 🎯 = se puede conectar con nuestro nicho (newsjacking).
 
 ## 📈 Palabras que suben en titulares (vs. la última semana)
 
-**lleva** (3 hoy / 0.3 media), **tabaco** (3 hoy / 0.0 media), **unido** (3 hoy / 0.1 media), **reino** (3 hoy / 0.1 media), **informacion** (3 hoy / 0.3 media), **mundial** (3 hoy / 0.3 media), **convertir** (3 hoy / 0.4 media), **funciona** (3 hoy / 0.3 media), **horas** (3 hoy / 0.3 media), **tarjetas** (3 hoy / 0.3 media)
+**unido** (8 hoy / 0.1 media), **reino** (8 hoy / 0.1 media), **tabaco** (6 hoy / 0.0 media), **prohibe** (4 hoy / 0.0 media), **funciona** (4 hoy / 0.3 media), **dejo** (3 hoy / 0.4 media), **vida** (3 hoy / 0.4 media), **jovenes** (3 hoy / 0.1 media), **nacidos** (3 hoy / 0.0 media), **convertir** (3 hoy / 0.4 media), **mayordomo** (3 hoy / 0.0 media), **atencion** (3 hoy / 0.0 media)
 
 ## 🛠️ Herramientas nuevas que despegan (llegar antes)
 
-- 🧑‍💻 [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) · 930 puntos
-- ⭐ [zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a v](https://github.com/zhinea/tinydroid) · ⭐ 4949 en 7 días
-- ⭐ [everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ](https://github.com/everettjf/PocketNT) · ⭐ 4897 en 7 días
-- ⭐ [DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit](https://github.com/DeadInternetStudios/wet-pixels) · ⭐ 4756 en 7 días
-- ⭐ [NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root](https://github.com/NarYuki/Droidmony) · ⭐ 3534 en 7 días
-- 🧑‍💻 [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg) · 197 puntos
-- 🧑‍💻 [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) · 31 puntos
-- 🧑‍💻 [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence) · 28 puntos
-- 🚀 [meadow](https://www.producthunt.com/products/meadow-4) · a computer in a link to build small apps & share them Discussion | Link
-- 🚀 [Convoza](https://www.producthunt.com/products/convoza-2) · Every chat app in one Mac window, and help with the reply Discussion | Link
+- ⭐ [zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a v](https://github.com/zhinea/tinydroid) · ⭐ 5287 en 7 días
+- ⭐ [DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit](https://github.com/DeadInternetStudios/wet-pixels) · ⭐ 5197 en 7 días
+- ⭐ [everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ](https://github.com/everettjf/PocketNT) · ⭐ 5192 en 7 días
+- 🧑‍💻 [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) · 334 puntos
+- ⭐ [NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root](https://github.com/NarYuki/Droidmony) · ⭐ 3625 en 7 días
+- 🧑‍💻 [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) · 235 puntos
+- 🧑‍💻 [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) · 94 puntos
+- 🧑‍💻 [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) · 60 puntos
+- 🚀 [DoTell](https://www.producthunt.com/products/dotell) · An endless canvas where AI maps out your ideas Discussion | Link
+- 🚀 [Claude Live Translation](https://www.producthunt.com/products/claude) · Turn one phone into a two-way voice translator Discussion | Link
 - 🚀 [Autumn](https://www.producthunt.com/products/autumn-5) · Open-source Skydive alternative: control Windows by voice Discussion | Link
-- 🚀 [Metal](https://www.producthunt.com/products/metal-3) · Run coding agents in parallel on your Mac Discussion | Link
-- 🤗 [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · 3975 likes · automatic-speech-recognition
-- 🤗 [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · 1004 likes · any-to-any
+- 🚀 [ZipTwig](https://www.producthunt.com/products/ziptwig) · Self-hosted short links on your own domain Discussion | Link
+- 🤗 [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · 4177 likes · automatic-speech-recognition
+- 🤗 [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · 1067 likes · any-to-any
