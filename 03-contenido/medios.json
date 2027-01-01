@@ -347,6 +347,12 @@
   "sha256": "49645f3aa605510c3e89585ae5245c3f84c22425c76d62519f01bad76fc758c7",
   "tag": "medios-2026-12"
  },
+ "2027-01-01_reel_nota-menos-empezar.mp4": {
+  "bytes": 4584279,
+  "nombre": "76811821bf-2027-01-01_reel_nota-menos-empezar.mp4",
+  "sha256": "76811821bfcaa3131af9df44e3a306ee203cb1bd5ed5f4327fa03c3cccc4ea02",
+  "tag": "medios-2027-01"
+ },
  "2027-01-01_reel_primer-paso-5-minutos_pro.mp4": {
   "bytes": 26110563,
   "nombre": "43afca6cd7-2027-01-01_reel_primer-paso-5-minutos_pro.mp4",
@@ -358,6 +364,12 @@
   "nombre": "2cdaf6fe1b-2027-01-01_reel_primer-paso-5-minutos_v2.mp4",
   "sha256": "2cdaf6fe1bd0c4f84edbdde0ddf8915245550a15725b78b90f1e8642182f9b8b",
   "tag": "medios-2026-12"
+ },
+ "2027-01-01_reel_todavia-despierto.mp4": {
+  "bytes": 17194852,
+  "nombre": "34d15757db-2027-01-01_reel_todavia-despierto.mp4",
+  "sha256": "34d15757db4def00bf394d9b21d87b8d2d48cb93649c5dea115ed36d7fd11b27",
+  "tag": "medios-2027-01"
  },
  "2027-01-02_reel_3-ias-organizar-semana_pro.mp4": {
   "bytes": 28548517,
