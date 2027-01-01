@@ -8616,21 +8616,28 @@
       "gancho": "Para empezar un negocio digital",
       "cta": "Enlace en el perfil",
       "archivos": [
-        "03-contenido/aprobado/2027-01-01_imagen_nota-para-empezar.jpg"
+        "03-contenido/publicado/2027-01-01_imagen_nota-para-empezar.jpg"
       ],
       "pie": "Ni cámara, ni equipo caro, ni un curso de 10 horas. Para empezar te bastan tu teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEnlace en el perfil.\n\n¿Qué te ha frenado hasta hoy: la cámara, el tiempo o el dinero? Te leo 👇",
       "hashtags": "#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "31 dic: publicación base de los anuncios de venta (crashing). Se publica al fusionar el PR, con el OK de Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "31 dic: publicación base de los anuncios de venta (crashing). Se publica al fusionar el PR, con el OK de Anderson. https://www.instagram.com/p/DhqJcCsj2Az/",
+      "publicado_id": "17900079759617760",
+      "publicado_en": "2027-01-01T16:41+01:00",
       "ia": false,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-01T16:41+01:00",
+          "id": "1527975407061901_122112543651578854",
+          "enlace": ""
+        }
+      },
       "formula": "AIDA",
       "pie_facebook": "Ni cámara, ni equipo caro, ni un curso de 10 horas. Para empezar te bastan tu teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota\n\n¿Qué te ha frenado hasta hoy: la cámara, el tiempo o el dinero? Te leo 👇"
     },
@@ -8647,21 +8654,28 @@
       "gancho": "Lo tenía todo pensado. Menos empezar.",
       "cta": "Enlace en el perfil",
       "archivos": [
-        "03-contenido/aprobado/2027-01-01_reel_nota-menos-empezar.mp4"
+        "03-contenido/publicado/2027-01-01_reel_nota-menos-empezar.mp4"
       ],
       "pie": "Lo tenía todo pensado: el nombre, los colores, la lista de pendientes. Menos empezar. 📝\n\nPara el primer paso bastan un teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEnlace en el perfil.\n\n¿Qué tachas hoy de tu lista? Te leo 👇",
       "hashtags": "#negociosdigitales #inteligenciaartificial #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "31 dic: publicación base de los anuncios de venta (crashing). Se publica al fusionar el PR, con el OK de Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "31 dic: publicación base de los anuncios de venta (crashing). Se publica al fusionar el PR, con el OK de Anderson. https://www.instagram.com/reel/DhqJiNfMg0w/",
+      "publicado_id": "18100795142173985",
+      "publicado_en": "2027-01-01T16:43+01:00",
       "ia": false,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-01T16:43+01:00",
+          "id": "1657334823097211",
+          "enlace": "https://www.facebook.com/reel/1657334823097211/"
+        }
+      },
       "formula": "AIDA",
       "pie_facebook": "Lo tenía todo pensado: el nombre, los colores, la lista de pendientes. Menos empezar. 📝\n\nPara el primer paso bastan un teléfono y un ratito al día.\n\n✅ 7 misiones, una cada día\n✅ Prompts listos para copiar y pegar en tu IA\n✅ Una app que te lleva paso a paso\n\n🐺 Domina la IA PRO: Edición Lobo\n14,99 USD, pago único. 7 días de garantía.\nEmpieza aquí 👉 https://lobosvisionarios.es/?src=fb_nota_video\n\n¿Qué tachas hoy de tu lista? Te leo 👇",
       "youtube": false,
