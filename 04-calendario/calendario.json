@@ -3631,22 +3631,42 @@
       "gancho": "Tu cliente le pregunta a ChatGPT dónde comprar",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2027-01-01_reel_cliente-pregunta-ia.mp4"
+        "03-contenido/publicado/2027-01-01_reel_cliente-pregunta-ia.mp4"
       ],
       "pie": "Tu cliente ya no te busca en Google: le pregunta a ChatGPT dónde comprar 🔎\nY la IA le da 3 opciones. Si tu negocio no sale, para ese cliente no existes.\nNo importa cuántos años lleves vendiendo: la IA recomienda a quien tiene información clara en internet.\n\nCómo aparecer, en 3 pasos:\n1️⃣ Pregúntale tú por tu producto y tu ciudad.\n2️⃣ Pon en tu bio y en tu web qué vendes, dónde y a qué precio.\n3️⃣ Pide reseñas con esas mismas palabras.\n\nHaz la prueba hoy. ¿Sales?\nY si quieres vender con tu celular, comenta IA y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar 🐺",
       "hashtags": "#inteligenciaartificial #ventasonline #negociolocal #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "20 dic: idea 1 del radar del 20 dic, aprobada para producir por Anderson. Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson. 30 dic: final y texto nuevos, porque «Comenta IA» entrega ahora la guía de /gratis. Aprobado por Anderson el 30 dic, 08:07.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "20 dic: idea 1 del radar del 20 dic, aprobada para producir por Anderson. Borrador pendiente de su aprobado. 21 dic 23:01: APROBADO por Anderson. 30 dic: final y texto nuevos, porque «Comenta IA» entrega ahora la guía de /gratis. Aprobado por Anderson el 30 dic, 08:07. https://www.instagram.com/reel/DhqeFiCvhrb/",
+      "publicado_id": "18216167611373007",
+      "publicado_en": "2027-01-01T19:43+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-01T19:44+01:00",
+          "id": "2498281184343771",
+          "enlace": "https://www.facebook.com/reel/2498281184343771/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2027-01-01T19:44+01:00",
+          "id": "v_inbox_file~v2.7725911647382849557",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2027-01-01T19:44+01:00",
+          "id": "ddrS_D9E_8Y",
+          "enlace": "https://www.youtube.com/shorts/ddrS_D9E_8Y",
+          "privacidad": "public"
+        }
+      },
       "formula": "PAS",
       "portada": "03-contenido/aprobado/portadas/LV-026.jpg",
       "titulo_youtube": "Tu cliente ya no busca en Google: le pregunta a ChatGPT",
@@ -3672,15 +3692,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-01_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-01_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065195537790784426",
+      "publicado_id": "18151403539505961",
+      "publicado_en": "2027-01-01T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -3700,15 +3720,15 @@
       "gancho": "",
       "cta": "Escríbeme CURSO por DM",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-01_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-01_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Depende del lanzamiento de Domina la IA PRO: Edición Lobo (lun 21). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065195952099391137",
+      "publicado_id": "17925225342552974",
+      "publicado_en": "2027-01-01T19:46+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8020,15 +8040,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-06.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1940_4-logros-06.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065196426634361494",
+      "publicado_id": "18125095336971596",
+      "publicado_en": "2027-01-01T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8048,15 +8068,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-07.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1940_4-logros-07.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065196856941567371",
+      "publicado_id": "17918978277479799",
+      "publicado_en": "2027-01-01T19:47+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8076,15 +8096,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-08.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1940_4-logros-08.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065197559588202812",
+      "publicado_id": "18111252230004127",
+      "publicado_en": "2027-01-01T19:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8104,15 +8124,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-09.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1940_4-logros-09.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065198230643236146",
+      "publicado_id": "18127605253946886",
+      "publicado_en": "2027-01-01T19:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8132,15 +8152,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-01_1940_4-logros-10.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-01_1940_4-logros-10.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065198382770677551",
+      "publicado_id": "18020627673004523",
+      "publicado_en": "2027-01-01T19:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
