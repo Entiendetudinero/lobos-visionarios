@@ -1,0 +1,10 @@
+[
+{"tipo":"escena","dur":4.95,"musica":"cine","voz":"lo vende todo","sonido":{"arranque":"moneda","ambiente":"plato","energia":0.15}},
+{"tipo":"escena","dur":6.4,"sonido":{"ambiente":"plato","energia":0.2,"paso":false,"fx":[["golpe",4.95,0.35]],"silencio":[[5.1,6.3]]}},
+{"tipo":"escena","dur":5.5,"sonido":{"ambiente":"plato","energia":0.3,"paso":"paso_grave"}},
+{"tipo":"escena","dur":5.7,"sonido":{"ambiente":"plato","energia":0.45,"paso":false,"fx":[["golpe",4.5,0.55]]}},
+{"tipo":"escena","dur":3.6,"musica":"lofi","sonido":{"energia":0.7,"paso":"paso_grave"}},
+{"tipo":"escena","dur":5.05,"sonido":{"energia":0.75,"paso":false,"fx":[["enviar",0.85,0.8],["aviso",2.7,0.7]]}},
+{"tipo":"escena","dur":2.6,"musica":"cine","sonido":{"energia":1,"paso":false,"fx":[["moneda",0.85,0.9]]}},
+{"tipo":"escena","dur":6.37,"sonido":{"energia":0.85,"paso":false,"fx":[["golpe",2.77,0.5],["aullido",3.6,0.8]]}}
+]

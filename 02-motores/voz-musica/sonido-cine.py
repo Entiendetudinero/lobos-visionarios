@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Diseño de sonido por escenas: arranque distinto en cada reel, ambiente del lugar, silencios y música que sube y baja con la historia.
-Uso: python3 sonido-cine.py escenas.json voz.wav eventos.json salida.wav
+Uso: python3 sonido-cine.py escenas.json voz.wav eventos.json salida.wav [guion.txt]
 Se activa poniendo "sonido" en alguna escena (tiempos en segundos desde el inicio de esa escena):
   "sonido": {"arranque": "mensaje",            solo en la 1ª escena; ver ARRANQUES. Sin él se elige uno por el texto del reel
              "ambiente": "lluvia",             ver AMBIENTES
@@ -157,7 +157,17 @@ def musica(estilo, d, sem, T):
     f = T / f'm{sem}.wav'; subprocess.run([sys.executable, str(AQUI / 'musica-estilos.py'), str(d), str(f), estilo, str(sem)], check=True, stdout=subprocess.DEVNULL)
     a = sf.read(f, always_2d=True)[0]; a = np.repeat(a, 2, 1) if a.shape[1] == 1 else a; return a * (.1 / (np.sqrt((a ** 2).mean()) + 1e-9))
 
-def main(esc, voz, evf, out):
+def control(voz, guion=None):
+    """No se monta ninguna voz con «shhh» delante de las frases ni con palabras repetidas (Anderson, 2 ene 2027)."""
+    import importlib.util as iu, os
+    if os.environ.get('SIN_REVISAR'): return print('AVISO: voz sin revisar, por', os.environ['SIN_REVISAR'])
+    p = iu.spec_from_file_location('rv', AQUI / 'revisa-voz.py'); rv = iu.module_from_spec(p); p.loader.exec_module(rv)
+    guion = guion or os.environ.get('GUION'); a, s = sf.read(voz); f = [f'soplo en {x:.2f}-{y:.2f} s (se quita con revisa-voz.py voz.wav --quita limpia.wav)' for x, y, _ in rv.soplos(a, s)]
+    try: f += rv.palabras(a, s, open(guion, encoding='utf-8').read() if guion else None)
+    except ImportError as e: print(f'AVISO: falta {e.name}; las palabras repetidas NO se han comprobado. Instala transformers, torch y num2words, o pasa revisa-voz.py donde los tengas')
+    if f: sys.exit('VOZ CON FALLOS, no se mezcla:\n  ' + '\n  '.join(f) + '\nSi el guion repite a propósito, pásalo como quinto argumento o en GUION=guion.txt. Saltarse el control: SIN_REVISAR="motivo"')
+def main(esc, voz, evf, out, guion=None):
+    control(voz, guion)
     E = json.load(open(esc)); ev = json.load(open(evf)); t0 = np.cumsum([0] + [e['dur'] for e in E]); tot = ev['tot']; n = ns(tot)
     T = Path(tempfile.mkdtemp()); S = [e.get('sonido') or {} for e in E]; semilla = int(hashlib.md5(json.dumps([e.get('voz', '') for e in E]).encode()).hexdigest(), 16)
     fx, amb, mus = pista(n), pista(n), pista(n)
@@ -216,4 +226,4 @@ def main(esc, voz, evf, out):
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(T / 'mez.wav'), '-af', f'volume={g}dB,aresample=192000,alimiter=limit=0.82:attack=4:release=90:level=0,aresample=48000', str(out)], check=True); g += -14 - lufs(out)
     print(f'{out}: arranque «{A}», {tot:.1f} s')
 
-if __name__ == '__main__': main(*sys.argv[1:5])
+if __name__ == '__main__': main(*sys.argv[1:6])
