@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Mont";src:url("assets/fonts/Montserrat.woff2");font-weight:100 900}
+@font-face{font-family:"Cav";src:url("assets/fonts/Caveat.woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05080f;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Mont",sans-serif;color:#fff;background:#07101f}
+.full{position:absolute;inset:0}
+#vA{position:absolute;left:0;top:0;width:1080px;height:1340px;object-fit:cover}
+.shade{background:linear-gradient(180deg,rgba(7,16,31,.25) 0,rgba(7,16,31,0) 20%,rgba(7,16,31,0) 42%,rgba(7,16,31,.88) 56%,#07101f 68%)}
+#tA{position:absolute;left:100px;top:940px;width:860px;font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px}
+.w{display:inline-block;white-space:nowrap}.az{color:#4fb3ff}
+#hoja{transform-origin:50% 60%}
+#foto{position:absolute;left:-143px;top:-20px;width:1389px}
+#txt{position:absolute;left:115px;top:275px;font-family:"Cav",cursive;color:#16305e;white-space:nowrap}
+.h{font-size:108px;line-height:.95}
+.l{position:relative;display:flex;align-items:center;gap:0;font-size:80px;line-height:1.12}
+.m{width:62px;margin-right:22px}.m svg{display:block;width:62px;height:62px;overflow:visible}
+.tx{position:relative;display:inline-block;padding:0 14px 0 0}
+.ry{position:absolute;left:-8px;right:-4px;top:60%;height:6px;border-radius:5px;background:#c62828;transform-origin:0 50%}
+#post{position:absolute;left:520px;top:1150px;width:450px;padding:30px 34px;background:linear-gradient(160deg,#ffe876,#ffd84a);box-shadow:0 22px 34px rgba(40,25,5,.4);color:#0b1a30}
+#lobo{position:absolute;left:120px;top:1145px;width:330px;text-align:center;font-weight:800;font-size:27px;line-height:1.25;color:#0b1a30}
+#lobo img{display:block;margin:0 auto 14px;width:150px;height:150px;border-radius:50%;background:#04101f}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+ <div id="wA" class="full"><video id="vA" class="clip" muted playsinline src="assets/sale.mp4" data-start="0" data-duration="3" data-track-index="1"></video></div>
+ <div id="sA" class="clip full" data-start="0" data-duration="3" data-track-index="2"><div id="sAi" class="full"><div class="full shade"></div>
+  <div id="tA"><span class="w">Sale</span> <span class="w">del</span> <span class="w">trabajo.</span><br><span class="w b az">El trabajo</span> <span class="w b az">no sale</span> <span class="w b az">de él.</span></div></div></div>
+ <div id="sB" class="clip full" data-start="2.6" data-duration="9.4" data-track-index="3"><div id="hoja" class="full">
+  <img id="foto" src="assets/hoja.jpg">
+  <div id="txt">
+   <div class="h"><div class="e" id="h1">Mi semana:</div></div><div style="height:16px"></div>
+   <div class="l"><span class="e" id="d0" style="width:280px;display:inline-block">Lunes</span><span class="e" id="q0" style="color:#5a6070">trabajo</span></div>
+   <div class="l"><span class="e" id="d1" style="width:280px;display:inline-block">Martes</span><span class="e" id="q1" style="color:#5a6070">trabajo</span></div>
+   <div class="l"><span class="e" id="d2" style="width:280px;display:inline-block">Miércoles</span><span class="e" id="q2" style="color:#5a6070">trabajo</span></div>
+   <div class="l"><span class="e" id="d3" style="width:280px;display:inline-block">Jueves</span><span class="e" id="q3" style="color:#5a6070">trabajo</span></div>
+   <div class="l"><span class="e" id="d4" style="width:280px;display:inline-block">Viernes</span><span class="e" id="q4" style="color:#5a6070">trabajo</span></div>
+   <div class="l"><span class="e" id="d5" style="width:280px;display:inline-block">Sábado</span><span class="e" id="q5" style="color:#5a6070">dormir</span></div>
+   <div class="l"><span class="e" id="d6" style="width:280px;display:inline-block">Domingo</span><span class="e" id="q6" style="color:#c62828">pensar en el lunes</span></div>
+   <div style="height:20px"></div>
+   <div class="l"><span class="m" id="m4"></span><span class="tx" id="t4"><span class="e">Y un ratito al día, lo mío</span></span></div>
+  </div>
+  <div id="lobo"><img src="assets/lobo-real.png">7 misiones,<br>una cada día</div>
+  <div id="post"><div style="font-weight:800;font-size:29px">Domina la IA PRO</div><div style="font-weight:900;font-size:80px;letter-spacing:-.03em;line-height:1.1">14,99 <span style="font-size:.5em">USD</span></div><div style="font-weight:600;font-size:29px;line-height:1.3">Pago único<br>7 días de garantía</div></div>
+ </div></div>
+ <audio id="mus" src="assets/mezcla.wav" data-start="0" data-duration="12" data-track-index="5" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+// marcas dibujadas a mano: visto verde
+const S=(p,c)=>`<svg viewBox="0 0 62 62">${p.map(d=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1.2" stroke-dashoffset="1.2"/>`).join("")}</svg>`;
+[4].forEach(i=>document.getElementById("m"+i).innerHTML=S(["M8 34 Q16 42 22 54 Q34 24 54 8"],"#1b7f3b"));
+const escribe=(s,t,d)=>tl.fromTo(s,{clipPath:"inset(-20% 100% -25% -3%)"},{clipPath:"inset(-20% -5% -25% -3%)",duration:d,ease:"power1.inOut"},t);
+const marca=(i,t)=>{tl.fromTo(`#m${i}`,{opacity:0},{opacity:1,duration:.01},t);tl.to(`#m${i} path`,{strokeDashoffset:0,duration:.16,stagger:.13,ease:"power2.out"},t)};
+tl.fromTo("#wA",{scale:1.1},{scale:1,duration:3,ease:"power1.out"},0);
+tl.fromTo("#tA .b",{opacity:0,y:40,filter:"blur(12px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.4,stagger:.14,ease:"expo.out"},1.15);
+tl.fromTo("#hoja",{y:1950,rotation:7},{y:0,rotation:0,duration:.62,ease:"expo.out"},2.6);
+escribe("#h1",3.0,.45);
+const TD=[3.55,3.95,4.3,4.6,4.85,5.35,6.05];TD.forEach((t,i)=>{escribe(`#d${i}`,t,.2);escribe(`#q${i}`,t+.18,i==6?.7:.2)});
+tl.to("#q6",{scale:1.06,transformOrigin:"0 50%",duration:.2,yoyo:true,repeat:1,ease:"power2.out"},7.0);
+escribe("#t4 .e",7.7,.6);marca(4,8.25);
+tl.fromTo("#post",{opacity:0,scale:1.9,rotation:9},{opacity:1,scale:1,rotation:-4,duration:.34,ease:"power3.in"},8.75);
+tl.fromTo("#lobo",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.55,ease:"back.out(1.4)"},9.35);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script></body></html>
