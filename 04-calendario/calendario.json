@@ -3836,26 +3836,33 @@
       "gancho": "Un mes de contenido con un prompt",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/01.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/02.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/03.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/04.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/05.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/06.jpg"
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/01.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/02.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/03.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/04.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/05.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/06.jpg"
       ],
       "pie": "Tu calendario de contenido del mes, en 10 minutos 🗓️\n3 pilares, 30 ideas con IA, repártelas en la semana y fija día y hora. Con el prompt listo para copiar.\nSe acabó el \"hoy no sé qué publicar\".\nGuárdalo y sígueme para más plantillas 🐺",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. https://www.instagram.com/p/DhtC2r2lrRB/",
+      "publicado_id": "17974612557224510",
+      "publicado_en": "2027-01-02T19:41+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-02T19:41+01:00",
+          "id": "1527975407061901_122112881607578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122112881607578854"
+        }
+      },
       "formula": "AIDA"
     },
     {
@@ -3871,15 +3878,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-02_1940_tip.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-02_1940_tip.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065918811384094402",
+      "publicado_id": "18135055741846695",
+      "publicado_en": "2027-01-02T19:42+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -3899,15 +3906,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-02_1941_manada.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-02_1941_manada.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065919501991313166",
+      "publicado_id": "18426304984081690",
+      "publicado_en": "2027-01-02T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8347,15 +8354,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-06.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-06.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065919904452045077",
+      "publicado_id": "18135418982514301",
+      "publicado_en": "2027-01-02T19:44+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8375,15 +8382,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-07.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-07.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065920077088950352",
+      "publicado_id": "18137690630491671",
+      "publicado_en": "2027-01-02T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8403,15 +8410,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-08.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-08.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065920479709645228",
+      "publicado_id": "18041061317884578",
+      "publicado_en": "2027-01-02T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8431,15 +8438,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-09.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-09.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065920543571917299",
+      "publicado_id": "17952484179385550",
+      "publicado_en": "2027-01-02T19:45+01:00",
       "ia": true,
       "redes": [
         "instagram"

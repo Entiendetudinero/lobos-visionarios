@@ -4062,21 +4062,28 @@
    "hora": "19:40",
    "formato": "carrusel",
    "titulo": "Tu calendario de contenido en 10 minutos",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/01.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/02.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/03.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/04.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/05.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_calendario-10-minutos/06.jpg"
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/01.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/02.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/03.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/04.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/05.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_calendario-10-minutos/06.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2027-01-02T19:41+01:00",
+     "id": "1527975407061901_122112881607578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122112881607578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhtC2r2lrRB/",
    "textos": {
     "tiktok": "Tu calendario de contenido del mes, en 10 minutos 🗓️\n3 pilares, 30 ideas con IA, repártelas en la semana y fija día y hora. Con el prompt listo para copiar.\nSe acabó el \"hoy no sé qué publicar\".\nGuárdalo y sígueme para más plantillas 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "Tu calendario de contenido del mes, en 10 minutos 🗓️\n3 pilares, 30 ideas con IA, repártelas en la semana y fija día y hora. Con el prompt listo para copiar.\nSe acabó el \"hoy no sé qué publicar\".\nGuárdalo y sígueme para más plantillas 🐺\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -4088,15 +4095,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "TIP DEL LOBO: Guarda > like",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-02_1940_tip.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-02_1940_tip.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065918811384094402",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -4108,15 +4115,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DETRÁS DEL ROBOT: 2 posts al día, 3 redes",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-02_1941_manada.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-02_1941_manada.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065919501991313166",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -4128,15 +4135,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 6/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-06.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-06.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065919904452045077",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -4148,15 +4155,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 7/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-07.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-07.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065920077088950352",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -4168,15 +4175,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 8/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-08.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-08.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065920479709645228",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -4188,15 +4195,15 @@
    "hora": "19:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 9/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1940_5-unete-09.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1940_5-unete-09.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065920543571917299",
    "textos": {
     "tiktok": "",
     "facebook": ""
