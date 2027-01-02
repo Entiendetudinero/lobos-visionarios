@@ -3846,17 +3846,37 @@
    "hora": "13:40",
    "formato": "reel",
    "titulo": "3 IAs para organizar tu semana",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2027-01-02_reel_3-ias-organizar-semana_v2.mp4"
+    "03-contenido/publicado/2027-01-02_reel_3-ias-organizar-semana_v2.mp4"
    ],
    "redes": [
     "instagram",
     "facebook",
     "tiktok"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2027-01-02T13:43+01:00",
+     "id": "1837325037572440",
+     "enlace": "https://www.facebook.com/reel/1837325037572440/"
+    },
+    "tiktok": {
+     "estado": "en-bandeja",
+     "en": "2027-01-02T13:44+01:00",
+     "id": "v_inbox_file~v2.7726189669017110546",
+     "tiktok": "SEND_TO_USER_INBOX"
+    },
+    "youtube": {
+     "estado": "publicado",
+     "en": "2027-01-02T13:44+01:00",
+     "id": "wT0dk-4CYdM",
+     "enlace": "https://www.youtube.com/shorts/wT0dk-4CYdM",
+     "privacidad": "public"
+    }
+   },
+   "instagram": "https://www.instagram.com/reel/DhsZp4oB4Ja/",
    "textos": {
     "tiktok": "¿Llega el viernes y lo importante sigue sin hacer? 🗓️\nNo es falta de ganas: son 23 pendientes en la cabeza.\n3 IAs gratis te lo ordenan: ChatGPT para vaciar tu cabeza, Gemini conectado a tu correo y calendario, y Claude para dejar tus textos listos.\nEl prompt del domingo está en el vídeo: 10 minutos que te salvan la semana. Guárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios #aprendeentiktok",
     "facebook": "¿Llega el viernes y lo importante sigue sin hacer? 🗓️\nNo es falta de ganas: son 23 pendientes en la cabeza.\n3 IAs gratis te lo ordenan: ChatGPT para vaciar tu cabeza, Gemini conectado a tu correo y calendario, y Claude para dejar tus textos listos.\nEl prompt del domingo está en el vídeo: 10 minutos que te salvan la semana. Guárdalo 📌\n\n#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios"
@@ -3868,15 +3888,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "NUEVO EN EL PERFIL: 3 IAs para organizar tu semana",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-02_1340_nuevo.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-02_1340_nuevo.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065738779367802270",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3888,22 +3908,29 @@
    "hora": "13:40",
    "formato": "carrusel",
    "titulo": "Cursos gratis de IA con certificado",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/01.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/02.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/03.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/04.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/05.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/06.jpg",
-    "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/07.jpg"
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/01.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/02.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/03.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/04.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/05.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/06.jpg",
+    "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/07.jpg"
    ],
    "redes": [
     "instagram",
     "facebook"
    ],
-   "estado_redes": {},
-   "instagram": "",
+   "estado_redes": {
+    "facebook": {
+     "estado": "publicado",
+     "en": "2027-01-02T13:47+01:00",
+     "id": "1527975407061901_122112790413578854",
+     "enlace": "https://www.facebook.com/1527975407061901_122112790413578854"
+    }
+   },
+   "instagram": "https://www.instagram.com/p/DhsaQGej3iw/",
    "textos": {
     "tiktok": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n👉 Comenta IA en mi Instagram @lobosvisionariosia y te lo mando 📩\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios #aprendeentiktok",
     "facebook": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n¿Y después del certificado? Comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar.\n\n#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios"
@@ -3915,15 +3942,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 1/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-01.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-01.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065740301083007998",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3935,15 +3962,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 2/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-02.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-02.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065740708912261064",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3955,15 +3982,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 3/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-03.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-03.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065741225334307552",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3975,15 +4002,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 4/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-04.jpg"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-04.jpg"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065741571101754920",
    "textos": {
     "tiktok": "",
     "facebook": ""
@@ -3995,15 +4022,15 @@
    "hora": "13:40",
    "formato": "historia",
    "titulo": "DESTACADA Únete 5/10",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-05.mp4"
+    "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-05.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065741743243708293",
    "textos": {
     "tiktok": "",
     "facebook": ""

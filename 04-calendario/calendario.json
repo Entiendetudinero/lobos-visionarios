@@ -3748,22 +3748,42 @@
       "gancho": "Organiza tu semana en 5 minutos",
       "cta": "Guarda",
       "archivos": [
-        "03-contenido/aprobado/2027-01-02_reel_3-ias-organizar-semana_v2.mp4"
+        "03-contenido/publicado/2027-01-02_reel_3-ias-organizar-semana_v2.mp4"
       ],
       "pie": "¿Llega el viernes y lo importante sigue sin hacer? 🗓️\nNo es falta de ganas: son 23 pendientes en la cabeza.\n3 IAs gratis te lo ordenan: ChatGPT para vaciar tu cabeza, Gemini conectado a tu correo y calendario, y Claude para dejar tus textos listos.\nEl prompt del domingo está en el vídeo: 10 minutos que te salvan la semana. Guárdalo 📌",
       "hashtags": "#ia #ventasporinternet #herramientasia #emprendedores #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Franja del mediodía. 16 dic: producido (reels-pro / carrusel-pro), Aprobado por Anderson el 17 dic 18:23. 18 dic 07:13: versión v2 (formato de valor) aprobada por Anderson. https://www.instagram.com/reel/DhsZp4oB4Ja/",
+      "publicado_id": "18119159447152405",
+      "publicado_en": "2027-01-02T13:42+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook",
         "tiktok"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-02T13:43+01:00",
+          "id": "1837325037572440",
+          "enlace": "https://www.facebook.com/reel/1837325037572440/"
+        },
+        "tiktok": {
+          "estado": "en-bandeja",
+          "en": "2027-01-02T13:44+01:00",
+          "id": "v_inbox_file~v2.7726189669017110546",
+          "tiktok": "SEND_TO_USER_INBOX"
+        },
+        "youtube": {
+          "estado": "publicado",
+          "en": "2027-01-02T13:44+01:00",
+          "id": "wT0dk-4CYdM",
+          "enlace": "https://www.youtube.com/shorts/wT0dk-4CYdM",
+          "privacidad": "public"
+        }
+      },
       "formula": "PAS",
       "portada": "03-contenido/aprobado/portadas/LV-050.jpg",
       "titulo_youtube": "3 IAs gratis para organizar tu semana: ChatGPT, Gemini y Claude",
@@ -3788,15 +3808,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-animadas/2027-01-02_1340_nuevo.mp4"
+        "03-contenido/publicado/historias-animadas/2027-01-02_1340_nuevo.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "17 dic: calendario de historias (02-motores/historias). Aprobado por Anderson el 17 dic 19:47. 17 dic: versión animada (MP4 7 s con música), elegida por Anderson. https://www.instagram.com/stories/lobosvisionariosia/4065738779367802270",
+      "publicado_id": "17983558419169642",
+      "publicado_en": "2027-01-02T13:45+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -4427,27 +4447,34 @@
       "gancho": "3 cursos de IA gratis con certificado",
       "cta": "Comenta IA",
       "archivos": [
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/01.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/02.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/03.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/04.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/05.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/06.jpg",
-        "03-contenido/aprobado/2027-01-02_carrusel_cursos-ia-certificado/07.jpg"
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/01.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/02.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/03.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/04.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/05.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/06.jpg",
+        "03-contenido/publicado/2027-01-02_carrusel_cursos-ia-certificado/07.jpg"
       ],
       "pie": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n¿Y después del certificado? Comenta IA y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar.",
       "hashtags": "#inteligenciaartificial #cursosgratis #IA #certificado #empleo2027 #lobosvisionarios",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "26 dic: propuesta de la analítica aprobada por Anderson (21:41). Cursos comprobados en web oficial 26 dic: Elementos de la IA (elementsofai.com/es, gratis, español, certificado gratis según FAQ oficial, ~30 h según UNED), AI Fluency (academy.claude.com, 4 h, insignia tras examen, inglés), IBM AI Fundamentals (credencial gratis en Credly, 18+). Regalo: regalos/cursos-ia/ enlazado arriba en regalos/guia/ (flujo IA). Extra junto a LV-050. Aprobado por Anderson el 26 dic 22:49. 30 dic: final y texto nuevos, porque «Comenta IA» entrega ahora la guía de /gratis. Aprobado por Anderson el 30 dic, 08:07.",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "26 dic: propuesta de la analítica aprobada por Anderson (21:41). Cursos comprobados en web oficial 26 dic: Elementos de la IA (elementsofai.com/es, gratis, español, certificado gratis según FAQ oficial, ~30 h según UNED), AI Fluency (academy.claude.com, 4 h, insignia tras examen, inglés), IBM AI Fundamentals (credencial gratis en Credly, 18+). Regalo: regalos/cursos-ia/ enlazado arriba en regalos/guia/ (flujo IA). Extra junto a LV-050. Aprobado por Anderson el 26 dic 22:49. 30 dic: final y texto nuevos, porque «Comenta IA» entrega ahora la guía de /gratis. Aprobado por Anderson el 30 dic, 08:07. https://www.instagram.com/p/DhsaQGej3iw/",
+      "publicado_id": "18138963418773999",
+      "publicado_en": "2027-01-02T13:46+01:00",
       "ia": true,
       "redes": [
         "instagram",
         "facebook"
       ],
-      "estado_redes": {},
+      "estado_redes": {
+        "facebook": {
+          "estado": "publicado",
+          "en": "2027-01-02T13:47+01:00",
+          "id": "1527975407061901_122112790413578854",
+          "enlace": "https://www.facebook.com/1527975407061901_122112790413578854"
+        }
+      },
       "pie_facebook": "3 cursos gratis de IA con certificado, para empezar 2027 con algo nuevo en tu currículum 🐺\n\n1️⃣ Elementos de la IA, Universidad de Helsinki (en español): elementsofai.com/es\n2️⃣ AI Fluency: Framework & Foundations, de Anthropic (en inglés): academy.claude.com\n3️⃣ Artificial Intelligence Fundamentals, de IBM SkillsBuild (mayores de 18): skillsbuild.org\n\nLos puedes hacer desde el celular, a tu ritmo y sin pagar.\nGuárdalo y mándaselo a esa persona que está buscando trabajo.\n\n¿Y después del certificado? Comenta IA en mi Instagram @lobosvisionariosia y te mando gratis la guía: 4 negocios por dentro y un test para saber por cuál empezar."
     },
     {
@@ -8180,15 +8207,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-01.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-01.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065740301083007998",
+      "publicado_id": "18099210608194525",
+      "publicado_en": "2027-01-02T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8208,15 +8235,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-02.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-02.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065740708912261064",
+      "publicado_id": "18447284062195401",
+      "publicado_en": "2027-01-02T13:48+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8236,15 +8263,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-03.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-03.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065741225334307552",
+      "publicado_id": "18108545105655720",
+      "publicado_en": "2027-01-02T13:49+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8264,15 +8291,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-04.jpg"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-04.jpg"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065741571101754920",
+      "publicado_id": "18114365312195021",
+      "publicado_en": "2027-01-02T13:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
@@ -8292,15 +8319,15 @@
       "gancho": "",
       "cta": "",
       "archivos": [
-        "03-contenido/aprobado/historias-destacadas/2027-01-02_1340_5-unete-05.mp4"
+        "03-contenido/publicado/historias-destacadas/2027-01-02_1340_5-unete-05.mp4"
       ],
       "pie": "",
       "hashtags": "",
       "colaboradores": [],
-      "estado": "aprobado",
-      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34).",
-      "publicado_id": "",
-      "publicado_en": "",
+      "estado": "publicado",
+      "notas": "Historia para guardar en la destacada. Aprobada por Anderson el 28 dic 2026 (23:34). https://www.instagram.com/stories/lobosvisionariosia/4065741743243708293",
+      "publicado_id": "17986209987155417",
+      "publicado_en": "2027-01-02T13:50+01:00",
       "ia": true,
       "redes": [
         "instagram"
