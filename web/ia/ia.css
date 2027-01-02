@@ -1,0 +1,22 @@
+/* Página B «La IA no te quita el trabajo»: corta, vídeo arriba y un solo botón */
+.pagina-ia .ia-hero{padding:96px 0 2.5rem;display:grid;gap:1.4rem;background:radial-gradient(circle at 50% 20%,#0f2a40 0,var(--negro) 60%)}
+.pagina-ia h1{font-size:clamp(1.7rem,6vw,2.8rem);font-weight:900}
+.pagina-ia .lead{color:var(--acento);margin-top:.8rem}
+.ia-video{width:min(360px,100% - 2.5rem);margin-inline:auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid rgba(46,168,255,.4);box-shadow:0 30px 80px -30px rgba(46,168,255,.55);background:#000 url(/assets/v2/lobo.webp) center/40% no-repeat}
+.ia-video video{width:100%;height:100%;object-fit:cover}
+.pagina-ia .garantias{justify-content:center}
+.ia-tabla{display:grid;gap:.6rem;margin-top:1.6rem}
+.ia-fila{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6rem;align-items:stretch}
+.ia-fila>*{padding:.9rem;border-radius:14px;font-size:.92rem}
+.ia-fila b{display:flex;align-items:center;color:#fff}
+.ia-fila .sin{background:#15191e;color:#8f9aa6;border:1px solid var(--linea)}
+.ia-fila .con{background:rgba(46,168,255,.1);color:#d9efff;border:1px solid rgba(46,168,255,.45)}
+.ia-cab>*{padding:.2rem .9rem;background:none!important;border:0!important;font-weight:900;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem}
+.ia-cab .con{color:var(--azul)!important}
+.ia-giro{margin:2rem 0 .8rem;font-size:1.15rem;text-align:center}
+.ia-firma{margin-top:1.4rem;text-align:center;color:var(--suave);font-size:.9rem}
+@media (max-width:560px){
+  .ia-fila{grid-template-columns:1fr 1fr}
+  .ia-fila b{grid-column:1/-1;padding:.3rem .2rem 0}
+  .ia-cab span:first-child{display:none}
+}
