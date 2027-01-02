@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "piezas": [
   {
    "id": "LV-001",
@@ -3806,15 +3806,15 @@
    "hora": "08:40",
    "formato": "historia",
    "titulo": "☀️ BUENOS DÍAS, MANADA: Sábado 2: el año empieza hoy",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-02_0840_buenosdias.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-02_0840_buenosdias.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065586192627029253",
    "textos": {
     "tiktok": "",
     "facebook": ""
