@@ -2,12 +2,21 @@
 """Pistas propias en varios estilos, 100% generadas por código (sin derechos de terceros).
 Uso: python3 musica-estilos.py <segundos> salida.wav <estilo> [semilla]
 Estilos: trap (el de siempre), lofi, house, cine, dembow, epico, noticiero, novena.
+También las pistas de 01-marca/musica/ia (creadas con musica-ia.py): ia-dolor, ia-suspenso, ia-logro, ia-noticiero, ia-latino, ia-himno.
 Cada estilo usa una progresión y una semilla distintas, así dos reels no suenan igual."""
 import numpy as np, soundfile as sf, sys, subprocess, os
 from scipy.signal import butter, sosfilt
 SR = 44100
 DUR = float(sys.argv[1]); OUT = sys.argv[2]; EST = sys.argv[3] if len(sys.argv) > 3 else 'trap'
 SEM = int(sys.argv[4]) if len(sys.argv) > 4 else 7
+if EST.startswith('ia-'):  # pista de la biblioteca; si el vídeo es más largo, se repite con un fundido de 2 s
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../01-marca/musica/ia', EST + '.mp3')
+    if not os.path.exists(f): sys.exit(f'No existe la pista "{EST}" en 01-marca/musica/ia')
+    a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, 'float32').reshape(-1, 2)
+    a = a[:np.flatnonzero(np.abs(a).max(1) > .01)[-1] + 1].astype(float); n = int(SR * DUR); x = 2 * SR; r = np.sqrt(np.linspace(0, 1, x))[:, None]; o = a.copy()
+    while len(o) < n: o = np.concatenate([o[:-x], o[-x:] * r[::-1] + a[:x] * r, a[x:]])
+    o = o[:n]; fo = min(n, int(SR * 1.2)); o[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    o /= np.abs(o).max() * 1.12; sf.write(OUT, o, SR); print(OUT, DUR, 's', EST); sys.exit()
 if EST == 'trap':  # el original
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'musica-pro.py'), str(DUR), OUT], check=True); sys.exit()
 rng = np.random.default_rng(SEM)
