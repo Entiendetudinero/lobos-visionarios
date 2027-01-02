@@ -3826,15 +3826,15 @@
    "hora": "11:40",
    "formato": "historia",
    "titulo": "NO TE RINDAS: Si ayer no empezaste, hoy cuenta igual",
-   "estado": "aprobado",
+   "estado": "publicado",
    "archivos": [
-    "03-contenido/aprobado/historias-animadas/2027-01-02_1140_noterindas.mp4"
+    "03-contenido/publicado/historias-animadas/2027-01-02_1140_noterindas.mp4"
    ],
    "redes": [
     "instagram"
    ],
    "estado_redes": {},
-   "instagram": "",
+   "instagram": "https://www.instagram.com/stories/lobosvisionariosia/4065676891722928773",
    "textos": {
     "tiktok": "",
     "facebook": ""
