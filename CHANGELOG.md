@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Fechas en hora de España.
 
+## [1.69.0] · 2027-01-02 · Control de la voz clonada: ni «shhh» ni palabras repetidas
+- Nuevo `voz-musica/revisa-voz.py`: detecta soplos antes de las frases y palabras repetidas; `--quita` calla los soplos.
+- `voz-clon.py` no guarda tomas con fallos y `sonido-cine.py` no mezcla una voz que no pase el control.
+- Borrador del reel «Lo vende todo y no le queda nada» (fuentes, sin programar).
+
 ## [1.68.0] · 2027-01-01 · YouTube: dos largos con suspenso y voz clonada
 ### Añadido
 - «5 tareas que la IA te quita de encima hoy» (6 ene, 18:00) y «Empezar de cero a los 50» (10 ene, 18:00), aprobados y programados, con guiones, pruebas de los encargos y créditos.

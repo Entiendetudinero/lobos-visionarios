@@ -17,3 +17,9 @@ Motor: `02-motores/voz-musica/sonido-cine.py`. `reels-pro/hacer.sh` lo usa solo 
 - `silencio`: `[[4.7, 5.35]]`, en segundos dentro de la escena. `voz.py` ajusta la duración: mirar los huecos de la voz ya generada.
 
 **Voz clonada:** antes de mezclar, `limpia-clon.py voz.wav limpia.wav`; y en las escenas `"paso": false` o `"paso_grave"`, porque los pasos de aire suenan a «shhh» (Anderson, 31 dic).
+
+**Control obligatorio de la voz (2 ene 2027):** Anderson oyó otra vez el «shhh» y un «un vídeo, un vídeo» en una muestra. Desde hoy:
+- Toda voz, también las muestras, pasa por `02-motores/voz-musica/revisa-voz.py voz.wav "guion"` antes de ponerle música. Si sale con error, no se enseña.
+- Los soplos se quitan con `revisa-voz.py voz.wav --quita limpia.wav`. Una palabra repetida no se arregla: se graba otra toma.
+- `voz-clon.py` ya no guarda tomas con esos fallos y `sonido-cine.py` se niega a mezclarlas. Si el guion repite a propósito, `GUION=guion.txt`.
+- Whisper no basta: arregla la frase y se calla las repeticiones, sobre todo con música debajo.
